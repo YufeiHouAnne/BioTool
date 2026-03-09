@@ -1,0 +1,52 @@
+{
+    "Command": [
+        {
+            "Parameter": "-InVCF",
+            "Description": "Input SNP VCF Format"
+        },
+        {
+            "Parameter": "-OutPut",
+            "Description": "OutPut File of LD Blocks"
+        },
+        {
+            "Parameter": "-Region",
+            "Description": "In One Region to show LD info svg Figure"
+        },
+        {
+            "Parameter": "-SeleVar",
+            "Description": "Select statistic for deal. 1: D' 2: R^2 3/4:Both [1]"
+        },
+        {
+            "Parameter": "-SubPop",
+            "Description": "SubGroup Sample File List[ALLsample]"
+        },
+        {
+            "Parameter": "-BlockType",
+            "Description": "method to detect Block [beta] [1]\n                         1. Block by PLINK (Gabriel method)\n                         2. Solid Spine of LD RR/D' 3. Blockcut with self-defined RR/D'\n                         4. FixBlock by input blocks files 5. No Block"
+        },
+        {
+            "Parameter": "-InGWAS",
+            "Description": "InPut GWAS Pvalue File(chr site Pvalue)"
+        },
+        {
+            "Parameter": "-InGFF",
+            "Description": "InPut GFF3 file to show Gene CDS and name"
+        },
+        {
+            "Parameter": "-BlockCut",
+            "Description": "'Strong LD' cutoff and ratio for BlockType3[0.85:0.90]"
+        },
+        {
+            "Parameter": "-FixBlock",
+            "Description": "Input fixed block region"
+        },
+        {
+            "Parameter": "-MerMinSNPNum",
+            "Description": "merger color grids when SNPnumber over N[50]"
+        },
+        {
+            "Parameter": "-help",
+            "Description": "Show more Parameters and help [hewm2008 v1.41]"
+        }
+    ]
+}

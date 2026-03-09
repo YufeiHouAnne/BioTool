@@ -1,0 +1,228 @@
+{
+    "Command": [
+        {
+            "Parameter": "input_file",
+            "Description": "DNA FASTA input file"
+        },
+        {
+            "Parameter": "-h,--help",
+            "Description": "Print this help message and exit"
+        },
+        {
+            "Parameter": "-r,--read_all",
+            "Description": "Read entire input file into memory (disables streaming input)"
+        },
+        {
+            "Parameter": "-o,--out",
+            "Description": "Output file path"
+        },
+        {
+            "Parameter": "--disable_streaming_out",
+            "Description": "Disables streaming output; no output will be created until all analysis has been completed"
+        },
+        {
+            "Parameter": "-c,--show_counts",
+            "Description": "Output #copies, #substitutions, #insertions, #deletions"
+        },
+        {
+            "Parameter": "--pval",
+            "Description": "Use p-values instead of scores in BED output"
+        },
+        {
+            "Parameter": "--pval_loc",
+            "Description": "The exponential location used for converting scores to p-values."
+        },
+        {
+            "Parameter": "--pval_scale",
+            "Description": "The exponential scale used for converting scores to p-values"
+        },
+        {
+            "Parameter": "--tsv",
+            "Description": "Use TSV output format"
+        },
+        {
+            "Parameter": "--json",
+            "Description": "Use JSON output format"
+        },
+        {
+            "Parameter": "--bed",
+            "Description": "Use BED output format"
+        },
+        {
+            "Parameter": "--max_consensus",
+            "Description": "The maximum length of consensus pattern to include in output"
+        },
+        {
+            "Parameter": "--show_seq",
+            "Description": "Output repetitive region"
+        },
+        {
+            "Parameter": "--show_delta",
+            "Description": "Show positional score deltas in JSON output"
+        },
+        {
+            "Parameter": "--show_trace",
+            "Description": "Show Viterbi trace in JSON output"
+        },
+        {
+            "Parameter": "--show_wid",
+            "Description": "Show sequence window IDs in JSON output"
+        },
+        {
+            "Parameter": "--show_logo",
+            "Description": "Show logo numbers in JSON output"
+        },
+        {
+            "Parameter": "--hs,--hide_settings",
+            "Description": "Do not output settings"
+        },
+        {
+            "Parameter": "--suppress",
+            "Description": "Do not output BED or JSON annotation"
+        },
+        {
+            "Parameter": "--fdr",
+            "Description": "Estimate the False Discovery rate (runtime will be twice as long)"
+        },
+        {
+            "Parameter": "--mask",
+            "Description": "File path to save a masked FASTA"
+        },
+        {
+            "Parameter": "--nmask",
+            "Description": "Use n masking instead of case masking"
+        },
+        {
+            "Parameter": "-t,--threads",
+            "Description": "Number of threads to use"
+        },
+        {
+            "Parameter": "--win_size",
+            "Description": "Manually set sequence window size"
+        },
+        {
+            "Parameter": "--overlap",
+            "Description": "Manually set sequence window overlap size"
+        },
+        {
+            "Parameter": "--windows",
+            "Description": "Number of sequence windows to store at once"
+        },
+        {
+            "Parameter": "--mem",
+            "Description": "Display memory requirements for current settings and exit"
+        },
+        {
+            "Parameter": "-s,--score",
+            "Description": "Minimum reportable repeat score"
+        },
+        {
+            "Parameter": "--min_length",
+            "Description": "Minimum reportable repeat length"
+        },
+        {
+            "Parameter": "--min_unit",
+            "Description": "Minimum reportable number of repeat units"
+        },
+        {
+            "Parameter": "--tune",
+            "Description": "Tune parameters using a small search grid before running (see README)"
+        },
+        {
+            "Parameter": "--tune_medium",
+            "Description": "Tune parameters before running (see README)"
+        },
+        {
+            "Parameter": "--tune_large",
+            "Description": "Tune parameters using a larger search grid before running (see README)"
+        },
+        {
+            "Parameter": "--tune_file",
+            "Description": "Use custom parameter search during tuning (see README)"
+        },
+        {
+            "Parameter": "--tune_indel",
+            "Description": "Enable indels while tuning"
+        },
+        {
+            "Parameter": "--tune_fdr",
+            "Description": "FDR to be tuned against (see README)"
+        },
+        {
+            "Parameter": "--tune_only",
+            "Description": "Tune parameters and don't run (see README)"
+        },
+        {
+            "Parameter": "-p,--period",
+            "Description": "Maximum detectable repeat period"
+        },
+        {
+            "Parameter": "-i,--inserts",
+            "Description": "Maximum number of insertion states"
+        },
+        {
+            "Parameter": "-d,--deletes",
+            "Description": "Maximum number of deletion states"
+        },
+        {
+            "Parameter": "--at",
+            "Description": "Expected AT content"
+        },
+        {
+            "Parameter": "--acgt",
+            "Description": "Expected frequency of A C G T"
+        },
+        {
+            "Parameter": "-m,--match",
+            "Description": "Expected conservation in repeats"
+        },
+        {
+            "Parameter": "--decay",
+            "Description": "Decay penalty applied to repetitive states"
+        },
+        {
+            "Parameter": "--nr",
+            "Description": "Probability of a repeat starting"
+        },
+        {
+            "Parameter": "--rn",
+            "Description": "Probability of a repeat stopping"
+        },
+        {
+            "Parameter": "--ri",
+            "Description": "Probability of an insertion occurring"
+        },
+        {
+            "Parameter": "--rd",
+            "Description": "Probability of a deletion occurring"
+        },
+        {
+            "Parameter": "--ii",
+            "Description": "Probability of consecutive insertions occurring"
+        },
+        {
+            "Parameter": "--dd",
+            "Description": "Probability of consecutive deletions occurring"
+        },
+        {
+            "Parameter": "--no_split",
+            "Description": "Do not perform repeat splitting"
+        },
+        {
+            "Parameter": "--max_split",
+            "Description": "The maximum repeat period to perform repeat splitting"
+        },
+        {
+            "Parameter": "--split_threshold",
+            "Description": "Split threshold value"
+        },
+        {
+            "Parameter": "--split_depth",
+            "Description": "Number of repeat units to use in repeat splitting"
+        },
+        {
+            "Parameter": "--min_split_window",
+            "Description": "Minimum repeat split window size"
+        }
+    ]
+}

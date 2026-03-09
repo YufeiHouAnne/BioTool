@@ -1,0 +1,144 @@
+{
+    "Command": [
+        {
+            "Parameter": "-f",
+            "Description": "<first read input fastq filename>"
+        },
+        {
+            "Parameter": "-r",
+            "Description": "<second read input fastq filename>"
+        },
+        {
+            "Parameter": "-1",
+            "Description": "<first read output fastq filename>"
+        },
+        {
+            "Parameter": "-2",
+            "Description": "<second read output fastq filename>"
+        },
+        {
+            "Parameter": "-S",
+            "Description": "Display the spinner?"
+        },
+        {
+            "Parameter": "-3",
+            "Description": "<first read discarded fastq filename>"
+        },
+        {
+            "Parameter": "-4",
+            "Description": "<second read discarded fastq filename>"
+        },
+        {
+            "Parameter": "-h",
+            "Description": "Display this help message and exit (also works with no args)"
+        },
+        {
+            "Parameter": "-6",
+            "Description": "Input sequence is in phred+64 rather than phred+33 format, the output will still be phred+33"
+        },
+        {
+            "Parameter": "-q",
+            "Description": "<Quality score cutoff for mismatches to be counted in overlap; default = 13>"
+        },
+        {
+            "Parameter": "-L",
+            "Description": "<Minimum length of a trimmed or merged read to print it; default = 30>"
+        },
+        {
+            "Parameter": "-A",
+            "Description": "<forward read primer/adapter sequence to trim as it would appear at the end of a read (recommend about 20bp of this) (should validate by grepping a file); default (genomic non-multiplexed adapter1) = AGATCGGAAGAGCACACGTC>"
+        },
+        {
+            "Parameter": "-B",
+            "Description": "<reverse read primer/adapter sequence to trim as it would appear at the end of a read (recommend about 20bp of this) (should validate by grepping a file); default (genomic non-multiplexed adapter2) = AGATCGGAAGAGCGTCGTGT>"
+        },
+        {
+            "Parameter": "-O",
+            "Description": "<minimum overall base pair overlap with adapter sequence to trim; default = 10>"
+        },
+        {
+            "Parameter": "-M",
+            "Description": "<maximum fraction of good quality mismatching bases for primer/adapter overlap; default = 0.020000>"
+        },
+        {
+            "Parameter": "-N",
+            "Description": "<minimum fraction of matching bases for primer/adapter overlap; default = 0.870000>"
+        },
+        {
+            "Parameter": "-b",
+            "Description": "<adapter alignment band-width; default = 50>"
+        },
+        {
+            "Parameter": "-Q",
+            "Description": "<adapter alignment gap-open; default = 8>"
+        },
+        {
+            "Parameter": "-t",
+            "Description": "<adapter alignment gap-extension; default = 2>"
+        },
+        {
+            "Parameter": "-e",
+            "Description": "<adapter alignment gap-end; default = 2>"
+        },
+        {
+            "Parameter": "-Z",
+            "Description": "<adapter alignment minimum local alignment score cutoff [roughly (2*num_hits) - (num_gaps*gap_open) - (num_gaps*gap_close) - (gap_len*gap_extend) - (2*num_mismatches)]; default = 26>"
+        },
+        {
+            "Parameter": "-w",
+            "Description": "<read alignment band-width; default = 50>"
+        },
+        {
+            "Parameter": "-W",
+            "Description": "<read alignment gap-open; default = 26>"
+        },
+        {
+            "Parameter": "-p",
+            "Description": "<read alignment gap-extension; default = 9>"
+        },
+        {
+            "Parameter": "-P",
+            "Description": "<read alignment gap-end; default = 5>"
+        },
+        {
+            "Parameter": "-X",
+            "Description": "<read alignment maximum fraction gap cutoff; default = 0.125000>"
+        },
+        {
+            "Parameter": "-z",
+            "Description": "<use mask; N will replace adapters>"
+        },
+        {
+            "Parameter": "-y",
+            "Description": "<maximum quality score in output ((phred 33) default = ']')"
+        },
+        {
+            "Parameter": "-g",
+            "Description": "<print overhang when adapters are present and stripped (use this if reads are different length)>"
+        },
+        {
+            "Parameter": "-s",
+            "Description": "<perform merging and output the merged reads to this file>"
+        },
+        {
+            "Parameter": "-E",
+            "Description": "<write pretty alignments to this file for visual Examination>"
+        },
+        {
+            "Parameter": "-x",
+            "Description": "<max number of pretty alignments to write (if -E provided); default = 10000>"
+        },
+        {
+            "Parameter": "-o",
+            "Description": "<minimum overall base pair overlap to merge two reads; default = 15>"
+        },
+        {
+            "Parameter": "-m",
+            "Description": "<maximum fraction of good quality mismatching bases to overlap reads; default = 0.020000>"
+        },
+        {
+            "Parameter": "-n",
+            "Description": "<minimum fraction of matching bases to overlap reads; default = 0.900000>"
+        }
+    ]
+}

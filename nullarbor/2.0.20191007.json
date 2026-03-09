@@ -1,0 +1,124 @@
+{
+    "Command": [
+        {
+            "Parameter": "--name",
+            "Description": "Job name"
+        },
+        {
+            "Parameter": "--ref",
+            "Description": "Reference file in FASTA or GBK format"
+        },
+        {
+            "Parameter": "--input",
+            "Description": "Input TSV file with format:  | Isolate_ID | R1.fq.gz | R2.fq.gz |"
+        },
+        {
+            "Parameter": "--outdir",
+            "Description": "Output folder"
+        },
+        {
+            "Parameter": "--mode",
+            "Description": "Run mode: [all] preview"
+        },
+        {
+            "Parameter": "--cpus",
+            "Description": "Maximum number of CPUs to use in total (160)"
+        },
+        {
+            "Parameter": "--force",
+            "Description": "Overwrite --outdir (useful for adding samples to existing analysis)"
+        },
+        {
+            "Parameter": "--quiet",
+            "Description": "No screen output"
+        },
+        {
+            "Parameter": "--verbose",
+            "Description": "More screen output"
+        },
+        {
+            "Parameter": "--version",
+            "Description": "Print version and exit"
+        },
+        {
+            "Parameter": "--check",
+            "Description": "Check dependencies and exit"
+        },
+        {
+            "Parameter": "--run",
+            "Description": "Immediately launch Makefile"
+        },
+        {
+            "Parameter": "--conf",
+            "Description": "Config file (/home/houyufei/miniconda3/envs/tmp_nullarbor_f3ae2315/bin/../conf/nullarbor.conf)"
+        },
+        {
+            "Parameter": "--gcode",
+            "Description": "Genetic code for prokka (11)"
+        },
+        {
+            "Parameter": "--trim",
+            "Description": "Trim reads of adaptors (0)"
+        },
+        {
+            "Parameter": "--mlst",
+            "Description": "Force this MLST scheme (AUTO)"
+        },
+        {
+            "Parameter": "--minctg",
+            "Description": "Minimum contig length for Prokka and Roary"
+        },
+        {
+            "Parameter": "--prefill",
+            "Description": "Use precomputed data as per --conf file. Use --no-prefill to override."
+        },
+        {
+            "Parameter": "--snippy_opt",
+            "Description": "Options to pass to snippy eg. '--mincov 10 --ram 32' ()"
+        },
+        {
+            "Parameter": "--roary_opt",
+            "Description": "Options to pass to roary eg. '-iv 1.75 -s -cd 97' ()"
+        },
+        {
+            "Parameter": "--mask",
+            "Description": "Mask core SNPS in these regions or 'auto' ()"
+        },
+        {
+            "Parameter": "--auto",
+            "Description": "Be lazy and guess --name,--ref,--input,--outdir,--mask"
+        },
+        {
+            "Parameter": "--assembler",
+            "Description": "Assembler to use: megahit shovill skesa skesa_fast spades (skesa)"
+        },
+        {
+            "Parameter": "--assembler-opt",
+            "Description": "Extra assembler options to pass ()"
+        },
+        {
+            "Parameter": "--treebuilder",
+            "Description": "Tree-builder to use: fasttree iqtree iqtree_fast iqtree_slow (iqtree_fast)"
+        },
+        {
+            "Parameter": "--treebuilder-opt",
+            "Description": "Extra tree-builder options to pass ()"
+        },
+        {
+            "Parameter": "--taxoner",
+            "Description": "Species ID tool to use: centrifuge kraken kraken2 (kraken)"
+        },
+        {
+            "Parameter": "--taxoner-opt",
+            "Description": "Extra species ID builder options to pass ()"
+        },
+        {
+            "Parameter": "--annotator",
+            "Description": "Genome annotator to use: prokka_fast (prokka_fast)"
+        },
+        {
+            "Parameter": "--annotator-opt",
+            "Description": "Extra annotator options to pass ()"
+        }
+    ]
+}

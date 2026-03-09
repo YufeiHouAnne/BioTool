@@ -1,0 +1,28 @@
+{
+    "Command": [
+        {
+            "Parameter": "polish",
+            "Description": "Polish your genomes."
+        },
+        {
+            "Parameter": "train",
+            "Description": "Train your model."
+        },
+        {
+            "Parameter": "make_train_data",
+            "Description": "Prepare training data with truth genome."
+        },
+        {
+            "Parameter": "modpolish",
+            "Description": "polish genome by reads"
+        },
+        {
+            "Parameter": "-h, --help",
+            "Description": "show this help message and exit"
+        },
+        {
+            "Parameter": "-v, --version",
+            "Description": "Show version."
+        }
+    ]
+}

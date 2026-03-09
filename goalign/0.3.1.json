@@ -1,0 +1,56 @@
+{
+    "Command": [
+        {
+            "Parameter": "-i, --align string",
+            "Description": "Alignment input file (default \"stdin\")"
+        },
+        {
+            "Parameter": "--auto-detect",
+            "Description": "Auto detects input format (overrides -p, -x and -u)"
+        },
+        {
+            "Parameter": "-u, --clustal",
+            "Description": "Alignment is in clustal? default fasta"
+        },
+        {
+            "Parameter": "-h, --help",
+            "Description": "help for goalign"
+        },
+        {
+            "Parameter": "--ignore-identical",
+            "Description": "Ignore duplicated sequences that have the same name and same sequences"
+        },
+        {
+            "Parameter": "--input-strict",
+            "Description": "Strict phylip input format (only used with -p)"
+        },
+        {
+            "Parameter": "-x, --nexus",
+            "Description": "Alignment is in nexus? default fasta"
+        },
+        {
+            "Parameter": "--no-block",
+            "Description": "Write Phylip sequences without space separated blocks (only used with -p)"
+        },
+        {
+            "Parameter": "--one-line",
+            "Description": "Write Phylip sequences on 1 line (only used with -p)"
+        },
+        {
+            "Parameter": "--output-strict",
+            "Description": "Strict phylip output format (only used with -p)"
+        },
+        {
+            "Parameter": "-p, --phylip",
+            "Description": "Alignment is in phylip? default fasta"
+        },
+        {
+            "Parameter": "--seed int",
+            "Description": "Random Seed: -1 = nano seconds since 1970/01/01 00:00:00 (default -1)"
+        },
+        {
+            "Parameter": "-t, --threads int",
+            "Description": "Number of threads (default 1)"
+        }
+    ]
+}

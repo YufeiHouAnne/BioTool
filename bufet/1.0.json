@@ -1,0 +1,72 @@
+{
+    "Command": [
+        {
+            "Parameter": "-miRNA",
+            "Description": "path to the miRNA group file"
+        },
+        {
+            "Parameter": "-interactions",
+            "Description": "path to the interactions file"
+        },
+        {
+            "Parameter": "-ontology",
+            "Description": "path to the ontology file"
+        },
+        {
+            "Parameter": "-synonyms",
+            "Description": "path to the synonyms file"
+        },
+        {
+            "Parameter": "-iterations",
+            "Description": "number of random permutations"
+        },
+        {
+            "Parameter": "-output",
+            "Description": "path to the output file (overwritten if it exists)"
+        },
+        {
+            "Parameter": "-processors",
+            "Description": "number of threads to use for calculations"
+        },
+        {
+            "Parameter": "-species",
+            "Description": "\"human\" or \"mouse\""
+        },
+        {
+            "Parameter": "-miFree",
+            "Description": "miRanda free energy (valid only if the --miRanda flag is invoked)"
+        },
+        {
+            "Parameter": "-miScore",
+            "Description": "miRanda free energy (valid only if the --miRanda flag is invoked)"
+        },
+        {
+            "Parameter": "--miRanda",
+            "Description": "use interactions file from miRanda run"
+        },
+        {
+            "Parameter": "--ensGO",
+            "Description": "use ontology file downloaded from Ensembl"
+        },
+        {
+            "Parameter": "--disable-file-check",
+            "Description": "(quicker but not recommended) disable all file validations."
+        },
+        {
+            "Parameter": "--disable-interactions-check",
+            "Description": "(quicker but not recommended) disable existence and file format validation for the interactions file."
+        },
+        {
+            "Parameter": "--disable-ontology-check",
+            "Description": "(quicker but not recommended) disable existence and file format validation for the ontology file."
+        },
+        {
+            "Parameter": "--disable-synonyms-check",
+            "Description": "(quicker but not recommended) disable existence and file format validation for the synonyms file."
+        },
+        {
+            "Parameter": "--help",
+            "Description": "print this message and exit"
+        }
+    ]
+}

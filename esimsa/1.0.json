@@ -1,0 +1,16 @@
+{
+    "Command": [
+        {
+            "Parameter": "<peaklist>",
+            "Description": "Input peak list file."
+        },
+        {
+            "Parameter": "<max charge>",
+            "Description": "Maximum charge state to consider for deconvolution."
+        },
+        {
+            "Parameter": "<output>",
+            "Description": "Output file for the deconvoluted data."
+        }
+    ]
+}

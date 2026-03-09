@@ -1,0 +1,32 @@
+{
+    "Command": [
+        {
+            "Parameter": "filename.fasta",
+            "Description": "Input FASTA file."
+        },
+        {
+            "Parameter": "output_dir",
+            "Description": "Output directory for results."
+        },
+        {
+            "Parameter": "-l READ_LENGTH",
+            "Description": "Length of reads."
+        },
+        {
+            "Parameter": "-o OVERLAP",
+            "Description": "Overlap threshold, default 0.8."
+        },
+        {
+            "Parameter": "-e ERROR_CORRECTION_THRESHOLD",
+            "Description": "Error correction threshold, default 0.05."
+        },
+        {
+            "Parameter": "-t TIP_SIZE",
+            "Description": "Tip size, default 30."
+        },
+        {
+            "Parameter": "-b PATH_FINDING_PARAMETER",
+            "Description": "Path finding parameter, default 10."
+        }
+    ]
+}

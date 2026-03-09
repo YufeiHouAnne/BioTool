@@ -1,0 +1,104 @@
+{
+    "Command": [
+        {
+            "Parameter": "-h",
+            "Description": "show this help message and exit"
+        },
+        {
+            "Parameter": "--help",
+            "Description": "show this help message and exit"
+        },
+        {
+            "Parameter": "-V",
+            "Description": "show program's version number and exit"
+        },
+        {
+            "Parameter": "--version",
+            "Description": "show program's version number and exit"
+        },
+        {
+            "Parameter": "-i",
+            "Description": "Location of E. coli genome file(s). Can be a single file, a comma-separated list of files, or a directory"
+        },
+        {
+            "Parameter": "--input",
+            "Description": "Location of E. coli genome file(s). Can be a single file, a comma-separated list of files, or a directory"
+        },
+        {
+            "Parameter": "-c",
+            "Description": "The number of cores to run ectyper with"
+        },
+        {
+            "Parameter": "--cores",
+            "Description": "The number of cores to run ectyper with"
+        },
+        {
+            "Parameter": "-opid",
+            "Description": "Percent identity required for an O antigen allele match [default 90]"
+        },
+        {
+            "Parameter": "--percentIdentityOtype",
+            "Description": "Percent identity required for an O antigen allele match [default 90]"
+        },
+        {
+            "Parameter": "-hpid",
+            "Description": "Percent identity required for an H antigen allele match [default 95]"
+        },
+        {
+            "Parameter": "--percentIdentityHtype",
+            "Description": "Percent identity required for an H antigen allele match [default 95]"
+        },
+        {
+            "Parameter": "-opcov",
+            "Description": "Minumum percent coverage required for an O antigen allele match [default 95]"
+        },
+        {
+            "Parameter": "--percentCoverageOtype",
+            "Description": "Minumum percent coverage required for an O antigen allele match [default 95]"
+        },
+        {
+            "Parameter": "-hpcov",
+            "Description": "Minumum percent coverage required for an H antigen allele match [default 50]"
+        },
+        {
+            "Parameter": "--percentCoverageHtype",
+            "Description": "Minumum percent coverage required for an H antigen allele match [default 50]"
+        },
+        {
+            "Parameter": "--verify",
+            "Description": "Enable E. coli species verification"
+        },
+        {
+            "Parameter": "-o",
+            "Description": "Directory location of output files"
+        },
+        {
+            "Parameter": "--output",
+            "Description": "Directory location of output files"
+        },
+        {
+            "Parameter": "-r",
+            "Description": "Location of pre-computed MASH RefSeq sketch. If provided, genomes identified as non-E. coli will have their species identified using MASH. For best results the pre-sketched RefSeq archive https://gembox.cbcb.umd.edu/mash/refseq.genomes.k21s1000.msh is recommended"
+        },
+        {
+            "Parameter": "--refseq",
+            "Description": "Location of pre-computed MASH RefSeq sketch. If provided, genomes identified as non-E. coli will have their species identified using MASH. For best results the pre-sketched RefSeq archive https://gembox.cbcb.umd.edu/mash/refseq.genomes.k21s1000.msh is recommended"
+        },
+        {
+            "Parameter": "-s",
+            "Description": "Prints the allele sequences if enabled as the final columns of the output"
+        },
+        {
+            "Parameter": "--sequence",
+            "Description": "Prints the allele sequences if enabled as the final columns of the output"
+        },
+        {
+            "Parameter": "--debug",
+            "Description": "Print more detailed log including debug messages"
+        },
+        {
+            "Parameter": "--dbpath",
+            "Description": "Path to a custom database of O and H antigen alleles in JSON format. Check Data/ectyper_database.json for more information"
+        }
+    ]
+}

@@ -1,0 +1,104 @@
+{
+    "Command": [
+        {
+            "Parameter": "-h, --help",
+            "Description": "show this help message and exit"
+        },
+        {
+            "Parameter": "-p, --pass_tbl_f",
+            "Description": "in: tabular file of vadr annotations, with pass status"
+        },
+        {
+            "Parameter": "-f, --fail_tbl_f",
+            "Description": "in: tabular file of vadr annotations, with fail status"
+        },
+        {
+            "Parameter": "-s, --seq_stat_f",
+            "Description": "in: seq stat file of vadr annotator"
+        },
+        {
+            "Parameter": "-n, --vcf_f",
+            "Description": "in: vcf variant file provided by vardict"
+        },
+        {
+            "Parameter": "-r, --png_var_f",
+            "Description": "out: png file with variant proportions and annotations"
+        },
+        {
+            "Parameter": "-w, --var_significant_threshold",
+            "Description": "(percentage var_significant_threshold) Define minimal proportion of a variant to be kept in significant results"
+        },
+        {
+            "Parameter": "-y, --covdepth_linear_scale",
+            "Description": "[Optional] to display covepth ordinates in linear scale (default log10 scale)"
+        },
+        {
+            "Parameter": "-o, --cov_depth_f",
+            "Description": "[optional] in: text file of coverage depths (given by samtools depth)"
+        },
+        {
+            "Parameter": "-e, --cov_depth_corr_f",
+            "Description": "[optional] out: text file of coverage depths with cumulated position in case of several contigs, for display (tmp file, for galaxy compatibility)"
+        },
+        {
+            "Parameter": "-t, --snp_loc_f",
+            "Description": "[optional] out: variant description for relevant positions, tsv file (if not provided, file name deduced from png name)"
+        },
+        {
+            "Parameter": "-u, --snp_loc_summary_f",
+            "Description": "[optional] out: variant description for relevant positions, tsv file (if not provided, file name deduced from png name)"
+        },
+        {
+            "Parameter": "-x, --snp_vcf_summary_f",
+            "Description": "[optional] out: variant description for relevant positions, vcf file (for SnpEff of NextClade downstream analyses)"
+        },
+        {
+            "Parameter": "-j, --json_f",
+            "Description": "[Optional] out (tmp out file for galaxy compatibility, no need in other cases): vadr annotation converted to json"
+        },
+        {
+            "Parameter": "-k, --bed_f",
+            "Description": "[Optional] out (tmp out file for galaxy compatibility, no need in other cases): vardict variants adapted to annotation, in bed format"
+        },
+        {
+            "Parameter": "-l, --cvcf_f",
+            "Description": "[Optional] out (tmp out file for galaxy compatibility, no need in other cases): vardict variants corrected for positions when several contigs, in vcf format"
+        },
+        {
+            "Parameter": "-m, --contig_limits_f",
+            "Description": "[Optional] out (tmp out file for galaxy compatibility, no need in other cases): txt file of contig limits"
+        },
+        {
+            "Parameter": "-N, --contig_names_f",
+            "Description": "[Optional] out (tmp out file for galaxy compatibility, no need in other cases): txt file of contig names"
+        },
+        {
+            "Parameter": "-z, --test_vvv2_display",
+            "Description": "[Optional] run all tests"
+        },
+        {
+            "Parameter": "-a, --test_convert_tbl2json",
+            "Description": "[Optional] run test on tbl2json conversion"
+        },
+        {
+            "Parameter": "-b, --test_correct_multicontig_vardict_vcf",
+            "Description": "[Optional] run test on vcf correction of vardict vcf file"
+        },
+        {
+            "Parameter": "-c, --test_convert_vcffile_to_readable",
+            "Description": "[Optional] run test on vcf to readable txt file conversion"
+        },
+        {
+            "Parameter": "-d, --test_visualize_snp_v4",
+            "Description": "[Optional] run test to visualize snp in a png"
+        },
+        {
+            "Parameter": "-g, --test_correct_covdepth_f",
+            "Description": "[Optional] run test to correct position in cov depth file"
+        },
+        {
+            "Parameter": "-v, --verbose",
+            "Description": "[Optional] To have details on records when running"
+        }
+    ]
+}

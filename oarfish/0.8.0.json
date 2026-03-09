@@ -1,0 +1,120 @@
+{
+    "Command": [
+        {
+            "Parameter": "--quiet",
+            "Description": "be quiet (i.e. don't output log messages that aren't at least warnings)"
+        },
+        {
+            "Parameter": "--verbose",
+            "Description": "be verbose (i.e. output all non-developer logging messages)"
+        },
+        {
+            "Parameter": "-o, --output <OUTPUT>",
+            "Description": "location where output quantification file should be written"
+        },
+        {
+            "Parameter": "--single-cell",
+            "Description": "input is assumed to be a single-cell BAM and to have the `CB:z` tag for all read records"
+        },
+        {
+            "Parameter": "-j, --threads <THREADS>",
+            "Description": "number of cores that oarfish will use during different phases of quantification. Note: This value will be at least 2 for bulk quantification and at least 3 for single-cell quantification due to the use of dedicated parsing threads [default: 3]"
+        },
+        {
+            "Parameter": "--num-bootstraps <NUM_BOOTSTRAPS>",
+            "Description": "number of bootstrap replicates to produce to assess quantification uncertainty [default: 0]"
+        },
+        {
+            "Parameter": "-h, --help",
+            "Description": "Print help"
+        },
+        {
+            "Parameter": "-V, --version",
+            "Description": "Print version"
+        },
+        {
+            "Parameter": "-a, --alignments <ALIGNMENTS>",
+            "Description": "path to the file containing the input alignments"
+        },
+        {
+            "Parameter": "--reads <READS>",
+            "Description": "path to the file containing the input reads; these can be in FASTA/Q format (possibly gzipped), or provided in uBAM (unaligned BAM) format. The format will be inferred from the file suffixes, and if a format cannot be inferred, it will be assumed to be (possibly gzipped) FASTA/Q"
+        },
+        {
+            "Parameter": "--reference <REFERENCE>",
+            "Description": "path to the file containing the reference transcriptome (or existing index) against which to map"
+        },
+        {
+            "Parameter": "--index-out <INDEX_OUT>",
+            "Description": "path where minimap2 index will be written (if provided)"
+        },
+        {
+            "Parameter": "--seq-tech <SEQ_TECH>",
+            "Description": "sequencing technology in which to expect reads if using mapping based mode [possible values: ont-cdna, ont-drna, pac-bio, pac-bio-hifi]"
+        },
+        {
+            "Parameter": "--best-n <BEST_N>",
+            "Description": "maximum number of secondary mappings to consider when mapping reads to the transcriptome [default: 100]"
+        },
+        {
+            "Parameter": "--thread-buff-size <THREAD_BUFF_SIZE>",
+            "Description": "total memory to allow for thread-local alignment buffers (each buffer will get this value / # of alignment threads) [default: 1GB]"
+        },
+        {
+            "Parameter": "--filter-group <FILTER_GROUP>",
+            "Description": "[possible values: no-filters, nanocount-filters]"
+        },
+        {
+            "Parameter": "-t, --three-prime-clip <THREE_PRIME_CLIP>",
+            "Description": "maximum allowable distance of the right-most end of an alignment from the 3' transcript end [default: *4294967295]"
+        },
+        {
+            "Parameter": "-f, --five-prime-clip <FIVE_PRIME_CLIP>",
+            "Description": "maximum allowable distance of the left-most end of an alignment from the 5' transcript end [default: *4294967295]"
+        },
+        {
+            "Parameter": "-s, --score-threshold <SCORE_THRESHOLD>",
+            "Description": "fraction of the best possible alignment score that a secondary alignment must have for consideration [default: *0.95]"
+        },
+        {
+            "Parameter": "-m, --min-aligned-fraction <MIN_ALIGNED_FRACTION>",
+            "Description": "fraction of a query that must be mapped within an alignemnt to consider the alignemnt valid [default: *0.5]"
+        },
+        {
+            "Parameter": "-l, --min-aligned-len <MIN_ALIGNED_LEN>",
+            "Description": "minimum number of nucleotides in the aligned portion of a read [default: *50]"
+        },
+        {
+            "Parameter": "-d, --strand-filter <STRAND_FILTER>",
+            "Description": "only alignments to this strand will be allowed; options are (fw /+, rc/-, or both/.) [default: .]"
+        },
+        {
+            "Parameter": "--model-coverage",
+            "Description": "apply the coverage model"
+        },
+        {
+            "Parameter": "-k, --growth-rate <GROWTH_RATE>",
+            "Description": "if using the coverage model, use this as the value of `k` in the logistic equation [default: 2]"
+        },
+        {
+            "Parameter": "-b, --bin-width <BIN_WIDTH>",
+            "Description": "width of the bins used in the coverage model [default: 100]"
+        },
+        {
+            "Parameter": "--write-assignment-probs[=<WRITE_ASSIGNMENT_PROBS>]",
+            "Description": "write output alignment probabilites (optionally compressed) for each mapped read. If <WRITE_ASSIGNMENT_PROBS> is present, it must be one of `uncompressed` (default) or `compressed`, which will cause the output file to be lz4 compressed"
+        },
+        {
+            "Parameter": "--max-em-iter <MAX_EM_ITER>",
+            "Description": "maximum number of iterations for which to run the EM algorithm [default: 1000]"
+        },
+        {
+            "Parameter": "--convergence-thresh <CONVERGENCE_THRESH>",
+            "Description": "maximum number of iterations for which to run the EM algorithm [default: 0.001]"
+        },
+        {
+            "Parameter": "-q, --short-quant <SHORT_QUANT>",
+            "Description": "location of short read quantification (if provided)"
+        }
+    ]
+}

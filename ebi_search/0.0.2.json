@@ -1,0 +1,24 @@
+{
+    "Command": [
+        {
+            "Parameter": "--help",
+            "Description": "Show this message and exit."
+        },
+        {
+            "Parameter": "get_domains",
+            "Description": "Get domains"
+        },
+        {
+            "Parameter": "get_entries",
+            "Description": "Get entry content"
+        },
+        {
+            "Parameter": "get_fields",
+            "Description": "Get retrievable fields"
+        },
+        {
+            "Parameter": "get_query_results",
+            "Description": "Get results for a query"
+        }
+    ]
+}

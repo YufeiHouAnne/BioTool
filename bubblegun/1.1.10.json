@@ -1,0 +1,44 @@
+{
+    "Command": [
+        {
+            "Parameter": "-h",
+            "Description": "show this help message and exit"
+        },
+        {
+            "Parameter": "-g",
+            "Description": "graph file path (GFA or VG)"
+        },
+        {
+            "Parameter": "-v",
+            "Description": "outputs version"
+        },
+        {
+            "Parameter": "--log_file",
+            "Description": "The name/path of the log file. Default: log.log"
+        },
+        {
+            "Parameter": "--log",
+            "Description": "The logging level [DEBUG, INFO, WARNING, ERROR, CRITICAL]"
+        },
+        {
+            "Parameter": "bchains",
+            "Description": "Command for detecting bubble chains"
+        },
+        {
+            "Parameter": "compact",
+            "Description": "Command for compacting graphs"
+        },
+        {
+            "Parameter": "biggestcomp",
+            "Description": "Command for separating biggest component"
+        },
+        {
+            "Parameter": "bfs",
+            "Description": "Command for separating neighborhood"
+        },
+        {
+            "Parameter": "chainout",
+            "Description": "Outputs certain chain(s) given by their id as a GFA file"
+        }
+    ]
+}

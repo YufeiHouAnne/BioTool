@@ -1,0 +1,208 @@
+{
+    "Command": [
+        {
+            "Parameter": "-h",
+            "Description": "show this help message and exit"
+        },
+        {
+            "Parameter": "--help",
+            "Description": "show this help message and exit"
+        },
+        {
+            "Parameter": "-V",
+            "Description": "show program's version number and exit"
+        },
+        {
+            "Parameter": "--version",
+            "Description": "show program's version number and exit"
+        },
+        {
+            "Parameter": "-n PATH",
+            "Description": "path for the nodes information files (nodes.dmp and names.dmp from NCBI)"
+        },
+        {
+            "Parameter": "--nodespath PATH",
+            "Description": "path for the nodes information files (nodes.dmp and names.dmp from NCBI)"
+        },
+        {
+            "Parameter": "--format GENERIC_FORMAT",
+            "Description": "format of the output files from a generic classifier included with the option -g; It is a string like \"TYP:csv,TID:1,LEN:3,SCO:6,UNC:0\" where valid file TYPes are csv/tsv/ssv, and the rest of fields indicate the number of column used (starting in 1) for the TaxIDs assigned, the LENgth of the read, the SCOre given to the assignment, and the taxid code used for UNClassified reads"
+        },
+        {
+            "Parameter": "-f FILE",
+            "Description": "Centrifuge output files; if a single directory is entered, every .out file inside will be taken as a different sample; multiple -f is available to include several Centrifuge samples"
+        },
+        {
+            "Parameter": "--file FILE",
+            "Description": "Centrifuge output files; if a single directory is entered, every .out file inside will be taken as a different sample; multiple -f is available to include several Centrifuge samples"
+        },
+        {
+            "Parameter": "-g FILE",
+            "Description": "output file from a generic classifier; it requires the flag --format (see such option for details); multiple -g is available to include several generic samples"
+        },
+        {
+            "Parameter": "--generic FILE",
+            "Description": "output file from a generic classifier; it requires the flag --format (see such option for details); multiple -g is available to include several generic samples"
+        },
+        {
+            "Parameter": "-l FILE",
+            "Description": "LMAT output dir or file prefix; if just \".\" is entered, every subdirectory under the current directory will be taken as a sample and scanned looking for LMAT output files; multiple -l is available to include several samples"
+        },
+        {
+            "Parameter": "--lmat FILE",
+            "Description": "LMAT output dir or file prefix; if just \".\" is entered, every subdirectory under the current directory will be taken as a sample and scanned looking for LMAT output files; multiple -l is available to include several samples"
+        },
+        {
+            "Parameter": "-r FILE",
+            "Description": "CLARK full-mode output files; if a single directory is entered, every .csv file inside will be taken as a different sample; multiple -r is available to include several CLARK, CLARK-l, and CLARK-S full-mode samples"
+        },
+        {
+            "Parameter": "--clark FILE",
+            "Description": "CLARK full-mode output files; if a single directory is entered, every .csv file inside will be taken as a different sample; multiple -r is available to include several CLARK, CLARK-l, and CLARK-S full-mode samples"
+        },
+        {
+            "Parameter": "-k FILE",
+            "Description": "Kraken output files; if a single directory is entered, every .krk file inside will be taken as a different sample; multiple -k is available to include several Kraken (version 1 or 2) samples"
+        },
+        {
+            "Parameter": "--kraken FILE",
+            "Description": "Kraken output files; if a single directory is entered, every .krk file inside will be taken as a different sample; multiple -k is available to include several Kraken (version 1 or 2) samples"
+        },
+        {
+            "Parameter": "-o FILE",
+            "Description": "output prefix; if not given, it will be inferred from input files; an HTML filename is still accepted for backwards compatibility with legacy --outhtml option"
+        },
+        {
+            "Parameter": "--outprefix FILE",
+            "Description": "output prefix; if not given, it will be inferred from input files; an HTML filename is still accepted for backwards compatibility with legacy --outhtml option"
+        },
+        {
+            "Parameter": "-e OUTPUT_TYPE",
+            "Description": "type of extra output to be generated, and can be one of ['FULL', 'CSV', 'MULTICSV', 'TSV', 'DYNOMICS']"
+        },
+        {
+            "Parameter": "--extra OUTPUT_TYPE",
+            "Description": "type of extra output to be generated, and can be one of ['FULL', 'CSV', 'MULTICSV', 'TSV', 'DYNOMICS']"
+        },
+        {
+            "Parameter": "-p",
+            "Description": "pickle (serialize) statistics and data results in pandas DataFrames (format affected by selection of --extra); one additional flag and the input samples will be serialized as a dict of sample names and TaxTree objects"
+        },
+        {
+            "Parameter": "--pickle",
+            "Description": "pickle (serialize) statistics and data results in pandas DataFrames (format affected by selection of --extra); one additional flag and the input samples will be serialized as a dict of sample names and TaxTree objects"
+        },
+        {
+            "Parameter": "--nohtml",
+            "Description": "suppress saving the HTML output file"
+        },
+        {
+            "Parameter": "-a",
+            "Description": "avoid cross analysis"
+        },
+        {
+            "Parameter": "--avoidcross",
+            "Description": "avoid cross analysis"
+        },
+        {
+            "Parameter": "-c CONTROLS_NUMBER",
+            "Description": "this number of first samples will be treated as negative controls; default is no controls"
+        },
+        {
+            "Parameter": "--controls CONTROLS_NUMBER",
+            "Description": "this number of first samples will be treated as negative controls; default is no controls"
+        },
+        {
+            "Parameter": "-s SCORING",
+            "Description": "type of scoring to be applied, and can be one of ['SHEL', 'LENGTH', 'LOGLENGTH', 'NORMA', 'LMAT', 'CLARK_C', 'CLARK_G', 'KRAKEN', 'GENERIC']"
+        },
+        {
+            "Parameter": "--scoring SCORING",
+            "Description": "type of scoring to be applied, and can be one of ['SHEL', 'LENGTH', 'LOGLENGTH', 'NORMA', 'LMAT', 'CLARK_C', 'CLARK_G', 'KRAKEN', 'GENERIC']"
+        },
+        {
+            "Parameter": "-y NUMBER",
+            "Description": "minimum score/confidence of the classification of a read to pass the quality filter; all pass by default"
+        },
+        {
+            "Parameter": "--minscore NUMBER",
+            "Description": "minimum score/confidence of the classification of a read to pass the quality filter; all pass by default"
+        },
+        {
+            "Parameter": "-m INT",
+            "Description": "minimum taxa to avoid collapsing one level into the parent (if not specified a value will be automatically assigned)"
+        },
+        {
+            "Parameter": "--mintaxa INT",
+            "Description": "minimum taxa to avoid collapsing one level into the parent (if not specified a value will be automatically assigned)"
+        },
+        {
+            "Parameter": "-x TAXID",
+            "Description": "NCBI taxid code to exclude a taxon and all underneath (multiple -x is available to exclude several taxid)"
+        },
+        {
+            "Parameter": "--exclude TAXID",
+            "Description": "NCBI taxid code to exclude a taxon and all underneath (multiple -x is available to exclude several taxid)"
+        },
+        {
+            "Parameter": "-i TAXID",
+            "Description": "NCBI taxid code to include a taxon and all underneath (multiple -i is available to include several taxid); by default, all the taxa are considered for inclusion"
+        },
+        {
+            "Parameter": "--include TAXID",
+            "Description": "NCBI taxid code to include a taxon and all underneath (multiple -i is available to include several taxid); by default, all the taxa are considered for inclusion"
+        },
+        {
+            "Parameter": "-z NUMBER",
+            "Description": "minimum score/confidence of the classification of a read in control samples to pass the quality filter; it defaults to \"minscore\""
+        },
+        {
+            "Parameter": "--ctrlminscore NUMBER",
+            "Description": "minimum score/confidence of the classification of a read in control samples to pass the quality filter; it defaults to \"minscore\""
+        },
+        {
+            "Parameter": "-w INT",
+            "Description": "minimum taxa to avoid collapsing one level into the parent (if not specified a value will be automatically assigned)"
+        },
+        {
+            "Parameter": "--ctrlmintaxa INT",
+            "Description": "minimum taxa to avoid collapsing one level into the parent (if not specified a value will be automatically assigned)"
+        },
+        {
+            "Parameter": "-u SUMMARY_BEHAVIOR",
+            "Description": "choice for summary behaviour, and can be one of ['ADD', 'ONLY', 'AVOID']"
+        },
+        {
+            "Parameter": "--summary SUMMARY_BEHAVIOR",
+            "Description": "choice for summary behaviour, and can be one of ['ADD', 'ONLY', 'AVOID']"
+        },
+        {
+            "Parameter": "-t",
+            "Description": "remove counts directly assigned to the \"root\" level"
+        },
+        {
+            "Parameter": "--takeoutroot",
+            "Description": "remove counts directly assigned to the \"root\" level"
+        },
+        {
+            "Parameter": "--nokollapse",
+            "Description": "show the \"cellular organisms\" taxon"
+        },
+        {
+            "Parameter": "-d",
+            "Description": "increase output verbosity and perform additional checks"
+        },
+        {
+            "Parameter": "--debug",
+            "Description": "increase output verbosity and perform additional checks"
+        },
+        {
+            "Parameter": "--strain",
+            "Description": "set strain level instead of species as the resolution limit for the robust contamination removal algorithm; use with caution, this is an experimental feature"
+        },
+        {
+            "Parameter": "--sequential",
+            "Description": "deactivate parallel processing"
+        }
+    ]
+}

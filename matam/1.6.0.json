@@ -1,0 +1,152 @@
+{
+    "Command": [
+        {
+            "Parameter": "-h",
+            "Description": "show this help message and exit"
+        },
+        {
+            "Parameter": "--help",
+            "Description": "show this help message and exit"
+        },
+        {
+            "Parameter": "-i",
+            "Description": "Input reads file (fasta or fastq format)"
+        },
+        {
+            "Parameter": "--input_fastq",
+            "Description": "Input reads file (fasta or fastq format)"
+        },
+        {
+            "Parameter": "-d",
+            "Description": "MATAM ref db. Default is $MATAM_DIR/db/SILVA_128_SSURef_NR95"
+        },
+        {
+            "Parameter": "--ref_db",
+            "Description": "MATAM ref db. Default is $MATAM_DIR/db/SILVA_128_SSURef_NR95"
+        },
+        {
+            "Parameter": "-o",
+            "Description": "Output directory.Default will be \"matam_assembly\""
+        },
+        {
+            "Parameter": "--out_dir",
+            "Description": "Output directory.Default will be \"matam_assembly\""
+        },
+        {
+            "Parameter": "-v",
+            "Description": "Increase verbosity"
+        },
+        {
+            "Parameter": "--verbose",
+            "Description": "Increase verbosity"
+        },
+        {
+            "Parameter": "--cpu",
+            "Description": "Max number of CPU to use. Default is 1 cpu"
+        },
+        {
+            "Parameter": "--max_memory",
+            "Description": "Maximum memory to use (in MBi). Default is 10000 MBi"
+        },
+        {
+            "Parameter": "--best",
+            "Description": "Get up to --best good alignments per read. Default is 10"
+        },
+        {
+            "Parameter": "--evalue",
+            "Description": "Max e-value to keep an alignment for. Default is 1e-05"
+        },
+        {
+            "Parameter": "--score_threshold",
+            "Description": "Score threshold (real between 0 and 1). Default is 0.9"
+        },
+        {
+            "Parameter": "--straight_mode",
+            "Description": "Use straight mode filtering. Default is geometric mode"
+        },
+        {
+            "Parameter": "--coverage_threshold",
+            "Description": "Ref coverage threshold. By default set to 0 to desactivate filtering"
+        },
+        {
+            "Parameter": "--min_identity",
+            "Description": "Minimum identity of an overlap between 2 reads. Default is 1.0"
+        },
+        {
+            "Parameter": "--min_overlap_length",
+            "Description": "Minimum length of an overlap. Default is 50"
+        },
+        {
+            "Parameter": "-N",
+            "Description": "Minimum number of read to keep a node. Default is 1"
+        },
+        {
+            "Parameter": "--min_read_node",
+            "Description": "Minimum number of read to keep a node. Default is 1"
+        },
+        {
+            "Parameter": "-E",
+            "Description": "Minimum number of overlap to keep an edge. Default is 1"
+        },
+        {
+            "Parameter": "--min_overlap_edge",
+            "Description": "Minimum number of overlap to keep an edge. Default is 1"
+        },
+        {
+            "Parameter": "--seed",
+            "Description": "Seed to initialize random generator. Default is picking seed from system time"
+        },
+        {
+            "Parameter": "--quorum",
+            "Description": "Quorum for LCA computing. Has to be between 0.51 and 1. Default is 0.51"
+        },
+        {
+            "Parameter": "-a",
+            "Description": "Select the assembler to be used. Default is SGA"
+        },
+        {
+            "Parameter": "--assembler",
+            "Description": "Select the assembler to be used. Default is SGA"
+        },
+        {
+            "Parameter": "--read_correction",
+            "Description": "Set the assembler read correction step. 'auto' means assemble the components with read correction enabled when the components coverage are sufficient (20X) and assemble the other components without read correction. Default is auto"
+        },
+        {
+            "Parameter": "--contigs_binning",
+            "Description": "Experimental. Perform contigs binning during scaffolding."
+        },
+        {
+            "Parameter": "--min_scaffold_length",
+            "Description": "Filter out small scaffolds"
+        },
+        {
+            "Parameter": "--perform_taxonomic_assignment",
+            "Description": "Do the taxonomic assignment"
+        },
+        {
+            "Parameter": "--training_model",
+            "Description": "The training model used for taxonomic assignment. Default is 16srrna"
+        },
+        {
+            "Parameter": "--rdp_cutoff",
+            "Description": "Sequences assigned (by RDP) with a confidence score < 0.8 (at genus level) will be tagged as an artificial \"unclassified\" taxon"
+        },
+        {
+            "Parameter": "--keep_tmp",
+            "Description": "Do not remove tmp files"
+        },
+        {
+            "Parameter": "--debug",
+            "Description": "Output debug infos"
+        },
+        {
+            "Parameter": "--resume_from",
+            "Description": "Try to resume from given step. Steps are: reads_mapping, alignments_filtering, overlap_graph_building, graph_compaction, contigs_assembly, scaffolding, abundance_calculation, taxonomic_assignment"
+        },
+        {
+            "Parameter": "--filter_only",
+            "Description": "Perform only the first step of MATAM (i.e Reads mapping against ref db with sortmerna to filter the reads). Relevant options for this step correspond to the \"Read mapping\" section."
+        }
+    ]
+}

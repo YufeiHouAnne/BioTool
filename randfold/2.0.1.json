@@ -1,0 +1,28 @@
+{
+    "Command": [
+        {
+            "Parameter": "<method>",
+            "Description": "The shuffling method to use. Options are '-s' for simple mononucleotide shuffling, '-d' for dinucleotide shuffling, or '-m' for markov chain 1 shuffling."
+        },
+        {
+            "Parameter": "<file name>",
+            "Description": "The name of the input file containing the sequence(s)."
+        },
+        {
+            "Parameter": "<number of randomizations>",
+            "Description": "The number of randomizations to perform."
+        },
+        {
+            "Parameter": "-s",
+            "Description": "Simple mononucleotide shuffling method."
+        },
+        {
+            "Parameter": "-d",
+            "Description": "Dinucleotide shuffling method."
+        },
+        {
+            "Parameter": "-m",
+            "Description": "Markov chain 1 shuffling method."
+        }
+    ]
+}

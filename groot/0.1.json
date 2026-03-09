@@ -1,0 +1,36 @@
+{
+    "Command": [
+        {
+            "Parameter": "align",
+            "Description": "Align a set of FASTQ reads to indexed variation graphs"
+        },
+        {
+            "Parameter": "help",
+            "Description": "Help about any command"
+        },
+        {
+            "Parameter": "index",
+            "Description": "Convert a set of clustered reference sequences to variation graphs and then index them"
+        },
+        {
+            "Parameter": "report",
+            "Description": "Generate a report from the output of groot align"
+        },
+        {
+            "Parameter": "version",
+            "Description": "Prints current version number and exits"
+        },
+        {
+            "Parameter": "-h, --help",
+            "Description": "help for groot"
+        },
+        {
+            "Parameter": "-p, --processors",
+            "Description": "number of processors to use (default 1)"
+        },
+        {
+            "Parameter": "--profiling",
+            "Description": "create the files needed to profile GROOT using the go tool pprof"
+        }
+    ]
+}

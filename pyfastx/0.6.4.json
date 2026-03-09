@@ -1,0 +1,32 @@
+{
+    "Command": [
+        {
+            "Parameter": "-h, --help",
+            "Description": "show this help message and exit"
+        },
+        {
+            "Parameter": "-v, --version",
+            "Description": "show program's version number and exit"
+        },
+        {
+            "Parameter": "info",
+            "Description": "show detailed statistics information of FASTA/Q file"
+        },
+        {
+            "Parameter": "split",
+            "Description": "split fasta file into multiple files"
+        },
+        {
+            "Parameter": "fq2fa",
+            "Description": "Convert fastq file to fasta file"
+        },
+        {
+            "Parameter": "subseq",
+            "Description": "Get subseqence from fasta file by id or name with region"
+        },
+        {
+            "Parameter": "sample",
+            "Description": "randomly sample sequences from fasta or fastq file"
+        }
+    ]
+}

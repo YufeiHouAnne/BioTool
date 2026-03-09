@@ -1,0 +1,48 @@
+{
+    "Command": [
+        {
+            "Parameter": "-h, --help",
+            "Description": "Prints help information"
+        },
+        {
+            "Parameter": "-V, --version",
+            "Description": "Prints version information"
+        },
+        {
+            "Parameter": "call",
+            "Description": "Call variants."
+        },
+        {
+            "Parameter": "decode-phred",
+            "Description": "Decode PHRED-scaled values to human readable probabilities."
+        },
+        {
+            "Parameter": "estimate",
+            "Description": "Perform estimations."
+        },
+        {
+            "Parameter": "filter-calls",
+            "Description": "Filter calls by either controlling the false discovery rate (FDR) at given level, or by posterior odds against the given events."
+        },
+        {
+            "Parameter": "genotype",
+            "Description": "Infer classical genotypes from Varlociraptor's AF field (1.0: 1/1, 0.5: 0/1, 0.0: 0/0, otherwise: 0/1). This assumes diploid samples."
+        },
+        {
+            "Parameter": "help",
+            "Description": "Prints this message or the help of the given subcommand(s)"
+        },
+        {
+            "Parameter": "methylation-candidates",
+            "Description": "Generate BCF with methylation candidates"
+        },
+        {
+            "Parameter": "plot",
+            "Description": "Create plots"
+        },
+        {
+            "Parameter": "preprocess",
+            "Description": "Preprocess variants"
+        }
+    ]
+}

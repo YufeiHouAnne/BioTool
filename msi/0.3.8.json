@@ -1,0 +1,72 @@
+{
+    "Command": [
+        {
+            "Parameter": "-i tl_dir",
+            "Description": "toplevel directory with the nanopore data. fastq files will be searched in $tl_dir/*.fastq.gz. It is expected one file per library/barcode."
+        },
+        {
+            "Parameter": "-m min_len",
+            "Description": "minimum length of the reads"
+        },
+        {
+            "Parameter": "-M max_len",
+            "Description": "maximum length of the reads"
+        },
+        {
+            "Parameter": "-q min_qual",
+            "Description": "minimum quality"
+        },
+        {
+            "Parameter": "-I metadata",
+            "Description": "metadata file*"
+        },
+        {
+            "Parameter": "-C min_reads",
+            "Description": "minimum number of reads that a cluster should have (Default=1)"
+        },
+        {
+            "Parameter": "-o out_folder",
+            "Description": "output folder"
+        },
+        {
+            "Parameter": "-b blast_database",
+            "Description": "path to the blast database"
+        },
+        {
+            "Parameter": "-B blast_min_id",
+            "Description": "value passed to blast (minimum % id - value between 0 and 100)"
+        },
+        {
+            "Parameter": "-E blast_evalue",
+            "Description": "value passed to blast (minimum e-value - value < 1)"
+        },
+        {
+            "Parameter": "-T min_cluster_id2",
+            "Description": "minimum cluster identity (sequences with a value greater or equal are clustered together - value between 0 and 1)"
+        },
+        {
+            "Parameter": "-t threads",
+            "Description": "maximum number of threads"
+        },
+        {
+            "Parameter": "-c param_file",
+            "Description": "file with default parameters values (overrides values passed in the command line)"
+        },
+        {
+            "Parameter": "-r",
+            "Description": "run fastqc to generate qc reports for the fastq files"
+        },
+        {
+            "Parameter": "-S",
+            "Description": "stop execution before running blast"
+        },
+        {
+            "Parameter": "-V",
+            "Description": "increase verbosity"
+        },
+        {
+            "Parameter": "-h",
+            "Description": "provides usage information"
+        }
+    ]
+}

@@ -1,0 +1,36 @@
+{
+    "Command": [
+        {
+            "Parameter": "search",
+            "Description": "Search motifs in genomic sites"
+        },
+        {
+            "Parameter": "batch",
+            "Description": "Find motifs on > 1 dataset"
+        },
+        {
+            "Parameter": "optex",
+            "Description": "Investigate optimal extension"
+        },
+        {
+            "Parameter": "info",
+            "Description": "Print out RBP IDs in database"
+        },
+        {
+            "Parameter": "dist",
+            "Description": "Plot nt distribution at genomic positions"
+        },
+        {
+            "Parameter": "compare",
+            "Description": "Compare different search results"
+        },
+        {
+            "Parameter": "-h, --help",
+            "Description": "show this help message and exit"
+        },
+        {
+            "Parameter": "-v, --version",
+            "Description": "show program's version number and exit"
+        }
+    ]
+}

@@ -1,0 +1,88 @@
+{
+    "Command": [
+        {
+            "Parameter": "HardMaskFasta",
+            "Description": "Converts soft-masked sequence to hard-masked in a FASTA file."
+        },
+        {
+            "Parameter": "TrimFastq",
+            "Description": "Trims reads in one or more line-matched fastq files to a specific read length...."
+        },
+        {
+            "Parameter": "AnnotateBamWithUmis",
+            "Description": "Annotates existing BAM files with UMIs (Unique Molecular Indices, aka Molecul...."
+        },
+        {
+            "Parameter": "ErrorRateByReadPosition",
+            "Description": "Calculates the error rate by read position on mapped BAMs."
+        },
+        {
+            "Parameter": "ExtractUmisFromBam",
+            "Description": "Extracts unique molecular indexes from reads in a BAM file into tags."
+        },
+        {
+            "Parameter": "FilterBam",
+            "Description": "Filters reads out of a BAM file."
+        },
+        {
+            "Parameter": "FindTechnicalReads",
+            "Description": "Find reads that are from technical or synthetic sequences in a BAM file."
+        },
+        {
+            "Parameter": "RandomizeBam",
+            "Description": "Randomizes the order of reads in a SAM or BAM file."
+        },
+        {
+            "Parameter": "SetMateInformation",
+            "Description": "Adds and/or fixes mate information on paired-end reads."
+        },
+        {
+            "Parameter": "TrimPrimers",
+            "Description": "Trims primers from reads post-alignment."
+        },
+        {
+            "Parameter": "UpdateReadGroups",
+            "Description": "Updates one or more read groups and their identifiers."
+        },
+        {
+            "Parameter": "CallMolecularConsensusReads",
+            "Description": "Calls consensus sequences from reads with the same unique molecular tag."
+        },
+        {
+            "Parameter": "GroupReadsByUmi",
+            "Description": "Groups reads together that appear to have come from the same original molecul...."
+        },
+        {
+            "Parameter": "ReviewConsensusVariants",
+            "Description": "Extracts data to make reviewing of variant calls from consensus reads easier."
+        },
+        {
+            "Parameter": "PickIlluminaIndices",
+            "Description": "Picks a set of molecular indices that should work well together."
+        },
+        {
+            "Parameter": "PickLongIndices",
+            "Description": "Picks a set of molecular indices that have at least a given number of mismatc...."
+        },
+        {
+            "Parameter": "AssessPhasing",
+            "Description": "Assess the accuracy of phasing for a set of variants."
+        },
+        {
+            "Parameter": "HapCutToVcf",
+            "Description": "Converts the output of HapCut1/HapCut2 to a VCF."
+        },
+        {
+            "Parameter": "GenerateRegionsFromFasta",
+            "Description": "Generates a list of freebayes/bamtools region specifiers."
+        },
+        {
+            "Parameter": "HasSequence",
+            "Description": "Searches for DNA sequences in the read pairs."
+        },
+        {
+            "Parameter": "SplitTag",
+            "Description": "Splits an optional tag in a SAM or BAM into multiple optional tags."
+        }
+    ]
+}

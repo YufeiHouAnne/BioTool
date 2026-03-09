@@ -1,0 +1,212 @@
+{
+    "Command": [
+        {
+            "Parameter": "-h",
+            "Description": "show this help message and exit"
+        },
+        {
+            "Parameter": "--help",
+            "Description": "show this help message and exit"
+        },
+        {
+            "Parameter": "-d",
+            "Description": "Directory of fasta files to use as input."
+        },
+        {
+            "Parameter": "--input_directory",
+            "Description": "Directory of fasta files to use as input."
+        },
+        {
+            "Parameter": "-f",
+            "Description": "List of fasta/genbank files to use as input"
+        },
+        {
+            "Parameter": "--fasta_files",
+            "Description": "List of fasta/genbank files to use as input"
+        },
+        {
+            "Parameter": "-l",
+            "Description": "List of fasta files in desired order."
+        },
+        {
+            "Parameter": "--order_list",
+            "Description": "List of fasta files in desired order."
+        },
+        {
+            "Parameter": "-w",
+            "Description": "Folder to write intermediate files."
+        },
+        {
+            "Parameter": "--working_directory",
+            "Description": "Folder to write intermediate files."
+        },
+        {
+            "Parameter": "-s",
+            "Description": "Specify path to sibelia (does not need to be set if Sibelia binary is in path)."
+        },
+        {
+            "Parameter": "--sibelia_path",
+            "Description": "Specify path to sibelia (does not need to be set if Sibelia binary is in path)."
+        },
+        {
+            "Parameter": "-sm",
+            "Description": "mode for running sibelia <loose|fine|far>"
+        },
+        {
+            "Parameter": "--sibelia_mode",
+            "Description": "mode for running sibelia <loose|fine|far>"
+        },
+        {
+            "Parameter": "-e",
+            "Description": "When -d is used for input files, chromatiblock will check against this comma seperated list to determine whether to add file to the list of input sequences."
+        },
+        {
+            "Parameter": "--extensions",
+            "Description": "When -d is used for input files, chromatiblock will check against this comma seperated list to determine whether to add file to the list of input sequences."
+        },
+        {
+            "Parameter": "-o",
+            "Description": "Location to write output."
+        },
+        {
+            "Parameter": "--out",
+            "Description": "Location to write output."
+        },
+        {
+            "Parameter": "-of",
+            "Description": "file format to write to, if all is selected --out will be a prefix and extension will be added"
+        },
+        {
+            "Parameter": "--output_format",
+            "Description": "file format to write to, if all is selected --out will be a prefix and extension will be added"
+        },
+        {
+            "Parameter": "-q",
+            "Description": "pixels per inch (only used for png, figure width is 8 inches)"
+        },
+        {
+            "Parameter": "--ppi",
+            "Description": "pixels per inch (only used for png, figure width is 8 inches)"
+        },
+        {
+            "Parameter": "-m",
+            "Description": "Minimum size of syntenic block."
+        },
+        {
+            "Parameter": "--min_block_size",
+            "Description": "Minimum size of syntenic block."
+        },
+        {
+            "Parameter": "-c",
+            "Description": "color blocks by category"
+        },
+        {
+            "Parameter": "--categorise",
+            "Description": "color blocks by category"
+        },
+        {
+            "Parameter": "-gb",
+            "Description": "mark genes of interest using BLASTx"
+        },
+        {
+            "Parameter": "--genes_of_interest_blast",
+            "Description": "mark genes of interest using BLASTx"
+        },
+        {
+            "Parameter": "-gf",
+            "Description": "mark genes of interest using a file"
+        },
+        {
+            "Parameter": "--genes_of_interest_file",
+            "Description": "mark genes of interest using a file"
+        },
+        {
+            "Parameter": "-gh",
+            "Description": "Height of genome blocks"
+        },
+        {
+            "Parameter": "--genome_height",
+            "Description": "Height of genome blocks"
+        },
+        {
+            "Parameter": "-vg",
+            "Description": "gap between genomes"
+        },
+        {
+            "Parameter": "--gap",
+            "Description": "gap between genomes"
+        },
+        {
+            "Parameter": "-ss",
+            "Description": "Use sibelia output already in working directory"
+        },
+        {
+            "Parameter": "--skip_sibelia",
+            "Description": "Use sibelia output already in working directory"
+        },
+        {
+            "Parameter": "-sb",
+            "Description": "use existing BLASTx file for annotation"
+        },
+        {
+            "Parameter": "--skip_blast",
+            "Description": "use existing BLASTx file for annotation"
+        },
+        {
+            "Parameter": "-maf",
+            "Description": "use a maf file for alignment."
+        },
+        {
+            "Parameter": "--maf_alignment",
+            "Description": "use a maf file for alignment."
+        },
+        {
+            "Parameter": "-pz",
+            "Description": "location of svg-pan-zoom.min.js"
+        },
+        {
+            "Parameter": "--svg_pan_zoom_location",
+            "Description": "location of svg-pan-zoom.min.js"
+        },
+        {
+            "Parameter": "-v",
+            "Description": "print version and exit"
+        },
+        {
+            "Parameter": "--version",
+            "Description": "print version and exit"
+        },
+        {
+            "Parameter": "-hs",
+            "Description": ""
+        },
+        {
+            "Parameter": "--hue_start",
+            "Description": ""
+        },
+        {
+            "Parameter": "-he",
+            "Description": ""
+        },
+        {
+            "Parameter": "--hue_end",
+            "Description": ""
+        },
+        {
+            "Parameter": "-t",
+            "Description": "add fasta names to figure"
+        },
+        {
+            "Parameter": "--add_fasta_labels",
+            "Description": "add fasta names to figure"
+        },
+        {
+            "Parameter": "--force",
+            "Description": "overwrite working directory and output"
+        },
+        {
+            "Parameter": "--keep",
+            "Description": "keep working directory"
+        }
+    ]
+}

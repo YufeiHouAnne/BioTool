@@ -1,0 +1,80 @@
+{
+    "Command": [
+        {
+            "Parameter": "kmers",
+            "Description": "Kmers file"
+        },
+        {
+            "Parameter": "phenotypes",
+            "Description": "Phenotypes file"
+        },
+        {
+            "Parameter": "distances",
+            "Description": "Strains distance square matrix"
+        },
+        {
+            "Parameter": "-h, --help",
+            "Description": "show this help message and exit"
+        },
+        {
+            "Parameter": "--continuous",
+            "Description": "Force continuous phenotype [Default: binary auto-detect]"
+        },
+        {
+            "Parameter": "--print-samples",
+            "Description": "Print sample lists [Default: hide samples]"
+        },
+        {
+            "Parameter": "--min-af",
+            "Description": "Minimum AF [Default: 0.01]"
+        },
+        {
+            "Parameter": "--max-af",
+            "Description": "Maximum AF [Default: 0.99]"
+        },
+        {
+            "Parameter": "--filter-pvalue",
+            "Description": "Prefiltering t-test pvalue threshold [Default: 1]"
+        },
+        {
+            "Parameter": "--lrt-pvalue",
+            "Description": "Likelihood ratio test pvalue threshold [Default: 1]"
+        },
+        {
+            "Parameter": "--max-dimensions",
+            "Description": "Maximum number of dimensions to consider after MDS [Default: 10]"
+        },
+        {
+            "Parameter": "--covariates",
+            "Description": "User-defined covariates file (tab-delimited, no header, first column contains sample names)"
+        },
+        {
+            "Parameter": "--use-covariates",
+            "Description": "Covariates to use. Format is \"2 3q 4\" (q for quantitative) [Default: load covariates but don't use them]"
+        },
+        {
+            "Parameter": "--uncompressed",
+            "Description": "Uncompressed kmers file [Default: gzipped]"
+        },
+        {
+            "Parameter": "--cpu",
+            "Description": "Processes [Default: 1]"
+        },
+        {
+            "Parameter": "--save-m",
+            "Description": "Prefix for saving matrix decomposition"
+        },
+        {
+            "Parameter": "--load-m",
+            "Description": "Load an existing matrix decomposition"
+        },
+        {
+            "Parameter": "--scree-plot",
+            "Description": "Output MDS eigenvalues for a scree plot (exits without performing associations)"
+        },
+        {
+            "Parameter": "--version",
+            "Description": "show program's version number and exit"
+        }
+    ]
+}

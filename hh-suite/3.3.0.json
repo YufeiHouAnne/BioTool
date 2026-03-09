@@ -1,0 +1,412 @@
+{
+    "Command": [
+        {
+            "Parameter": "-i <file>",
+            "Description": "input/query: single sequence or multiple sequence alignment (MSA) in a3m, a2m, or FASTA format, or HMM in hhm format"
+        },
+        {
+            "Parameter": "-d <name>",
+            "Description": "database name (e.g. uniprot20_29Feb2012) Multiple databases may be specified with '-d <db1> -d <db2> ...'"
+        },
+        {
+            "Parameter": "-n",
+            "Description": "number of iterations (default=2)"
+        },
+        {
+            "Parameter": "-e",
+            "Description": "E-value cutoff for inclusion in result alignment (def=0.001)"
+        },
+        {
+            "Parameter": "-M a2m",
+            "Description": "use A2M/A3M (default): upper case = Match; lower case = Insert; ' -' = Delete; '.' = gaps aligned to inserts (may be omitted)"
+        },
+        {
+            "Parameter": "-M first",
+            "Description": "use FASTA: columns with residue in 1st sequence are match states"
+        },
+        {
+            "Parameter": "-M [0,100]",
+            "Description": "use FASTA: columns with fewer than X% gaps are match states"
+        },
+        {
+            "Parameter": "-tags/-notags",
+            "Description": "do NOT / do neutralize His-, C-myc-, FLAG-tags, and trypsin recognition sequence to background distribution (def=-notags)"
+        },
+        {
+            "Parameter": "-o <file>",
+            "Description": "write results in standard format to file (default=<infile.hhr>)"
+        },
+        {
+            "Parameter": "-oa3m <file>",
+            "Description": "write result MSA with significant matches in a3m format"
+        },
+        {
+            "Parameter": "-opsi <file>",
+            "Description": "write result MSA of significant matches in PSI-BLAST format"
+        },
+        {
+            "Parameter": "-ohhm <file>",
+            "Description": "write HHM file for result MSA of significant matches"
+        },
+        {
+            "Parameter": "-oalis <name>",
+            "Description": "write MSAs in A3M format after each iteration"
+        },
+        {
+            "Parameter": "-blasttab <name>",
+            "Description": "write result in tabular BLAST format (compatible to -m 8 or -outfmt 6 output) 'query target #match/tLen #mismatch #gapOpen qstart qend tstart tend eval score'"
+        },
+        {
+            "Parameter": "-add_cons",
+            "Description": "generate consensus sequence as master sequence of query MSA (default=don't)"
+        },
+        {
+            "Parameter": "-hide_cons",
+            "Description": "don't show consensus sequence in alignments (default=show)"
+        },
+        {
+            "Parameter": "-hide_pred",
+            "Description": "don't show predicted 2ndary structure in alignments (default=show)"
+        },
+        {
+            "Parameter": "-hide_dssp",
+            "Description": "don't show DSSP 2ndary structure in alignments (default=show)"
+        },
+        {
+            "Parameter": "-show_ssconf",
+            "Description": "show confidences for predicted 2ndary structure in alignments"
+        },
+        {
+            "Parameter": "-Ofas <file>",
+            "Description": "write pairwise alignments in FASTA xor A2M (-Oa2m) xor A3M (-Oa3m) format"
+        },
+        {
+            "Parameter": "-seq <int>",
+            "Description": "max. number of query/template sequences displayed (default=1)"
+        },
+        {
+            "Parameter": "-aliw <int>",
+            "Description": "number of columns per line in alignment list (default=80)"
+        },
+        {
+            "Parameter": "-p [0,100]",
+            "Description": "minimum probability in summary and alignment list (default=20)"
+        },
+        {
+            "Parameter": "-E [0,inf[",
+            "Description": "maximum E-value in summary and alignment list (default=1E+06)"
+        },
+        {
+            "Parameter": "-Z <int>",
+            "Description": "maximum number of lines in summary hit list (default=500)"
+        },
+        {
+            "Parameter": "-z <int>",
+            "Description": "minimum number of lines in summary hit list (default=10)"
+        },
+        {
+            "Parameter": "-B <int>",
+            "Description": "maximum number of alignments in alignment list (default=500)"
+        },
+        {
+            "Parameter": "-b <int>",
+            "Description": "minimum number of alignments in alignment list (default=10)"
+        },
+        {
+            "Parameter": "-noprefilt",
+            "Description": "disable all filter steps"
+        },
+        {
+            "Parameter": "-noaddfilter",
+            "Description": "disable all filter steps (except for fast prefiltering)"
+        },
+        {
+            "Parameter": "-maxfilt",
+            "Description": "max number of hits allowed to pass 2nd prefilter (default=20000)"
+        },
+        {
+            "Parameter": "-min_prefilter_hits",
+            "Description": "min number of hits to pass prefilter (default=100)"
+        },
+        {
+            "Parameter": "-prepre_smax_thresh",
+            "Description": "min score threshold of ungapped prefilter (default=10)"
+        },
+        {
+            "Parameter": "-pre_evalue_thresh",
+            "Description": "max E-value threshold of Smith-Waterman prefilter score (default=1000.0)"
+        },
+        {
+            "Parameter": "-pre_bitfactor",
+            "Description": "prefilter scores are in units of 1 bit / pre_bitfactor (default=4)"
+        },
+        {
+            "Parameter": "-pre_gap_open",
+            "Description": "gap open penalty in prefilter Smith-Waterman alignment (default=20)"
+        },
+        {
+            "Parameter": "-pre_gap_extend",
+            "Description": "gap extend penalty in prefilter Smith-Waterman alignment (default=4)"
+        },
+        {
+            "Parameter": "-pre_score_offset",
+            "Description": "offset on sequence profile scores in prefilter S-W alignment (default=50)"
+        },
+        {
+            "Parameter": "-all",
+            "Description": "show all sequences in result MSA; do not filter result MSA"
+        },
+        {
+            "Parameter": "-interim_filter NONE|FULL",
+            "Description": "filter sequences of query MSA during merging to avoid early stop (default: FULL) NONE: disables the intermediate filter FULL: if an early stop occurs compare filter seqs in an all vs. all comparison"
+        },
+        {
+            "Parameter": "-id [0,100]",
+            "Description": "maximum pairwise sequence identity (def=90)"
+        },
+        {
+            "Parameter": "-diff [0,inf[",
+            "Description": "filter MSAs by selecting most diverse set of sequences, keeping at least this many seqs in each MSA block of length 50 Zero and non-numerical values turn off the filtering. (def=1000)"
+        },
+        {
+            "Parameter": "-cov [0,100]",
+            "Description": "minimum coverage with master sequence (%) (def=0)"
+        },
+        {
+            "Parameter": "-qid [0,100]",
+            "Description": "minimum sequence identity with master sequence (%) (def=0)"
+        },
+        {
+            "Parameter": "-qsc [0,100]",
+            "Description": "minimum score per column with master sequence (default=-20.0)"
+        },
+        {
+            "Parameter": "-neff [1,inf]",
+            "Description": "target diversity of multiple sequence alignment (default=off)"
+        },
+        {
+            "Parameter": "-mark",
+            "Description": "do not filter out sequences marked by \">@\"in their name line"
+        },
+        {
+            "Parameter": "-norealign",
+            "Description": "do NOT realign displayed hits with MAC algorithm (def=realign)"
+        },
+        {
+            "Parameter": "-realign_old_hits",
+            "Description": "realign hits from previous iterations"
+        },
+        {
+            "Parameter": "-mact [0,1[",
+            "Description": "posterior prob threshold for MAC realignment controlling greedi- ness at alignment ends: 0:global >0.1:local (default=0.35)"
+        },
+        {
+            "Parameter": "-glob/-loc",
+            "Description": "use global/local alignment mode for searching/ranking (def=local)"
+        },
+        {
+            "Parameter": "-realign",
+            "Description": "realign displayed hits with max. accuracy (MAC) algorithm"
+        },
+        {
+            "Parameter": "-realign_max <int>",
+            "Description": "realign max. <int> hits (default=500)"
+        },
+        {
+            "Parameter": "-ovlp <int>",
+            "Description": "banded alignment: forbid <ovlp> largest diagonals |i-j| of DP matrix (def=0)"
+        },
+        {
+            "Parameter": "-alt <int>",
+            "Description": "show up to this many alternative alignments with raw score > smin(def=4)"
+        },
+        {
+            "Parameter": "-premerge <int>",
+            "Description": "merge <int> hits to query MSA before aligning remaining hits (def=3)"
+        },
+        {
+            "Parameter": "-smin <float>",
+            "Description": "minimum raw score for alternative alignments (def=20.0)"
+        },
+        {
+            "Parameter": "-shift [-1,1]",
+            "Description": "profile-profile score offset (def=-0.03)"
+        },
+        {
+            "Parameter": "-corr [0,1]",
+            "Description": "weight of term for pair correlations (def=0.10)"
+        },
+        {
+            "Parameter": "-sc <int>",
+            "Description": "amino acid score (tja: template HMM at column j) (def=1) 0 = log2 Sum(tja*qia/pa) (pa: aa background frequencies) 1 = log2 Sum(tja*qia/pqa) (pqa = 1/2*(pa+ta) ) 2 = log2 Sum(tja*qia/ta) (ta: av. aa freqs in template) 3 = log2 Sum(tja*qia/qa) (qa: av. aa freqs in query) 5 local amino acid composition correction"
+        },
+        {
+            "Parameter": "-ssm {0,..,4}",
+            "Description": "0: no ss scoring 1,2: ss scoring after or during alignment [default=2] 3,4: ss scoring after or during alignment, predicted vs. predicted"
+        },
+        {
+            "Parameter": "-ssw [0,1]",
+            "Description": "weight of ss score (def=0.11)"
+        },
+        {
+            "Parameter": "-ssa [0,1]",
+            "Description": "ss confusion matrix = (1-ssa)*I + ssa*psipred-confusion-matrix [def=1.00)"
+        },
+        {
+            "Parameter": "-wg",
+            "Description": "use global sequence weighting for realignment!"
+        },
+        {
+            "Parameter": "-gapb [0,inf[",
+            "Description": "Transition pseudocount admixture (def=1.00)"
+        },
+        {
+            "Parameter": "-gapd [0,inf[",
+            "Description": "Transition pseudocount admixture for open gap (default=0.15)"
+        },
+        {
+            "Parameter": "-gape [0,1.5]",
+            "Description": "Transition pseudocount admixture for extend gap (def=1.00)"
+        },
+        {
+            "Parameter": "-gapf ]0,inf]",
+            "Description": "factor to increase/reduce gap open penalty for deletes (def=0.60)"
+        },
+        {
+            "Parameter": "-gapg ]0,inf]",
+            "Description": "factor to increase/reduce gap open penalty for inserts (def=0.60)"
+        },
+        {
+            "Parameter": "-gaph ]0,inf]",
+            "Description": "factor to increase/reduce gap extend penalty for deletes(def=0.60)"
+        },
+        {
+            "Parameter": "-gapi ]0,inf]",
+            "Description": "factor to increase/reduce gap extend penalty for inserts(def=0.60)"
+        },
+        {
+            "Parameter": "-egq [0,inf[",
+            "Description": "penalty (bits) for end gaps aligned to query residues (def=0.00)"
+        },
+        {
+            "Parameter": "-egt [0,inf[",
+            "Description": "penalty (bits) for end gaps aligned to template residues (def=0.00)"
+        },
+        {
+            "Parameter": "-pc_hhm_contxt_mode {0,..,3}",
+            "Description": "position dependence of pc admixture 'tau' (pc mode, default=2) 0: no pseudo counts: tau = 0 1: constant tau = a 2: diversity-dependent: tau = a/(1+((Neff[i]-1)/b)^c) 3: CSBlast admixture: tau = a(1+b)/(Neff[i]+b) (Neff[i]: number of effective seqs in local MSA around column i)"
+        },
+        {
+            "Parameter": "-pc_hhm_contxt_a [0,1]",
+            "Description": "overall pseudocount admixture (def=0.9)"
+        },
+        {
+            "Parameter": "-pc_hhm_contxt_b [1,inf[",
+            "Description": "Neff threshold value for mode 2 (def=4.0)"
+        },
+        {
+            "Parameter": "-pc_hhm_contxt_c [0,3]",
+            "Description": "extinction exponent c for mode 2 (def=1.0)"
+        },
+        {
+            "Parameter": "-pc_hhm_nocontxt_mode {0,..,3}",
+            "Description": "position dependence of pc admixture 'tau' (pc mode, default=2) 0: no pseudo counts: tau = 0 1: constant tau = a 2: diversity-dependent: tau = a/(1+((Neff[i]-1)/b)^c) (Neff[i]: number of effective seqs in local MSA around column i)"
+        },
+        {
+            "Parameter": "-pc_hhm_nocontxt_a [0,1]",
+            "Description": "overall pseudocount admixture (def=1.0)"
+        },
+        {
+            "Parameter": "-pc_hhm_nocontxt_b [1,inf[",
+            "Description": "Neff threshold value for mode 2 (def=1.5)"
+        },
+        {
+            "Parameter": "-pc_hhm_nocontxt_c [0,3]",
+            "Description": "extinction exponent c for mode 2 (def=1.0)"
+        },
+        {
+            "Parameter": "-pc_prefilter_contxt_mode {0,..,3}",
+            "Description": "position dependence of pc admixture 'tau' (pc mode, default=3) 0: no pseudo counts: tau = 0 1: constant tau = a 2: diversity-dependent: tau = a/(1+((Neff[i]-1)/b)^c) 3: CSBlast admixture: tau = a(1+b)/(Neff[i]+b) (Neff[i]: number of effective seqs in local MSA around column i)"
+        },
+        {
+            "Parameter": "-pc_prefilter_contxt_a [0,1]",
+            "Description": "overall pseudocount admixture (def=0.8)"
+        },
+        {
+            "Parameter": "-pc_prefilter_contxt_b [1,inf[",
+            "Description": "Neff threshold value for mode 2 (def=2.0)"
+        },
+        {
+            "Parameter": "-pc_prefilter_contxt_c [0,3]",
+            "Description": "extinction exponent c for mode 2 (def=1.0)"
+        },
+        {
+            "Parameter": "-pc_prefilter_nocontxt_mode {0,..,3}",
+            "Description": "position dependence of pc admixture 'tau' (pc mode, default=2) 0: no pseudo counts: tau = 0 1: constant tau = a 2: diversity-dependent: tau = a/(1+((Neff[i]-1)/b)^c) (Neff[i]: number of effective seqs in local MSA around column i)"
+        },
+        {
+            "Parameter": "-pc_prefilter_nocontxt_a [0,1]",
+            "Description": "overall pseudocount admixture (def=1.0)"
+        },
+        {
+            "Parameter": "-pc_prefilter_nocontxt_b [1,inf[",
+            "Description": "Neff threshold value for mode 2 (def=1.5)"
+        },
+        {
+            "Parameter": "-pc_prefilter_nocontxt_c [0,3]",
+            "Description": "extinction exponent c for mode 2 (def=1.0)"
+        },
+        {
+            "Parameter": "-nocontxt",
+            "Description": "use substitution-matrix instead of context-specific pseudocounts"
+        },
+        {
+            "Parameter": "-contxt <file>",
+            "Description": "context file for computing context-specific pseudocounts (default=)"
+        },
+        {
+            "Parameter": "-csw [0,inf]",
+            "Description": "weight of central position in cs pseudocount mode (def=1.6)"
+        },
+        {
+            "Parameter": "-csb [0,1]",
+            "Description": "weight decay parameter for positions in cs pc mode (def=0.9)"
+        },
+        {
+            "Parameter": "-v <int>",
+            "Description": "verbose mode: 0:no screen output 1:only warings 2: verbose (def=2)"
+        },
+        {
+            "Parameter": "-neffmax ]1,20]",
+            "Description": "skip further search iterations when diversity Neff of query MSA becomes larger than neffmax (default=20.0)"
+        },
+        {
+            "Parameter": "-cpu <int>",
+            "Description": "number of CPUs to use (for shared memory SMPs) (default=2)"
+        },
+        {
+            "Parameter": "-scores <file>",
+            "Description": "write scores for all pairwise comparisons to file"
+        },
+        {
+            "Parameter": "-filter_matrices",
+            "Description": "filter matrices for similarity to output at most 100 matrices"
+        },
+        {
+            "Parameter": "-atab <file>",
+            "Description": "write all alignments in tabular layout to file"
+        },
+        {
+            "Parameter": "-maxseq <int>",
+            "Description": "max number of input rows (def=65535)"
+        },
+        {
+            "Parameter": "-maxres <int>",
+            "Description": "max number of HMM columns (def=20001)"
+        },
+        {
+            "Parameter": "-maxmem [1,inf[",
+            "Description": "limit memory for realignment (in GB) (def=3.0)"
+        }
+    ]
+}

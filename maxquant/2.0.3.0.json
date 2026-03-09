@@ -1,0 +1,36 @@
+{
+    "Command": [
+        {
+            "Parameter": "-p, --partial-processing",
+            "Description": "(Default: 1) Start processing from the specified job id. Can be used to continue/redo parts of the processing. Job id's can be obtained in the MaxQuant GUI partial processing view or from --dryrun option. The first job id is 1."
+        },
+        {
+            "Parameter": "-e, --partial-processing-end",
+            "Description": "(Default: 2147483647) Finish processing at the specified job id. 1-based indexing is used."
+        },
+        {
+            "Parameter": "-n, --dryrun",
+            "Description": "Print job ids and job names table."
+        },
+        {
+            "Parameter": "-c, --create",
+            "Description": "Create a template of MaxQuant parameter file."
+        },
+        {
+            "Parameter": "-f, --changeFolder",
+            "Description": "Change folder location for fasta and raw files (presuming all raw files are in the same folder). Expecting three locations separated by space. 1) path to the mqpar file 2) path to the fasta file(s) 3) path to the raw files."
+        },
+        {
+            "Parameter": "--help",
+            "Description": "Display this help screen."
+        },
+        {
+            "Parameter": "--version",
+            "Description": "Display version information."
+        },
+        {
+            "Parameter": "mqpar (pos. 0)",
+            "Description": "Required. Path to the mqpar.xml file. If you do not have an mqpar.xml, you can generate one using the MaxQuant GUI or use --create option."
+        }
+    ]
+}

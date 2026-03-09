@@ -1,0 +1,84 @@
+{
+    "Command": [
+        {
+            "Parameter": "--quiet",
+            "Description": "be quiet (i.e. don't output log messages that aren't at least warnings)"
+        },
+        {
+            "Parameter": "--verbose",
+            "Description": "be verbose (i.e. output all non-developer logging messages)"
+        },
+        {
+            "Parameter": "-a, --alignments <ALIGNMENTS>",
+            "Description": "path to the file containing the input alignments"
+        },
+        {
+            "Parameter": "-o, --output <OUTPUT>",
+            "Description": "location where output quantification file should be written"
+        },
+        {
+            "Parameter": "-j, --threads <THREADS>",
+            "Description": "maximum number of cores that the oarfish can use to obtain binomial probability [default: 1]"
+        },
+        {
+            "Parameter": "--num-bootstraps <NUM_BOOTSTRAPS>",
+            "Description": "number of bootstrap replicates to produce to assess quantification uncertainty [default: 0]"
+        },
+        {
+            "Parameter": "-h, --help",
+            "Description": "Print help"
+        },
+        {
+            "Parameter": "-V, --version",
+            "Description": "Print version"
+        },
+        {
+            "Parameter": "--filter-group <FILTER_GROUP>",
+            "Description": "[possible values: no-filters, nanocount-filters]"
+        },
+        {
+            "Parameter": "-t, --three-prime-clip <THREE_PRIME_CLIP>",
+            "Description": "maximum allowable distance of the right-most end of an alignment from the 3' transcript end [default: 4294967295]"
+        },
+        {
+            "Parameter": "-f, --five-prime-clip <FIVE_PRIME_CLIP>",
+            "Description": "maximum allowable distance of the left-most end of an alignment from the 5' transcript end [default: 4294967295]"
+        },
+        {
+            "Parameter": "-s, --score-threshold <SCORE_THRESHOLD>",
+            "Description": "fraction of the best possible alignment score that a secondary alignment must have for consideration [default: 0.95]"
+        },
+        {
+            "Parameter": "-m, --min-aligned-fraction <MIN_ALIGNED_FRACTION>",
+            "Description": "fraction of a query that must be mapped within an alignemnt to consider the alignemnt valid [default: 0.5]"
+        },
+        {
+            "Parameter": "-l, --min-aligned-len <MIN_ALIGNED_LEN>",
+            "Description": "minimum number of nucleotides in the aligned portion of a read [default: 50]"
+        },
+        {
+            "Parameter": "-d, --strand-filter <STRAND_FILTER>",
+            "Description": "only alignments to this strand will be allowed; options are (fw /+, rc/-, or both/.) [default: .]"
+        },
+        {
+            "Parameter": "--model-coverage",
+            "Description": "apply the coverage model"
+        },
+        {
+            "Parameter": "-b, --bin-width <BIN_WIDTH>",
+            "Description": "width of the bins used in the coverage model [default: 100]"
+        },
+        {
+            "Parameter": "--max-em-iter <MAX_EM_ITER>",
+            "Description": "maximum number of iterations for which to run the EM algorithm [default: 1000]"
+        },
+        {
+            "Parameter": "--convergence-thresh <CONVERGENCE_THRESH>",
+            "Description": "maximum number of iterations for which to run the EM algorithm [default: 0.001]"
+        },
+        {
+            "Parameter": "-q, --short-quant <SHORT_QUANT>",
+            "Description": "location of short read quantification (if provided)"
+        }
+    ]
+}

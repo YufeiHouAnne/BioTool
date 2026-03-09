@@ -1,0 +1,92 @@
+{
+    "Command": [
+        {
+            "Parameter": "-h",
+            "Description": "show this help message and exit"
+        },
+        {
+            "Parameter": "--help",
+            "Description": "show this help message and exit"
+        },
+        {
+            "Parameter": "-i",
+            "Description": "FASTA(.gz) or FASTQ(.gz) file(s) to run KmerFinder on."
+        },
+        {
+            "Parameter": "--infile",
+            "Description": "FASTA(.gz) or FASTQ(.gz) file(s) to run KmerFinder on."
+        },
+        {
+            "Parameter": "-batch",
+            "Description": "OPTION NOT AVAILABLE:file with multipe files listed"
+        },
+        {
+            "Parameter": "--batch_file",
+            "Description": "OPTION NOT AVAILABLE:file with multipe files listed"
+        },
+        {
+            "Parameter": "-o",
+            "Description": "folder to store the output"
+        },
+        {
+            "Parameter": "--output_folder",
+            "Description": "folder to store the output"
+        },
+        {
+            "Parameter": "-db",
+            "Description": "path to database and database file"
+        },
+        {
+            "Parameter": "--db_path",
+            "Description": "path to database and database file"
+        },
+        {
+            "Parameter": "-db_batch",
+            "Description": "OPTION NOT AVAILABLE:file with paths to multiple databases"
+        },
+        {
+            "Parameter": "--db_batch",
+            "Description": "OPTION NOT AVAILABLE:file with paths to multiple databases"
+        },
+        {
+            "Parameter": "-kma",
+            "Description": "OPTION NOT AVAILABLE:Extra arguments for KMA"
+        },
+        {
+            "Parameter": "--kma_arguments",
+            "Description": "OPTION NOT AVAILABLE:Extra arguments for KMA"
+        },
+        {
+            "Parameter": "-tax",
+            "Description": "taxonomy file with additional data for each template in all databases (family, taxid and organism)"
+        },
+        {
+            "Parameter": "--tax",
+            "Description": "taxonomy file with additional data for each template in all databases (family, taxid and organism)"
+        },
+        {
+            "Parameter": "-x",
+            "Description": "Give extented output with taxonomy information"
+        },
+        {
+            "Parameter": "--extended_output",
+            "Description": "Give extented output with taxonomy information"
+        },
+        {
+            "Parameter": "-kp",
+            "Description": "Path to kma program"
+        },
+        {
+            "Parameter": "--kma_path",
+            "Description": "Path to kma program"
+        },
+        {
+            "Parameter": "-q",
+            "Description": ""
+        },
+        {
+            "Parameter": "--quiet",
+            "Description": ""
+        }
+    ]
+}

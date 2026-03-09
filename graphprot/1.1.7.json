@@ -1,0 +1,92 @@
+{
+    "Command": [
+        {
+            "Parameter": "-mode",
+            "Description": "'regression' or 'classification' default: classification"
+        },
+        {
+            "Parameter": "-action",
+            "Description": "what should GraphProt do? ls: optimize parameters cv: run a crossvalidation train: train a model predict: predict binding for a whole site predict_profile: predict binding profiles predict_has: predict high-affinity sites motif: create sequence and structure motifs given a model"
+        },
+        {
+            "Parameter": "-onlyseq",
+            "Description": "use GraphProt sequence models"
+        },
+        {
+            "Parameter": "-prefix",
+            "Description": "this prefix is used for all results default: GraphProt"
+        },
+        {
+            "Parameter": "-model",
+            "Description": "GraphProt model"
+        },
+        {
+            "Parameter": "-fasta",
+            "Description": "fasta file containing binding sites"
+        },
+        {
+            "Parameter": "-help",
+            "Description": "brief help message"
+        },
+        {
+            "Parameter": "-man",
+            "Description": "full documentation"
+        },
+        {
+            "Parameter": "-params",
+            "Description": "parameter config file created by -action ls, alternatively use the following options to manually enter the desired parameters"
+        },
+        {
+            "Parameter": "-abstraction",
+            "Description": "RNAshapes abstraction level [RNA structure graphs] default: 3"
+        },
+        {
+            "Parameter": "-R",
+            "Description": "GraphProt radius default: 1"
+        },
+        {
+            "Parameter": "-D",
+            "Description": "GraphProt distance default: 4"
+        },
+        {
+            "Parameter": "-bitsize",
+            "Description": "GraphProt bitsize used for feature encoding default: 14"
+        },
+        {
+            "Parameter": "-negfasta",
+            "Description": "fasta file containing negative class sequences"
+        },
+        {
+            "Parameter": "-lambda",
+            "Description": "SGD parameter lambda [classification] default: 10e-4"
+        },
+        {
+            "Parameter": "-epochs",
+            "Description": "SGD parameter epochs [classification] default: 10"
+        },
+        {
+            "Parameter": "-affinities",
+            "Description": "list of affinities one value per line, same order as binding sites (fasta)"
+        },
+        {
+            "Parameter": "-c",
+            "Description": "SVR parameter c [regression] default: 1"
+        },
+        {
+            "Parameter": "-epsilon",
+            "Description": "SVR parameter epsilon [regression] default: 0.1"
+        },
+        {
+            "Parameter": "-percentile",
+            "Description": "keep only regions with average score above a percentile as high-affinity sites default: 99"
+        },
+        {
+            "Parameter": "-motif_len",
+            "Description": "set length of motifs (default: 12)"
+        },
+        {
+            "Parameter": "-motif_top_n",
+            "Description": "use use n top-scoring subsequences for motif creation (default: 1000)"
+        }
+    ]
+}

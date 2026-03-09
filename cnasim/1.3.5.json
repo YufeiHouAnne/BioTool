@@ -1,0 +1,404 @@
+{
+    "Command": [
+        {
+            "Parameter": "-h",
+            "Description": "show this help message and exit"
+        },
+        {
+            "Parameter": "--help",
+            "Description": "show this help message and exit"
+        },
+        {
+            "Parameter": "-m",
+            "Description": "Main simulator mode for generating data. 0: CNPs only, 1: readcounts & CNPs, 2: sequencing reads & CNPs"
+        },
+        {
+            "Parameter": "--mode",
+            "Description": "Main simulator mode for generating data. 0: CNPs only, 1: readcounts & CNPs, 2: sequencing reads & CNPs"
+        },
+        {
+            "Parameter": "-o",
+            "Description": "Path to output directory."
+        },
+        {
+            "Parameter": "--out-path",
+            "Description": "Path to output directory."
+        },
+        {
+            "Parameter": "-t",
+            "Description": "0: coalescence, 1: random, 2: from file (use -T to specify file path)."
+        },
+        {
+            "Parameter": "--tree-type",
+            "Description": "0: coalescence, 1: random, 2: from file (use -T to specify file path)."
+        },
+        {
+            "Parameter": "-T",
+            "Description": "Path to input tree."
+        },
+        {
+            "Parameter": "--tree-path",
+            "Description": "Path to input tree."
+        },
+        {
+            "Parameter": "-g",
+            "Description": "Exponential growth rate for standard coalescent."
+        },
+        {
+            "Parameter": "--growth-rate",
+            "Description": "Exponential growth rate for standard coalescent."
+        },
+        {
+            "Parameter": "-s",
+            "Description": "Number of selective sweeps in coalescent."
+        },
+        {
+            "Parameter": "--num-sweep",
+            "Description": "Number of selective sweeps in coalescent."
+        },
+        {
+            "Parameter": "-s1",
+            "Description": "Parameter controlling the strength of selection during the sweeps."
+        },
+        {
+            "Parameter": "--selection-strength",
+            "Description": "Parameter controlling the strength of selection during the sweeps."
+        },
+        {
+            "Parameter": "-n",
+            "Description": "Number of observed cells in sample."
+        },
+        {
+            "Parameter": "--num-cells",
+            "Description": "Number of observed cells in sample."
+        },
+        {
+            "Parameter": "-n1",
+            "Description": "Proportion of cells that are normal."
+        },
+        {
+            "Parameter": "--normal-fraction",
+            "Description": "Proportion of cells that are normal."
+        },
+        {
+            "Parameter": "-n2",
+            "Description": "Proportion of cells that are pseudonormal cells."
+        },
+        {
+            "Parameter": "--pseudonormal-fraction",
+            "Description": "Proportion of cells that are pseudonormal cells."
+        },
+        {
+            "Parameter": "-c",
+            "Description": "Number of ancestral nodes to select as clonal founders."
+        },
+        {
+            "Parameter": "--num-clones",
+            "Description": "Number of ancestral nodes to select as clonal founders."
+        },
+        {
+            "Parameter": "-c1",
+            "Description": "Criteria to choose clonal ancesters. 0: proportional to number of leaves in subtree. 1: proportional to edge length"
+        },
+        {
+            "Parameter": "--clone-criteria",
+            "Description": "Criteria to choose clonal ancesters. 0: proportional to number of leaves in subtree. 1: proportional to edge length"
+        },
+        {
+            "Parameter": "-c2",
+            "Description": "Mean number of leaves in a subclone. Must select 0 for clone-criteria."
+        },
+        {
+            "Parameter": "--clone-mu",
+            "Description": "Mean number of leaves in a subclone. Must select 0 for clone-criteria."
+        },
+        {
+            "Parameter": "-c3",
+            "Description": "SD in the number of leaves in a subclone. Must select 0 for clone-criteria."
+        },
+        {
+            "Parameter": "--clone-sd",
+            "Description": "SD in the number of leaves in a subclone. Must select 0 for clone-criteria."
+        },
+        {
+            "Parameter": "-p",
+            "Description": "Number of CNAs per edge. 0: draw from a Poisson with fixed mean, 1: draw from a Poisson with mean prop to edge length, 2: fixed per edge"
+        },
+        {
+            "Parameter": "--placement-type",
+            "Description": "Number of CNAs per edge. 0: draw from a Poisson with fixed mean, 1: draw from a Poisson with mean prop to edge length, 2: fixed per edge"
+        },
+        {
+            "Parameter": "-p1",
+            "Description": "Parameter for placement choice."
+        },
+        {
+            "Parameter": "--placement-param",
+            "Description": "Parameter for placement choice."
+        },
+        {
+            "Parameter": "-k",
+            "Description": "Region length in bp. Essentially controls the resolution of the simulated genome."
+        },
+        {
+            "Parameter": "--region-length",
+            "Description": "Region length in bp. Essentially controls the resolution of the simulated genome."
+        },
+        {
+            "Parameter": "-l",
+            "Description": "Mean copy number event length in bp."
+        },
+        {
+            "Parameter": "--cn-length-mean",
+            "Description": "Mean copy number event length in bp."
+        },
+        {
+            "Parameter": "-l1",
+            "Description": "Minimum copy number event length in bp. Should be at minimum the region length and less than the mean."
+        },
+        {
+            "Parameter": "--min-cn-length",
+            "Description": "Minimum copy number event length in bp. Should be at minimum the region length and less than the mean."
+        },
+        {
+            "Parameter": "-a",
+            "Description": "Parameter in the geometric to select number of copies."
+        },
+        {
+            "Parameter": "--cn-copy-param",
+            "Description": "Parameter in the geometric to select number of copies."
+        },
+        {
+            "Parameter": "-b",
+            "Description": "Probability an event is an amplification. Deletion rate is 1 - amp rate."
+        },
+        {
+            "Parameter": "--cn-event-rate",
+            "Description": "Probability an event is an amplification. Deletion rate is 1 - amp rate."
+        },
+        {
+            "Parameter": "-j",
+            "Description": "Multiplier for the number of events along edge into founder cell."
+        },
+        {
+            "Parameter": "--founder-event-mult",
+            "Description": "Multiplier for the number of events along edge into founder cell."
+        },
+        {
+            "Parameter": "-w",
+            "Description": "Include WGD."
+        },
+        {
+            "Parameter": "--WGD",
+            "Description": "Include WGD."
+        },
+        {
+            "Parameter": "-v",
+            "Description": "Include chromosomal alterations."
+        },
+        {
+            "Parameter": "--chrom-level-event",
+            "Description": "Include chromosomal alterations."
+        },
+        {
+            "Parameter": "-q",
+            "Description": "Probability that a chromosomal event is a chromosome- arm event."
+        },
+        {
+            "Parameter": "--chrom-arm-rate",
+            "Description": "Probability that a chromosomal event is a chromosome- arm event."
+        },
+        {
+            "Parameter": "-i",
+            "Description": "Parameter in poisson for number of chromosome-level events along the edge into the founder cell."
+        },
+        {
+            "Parameter": "--chrom-rate-founder",
+            "Description": "Parameter in poisson for number of chromosome-level events along the edge into the founder cell."
+        },
+        {
+            "Parameter": "-i1",
+            "Description": "Parameter in poisson for number of chromosome-level events along the edges out of the founder cell."
+        },
+        {
+            "Parameter": "--chrom-rate-super-clone",
+            "Description": "Parameter in poisson for number of chromosome-level events along the edges out of the founder cell."
+        },
+        {
+            "Parameter": "-i2",
+            "Description": "Parameter in poisson for number of chrom-level events for clonal nodes."
+        },
+        {
+            "Parameter": "--chrom-rate-clone",
+            "Description": "Parameter in poisson for number of chrom-level events for clonal nodes."
+        },
+        {
+            "Parameter": "-u",
+            "Description": "Probability that a chromosomal event is a duplication."
+        },
+        {
+            "Parameter": "--chrom-event-type",
+            "Description": "Probability that a chromosomal event is a duplication."
+        },
+        {
+            "Parameter": "-N",
+            "Description": "Number of chromosomes if run in mode 0."
+        },
+        {
+            "Parameter": "--num-chromosomes",
+            "Description": "Number of chromosomes if run in mode 0."
+        },
+        {
+            "Parameter": "-L",
+            "Description": "Length of chromosomes in bp if not using hg38 static."
+        },
+        {
+            "Parameter": "--chrom-length",
+            "Description": "Length of chromosomes in bp if not using hg38 static."
+        },
+        {
+            "Parameter": "-A",
+            "Description": "If not using hg38 static, ratio of length within the p-arm."
+        },
+        {
+            "Parameter": "--chrom-arm-ratio",
+            "Description": "If not using hg38 static, ratio of length within the p-arm."
+        },
+        {
+            "Parameter": "-B",
+            "Description": "Resolution of copy number profiles in bp."
+        },
+        {
+            "Parameter": "--bin-length",
+            "Description": "Resolution of copy number profiles in bp."
+        },
+        {
+            "Parameter": "-E1",
+            "Description": "Error rate for the boundary model."
+        },
+        {
+            "Parameter": "--error-rate-1",
+            "Description": "Error rate for the boundary model."
+        },
+        {
+            "Parameter": "-E2",
+            "Description": "Error rate for the jitter model."
+        },
+        {
+            "Parameter": "--error-rate-2",
+            "Description": "Error rate for the jitter model."
+        },
+        {
+            "Parameter": "-U",
+            "Description": "Use hg38 chromosome information. Excludes sex chromosomes chrX and chrY."
+        },
+        {
+            "Parameter": "--use-hg38-static",
+            "Description": "Use hg38 chromosome information. Excludes sex chromosomes chrX and chrY."
+        },
+        {
+            "Parameter": "-r1",
+            "Description": "Path to input reference genome as the primary haplotype in fasta format. Will be duplicated as both haplotypes if an alternate is not provided."
+        },
+        {
+            "Parameter": "--reference",
+            "Description": "Path to input reference genome as the primary haplotype in fasta format. Will be duplicated as both haplotypes if an alternate is not provided."
+        },
+        {
+            "Parameter": "-r2",
+            "Description": "Path to an alternate reference genome to be used as a secondary haplotype, also in fasta format."
+        },
+        {
+            "Parameter": "--alt-reference",
+            "Description": "Path to an alternate reference genome to be used as a secondary haplotype, also in fasta format."
+        },
+        {
+            "Parameter": "-M",
+            "Description": "Use uniform coverage across the genome."
+        },
+        {
+            "Parameter": "--use-uniform-coverage",
+            "Description": "Use uniform coverage across the genome."
+        },
+        {
+            "Parameter": "-X",
+            "Description": "x-coordinate of point on lorenz curve if using non- uniform coverage."
+        },
+        {
+            "Parameter": "--lorenz-x",
+            "Description": "x-coordinate of point on lorenz curve if using non- uniform coverage."
+        },
+        {
+            "Parameter": "-Y",
+            "Description": "y-coordinate of point on lorenz curve if using non- uniform coverage."
+        },
+        {
+            "Parameter": "--lorenz-y",
+            "Description": "y-coordinate of point on lorenz curve if using non- uniform coverage."
+        },
+        {
+            "Parameter": "-W",
+            "Description": "Number of base pairs to generate reads for in each iteration."
+        },
+        {
+            "Parameter": "--window-size",
+            "Description": "Number of base pairs to generate reads for in each iteration."
+        },
+        {
+            "Parameter": "-I",
+            "Description": "Initializes a point in the coverage distribution every interval number of windows."
+        },
+        {
+            "Parameter": "--interval",
+            "Description": "Initializes a point in the coverage distribution every interval number of windows."
+        },
+        {
+            "Parameter": "-C",
+            "Description": "Average sequencing coverage across the genome."
+        },
+        {
+            "Parameter": "--coverage",
+            "Description": "Average sequencing coverage across the genome."
+        },
+        {
+            "Parameter": "-R",
+            "Description": "Paired-end short read length."
+        },
+        {
+            "Parameter": "--read-length",
+            "Description": "Paired-end short read length."
+        },
+        {
+            "Parameter": "-S",
+            "Description": "Per base error rate for generating sequence data."
+        },
+        {
+            "Parameter": "--seq-error",
+            "Description": "Per base error rate for generating sequence data."
+        },
+        {
+            "Parameter": "-P",
+            "Description": "Number of processes to use for generating reads in parallel."
+        },
+        {
+            "Parameter": "--processors",
+            "Description": "Number of processes to use for generating reads in parallel."
+        },
+        {
+            "Parameter": "-d",
+            "Description": "Do not output simulation log, cell types, or ground truth events."
+        },
+        {
+            "Parameter": "--disable-info",
+            "Description": "Do not output simulation log, cell types, or ground truth events."
+        },
+        {
+            "Parameter": "-F",
+            "Description": "Path to parameter file to specify parameters instead of the command line. Must conform to the sample format."
+        },
+        {
+            "Parameter": "--param-file",
+            "Description": "Path to parameter file to specify parameters instead of the command line. Must conform to the sample format."
+        }
+    ]
+}

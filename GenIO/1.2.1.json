@@ -1,0 +1,60 @@
+{
+    "Command": [
+        {
+            "Parameter": "--gtf",
+            "Description": "GTF annotation path"
+        },
+        {
+            "Parameter": "-i, --input",
+            "Description": "Input fast{a,q} file"
+        },
+        {
+            "Parameter": "-g, --gpaf",
+            "Description": "Long read whole genom e alignment paf path"
+        },
+        {
+            "Parameter": "-d, --duplications",
+            "Description": "genomicSuperDups.txt, unzipped"
+        },
+        {
+            "Parameter": "-s, --transcriptome-self-align",
+            "Description": "Self align tsv"
+        },
+        {
+            "Parameter": "-o, --output",
+            "Description": "Output path for an existing path"
+        },
+        {
+            "Parameter": "--log",
+            "Description": "logfile path (default: output_path + .log)"
+        },
+        {
+            "Parameter": "--min-support",
+            "Description": "Minimum read support for fusion calls (default: 3)"
+        },
+        {
+            "Parameter": "--max-rt-distance",
+            "Description": "Maximum distance between genes for read-through events (default: 500000)"
+        },
+        {
+            "Parameter": "--max-rt-fin",
+            "Description": "Maximum value of chimeric-count / normal-count for read-through events (default: 0.2)"
+        },
+        {
+            "Parameter": "--max-base-percent-in-exon",
+            "Description": "Maximum ratio of a base type (AGTC) in an potential fusion exon (This is used for low complexity filtering) (default: 0.65)"
+        },
+        {
+            "Parameter": "--non-coding",
+            "Description": "Allow non-coding genes and transcripts while calling gene fusions"
+        },
+        {
+            "Parameter": "-h, --help",
+            "Description": "Prints help"
+        },
+        {
+            "Parameter": "-v, --version",
+            "Description": "Prints version"
+        }
+    ]
+}

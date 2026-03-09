@@ -1,0 +1,48 @@
+{
+    "Command": [
+        {
+            "Parameter": "inputFile",
+            "Description": "a PLINK .bed file or a PLINK \"12\" coded .ped file"
+        },
+        {
+            "Parameter": "K",
+            "Description": "the number of populations"
+        },
+        {
+            "Parameter": "-jX",
+            "Description": "do computation on X threads"
+        },
+        {
+            "Parameter": "--seed=X",
+            "Description": "use random seed X for initialization"
+        },
+        {
+            "Parameter": "-m=",
+            "Description": "set method. block is default"
+        },
+        {
+            "Parameter": "--method=[em|block]",
+            "Description": "set method. block is default"
+        },
+        {
+            "Parameter": "-a=",
+            "Description": "set acceleration"
+        },
+        {
+            "Parameter": "--acceleration=none | sqs<X> | qn<X>",
+            "Description": "set acceleration"
+        },
+        {
+            "Parameter": "-C=X",
+            "Description": "set major convergence criterion (for point estimation)"
+        },
+        {
+            "Parameter": "-c=x",
+            "Description": "set minor convergence criterion (for bootstrap and CV reestimates)"
+        },
+        {
+            "Parameter": "-B[X]",
+            "Description": "do bootstrapping [with X replicates]"
+        }
+    ]
+}

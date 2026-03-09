@@ -1,0 +1,100 @@
+{
+    "Command": [
+        {
+            "Parameter": "-x",
+            "Description": "Adapter sequence/file (AGATCGGAAGAGCACACGTCTGAACTCCAGTCAC)"
+        },
+        {
+            "Parameter": "-y",
+            "Description": "Adapter sequence/file for pair-end reads (AGATCGGAAGAGCGTCGTGTAGGGAAAGAGTGTA), implied by -x if -x is the only one specified explicitly."
+        },
+        {
+            "Parameter": "-M, --matrix",
+            "Description": "File indicates valid adapter pairing (all-ones matrix)."
+        },
+        {
+            "Parameter": "-j",
+            "Description": "Junction adapter sequence/file for Nextera Mate Pair reads (CTGTCTCTTATACACATCTAGATGTGTATAAGAGACAG)"
+        },
+        {
+            "Parameter": "-m, --mode",
+            "Description": "trimming mode; 1) single-end -- head: 5' end; tail: 3' end; any: anywhere (tail) 2) paired-end -- pe: paired-end; mp: mate-pair; ap: amplicon (pe)"
+        },
+        {
+            "Parameter": "-b, --barcode",
+            "Description": "Demultiplex reads according to adapters/primers (no)"
+        },
+        {
+            "Parameter": "-c, --cut",
+            "Description": "Hard clip off the 5' leading bases as the barcodes in amplicon mode; (no)"
+        },
+        {
+            "Parameter": "-r",
+            "Description": "Maximum allowed error rate (normalized #errors / length of aligned region) [0, 0.5], (0.1)"
+        },
+        {
+            "Parameter": "-d",
+            "Description": "Maximum allowed indel error rate [0, r], (0.03) reciprocal is used for -r and -d when num > or = 2"
+        },
+        {
+            "Parameter": "-k",
+            "Description": "Minimum overlap length for adapter detection [1, inf); (max(1, int(4-10*r)) for single-end; (<junction length>/2) for mate-pair)"
+        },
+        {
+            "Parameter": "-q, --end-quality",
+            "Description": "Trim 3' end until specified or higher quality reached; (0)"
+        },
+        {
+            "Parameter": "-Q, --mean-quality",
+            "Description": "The lowest mean quality value allowed before trimming; (0)"
+        },
+        {
+            "Parameter": "-l, --min",
+            "Description": "The minimum read length allowed after trimming; (18)"
+        },
+        {
+            "Parameter": "-L, --max",
+            "Description": "The maximum read length allowed after trimming; (no limit)"
+        },
+        {
+            "Parameter": "-n",
+            "Description": "Whether to filter out highly degenerative (many Ns) reads; (no)"
+        },
+        {
+            "Parameter": "-u",
+            "Description": "Whether to filter out undetermined mate-pair reads; (no)"
+        },
+        {
+            "Parameter": "-f, --format",
+            "Description": "Format of FASTQ quality value: sanger|solexa|auto; (auto)"
+        },
+        {
+            "Parameter": "-o, --output",
+            "Description": "Base name of output file; ('<reads>.trimmed')"
+        },
+        {
+            "Parameter": "-z, --compress",
+            "Description": "Compress output in GZIP format (no)"
+        },
+        {
+            "Parameter": "-1, --stdout",
+            "Description": "Redirect output to STDOUT, suppressing -b, -o, and -z options (no)"
+        },
+        {
+            "Parameter": "--qiime",
+            "Description": "Prepare the \"barcodes.fastq\" and \"mapping_file.txt\" for processing with QIIME; (default: no)"
+        },
+        {
+            "Parameter": "--quiet",
+            "Description": "No progress update (not quiet)"
+        },
+        {
+            "Parameter": "-i, --intelligent",
+            "Description": "For mate-pair mode, whether to redistribute reads based on junction information; (no)"
+        },
+        {
+            "Parameter": "-t, --threads",
+            "Description": "Number of concurrent threads [1, 32]; (1)"
+        }
+    ]
+}

@@ -1,0 +1,36 @@
+{
+    "Command": [
+        {
+            "Parameter": "-h [ --help ]",
+            "Description": "Show information on flags."
+        },
+        {
+            "Parameter": "-v [ --version ]",
+            "Description": "Show version and exit."
+        },
+        {
+            "Parameter": "-b [ --batch ]",
+            "Description": "Run in batch mode."
+        },
+        {
+            "Parameter": "-j [ --jupyter ]",
+            "Description": "Run in jupyter mode."
+        },
+        {
+            "Parameter": "--args arg",
+            "Description": "Command line arguments to initialize RevBayes variables."
+        },
+        {
+            "Parameter": "--cmd arg",
+            "Description": "Script and command line arguments to initialize RevBayes variables."
+        },
+        {
+            "Parameter": "--file arg",
+            "Description": "File(s) to source."
+        },
+        {
+            "Parameter": "--setOption arg",
+            "Description": "Set an option key=value. See ?setOption for the list of available keys and their associated values."
+        }
+    ]
+}

@@ -1,0 +1,56 @@
+{
+    "Command": [
+        {
+            "Parameter": "autocompletion",
+            "Description": "Generate shell autocompletion script"
+        },
+        {
+            "Parameter": "compute",
+            "Description": "Generate k-mers (sketches) from FASTA/Q sequences"
+        },
+        {
+            "Parameter": "index",
+            "Description": "Construct a database from k-mer files"
+        },
+        {
+            "Parameter": "merge",
+            "Description": "Merge search results from multiple databases"
+        },
+        {
+            "Parameter": "profile",
+            "Description": "Generate the taxonomic profile from search results"
+        },
+        {
+            "Parameter": "search",
+            "Description": "Search sequences against a database"
+        },
+        {
+            "Parameter": "utils",
+            "Description": "Some utilities"
+        },
+        {
+            "Parameter": "version",
+            "Description": "Print version information and check for update"
+        },
+        {
+            "Parameter": "-h, --help",
+            "Description": "help for kmcp"
+        },
+        {
+            "Parameter": "-i, --infile-list string",
+            "Description": "\u25ba File of input files list (one file per line). If given, they are appended to files from CLI arguments."
+        },
+        {
+            "Parameter": "--log string",
+            "Description": "\u25ba Log file."
+        },
+        {
+            "Parameter": "-q, --quiet",
+            "Description": "\u25ba Do not print any verbose information. But you can write them to file with --log."
+        },
+        {
+            "Parameter": "-j, --threads int",
+            "Description": "\u25ba Number of CPUs cores to use. (default 160)"
+        }
+    ]
+}

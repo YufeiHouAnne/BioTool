@@ -1,0 +1,24 @@
+{
+    "Command": [
+        {
+            "Parameter": "<EXPNO directory>",
+            "Description": "The directory containing EXPNO files."
+        },
+        {
+            "Parameter": "<dd_results file>",
+            "Description": "The dd_results file."
+        },
+        {
+            "Parameter": "<start EXPNO index (even)>",
+            "Description": "The starting EXPNO index (must be an even number)."
+        },
+        {
+            "Parameter": "<end EXPNO index (even)>",
+            "Description": "The ending EXPNO index (must be an even number)."
+        },
+        {
+            "Parameter": "<output file>",
+            "Description": "The output file."
+        }
+    ]
+}

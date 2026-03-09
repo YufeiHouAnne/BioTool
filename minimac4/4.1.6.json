@@ -1,0 +1,128 @@
+{
+    "Command": [
+        {
+            "Parameter": "-a, --all-typed-sites",
+            "Description": "Include in the output sites that exist only in target VCF"
+        },
+        {
+            "Parameter": "-b, --temp-buffer",
+            "Description": "Number of samples to impute before writing to temporary files (default: 200)"
+        },
+        {
+            "Parameter": "-c, --chunk",
+            "Description": "Maximum chunk length in base pairs to impute at once (default: 20000000"
+        },
+        {
+            "Parameter": "-e, --empirical-output",
+            "Description": "Output path for empirical dosages"
+        },
+        {
+            "Parameter": "-h, --help",
+            "Description": "Print usage"
+        },
+        {
+            "Parameter": "-f, --format",
+            "Description": "Comma-separated list of format fields to generate (GT, HDS, DS, GP, or SD; default: HDS)"
+        },
+        {
+            "Parameter": "-m, --map",
+            "Description": "Genetic map file"
+        },
+        {
+            "Parameter": "-o, --output",
+            "Description": "Output path (default: /dev/stdout)"
+        },
+        {
+            "Parameter": "-O, --output-format",
+            "Description": "Default output file format used for ambiguous filenames (bcf, sav, vcf.gz, ubcf, usav, or vcf; default: sav)"
+        },
+        {
+            "Parameter": "-r, --region",
+            "Description": "Genomic region to impute"
+        },
+        {
+            "Parameter": "-s, --sites",
+            "Description": "Output path for sites-only file"
+        },
+        {
+            "Parameter": "-t, --threads",
+            "Description": "Number of threads (default: 1)"
+        },
+        {
+            "Parameter": "-v, --version",
+            "Description": "Print version"
+        },
+        {
+            "Parameter": "-w, --overlap",
+            "Description": "Size (in base pairs) of overlap before and after impute region to use as input to HMM (default: 3000000)"
+        },
+        {
+            "Parameter": "--decay",
+            "Description": "Decay rate for dosages in flanking regions (default: disabled with 0)"
+        },
+        {
+            "Parameter": "--min-r2",
+            "Description": "Minimum estimated r-square for output variants"
+        },
+        {
+            "Parameter": "--min-ratio",
+            "Description": "Minimum ratio of number of target sites to reference sites (default: 1e-4)"
+        },
+        {
+            "Parameter": "--min-ratio-behavior",
+            "Description": "Behavior for when --min-ratio is not met (\"skip\" or \"fail\"; default: fail)"
+        },
+        {
+            "Parameter": "--match-error",
+            "Description": "Error parameter for HMM match probabilities (default: 0.01)"
+        },
+        {
+            "Parameter": "--min-recom",
+            "Description": "Minimum recombination probability (default: 1e-5)"
+        },
+        {
+            "Parameter": "--prob-threshold",
+            "Description": "Probability threshold used for template selection"
+        },
+        {
+            "Parameter": "--prob-threshold-s1",
+            "Description": "Probability threshold used for template selection in original state space"
+        },
+        {
+            "Parameter": "--diff-threshold",
+            "Description": "Probability diff threshold used in template selection"
+        },
+        {
+            "Parameter": "--sample-ids",
+            "Description": "Comma-separated list of sample IDs to subset from reference panel"
+        },
+        {
+            "Parameter": "--sample-ids-file",
+            "Description": "Text file containing sample IDs to subset from reference panel (one ID per line)"
+        },
+        {
+            "Parameter": "--temp-prefix",
+            "Description": "Prefix path for temporary output files (default: ${TMPDIR}/m4_)"
+        },
+        {
+            "Parameter": "--update-m3vcf",
+            "Description": "Converts M3VCF to MVCF (default output: /dev/stdout)"
+        },
+        {
+            "Parameter": "--compress-reference",
+            "Description": "Compresses VCF to MVCF (default output: /dev/stdout)"
+        },
+        {
+            "Parameter": "--min-block-size",
+            "Description": "Minimium block size for unique haplotype compression (default: 10)"
+        },
+        {
+            "Parameter": "--max-block-size",
+            "Description": "Maximum block size for unique haplotype compression (default: 65535)"
+        },
+        {
+            "Parameter": "--slope-unit",
+            "Description": "Parameter for unique haplotype compression heuristic (default: 10)"
+        }
+    ]
+}

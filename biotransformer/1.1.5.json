@@ -1,0 +1,60 @@
+{
+    "Command": [
+        {
+            "Parameter": "-a,--annotate",
+            "Description": "Search PuChem for each product, and store with CID and synonyms, when available."
+        },
+        {
+            "Parameter": "-b,--btType <BioTransformer Option>",
+            "Description": "The type of description: Type of biotransformer - EC-based  (ecbased), CYP450 (cyp450), Phase II (phaseII), Human gut microbial (hgut), human super transformer* (superbio, or allHuman), Environmental microbial (envimicro)**. If option -m is enabled, the only valid biotransformer types are allHuman, superbio and env."
+        },
+        {
+            "Parameter": "-f,--formulas <Formulas>",
+            "Description": "Semicolon-separated list of formulas of compounds to identify"
+        },
+        {
+            "Parameter": "-h,--help",
+            "Description": "Prints the usage."
+        },
+        {
+            "Parameter": "-imol,--molinput <MOL Input>",
+            "Description": "The input, which can be a Mol file"
+        },
+        {
+            "Parameter": "-isdf,--sdfinput <Sdf Input>",
+            "Description": "The input, which can be an SDF file."
+        },
+        {
+            "Parameter": "-ismi,--ismiles <SMILES Input>",
+            "Description": "The input, which can be a SMILES string"
+        },
+        {
+            "Parameter": "-k,--task <BioTransformer Task>",
+            "Description": "The task to be permed: pred for prediction, or cid for compound identification"
+        },
+        {
+            "Parameter": "-m,--masses <Masses>",
+            "Description": "Semicolon-separated list of masses of compounds to identify"
+        },
+        {
+            "Parameter": "-ocsv,--csvoutput <Csv Output>",
+            "Description": "Select this option to return CSV output(s). You must enter an output filename"
+        },
+        {
+            "Parameter": "-osdf,--sdfoutput <Sdf Output>",
+            "Description": "Select this option to return SDF output(s). You must enter an output filename"
+        },
+        {
+            "Parameter": "-q,--bsequence <BioTransformer Sequence Option>",
+            "Description": "Define an ordered sequence of biotransformer/nr_of_steps to apply. Choose only from the following BioTranformer Types: allHuman, cyp450, ecbased, env, hgut, and phaseII. For instance, the following string representation describes a sequence of 2 steps of CYP450 metabolism, followed by 1 step of Human Gut metabolism, 1 step of Phase II, and 1 step of Environmental Microbial Degradation: 'cyp450:2; hgut:1; phaseII:1; env:1'"
+        },
+        {
+            "Parameter": "-s,--nsteps <Number of steps>",
+            "Description": "The number of steps for the prediction. This option can be set by the user for the EC-based, CYP450, Phase II, and Environmental microbial biotransformers. The default value is 1."
+        },
+        {
+            "Parameter": "-t,--mTolerance <Mass Tolerance>",
+            "Description": "Mass tolerance for metabolite identification (default is 0.01)."
+        }
+    ]
+}

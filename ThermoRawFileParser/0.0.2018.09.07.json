@@ -1,0 +1,44 @@
+{
+    "Command": [
+        {
+            "Parameter": "-h, --help",
+            "Description": "Prints out the options."
+        },
+        {
+            "Parameter": "-i, --input=VALUE",
+            "Description": "The raw file input."
+        },
+        {
+            "Parameter": "-o, --output=VALUE",
+            "Description": "The output directory."
+        },
+        {
+            "Parameter": "-f, --format=VALUE",
+            "Description": "The output format for the spectra (0 for MGF, 1 for MzMl)"
+        },
+        {
+            "Parameter": "-g, --gzip",
+            "Description": "GZip the output file if this flag is specified (without value)."
+        },
+        {
+            "Parameter": "-m, --metadata=VALUE",
+            "Description": "Write the metadata output file if this flag is specified (0 for JSON, 1 for TXT)."
+        },
+        {
+            "Parameter": "-p, --profiledata",
+            "Description": "Exclude MS2 profile data if this flag is specified (without value). Only for MGF format!"
+        },
+        {
+            "Parameter": "-c, --collection[=VALUE]",
+            "Description": "The optional collection identifier (PXD identifier for example)."
+        },
+        {
+            "Parameter": "-r, --run[=VALUE]",
+            "Description": "The optional mass spectrometry run name used in the spectrum title. The RAW file name will be used if not specified."
+        },
+        {
+            "Parameter": "-s, --subfolder[=VALUE]",
+            "Description": "Optional, to disambiguate instances where the same collection has 2 or more MS runs with the same name."
+        }
+    ]
+}

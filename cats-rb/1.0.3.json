@@ -1,0 +1,20 @@
+{
+    "Command": [
+        {
+            "Parameter": "-m",
+            "Description": "Maximum gene length (in bp), default: estimated from genome size"
+        },
+        {
+            "Parameter": "-t",
+            "Description": "Number of CPU threads, default: 10"
+        },
+        {
+            "Parameter": "-O",
+            "Description": "Overwrite the genome index directory, default: off"
+        },
+        {
+            "Parameter": "-h",
+            "Description": "Show usage information"
+        }
+    ]
+}

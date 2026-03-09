@@ -1,0 +1,60 @@
+{
+    "Command": [
+        {
+            "Parameter": "-l, --layout",
+            "Description": "layout key (five_prime, three_prime, splitseq) or a custom path"
+        },
+        {
+            "Parameter": "-q, --fastq",
+            "Description": "input FASTQ file"
+        },
+        {
+            "Parameter": "-k, --kit",
+            "Description": "use this kit's default whitelist"
+        },
+        {
+            "Parameter": "-g, --global_whitelist",
+            "Description": "path to a single custom global whitelist (i.e, all barcodes that could potentially appear in this dataset) CSV"
+        },
+        {
+            "Parameter": "-c, --custom_whitelist",
+            "Description": "path to a single custom whitelist CSV (i.e, barcodes that you've already found in short-read matched data)"
+        },
+        {
+            "Parameter": "-m, --mutation",
+            "Description": "mutation space of each barcode"
+        },
+        {
+            "Parameter": "-s, --shift",
+            "Description": "shift space of each barcode"
+        },
+        {
+            "Parameter": "-o, --output",
+            "Description": "filename prefix  (default: output)"
+        },
+        {
+            "Parameter": "-d, --dir",
+            "Description": "output directory (default: current directory)"
+        },
+        {
+            "Parameter": "-b, --bc_split",
+            "Description": "write reads into per-barcode FASTQ files"
+        },
+        {
+            "Parameter": "-t, --threads",
+            "Description": "number of threads (default: 1)"
+        },
+        {
+            "Parameter": "-v, --verbose",
+            "Description": "verbose mode"
+        },
+        {
+            "Parameter": "-D, --max_verbose",
+            "Description": "max verbose level (debug only)"
+        },
+        {
+            "Parameter": "-h, --help",
+            "Description": "prints this menu"
+        }
+    ]
+}

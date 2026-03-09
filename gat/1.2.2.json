@@ -1,0 +1,216 @@
+{
+    "Command": [
+        {
+            "Parameter": "--version",
+            "Description": "show program's version number and exit"
+        },
+        {
+            "Parameter": "-h, --help",
+            "Description": "show this help message and exit"
+        },
+        {
+            "Parameter": "-a ANNOTATION_FILES, --annotation-bed-file=ANNOTATION_FILES, --annotations=ANNOTATION_FILES, --annotation-file=ANNOTATION_FILES",
+            "Description": "filename with annotations [default=[]]."
+        },
+        {
+            "Parameter": "-s SEGMENT_FILES, --segment-bed-file=SEGMENT_FILES, --segments=SEGMENT_FILES, --segment-file=SEGMENT_FILES",
+            "Description": "filename with segments. Also accepts a glob in parentheses [default=[]]."
+        },
+        {
+            "Parameter": "-w WORKSPACE_FILES, --workspace-bed-file=WORKSPACE_FILES, --workspace=WORKSPACE_FILES, --workspace-file=WORKSPACE_FILES",
+            "Description": "filename with workspace segments. Also accepts a glob in parentheses [default=[]]."
+        },
+        {
+            "Parameter": "-i ISOCHORE_FILES, --isochore-bed-file=ISOCHORE_FILES, --isochores=ISOCHORE_FILES, --isochore-file=ISOCHORE_FILES",
+            "Description": "filename with isochore segments. Also accepts a glob in parentheses [default=none]."
+        },
+        {
+            "Parameter": "-l SAMPLE_FILES, --sample-file=SAMPLE_FILES",
+            "Description": "filename with sample files. Start processing from samples [default=[]]."
+        },
+        {
+            "Parameter": "--input-counts-file=INPUT_FILENAME_COUNTS",
+            "Description": "start processing from counts - no segments required [default=none]."
+        },
+        {
+            "Parameter": "--input-results-file=INPUT_FILENAME_RESULTS",
+            "Description": "start processing from results - no segments required [default=none]."
+        },
+        {
+            "Parameter": "--ignore-segment-tracks",
+            "Description": "ignore segment tracks - all segments belong to one track and called 'merged' [default=True]"
+        },
+        {
+            "Parameter": "--with-segment-tracks",
+            "Description": "the segments data file is arranged in tracks. [default=True]"
+        },
+        {
+            "Parameter": "--enable-split-tracks",
+            "Description": "permit the same track to be in multiple files [default=False]"
+        },
+        {
+            "Parameter": "-o OUTPUT_ORDER, --order=OUTPUT_ORDER",
+            "Description": "order results in output by fold, track, etc. [default=fold]."
+        },
+        {
+            "Parameter": "--output-tables-pattern=OUTPUT_TABLES_PATTERN",
+            "Description": "output pattern for result tables. Used if there are multiple counters used [default=%s.tsv.gz]."
+        },
+        {
+            "Parameter": "--output-counts-pattern=OUTPUT_COUNTS_PATTERN",
+            "Description": "output pattern for counts [default=none]."
+        },
+        {
+            "Parameter": "--output-plots-pattern=OUTPUT_PLOTS_PATTERN",
+            "Description": "output pattern for plots [default=none]"
+        },
+        {
+            "Parameter": "--output-samples-pattern=OUTPUT_SAMPLES_PATTERN",
+            "Description": "output pattern for samples. Samples are stored in bed format, one for each segment [default=none]"
+        },
+        {
+            "Parameter": "--output-stats=OUTPUT_STATS",
+            "Description": "output overlap summary stats [default=[]]."
+        },
+        {
+            "Parameter": "--output-bed=OUTPUT_BED",
+            "Description": "output bed files [default=[]]."
+        },
+        {
+            "Parameter": "--descriptions=INPUT_FILENAME_DESCRIPTIONS",
+            "Description": "filename mapping annotation terms to descriptions. if given, the output table will contain additional columns [default=none]"
+        },
+        {
+            "Parameter": "-c COUNTERS, --counter=COUNTERS",
+            "Description": "quantity to use for estimating enrichment [default=[]]."
+        },
+        {
+            "Parameter": "-m SAMPLER, --sampler=SAMPLER",
+            "Description": "quantity to test [default=annotator]."
+        },
+        {
+            "Parameter": "-n NUM_SAMPLES, --num-samples=NUM_SAMPLES",
+            "Description": "number of samples to compute [default=1000]."
+        },
+        {
+            "Parameter": "--shift-extension=SHIFT_EXTENSION",
+            "Description": "if the sampling method is 'shift', create a segment of size # anound the segment to determine the size of the region for shifthing [default=0]."
+        },
+        {
+            "Parameter": "--shift-expansion=SHIFT_EXPANSION",
+            "Description": "if the sampling method is 'shift', multiply each segment by # to determine the size of the region for shifthing [default=2.0]."
+        },
+        {
+            "Parameter": "--bucket-size=BUCKET_SIZE",
+            "Description": "size of a bin for histogram of segment lengths. If 0, it will be automatically scaled to fit nbuckets [default=0]"
+        },
+        {
+            "Parameter": "--nbuckets=NBUCKETS",
+            "Description": "number of bins for histogram of segment lengths [default=100000]"
+        },
+        {
+            "Parameter": "-p PVALUE_METHOD, --pvalue-method=PVALUE_METHOD",
+            "Description": "type of pvalue reported [default=empirical]."
+        },
+        {
+            "Parameter": "-q QVALUE_METHOD, --qvalue-method=QVALUE_METHOD",
+            "Description": "method to perform multiple testing correction by controlling the fdr [default=BH]."
+        },
+        {
+            "Parameter": "--qvalue-lambda=QVALUE_LAMBDA",
+            "Description": "fdr computation: lambda [default=none]."
+        },
+        {
+            "Parameter": "--qvalue-pi0-method=QVALUE_PI0_METHOD",
+            "Description": "fdr computation: method for estimating pi0 [default=smoother]."
+        },
+        {
+            "Parameter": "--pseudo-count=PSEUDO_COUNT",
+            "Description": "pseudo count. The pseudo count is added to both the observed and expected overlap. Using a pseudo-count avoids gat reporting fold changes of 0 [default=1.0]."
+        },
+        {
+            "Parameter": "--null=NULL",
+            "Description": "null hypothesis. The default is to test categories for enrichment/depletion. If a filename with gat output is given, gat will test for the difference in fold change between the segments supplied and in the other file [default=default]."
+        },
+        {
+            "Parameter": "-e CACHE, --cache=CACHE",
+            "Description": "filename for caching samples [default=none]."
+        },
+        {
+            "Parameter": "-t NUM_THREADS, --num-threads=NUM_THREADS",
+            "Description": "number of threads to use for sampling [default=0]"
+        },
+        {
+            "Parameter": "--random-seed=RANDOM_SEED",
+            "Description": "random seed to initialize number generator with [none]."
+        },
+        {
+            "Parameter": "--conditional=CONDITIONAL",
+            "Description": "conditional workspace creation [default=unconditional]*cooccurance* - compute enrichment only within workspace segments that contain both segments and annotations, *annotation-centered* - workspace centered around annotations. See --conditional-extension,segment-centered - workspace centered around segments. See --conditional-extension"
+        },
+        {
+            "Parameter": "--conditional-extension=CONDITIONAL_EXTENSION",
+            "Description": "if workspace is created conditional, extend by this amount (in bp) [default=none]."
+        },
+        {
+            "Parameter": "--conditional-expansion=CONDITIONAL_EXPANSION",
+            "Description": "if workspace is created conditional, expand by this amount (ratio) [default=none]."
+        },
+        {
+            "Parameter": "--restrict-workspace",
+            "Description": "restrict workspace to those segments that contain both track and annotations [default=False]"
+        },
+        {
+            "Parameter": "--truncate-workspace-to-annotations",
+            "Description": "truncate workspace with annotations [default=False]"
+        },
+        {
+            "Parameter": "--truncate-segments-to-workspace",
+            "Description": "truncate segments to workspace before sampling [default=False]"
+        },
+        {
+            "Parameter": "--timeit=TIMEIT_FILE",
+            "Description": "store timeing information in file [none]."
+        },
+        {
+            "Parameter": "--timeit-name=TIMEIT_NAME",
+            "Description": "name in timing file for this class of jobs [all]."
+        },
+        {
+            "Parameter": "--timeit-header",
+            "Description": "add header for timing information [none]."
+        },
+        {
+            "Parameter": "-v LOGLEVEL, --verbose=LOGLEVEL",
+            "Description": "loglevel [1]. The higher, the more output."
+        },
+        {
+            "Parameter": "-?",
+            "Description": "output short help (command line options only."
+        },
+        {
+            "Parameter": "-P OUTPUT_FILENAME_PATTERN, --output-filename-pattern=OUTPUT_FILENAME_PATTERN",
+            "Description": "OUTPUT filename pattern for various methods [%s]."
+        },
+        {
+            "Parameter": "-F, --force-output",
+            "Description": "force over-writing of existing files."
+        },
+        {
+            "Parameter": "-I FILE, --stdin=FILE",
+            "Description": "file to read stdin from [default = stdin]."
+        },
+        {
+            "Parameter": "-L FILE, --log=FILE",
+            "Description": "file with logging information [default = stdout]."
+        },
+        {
+            "Parameter": "-E FILE, --error=FILE",
+            "Description": "file with error information [default = stderr]."
+        },
+        {
+            "Parameter": "-S FILE, --stdout=FILE",
+            "Description": "file where output is to go [default = stdout]."
+        }
+    ]
+}

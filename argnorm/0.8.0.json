@@ -1,0 +1,32 @@
+{
+    "Command": [
+        {
+            "Parameter": "{argsoap,abricate,deeparg,resfinder,amrfinderplus,groot,hamronization}",
+            "Description": "tool (required): The bioinformatics tool used for ARG annotation."
+        },
+        {
+            "Parameter": "-h, --help",
+            "Description": "show this help message and exit"
+        },
+        {
+            "Parameter": "--version, -v",
+            "Description": "show program's version number and exit"
+        },
+        {
+            "Parameter": "--db {argannot,deeparg,megares,ncbi,resfinder,resfinderfg,sarg,groot-db,groot-core-db,groot-argannot,groot-resfinder,groot-card}",
+            "Description": "--db (mostly optional): The database used alongside the ARG annotation tool. This is only required if abricate or groot is used as a tool. Please refer here for more information on --db: https://github.com/BigDataBiology/argNorm?tab=readme-ov-file#--db-optional"
+        },
+        {
+            "Parameter": "-i, --input INPUT",
+            "Description": "-i (required): The path to the ARG annotation result which needs to be normalized."
+        },
+        {
+            "Parameter": "--hamronization_skip_unsupported_tool",
+            "Description": "--hamronization_skip_unsupported_tool (optional): skip rows with unsupported tools for hamronization outputs. argNorm be default will raise an exception if unsupported tool is found in hamronization. Use this if you only want argNorm to raise a warning."
+        },
+        {
+            "Parameter": "-o, --output OUTPUT",
+            "Description": "-o (required): The path to the output file where you would like to store argNorm's results"
+        }
+    ]
+}

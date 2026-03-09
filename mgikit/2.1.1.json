@@ -1,0 +1,36 @@
+{
+    "Command": [
+        {
+            "Parameter": "demultiplex",
+            "Description": "Demultipex fastq files."
+        },
+        {
+            "Parameter": "template",
+            "Description": "Detect barcode template."
+        },
+        {
+            "Parameter": "report",
+            "Description": "Merge demultipexing reports."
+        },
+        {
+            "Parameter": "reformat",
+            "Description": "Reformat MGI fastq headers to Illumina's and prepare quality report."
+        },
+        {
+            "Parameter": "help",
+            "Description": "Print this message or the help of the given subcommand(s)"
+        },
+        {
+            "Parameter": "-l, --log-level <arg_log_level>",
+            "Description": "log level for output messages. Expected values: [error, warn, info, debug, trace]. Default is info. [default: info]"
+        },
+        {
+            "Parameter": "-h, --help",
+            "Description": "Print help"
+        },
+        {
+            "Parameter": "-V, --version",
+            "Description": "Print version"
+        }
+    ]
+}

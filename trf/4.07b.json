@@ -1,0 +1,60 @@
+{
+    "Command": [
+        {
+            "Parameter": "File",
+            "Description": "sequences input file"
+        },
+        {
+            "Parameter": "Match",
+            "Description": "matching weight"
+        },
+        {
+            "Parameter": "Mismatch",
+            "Description": "mismatching penalty"
+        },
+        {
+            "Parameter": "Delta",
+            "Description": "indel penalty"
+        },
+        {
+            "Parameter": "PM",
+            "Description": "match probability (whole number)"
+        },
+        {
+            "Parameter": "PI",
+            "Description": "indel probability (whole number)"
+        },
+        {
+            "Parameter": "Minscore",
+            "Description": "minimum alignment score to report"
+        },
+        {
+            "Parameter": "MaxPeriod",
+            "Description": "maximum period size to report"
+        },
+        {
+            "Parameter": "-m",
+            "Description": "masked sequence file"
+        },
+        {
+            "Parameter": "-f",
+            "Description": "flanking sequence"
+        },
+        {
+            "Parameter": "-d",
+            "Description": "data file"
+        },
+        {
+            "Parameter": "-h",
+            "Description": "suppress html output"
+        },
+        {
+            "Parameter": "-r",
+            "Description": "no redundancy elimination"
+        },
+        {
+            "Parameter": "-ngs",
+            "Description": "more compact .dat output on multisequence files, returns 0 on success. You may pipe input in with this option using - for file name. Short 50 flanks are appended to .dat output. See more information on TRF Unix Help web page."
+        }
+    ]
+}

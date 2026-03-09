@@ -1,0 +1,48 @@
+{
+    "Command": [
+        {
+            "Parameter": "-h, --help",
+            "Description": "show this help message and exit"
+        },
+        {
+            "Parameter": "-V, --version",
+            "Description": "show program's version number and exit"
+        },
+        {
+            "Parameter": "-i, --input INPUT",
+            "Description": "Location of E. coli genome file(s). Can be a single file, a comma-separated list of files, or a directory"
+        },
+        {
+            "Parameter": "-c, --cores CORES",
+            "Description": "The number of cores to run ectyper with"
+        },
+        {
+            "Parameter": "-d, --percentIdentity PERCENTIDENTITY",
+            "Description": "Percent identity required for an allele match [default 90]"
+        },
+        {
+            "Parameter": "-l, --percentLength PERCENTLENGTH",
+            "Description": "Percent length required for an allele match [default 10]"
+        },
+        {
+            "Parameter": "--verify",
+            "Description": "Enable E. coli species verification"
+        },
+        {
+            "Parameter": "-o, --output OUTPUT",
+            "Description": "Directory location of output files"
+        },
+        {
+            "Parameter": "-r, --refseq REFSEQ",
+            "Description": "Location of pre-computed MASH RefSeq sketch. If provided, genomes identified as non-E. coli will have their species identified using MASH. For best results the pre-sketched RefSeq archive https://gembox.cbcb.umd.edu/mash/refseq.genomes.k21s1000.msh is recommended"
+        },
+        {
+            "Parameter": "-s, --sequence",
+            "Description": "Prints the allele sequences if enabled as the final columns of the output"
+        },
+        {
+            "Parameter": "-D, --debug",
+            "Description": "Print more detailed log including debug level messages"
+        }
+    ]
+}

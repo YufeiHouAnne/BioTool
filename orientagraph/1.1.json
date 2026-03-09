@@ -1,0 +1,96 @@
+{
+    "Command": [
+        {
+            "Parameter": "-h",
+            "Description": "display this help"
+        },
+        {
+            "Parameter": "-i",
+            "Description": "[file name] input file"
+        },
+        {
+            "Parameter": "-o",
+            "Description": "[stem] output stem (will be [stem].treeout.gz, [stem].cov.gz, [stem].modelcov.gz)"
+        },
+        {
+            "Parameter": "-k",
+            "Description": "[int] number of SNPs per block for estimation of covariance matrix (1)"
+        },
+        {
+            "Parameter": "-global",
+            "Description": "Do a round of global rearrangements after adding all populations"
+        },
+        {
+            "Parameter": "-tf",
+            "Description": "[file name] Read the tree topology from a file, rather than estimating it"
+        },
+        {
+            "Parameter": "-m",
+            "Description": "[int] number of migration edges to add (0)"
+        },
+        {
+            "Parameter": "-root",
+            "Description": "[string] comma-delimited list of populations to set on one side of the root (for migration)"
+        },
+        {
+            "Parameter": "-g",
+            "Description": "[vertices file name] [edges file name] read the graph from a previous TreeMix run"
+        },
+        {
+            "Parameter": "-se",
+            "Description": "Calculate standard errors of migration weights (computationally expensive)"
+        },
+        {
+            "Parameter": "-micro",
+            "Description": "microsatellite data"
+        },
+        {
+            "Parameter": "-bootstrap",
+            "Description": "Perform a single bootstrap replicate"
+        },
+        {
+            "Parameter": "-cor_mig",
+            "Description": "[file] list of known migration events to include (also use -climb)"
+        },
+        {
+            "Parameter": "-noss",
+            "Description": "Turn off sample size correction"
+        },
+        {
+            "Parameter": "-seed",
+            "Description": "[int] Set the seed for random number generation"
+        },
+        {
+            "Parameter": "-n_warn",
+            "Description": "[int] Display first N warnings"
+        },
+        {
+            "Parameter": "-mlno",
+            "Description": "Run maximum likelihood network orientation (MLNO) as part of search"
+        },
+        {
+            "Parameter": "-allmigs",
+            "Description": "Evaluate all legal ways to add migration edge to base tree as part of search"
+        },
+        {
+            "Parameter": "-popaddorder",
+            "Description": "[file of population names] Order to add populations when building starting tree"
+        },
+        {
+            "Parameter": "-freq2stat",
+            "Description": "Estimate covariances or f2-statistics from allele frequencies and then exit; the resulting files can be given as input using the -givenmat option"
+        },
+        {
+            "Parameter": "-givenmat",
+            "Description": "[se matrix file] Allows user to input matrix (e.g. [stem].cov.gz) with the -i flag, the file after this option should contain the standard error (e.g. [stem].covse.gz); if no file is provided after this option, then 0.0001 is used as the standard error."
+        },
+        {
+            "Parameter": "-refit",
+            "Description": "Allows user to (re)fit model parameters on starting tree (-tf) or graph (-g)"
+        },
+        {
+            "Parameter": "-score",
+            "Description": "[1, 2, 3, 4] Score input tree (-tf) or graph (-g) (1) without refitting, (2) with refitting, (3) evaluating each base tree and returning the best, (4) evaluating each network orientation and returning the best"
+        }
+    ]
+}

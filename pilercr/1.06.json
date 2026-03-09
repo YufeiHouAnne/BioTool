@@ -1,0 +1,16 @@
+{
+    "Command": [
+        {
+            "Parameter": "-in",
+            "Description": "Input sequence file in FASTA format."
+        },
+        {
+            "Parameter": "-out",
+            "Description": "Output report file."
+        },
+        {
+            "Parameter": "-options",
+            "Description": "Display advanced options."
+        }
+    ]
+}

@@ -1,0 +1,52 @@
+{
+    "Command": [
+        {
+            "Parameter": "-i, --input",
+            "Description": "Input tree file"
+        },
+        {
+            "Parameter": "-b, --boot",
+            "Description": "Bootstrap tree file (1 file containing all bootstrap trees)"
+        },
+        {
+            "Parameter": "-o, --out",
+            "Description": "Output file (optional) with normalized support values, default : stdout"
+        },
+        {
+            "Parameter": "-r, --out-raw",
+            "Description": "Output file (optional) with raw support values in the form of id|avgdist|depth, default : none"
+        },
+        {
+            "Parameter": "-@, --num-threads",
+            "Description": "Number of threads (default 1)"
+        },
+        {
+            "Parameter": "-S, --stat-file",
+            "Description": "Prints output statistics for each branch in the given output file (optional)"
+        },
+        {
+            "Parameter": "-c, --count-per-branch",
+            "Description": "Prints individual taxa moves for each branches in the log file (only with -S & -a tbe)"
+        },
+        {
+            "Parameter": "-d, --dist-cutoff",
+            "Description": "Distance cutoff to consider a branch for taxa transfer index computation (-a tbe only, default 0.3)"
+        },
+        {
+            "Parameter": "-a, --algo",
+            "Description": "tbe or fbp (default tbe)"
+        },
+        {
+            "Parameter": "-q, --quiet",
+            "Description": "Does not print progress messages during analysis"
+        },
+        {
+            "Parameter": "-v, --version",
+            "Description": "Prints version (optional)"
+        },
+        {
+            "Parameter": "-h, --help",
+            "Description": "Prints this help"
+        }
+    ]
+}

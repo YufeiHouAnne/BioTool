@@ -1,0 +1,48 @@
+{
+    "Command": [
+        {
+            "Parameter": "-nthreads",
+            "Description": "number of threads to use [default: 4]"
+        },
+        {
+            "Parameter": "-tophits",
+            "Description": "number of reference sequences to include in alignment phase [default: 20]"
+        },
+        {
+            "Parameter": "-topotus",
+            "Description": "number of internal reference otus to include in alignment phase [default: 10]"
+        },
+        {
+            "Parameter": "-minscore",
+            "Description": "minimum score cutoff to consider for a classification, should be reduced when searching very small sequences, i.e.: primer search [default: 30]"
+        },
+        {
+            "Parameter": "-minid1",
+            "Description": "minimum number of shared kmers to consider hit in second phase kmer search [default: 1]"
+        },
+        {
+            "Parameter": "-minid2",
+            "Description": "minimum number of shared kmers to consider hit in alignment phase [default: 1]"
+        },
+        {
+            "Parameter": "-otulim",
+            "Description": "number of sequences per internal cluster to include in alignment phase [default: 50]"
+        },
+        {
+            "Parameter": "-print_hits",
+            "Description": "outputs list of top hits for each input sequence"
+        },
+        {
+            "Parameter": "-print_align",
+            "Description": "outputs alignments"
+        },
+        {
+            "Parameter": "-otucounts",
+            "Description": "computes summary of classification counts from the classification output file"
+        },
+        {
+            "Parameter": "-otutable",
+            "Description": "generates a tsv file with taxonomic labels as rows and samples as columns from classification output files"
+        }
+    ]
+}

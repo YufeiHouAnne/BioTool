@@ -1,0 +1,116 @@
+{
+    "Command": [
+        {
+            "Parameter": "--version",
+            "Description": "Show the version and exit."
+        },
+        {
+            "Parameter": "-o, --out",
+            "Description": "Output directory name; must not be already existing [Required]"
+        },
+        {
+            "Parameter": "-z, --keep-temp-files",
+            "Description": "Keep temporary files?"
+        },
+        {
+            "Parameter": "-ii, --input-vi",
+            "Description": "Comma-separted list of interactions files for loop calling; option valid only in `call` mode"
+        },
+        {
+            "Parameter": "-rf, --restriction-frags",
+            "Description": "Filepath to restriction fragment files; will overwrite specification of this file when a .yaml is supplied for mode"
+        },
+        {
+            "Parameter": "-p, --peaks",
+            "Description": "Either 1 of 4 peak logic strings or a valid filepath to a .bed (or similary formatted) file; defers to what is in the .yaml"
+        },
+        {
+            "Parameter": "-k, --keep-samples",
+            "Description": "Comma separated list of sample names to keep; ALL (special string) by default"
+        },
+        {
+            "Parameter": "-x, --ignore-samples",
+            "Description": "Comma separated list of sample names to ignore; NONE (special string) by default"
+        },
+        {
+            "Parameter": "-l, --read-length",
+            "Description": "Length of reads from sequencing runs; default = 75"
+        },
+        {
+            "Parameter": "-mi, --min-dist",
+            "Description": "Minimum distance for loop calls; default = 5000"
+        },
+        {
+            "Parameter": "-ma, --max-dist",
+            "Description": "Maximum distance for loop calls; default = 2000000"
+        },
+        {
+            "Parameter": "--macs2-string",
+            "Description": "String of arguments to pass to MACS2; only is called when peaks are set to be called; default = \"-q 0.01 --extsize 147 --nomodel\""
+        },
+        {
+            "Parameter": "--macs2-genome",
+            "Description": "Argument to pass to the -g variable in MACS2 (mm for mouse genome; hs for human genome); default = \"hs\""
+        },
+        {
+            "Parameter": "-pp, --peak-pad",
+            "Description": "Peak padding width (applied on both left and right); default = 500"
+        },
+        {
+            "Parameter": "-mg, --merge-gap",
+            "Description": "Merge nearby peaks (after all padding is complete; default = 500"
+        },
+        {
+            "Parameter": "-nm, --no-merge",
+            "Description": "Completely skip anchor merging; will affect summary statistics. Not recommended unless understood what is happening."
+        },
+        {
+            "Parameter": "--skip-resfrag-pad",
+            "Description": "Skip restriction fragment aware padding"
+        },
+        {
+            "Parameter": "--skip-background-correction",
+            "Description": "Skip restriction fragment aware background correction?"
+        },
+        {
+            "Parameter": "-mu, --make-ucsc",
+            "Description": "Make additional output files that can support viewing in UCSC genome browser; requires tabix and bgzip; does the same thing as --make-washu."
+        },
+        {
+            "Parameter": "-mw, --make-washu",
+            "Description": "Make additional output files that can support viewing in WashU genome browser; requires tabix and bgzip; does the same thing as --make-ucsc."
+        },
+        {
+            "Parameter": "--basic-qc",
+            "Description": "Create a simple QC report without Pandoc"
+        },
+        {
+            "Parameter": "--skip-diffloop",
+            "Description": "Skip analyses in diffloop (e.g. Mango loop calling; .rds generation)"
+        },
+        {
+            "Parameter": "--bedtools-path",
+            "Description": "Path to bedtools; by default, assumes that bedtools is in PATH"
+        },
+        {
+            "Parameter": "--macs2-path",
+            "Description": "Path to macs2; by default, assumes that macs2 is in PATH"
+        },
+        {
+            "Parameter": "--tabix-path",
+            "Description": "Path to samtools; by default, assumes that tabix is in PATH"
+        },
+        {
+            "Parameter": "--bgzip-path",
+            "Description": "Path to macs2; by default, assumes that bgzip is in PATH"
+        },
+        {
+            "Parameter": "--r-path",
+            "Description": "Path to R; by default, assumes that R is in PATH"
+        },
+        {
+            "Parameter": "--help",
+            "Description": "Show this message and exit."
+        }
+    ]
+}

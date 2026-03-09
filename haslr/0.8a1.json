@@ -1,0 +1,96 @@
+{
+    "Command": [
+        {
+            "Parameter": "-o",
+            "Description": "output directory"
+        },
+        {
+            "Parameter": "--out",
+            "Description": "output directory"
+        },
+        {
+            "Parameter": "-g",
+            "Description": "estimated genome size; accepted suffixes are k,m,g"
+        },
+        {
+            "Parameter": "--genome",
+            "Description": "estimated genome size; accepted suffixes are k,m,g"
+        },
+        {
+            "Parameter": "-l",
+            "Description": "long read file"
+        },
+        {
+            "Parameter": "--long",
+            "Description": "long read file"
+        },
+        {
+            "Parameter": "-x",
+            "Description": "type of long reads chosen from {pacbio,nanopore}"
+        },
+        {
+            "Parameter": "--type",
+            "Description": "type of long reads chosen from {pacbio,nanopore}"
+        },
+        {
+            "Parameter": "-s",
+            "Description": "short read file"
+        },
+        {
+            "Parameter": "--short",
+            "Description": "short read file"
+        },
+        {
+            "Parameter": "-t",
+            "Description": "number of CPU threads to use [1]"
+        },
+        {
+            "Parameter": "--threads",
+            "Description": "number of CPU threads to use [1]"
+        },
+        {
+            "Parameter": "--cov-lr",
+            "Description": "amount of long read coverage to use for assembly [25]"
+        },
+        {
+            "Parameter": "--aln-block",
+            "Description": "minimum length of alignment block [500]"
+        },
+        {
+            "Parameter": "--aln-sim",
+            "Description": "minimum alignment similarity [0.85]"
+        },
+        {
+            "Parameter": "--edge-sup",
+            "Description": "minimum number of long read supporting each edge [3]"
+        },
+        {
+            "Parameter": "--minia-kmer",
+            "Description": "kmer size used by minia [49]"
+        },
+        {
+            "Parameter": "--minia-solid",
+            "Description": "minimum kmer abundance used by minia [3]"
+        },
+        {
+            "Parameter": "--minia-asm",
+            "Description": "type of minia assembly chosen from {contigs,unitigs} [contigs]"
+        },
+        {
+            "Parameter": "-v",
+            "Description": "print version"
+        },
+        {
+            "Parameter": "--version",
+            "Description": "print version"
+        },
+        {
+            "Parameter": "-h",
+            "Description": "show this help message and exit"
+        },
+        {
+            "Parameter": "--help",
+            "Description": "show this help message and exit"
+        }
+    ]
+}

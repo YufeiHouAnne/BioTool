@@ -1,0 +1,24 @@
+{
+    "Command": [
+        {
+            "Parameter": "-h, --help",
+            "Description": "give this information"
+        },
+        {
+            "Parameter": "-v, --version <string>",
+            "Description": "print software version"
+        },
+        {
+            "Parameter": "simuvars",
+            "Description": "simulate the genome sequence of single cells"
+        },
+        {
+            "Parameter": "learn",
+            "Description": "learn sequencing profiles from real sequencing data"
+        },
+        {
+            "Parameter": "genreads",
+            "Description": "simulate sequencing reads of single cell"
+        }
+    ]
+}

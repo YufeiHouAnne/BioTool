@@ -1,0 +1,120 @@
+{
+    "Command": [
+        {
+            "Parameter": "-h",
+            "Description": "show this help message and exit"
+        },
+        {
+            "Parameter": "--gtf",
+            "Description": "Input GTF file containing transcript annotations"
+        },
+        {
+            "Parameter": "--bed",
+            "Description": "Input BED file with intron coordinates"
+        },
+        {
+            "Parameter": "--bam",
+            "Description": "Input BAM file or a TXT file containing a list of BAM files with read alignments"
+        },
+        {
+            "Parameter": "-r",
+            "Description": "reference FASTA genome used in alignment"
+        },
+        {
+            "Parameter": "--reference",
+            "Description": "reference FASTA genome used in alignment"
+        },
+        {
+            "Parameter": "-i",
+            "Description": "Path to Bowtie2 index for the reference genome"
+        },
+        {
+            "Parameter": "--bowtie2_index",
+            "Description": "Path to Bowtie2 index for the reference genome"
+        },
+        {
+            "Parameter": "--bt2_k",
+            "Description": "Minimum number of distinct alignments found by bowtie2 for a junction to be considered spurious. Default: 10"
+        },
+        {
+            "Parameter": "-o",
+            "Description": "Length of the overhang on either side of the splice junction. Default = 50"
+        },
+        {
+            "Parameter": "--min_duplicate_exon_length",
+            "Description": "Minimum length of the duplicated exon. Default = 27"
+        },
+        {
+            "Parameter": "-a",
+            "Description": "Minimum required anchor length in each of the two exons, default = 7"
+        },
+        {
+            "Parameter": "--min_junc_score",
+            "Description": "Minimum number of supporting spliced reads required per junction. Junctions with fewer supporting reads in all samples are filtered out if the flanking regions are similar (based on mappy scoring matrix). Default: 1"
+        },
+        {
+            "Parameter": "--trusted_bed",
+            "Description": "Path to a BED file path with trusted junctions, which will not be removed by EASTR."
+        },
+        {
+            "Parameter": "--verbose",
+            "Description": "Display additional information during BAM filtering, including the count of total spliced alignments and removed alignments"
+        },
+        {
+            "Parameter": "--removed_alignments_bam",
+            "Description": "Write removed alignments to a BAM file"
+        },
+        {
+            "Parameter": "-p",
+            "Description": "Number of parallel processes, default=1"
+        },
+        {
+            "Parameter": "-A",
+            "Description": "Matching score. Default = 3"
+        },
+        {
+            "Parameter": "-B",
+            "Description": "Mismatching penalty. Default = 4"
+        },
+        {
+            "Parameter": "-O",
+            "Description": "Gap open penalty. Default = [12, 32]"
+        },
+        {
+            "Parameter": "-E",
+            "Description": "Gap extension penalty. A gap of length k costs min(O1+k*E1, O2+k*E2). Default = [2, 1]"
+        },
+        {
+            "Parameter": "-k",
+            "Description": "K-mer length for alignment. Default=3"
+        },
+        {
+            "Parameter": "--scoreN",
+            "Description": "Score of a mismatch involving ambiguous bases. Default=1"
+        },
+        {
+            "Parameter": "-w",
+            "Description": "Minimizer window size. Default=2"
+        },
+        {
+            "Parameter": "-m",
+            "Description": "Discard chains with chaining score. Default=25."
+        },
+        {
+            "Parameter": "--out_original_junctions",
+            "Description": "Write original junctions to the OUT file or directory"
+        },
+        {
+            "Parameter": "--out_removed_junctions",
+            "Description": "Write removed junctions to OUT file or directory; the default output is to terminal"
+        },
+        {
+            "Parameter": "--out_filtered_bam",
+            "Description": "Write filtered bams to OUT file or directory"
+        },
+        {
+            "Parameter": "--filtered_bam_suffix",
+            "Description": "Suffix added to the name of the output BAM files. Default='_EASTR_filtered'"
+        }
+    ]
+}

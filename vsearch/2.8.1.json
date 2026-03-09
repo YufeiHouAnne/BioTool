@@ -1,0 +1,1192 @@
+{
+    "Command": [
+        {
+            "Parameter": "--bzip2_decompress",
+            "Description": "decompress input with bzip2 (required if pipe)"
+        },
+        {
+            "Parameter": "--fasta_width INT",
+            "Description": "width of FASTA seq lines, 0 for no wrap (80)"
+        },
+        {
+            "Parameter": "--gzip_decompress",
+            "Description": "decompress input with gzip (required if pipe)"
+        },
+        {
+            "Parameter": "--help | -h",
+            "Description": "display help information"
+        },
+        {
+            "Parameter": "--log FILENAME",
+            "Description": "write messages, timing and memory info to file"
+        },
+        {
+            "Parameter": "--maxseqlength INT",
+            "Description": "maximum sequence length (50000)"
+        },
+        {
+            "Parameter": "--minseqlength INT",
+            "Description": "min seq length (clust/derep/search: 32, other:1)"
+        },
+        {
+            "Parameter": "--no_progress",
+            "Description": "do not show progress indicator"
+        },
+        {
+            "Parameter": "--notrunclabels",
+            "Description": "do not truncate labels at first space"
+        },
+        {
+            "Parameter": "--quiet",
+            "Description": "output just warnings and fatal errors to stderr"
+        },
+        {
+            "Parameter": "--threads INT",
+            "Description": "number of threads to use, zero for all cores (0)"
+        },
+        {
+            "Parameter": "--version | -v",
+            "Description": "display version information"
+        },
+        {
+            "Parameter": "--uchime_denovo FILENAME",
+            "Description": "detect chimeras de novo"
+        },
+        {
+            "Parameter": "--uchime2_denovo FILENAME",
+            "Description": "detect chimeras de novo in denoised amplicons"
+        },
+        {
+            "Parameter": "--uchime3_denovo FILENAME",
+            "Description": "detect chimeras de novo in denoised amplicons"
+        },
+        {
+            "Parameter": "--uchime_ref FILENAME",
+            "Description": "detect chimeras using a reference database"
+        },
+        {
+            "Parameter": "--db FILENAME",
+            "Description": "reference database for --uchime_ref"
+        },
+        {
+            "Parameter": "--abskew REAL",
+            "Description": "minimum abundance ratio (2.0, 16.0 for uchime3)"
+        },
+        {
+            "Parameter": "--dn REAL",
+            "Description": "'no' vote pseudo-count (1.4)"
+        },
+        {
+            "Parameter": "--mindiffs INT",
+            "Description": "minimum number of differences in segment (3) *"
+        },
+        {
+            "Parameter": "--mindiv REAL",
+            "Description": "minimum divergence from closest parent (0.8) *"
+        },
+        {
+            "Parameter": "--minh REAL",
+            "Description": "minimum score (0.28) * ignored in uchime2/3"
+        },
+        {
+            "Parameter": "--sizein",
+            "Description": "propagate abundance annotation from input"
+        },
+        {
+            "Parameter": "--self",
+            "Description": "exclude identical labels for --uchime_ref"
+        },
+        {
+            "Parameter": "--selfid",
+            "Description": "exclude identical sequences for --uchime_ref"
+        },
+        {
+            "Parameter": "--xn REAL",
+            "Description": "'no' vote weight (8.0)"
+        },
+        {
+            "Parameter": "--alignwidth INT",
+            "Description": "width of alignment in uchimealn output (80)"
+        },
+        {
+            "Parameter": "--borderline FILENAME",
+            "Description": "output borderline chimeric sequences to file"
+        },
+        {
+            "Parameter": "--chimeras FILENAME",
+            "Description": "output chimeric sequences to file"
+        },
+        {
+            "Parameter": "--fasta_score",
+            "Description": "include chimera score in fasta output"
+        },
+        {
+            "Parameter": "--nonchimeras FILENAME",
+            "Description": "output non-chimeric sequences to file"
+        },
+        {
+            "Parameter": "--relabel STRING",
+            "Description": "relabel nonchimeras with this prefix string"
+        },
+        {
+            "Parameter": "--relabel_keep",
+            "Description": "keep the old label after the new when relabelling"
+        },
+        {
+            "Parameter": "--relabel_md5",
+            "Description": "relabel with md5 digest of normalized sequence"
+        },
+        {
+            "Parameter": "--relabel_sha1",
+            "Description": "relabel with sha1 digest of normalized sequence"
+        },
+        {
+            "Parameter": "--sizeout",
+            "Description": "include abundance information when relabelling"
+        },
+        {
+            "Parameter": "--uchimealns FILENAME",
+            "Description": "output chimera alignments to file"
+        },
+        {
+            "Parameter": "--uchimeout FILENAME",
+            "Description": "output to chimera info to tab-separated file"
+        },
+        {
+            "Parameter": "--uchimeout5",
+            "Description": "make output compatible with uchime version 5"
+        },
+        {
+            "Parameter": "--xsize",
+            "Description": "strip abundance information in output"
+        },
+        {
+            "Parameter": "--cluster_fast FILENAME",
+            "Description": "cluster sequences after sorting by length"
+        },
+        {
+            "Parameter": "--cluster_size FILENAME",
+            "Description": "cluster sequences after sorting by abundance"
+        },
+        {
+            "Parameter": "--cluster_smallmem FILENAME",
+            "Description": "cluster already sorted sequences (see -usersort)"
+        },
+        {
+            "Parameter": "--cluster_unoise FILENAME",
+            "Description": "denoise Illumina amplicon reads"
+        },
+        {
+            "Parameter": "--cons_truncate",
+            "Description": "do not ignore terminal gaps in MSA for consensus"
+        },
+        {
+            "Parameter": "--id REAL",
+            "Description": "reject if identity lower, accepted values: 0-1.0"
+        },
+        {
+            "Parameter": "--iddef INT",
+            "Description": "id definition, 0-4=CD-HIT,all,int,MBL,BLAST (2)"
+        },
+        {
+            "Parameter": "--qmask none|dust|soft",
+            "Description": "mask seqs with dust, soft or no method (dust)"
+        },
+        {
+            "Parameter": "--sizein",
+            "Description": "propagate abundance annotation from input"
+        },
+        {
+            "Parameter": "--strand plus|both",
+            "Description": "cluster using plus or both strands (plus)"
+        },
+        {
+            "Parameter": "--usersort",
+            "Description": "indicate sequences not pre-sorted by length"
+        },
+        {
+            "Parameter": "--minsize INT",
+            "Description": "minimum abundance (unoise only) (8)"
+        },
+        {
+            "Parameter": "--unoise_alpha REAL",
+            "Description": "alpha parameter (unoise only) (2.0)"
+        },
+        {
+            "Parameter": "--biomout FILENAME",
+            "Description": "filename for OTU table output in biom 1.0 format"
+        },
+        {
+            "Parameter": "--centroids FILENAME",
+            "Description": "output centroid sequences to FASTA file"
+        },
+        {
+            "Parameter": "--clusterout_id",
+            "Description": "add cluster id info to consout and profile files"
+        },
+        {
+            "Parameter": "--clusterout_sort",
+            "Description": "order msaout, consout, profile by decr abundance"
+        },
+        {
+            "Parameter": "--clusters STRING",
+            "Description": "output each cluster to a separate FASTA file"
+        },
+        {
+            "Parameter": "--consout FILENAME",
+            "Description": "output cluster consensus sequences to FASTA file"
+        },
+        {
+            "Parameter": "--mothur_shared_out FN",
+            "Description": "filename for OTU table output in mothur format"
+        },
+        {
+            "Parameter": "--msaout FILENAME",
+            "Description": "output multiple seq. alignments to FASTA file"
+        },
+        {
+            "Parameter": "--otutabout FILENAME",
+            "Description": "filename for OTU table output in classic format"
+        },
+        {
+            "Parameter": "--profile FILENAME",
+            "Description": "output sequence profile of each cluster to file"
+        },
+        {
+            "Parameter": "--relabel STRING",
+            "Description": "relabel centroids with this prefix string"
+        },
+        {
+            "Parameter": "--relabel_keep",
+            "Description": "keep the old label after the new when relabelling"
+        },
+        {
+            "Parameter": "--relabel_md5",
+            "Description": "relabel with md5 digest of normalized sequence"
+        },
+        {
+            "Parameter": "--relabel_sha1",
+            "Description": "relabel with sha1 digest of normalized sequence"
+        },
+        {
+            "Parameter": "--sizeorder",
+            "Description": "sort accepted centroids by abundance (AGC)"
+        },
+        {
+            "Parameter": "--sizeout",
+            "Description": "write cluster abundances to centroid file"
+        },
+        {
+            "Parameter": "--uc FILENAME",
+            "Description": "specify filename for UCLUST-like output"
+        },
+        {
+            "Parameter": "--xsize",
+            "Description": "strip abundance information in output"
+        },
+        {
+            "Parameter": "--derep_fulllength FILENAME",
+            "Description": "dereplicate sequences in the given FASTA file"
+        },
+        {
+            "Parameter": "--derep_prefix FILENAME",
+            "Description": "dereplicate sequences in file based on prefixes"
+        },
+        {
+            "Parameter": "--rereplicate FILENAME",
+            "Description": "rereplicate sequences in the given FASTA file"
+        },
+        {
+            "Parameter": "--maxuniquesize INT",
+            "Description": "maximum abundance for output from dereplication"
+        },
+        {
+            "Parameter": "--minuniquesize INT",
+            "Description": "minimum abundance for output from dereplication"
+        },
+        {
+            "Parameter": "--sizein",
+            "Description": "propagate abundance annotation from input"
+        },
+        {
+            "Parameter": "--strand plus|both",
+            "Description": "dereplicate plus or both strands (plus)"
+        },
+        {
+            "Parameter": "--output FILENAME",
+            "Description": "output FASTA file"
+        },
+        {
+            "Parameter": "--relabel STRING",
+            "Description": "relabel with this prefix string"
+        },
+        {
+            "Parameter": "--relabel_keep",
+            "Description": "keep the old label after the new when relabelling"
+        },
+        {
+            "Parameter": "--relabel_md5",
+            "Description": "relabel with md5 digest of normalized sequence"
+        },
+        {
+            "Parameter": "--relabel_sha1",
+            "Description": "relabel with sha1 digest of normalized sequence"
+        },
+        {
+            "Parameter": "--sizeout",
+            "Description": "write abundance annotation to output"
+        },
+        {
+            "Parameter": "--topn INT",
+            "Description": "output only n most abundant sequences after derep"
+        },
+        {
+            "Parameter": "--uc FILENAME",
+            "Description": "filename for UCLUST-like dereplication output"
+        },
+        {
+            "Parameter": "--xsize",
+            "Description": "strip abundance information in derep output"
+        },
+        {
+            "Parameter": "--fastq_convert FILENAME",
+            "Description": "convert between FASTQ file formats"
+        },
+        {
+            "Parameter": "--fastq_ascii INT",
+            "Description": "FASTQ input quality score ASCII base char (33)"
+        },
+        {
+            "Parameter": "--fastq_asciiout INT",
+            "Description": "FASTQ output quality score ASCII base char (33)"
+        },
+        {
+            "Parameter": "--fastq_qmax INT",
+            "Description": "maximum base quality value for FASTQ input (41)"
+        },
+        {
+            "Parameter": "--fastq_qmaxout INT",
+            "Description": "maximum base quality value for FASTQ output (41)"
+        },
+        {
+            "Parameter": "--fastq_qmin INT",
+            "Description": "minimum base quality value for FASTQ input (0)"
+        },
+        {
+            "Parameter": "--fastq_qminout INT",
+            "Description": "minimum base quality value for FASTQ output (0)"
+        },
+        {
+            "Parameter": "--fastqout FILENAME",
+            "Description": "FASTQ output filename for converted sequences"
+        },
+        {
+            "Parameter": "--fastq_chars FILENAME",
+            "Description": "analyse FASTQ file for version and quality range"
+        },
+        {
+            "Parameter": "--fastq_tail INT",
+            "Description": "min length of tails to count for fastq_chars (4)"
+        },
+        {
+            "Parameter": "--fastq_stats FILENAME",
+            "Description": "report statistics on FASTQ file"
+        },
+        {
+            "Parameter": "--fastq_eestats FILENAME",
+            "Description": "quality score and expected error statistics"
+        },
+        {
+            "Parameter": "--fastq_eestats2 FILENAME",
+            "Description": "expected error and length cutoff statistics"
+        },
+        {
+            "Parameter": "--ee_cutoffs REAL,...",
+            "Description": "fastq_eestats2 expected error cutoffs (0.5,1,2)"
+        },
+        {
+            "Parameter": "--fastq_ascii INT",
+            "Description": "FASTQ input quality score ASCII base char (33)"
+        },
+        {
+            "Parameter": "--fastq_qmax INT",
+            "Description": "maximum base quality value for FASTQ input (41)"
+        },
+        {
+            "Parameter": "--fastq_qmin INT",
+            "Description": "minimum base quality value for FASTQ input (0)"
+        },
+        {
+            "Parameter": "--length_cutoffs INT,INT,INT",
+            "Description": "fastq_eestats2 length (min,max,incr) (50,*,50)"
+        },
+        {
+            "Parameter": "--log FILENAME",
+            "Description": "output file for fastq_stats statistics"
+        },
+        {
+            "Parameter": "--output FILENAME",
+            "Description": "output file for fastq_eestats(2) statistics"
+        },
+        {
+            "Parameter": "--fastx_filter FILENAME",
+            "Description": "filter and truncate sequences in FASTA/FASTQ file"
+        },
+        {
+            "Parameter": "--fastq_filter FILENAME",
+            "Description": "filter and truncate sequences in FASTQ file"
+        },
+        {
+            "Parameter": "--fastq_ascii INT",
+            "Description": "FASTQ input quality score ASCII base char (33)"
+        },
+        {
+            "Parameter": "--fastq_maxee REAL",
+            "Description": "maximum expected error value for filter"
+        },
+        {
+            "Parameter": "--fastq_maxee_rate REAL",
+            "Description": "maximum expected error rate for filter"
+        },
+        {
+            "Parameter": "--fastq_maxlen INT",
+            "Description": "maximum length of sequence for filter"
+        },
+        {
+            "Parameter": "--fastq_maxns INT",
+            "Description": "maximum number of N's for filter"
+        },
+        {
+            "Parameter": "--fastq_minlen INT",
+            "Description": "minimum length of sequence for filter"
+        },
+        {
+            "Parameter": "--fastq_qmax INT",
+            "Description": "maximum base quality value for FASTQ input (41)"
+        },
+        {
+            "Parameter": "--fastq_qmin INT",
+            "Description": "minimum base quality value for FASTQ input (0)"
+        },
+        {
+            "Parameter": "--fastq_stripleft INT",
+            "Description": "bases on the left to delete"
+        },
+        {
+            "Parameter": "--fastq_stripright INT",
+            "Description": "bases on the right to delete"
+        },
+        {
+            "Parameter": "--fastq_truncee REAL",
+            "Description": "maximum total expected error for truncation"
+        },
+        {
+            "Parameter": "--fastq_trunclen INT",
+            "Description": "truncate reads to length INT (discard if shorter)"
+        },
+        {
+            "Parameter": "--fastq_trunclen_keep INT",
+            "Description": "truncate reads to length INT (keep if shorter)"
+        },
+        {
+            "Parameter": "--fastq_truncqual INT",
+            "Description": "minimum base quality value for truncation"
+        },
+        {
+            "Parameter": "--maxsize INT",
+            "Description": "maximum abundance"
+        },
+        {
+            "Parameter": "--minsize INT",
+            "Description": "minimum abundance"
+        },
+        {
+            "Parameter": "--eeout",
+            "Description": "include expected errors in output"
+        },
+        {
+            "Parameter": "--fastaout FILENAME",
+            "Description": "FASTA output filename for passed sequences"
+        },
+        {
+            "Parameter": "--fastaout_discarded FNAME",
+            "Description": "FASTA filename for discarded sequences"
+        },
+        {
+            "Parameter": "--fastqout FILENAME",
+            "Description": "FASTQ output filename for passed sequences"
+        },
+        {
+            "Parameter": "--fastqout_discarded FNAME",
+            "Description": "FASTQ filename for discarded sequences"
+        },
+        {
+            "Parameter": "--relabel STRING",
+            "Description": "relabel filtered sequences with given prefix"
+        },
+        {
+            "Parameter": "--relabel_keep",
+            "Description": "keep the old label after the new when relabelling"
+        },
+        {
+            "Parameter": "--relabel_md5",
+            "Description": "relabel filtered sequences with md5 digest"
+        },
+        {
+            "Parameter": "--relabel_sha1",
+            "Description": "relabel filtered sequences with sha1 digest"
+        },
+        {
+            "Parameter": "--sizeout",
+            "Description": "include abundance information when relabelling"
+        },
+        {
+            "Parameter": "--xsize",
+            "Description": "strip abundance information in output"
+        },
+        {
+            "Parameter": "--fastx_mask FILENAME",
+            "Description": "mask sequences in the given FASTA or FASTQ file"
+        },
+        {
+            "Parameter": "--fastq_ascii INT",
+            "Description": "FASTQ input quality score ASCII base char (33)"
+        },
+        {
+            "Parameter": "--fastq_qmax INT",
+            "Description": "maximum base quality value for FASTQ input (41)"
+        },
+        {
+            "Parameter": "--fastq_qmin INT",
+            "Description": "minimum base quality value for FASTQ input (0)"
+        },
+        {
+            "Parameter": "--hardmask",
+            "Description": "mask by replacing with N instead of lower case"
+        },
+        {
+            "Parameter": "--max_unmasked_pct",
+            "Description": "max unmasked % of sequences to keep (100.0)"
+        },
+        {
+            "Parameter": "--min_unmasked_pct",
+            "Description": "min unmasked % of sequences to keep (0.0)"
+        },
+        {
+            "Parameter": "--qmask none|dust|soft",
+            "Description": "mask seqs with dust, soft or no method (dust)"
+        },
+        {
+            "Parameter": "--fastaout FILENAME",
+            "Description": "output to specified FASTA file"
+        },
+        {
+            "Parameter": "--fastqout FILENAME",
+            "Description": "output to specified FASTQ file"
+        },
+        {
+            "Parameter": "--maskfasta FILENAME",
+            "Description": "mask sequences in the given FASTA file"
+        },
+        {
+            "Parameter": "--hardmask",
+            "Description": "mask by replacing with N instead of lower case"
+        },
+        {
+            "Parameter": "--qmask none|dust|soft",
+            "Description": "mask seqs with dust, soft or no method (dust)"
+        },
+        {
+            "Parameter": "--output FILENAME",
+            "Description": "output to specified FASTA file"
+        },
+        {
+            "Parameter": "--fastq_mergepairs FILENAME",
+            "Description": "merge paired-end reads into one sequence"
+        },
+        {
+            "Parameter": "--reverse FILENAME",
+            "Description": "specify FASTQ file with reverse reads"
+        },
+        {
+            "Parameter": "--fastq_allowmergestagger",
+            "Description": "Allow merging of staggered reads"
+        },
+        {
+            "Parameter": "--fastq_ascii INT",
+            "Description": "FASTQ input quality score ASCII base char (33)"
+        },
+        {
+            "Parameter": "--fastq_maxdiffpct REAL",
+            "Description": "maximum percentage diff. bases in overlap (100.0)"
+        },
+        {
+            "Parameter": "--fastq_maxdiffs INT",
+            "Description": "maximum number of different bases in overlap (10)"
+        },
+        {
+            "Parameter": "--fastq_maxee REAL",
+            "Description": "maximum expected error value for merged sequence"
+        },
+        {
+            "Parameter": "--fastq_maxmergelen",
+            "Description": "maximum length of entire merged sequence"
+        },
+        {
+            "Parameter": "--fastq_maxns INT",
+            "Description": "maximum number of N's"
+        },
+        {
+            "Parameter": "--fastq_minlen INT",
+            "Description": "minimum input read length after truncation (1)"
+        },
+        {
+            "Parameter": "--fastq_minmergelen",
+            "Description": "minimum length of entire merged sequence"
+        },
+        {
+            "Parameter": "--fastq_minovlen",
+            "Description": "minimum length of overlap between reads (10)"
+        },
+        {
+            "Parameter": "--fastq_nostagger",
+            "Description": "disallow merging of staggered reads (default)"
+        },
+        {
+            "Parameter": "--fastq_qmax INT",
+            "Description": "maximum base quality value for FASTQ input (41)"
+        },
+        {
+            "Parameter": "--fastq_qmaxout INT",
+            "Description": "maximum base quality value for FASTQ output (41)"
+        },
+        {
+            "Parameter": "--fastq_qmin INT",
+            "Description": "minimum base quality value for FASTQ input (0)"
+        },
+        {
+            "Parameter": "--fastq_qminout INT",
+            "Description": "minimum base quality value for FASTQ output (0)"
+        },
+        {
+            "Parameter": "--fastq_truncqual INT",
+            "Description": "base quality value for truncation"
+        },
+        {
+            "Parameter": "--eetabbedout FILENAME",
+            "Description": "output error statistics to specified file"
+        },
+        {
+            "Parameter": "--fastaout FILENAME",
+            "Description": "FASTA output filename for merged sequences"
+        },
+        {
+            "Parameter": "--fastaout_notmerged_fwd FN",
+            "Description": "FASTA filename for non-merged forward sequences"
+        },
+        {
+            "Parameter": "--fastaout_notmerged_rev FN",
+            "Description": "FASTA filename for non-merged reverse sequences"
+        },
+        {
+            "Parameter": "--fastq_eeout",
+            "Description": "include expected errors in FASTQ output"
+        },
+        {
+            "Parameter": "--fastqout FILENAME",
+            "Description": "FASTQ output filename for merged sequences"
+        },
+        {
+            "Parameter": "--fastqout_notmerged_fwd FN",
+            "Description": "FASTQ filename for non-merged forward sequences"
+        },
+        {
+            "Parameter": "--fastqout_notmerged_rev FN",
+            "Description": "FASTQ filename for non-merged reverse sequences"
+        },
+        {
+            "Parameter": "--label_suffix",
+            "Description": "suffix to append to label of merged sequences"
+        },
+        {
+            "Parameter": "--allpairs_global FILENAME",
+            "Description": "perform global alignment of all sequence pairs"
+        },
+        {
+            "Parameter": "--alnout FILENAME",
+            "Description": "filename for human-readable alignment output"
+        },
+        {
+            "Parameter": "--acceptall",
+            "Description": "output all pairwise alignments"
+        },
+        {
+            "Parameter": "--fastx_revcomp FILENAME",
+            "Description": "Reverse-complement seqs in FASTA or FASTQ file"
+        },
+        {
+            "Parameter": "--fastq_ascii INT",
+            "Description": "FASTQ input quality score ASCII base char (33)"
+        },
+        {
+            "Parameter": "--fastq_qmax INT",
+            "Description": "maximum base quality value for FASTQ input (41)"
+        },
+        {
+            "Parameter": "--fastq_qmin INT",
+            "Description": "minimum base quality value for FASTQ input (0)"
+        },
+        {
+            "Parameter": "--fastaout FILENAME",
+            "Description": "FASTA output filename"
+        },
+        {
+            "Parameter": "--fastqout FILENAME",
+            "Description": "FASTQ output filename"
+        },
+        {
+            "Parameter": "--label_suffix STRING",
+            "Description": "Label to append to identifier in the output"
+        },
+        {
+            "Parameter": "--search_exact FILENAME",
+            "Description": "filename of queries for exact match search"
+        },
+        {
+            "Parameter": "--usearch_global FILENAME",
+            "Description": "filename of queries for global alignment search"
+        },
+        {
+            "Parameter": "--db FILENAME",
+            "Description": "name of UDB or FASTA database for search"
+        },
+        {
+            "Parameter": "--dbmask none|dust|soft",
+            "Description": "mask db with dust, soft or no method (dust)"
+        },
+        {
+            "Parameter": "--fulldp",
+            "Description": "full dynamic programming alignment (always on)"
+        },
+        {
+            "Parameter": "--gapext STRING",
+            "Description": "penalties for gap extension (2I/1E)"
+        },
+        {
+            "Parameter": "--gapopen STRING",
+            "Description": "penalties for gap opening (20I/2E)"
+        },
+        {
+            "Parameter": "--hardmask",
+            "Description": "mask by replacing with N instead of lower case"
+        },
+        {
+            "Parameter": "--id REAL",
+            "Description": "reject if identity lower"
+        },
+        {
+            "Parameter": "--iddef INT",
+            "Description": "id definition, 0-4=CD-HIT,all,int,MBL,BLAST (2)"
+        },
+        {
+            "Parameter": "--idprefix INT",
+            "Description": "reject if first n nucleotides do not match"
+        },
+        {
+            "Parameter": "--idsuffix INT",
+            "Description": "reject if last n nucleotides do not match"
+        },
+        {
+            "Parameter": "--leftjust",
+            "Description": "reject if terminal gaps at alignment left end"
+        },
+        {
+            "Parameter": "--match INT",
+            "Description": "score for match (2)"
+        },
+        {
+            "Parameter": "--maxaccepts INT",
+            "Description": "number of hits to accept and show per strand (1)"
+        },
+        {
+            "Parameter": "--maxdiffs INT",
+            "Description": "reject if more substitutions or indels"
+        },
+        {
+            "Parameter": "--maxgaps INT",
+            "Description": "reject if more indels"
+        },
+        {
+            "Parameter": "--maxhits INT",
+            "Description": "maximum number of hits to show (unlimited)"
+        },
+        {
+            "Parameter": "--maxid REAL",
+            "Description": "reject if identity higher"
+        },
+        {
+            "Parameter": "--maxqsize INT",
+            "Description": "reject if query abundance larger"
+        },
+        {
+            "Parameter": "--maxqt REAL",
+            "Description": "reject if query/target length ratio higher"
+        },
+        {
+            "Parameter": "--maxrejects INT",
+            "Description": "number of non-matching hits to consider (32)"
+        },
+        {
+            "Parameter": "--maxsizeratio REAL",
+            "Description": "reject if query/target abundance ratio higher"
+        },
+        {
+            "Parameter": "--maxsl REAL",
+            "Description": "reject if shorter/longer length ratio higher"
+        },
+        {
+            "Parameter": "--maxsubs INT",
+            "Description": "reject if more substitutions"
+        },
+        {
+            "Parameter": "--mid REAL",
+            "Description": "reject if percent identity lower, ignoring gaps"
+        },
+        {
+            "Parameter": "--mincols INT",
+            "Description": "reject if alignment length shorter"
+        },
+        {
+            "Parameter": "--minqt REAL",
+            "Description": "reject if query/target length ratio lower"
+        },
+        {
+            "Parameter": "--minsizeratio REAL",
+            "Description": "reject if query/target abundance ratio lower"
+        },
+        {
+            "Parameter": "--minsl REAL",
+            "Description": "reject if shorter/longer length ratio lower"
+        },
+        {
+            "Parameter": "--mintsize INT",
+            "Description": "reject if target abundance lower"
+        },
+        {
+            "Parameter": "--minwordmatches INT",
+            "Description": "minimum number of word matches required (12)"
+        },
+        {
+            "Parameter": "--mismatch INT",
+            "Description": "score for mismatch (-4)"
+        },
+        {
+            "Parameter": "--pattern STRING",
+            "Description": "option is ignored"
+        },
+        {
+            "Parameter": "--qmask none|dust|soft",
+            "Description": "mask query with dust, soft or no method (dust)"
+        },
+        {
+            "Parameter": "--query_cov REAL",
+            "Description": "reject if fraction of query seq. aligned lower"
+        },
+        {
+            "Parameter": "--rightjust",
+            "Description": "reject if terminal gaps at alignment right end"
+        },
+        {
+            "Parameter": "--sizein",
+            "Description": "propagate abundance annotation from input"
+        },
+        {
+            "Parameter": "--self",
+            "Description": "reject if labels identical"
+        },
+        {
+            "Parameter": "--selfid",
+            "Description": "reject if sequences identical"
+        },
+        {
+            "Parameter": "--slots INT",
+            "Description": "option is ignored"
+        },
+        {
+            "Parameter": "--strand plus|both",
+            "Description": "search plus or both strands (plus)"
+        },
+        {
+            "Parameter": "--target_cov REAL",
+            "Description": "reject if fraction of target seq. aligned lower"
+        },
+        {
+            "Parameter": "--weak_id REAL",
+            "Description": "include aligned hits with >= id; continue search"
+        },
+        {
+            "Parameter": "--wordlength INT",
+            "Description": "length of words for database index 3-15 (8)"
+        },
+        {
+            "Parameter": "--alnout FILENAME",
+            "Description": "filename for human-readable alignment output"
+        },
+        {
+            "Parameter": "--biomout FILENAME",
+            "Description": "filename for OTU table output in biom 1.0 format"
+        },
+        {
+            "Parameter": "--blast6out FILENAME",
+            "Description": "filename for blast-like tab-separated output"
+        },
+        {
+            "Parameter": "--dbmatched FILENAME",
+            "Description": "FASTA file for matching database sequences"
+        },
+        {
+            "Parameter": "--dbnotmatched FILENAME",
+            "Description": "FASTA file for non-matching database sequences"
+        },
+        {
+            "Parameter": "--fastapairs FILENAME",
+            "Description": "FASTA file with pairs of query and target"
+        },
+        {
+            "Parameter": "--matched FILENAME",
+            "Description": "FASTA file for matching query sequences"
+        },
+        {
+            "Parameter": "--mothur_shared_out FN",
+            "Description": "filename for OTU table output in mothur format"
+        },
+        {
+            "Parameter": "--notmatched FILENAME",
+            "Description": "FASTA file for non-matching query sequences"
+        },
+        {
+            "Parameter": "--otutabout FILENAME",
+            "Description": "filename for OTU table output in classic format"
+        },
+        {
+            "Parameter": "--output_no_hits",
+            "Description": "output non-matching queries to output files"
+        },
+        {
+            "Parameter": "--rowlen INT",
+            "Description": "width of alignment lines in alnout output (64)"
+        },
+        {
+            "Parameter": "--samheader",
+            "Description": "include a header in the SAM output file"
+        },
+        {
+            "Parameter": "--samout FILENAME",
+            "Description": "filename for SAM format output"
+        },
+        {
+            "Parameter": "--sizeout",
+            "Description": "write abundance annotation to dbmatched file"
+        },
+        {
+            "Parameter": "--top_hits_only",
+            "Description": "output only hits with identity equal to the best"
+        },
+        {
+            "Parameter": "--uc FILENAME",
+            "Description": "filename for UCLUST-like output"
+        },
+        {
+            "Parameter": "--uc_allhits",
+            "Description": "show all, not just top hit with uc output"
+        },
+        {
+            "Parameter": "--userfields STRING",
+            "Description": "fields to output in userout file"
+        },
+        {
+            "Parameter": "--userout FILENAME",
+            "Description": "filename for user-defined tab-separated output"
+        },
+        {
+            "Parameter": "--shuffle FILENAME",
+            "Description": "shuffle order of sequences in FASTA file randomly"
+        },
+        {
+            "Parameter": "--sortbylength FILENAME",
+            "Description": "sort sequences by length in given FASTA file"
+        },
+        {
+            "Parameter": "--sortbysize FILENAME",
+            "Description": "abundance sort sequences in given FASTA file"
+        },
+        {
+            "Parameter": "--maxsize INT",
+            "Description": "maximum abundance for sortbysize"
+        },
+        {
+            "Parameter": "--minsize INT",
+            "Description": "minimum abundance for sortbysize"
+        },
+        {
+            "Parameter": "--randseed INT",
+            "Description": "seed for PRNG, zero to use random data source (0)"
+        },
+        {
+            "Parameter": "--sizein",
+            "Description": "propagate abundance annotation from input"
+        },
+        {
+            "Parameter": "--output FILENAME",
+            "Description": "output to specified FASTA file"
+        },
+        {
+            "Parameter": "--relabel STRING",
+            "Description": "relabel sequences with this prefix string"
+        },
+        {
+            "Parameter": "--relabel_keep",
+            "Description": "keep the old label after the new when relabelling"
+        },
+        {
+            "Parameter": "--relabel_md5",
+            "Description": "relabel with md5 digest of normalized sequence"
+        },
+        {
+            "Parameter": "--relabel_sha1",
+            "Description": "relabel with sha1 digest of normalized sequence"
+        },
+        {
+            "Parameter": "--sizeout",
+            "Description": "include abundance information when relabelling"
+        },
+        {
+            "Parameter": "--topn INT",
+            "Description": "output just first n sequences"
+        },
+        {
+            "Parameter": "--xsize",
+            "Description": "strip abundance information in output"
+        },
+        {
+            "Parameter": "--fastx_subsample FILENAME",
+            "Description": "subsample sequences from given FASTA/FASTQ file"
+        },
+        {
+            "Parameter": "--fastq_ascii INT",
+            "Description": "FASTQ input quality score ASCII base char (33)"
+        },
+        {
+            "Parameter": "--fastq_qmax INT",
+            "Description": "maximum base quality value for FASTQ input (41)"
+        },
+        {
+            "Parameter": "--fastq_qmin INT",
+            "Description": "minimum base quality value for FASTQ input (0)"
+        },
+        {
+            "Parameter": "--randseed INT",
+            "Description": "seed for PRNG, zero to use random data source (0)"
+        },
+        {
+            "Parameter": "--sample_pct REAL",
+            "Description": "sampling percentage between 0.0 and 100.0"
+        },
+        {
+            "Parameter": "--sample_size INT",
+            "Description": "sampling size"
+        },
+        {
+            "Parameter": "--sizein",
+            "Description": "consider abundance info from input, do not ignore"
+        },
+        {
+            "Parameter": "--fastaout FILENAME",
+            "Description": "output subsampled sequences to FASTA file"
+        },
+        {
+            "Parameter": "--fastaout_discarded FILE",
+            "Description": "output non-subsampled sequences to FASTA file"
+        },
+        {
+            "Parameter": "--fastqout FILENAME",
+            "Description": "output subsampled sequences to FASTQ file"
+        },
+        {
+            "Parameter": "--fastqout_discarded",
+            "Description": "output non-subsampled sequences to FASTQ file"
+        },
+        {
+            "Parameter": "--relabel STRING",
+            "Description": "relabel sequences with this prefix string"
+        },
+        {
+            "Parameter": "--relabel_keep",
+            "Description": "keep the old label after the new when relabelling"
+        },
+        {
+            "Parameter": "--relabel_md5",
+            "Description": "relabel with md5 digest of normalized sequence"
+        },
+        {
+            "Parameter": "--relabel_sha1",
+            "Description": "relabel with sha1 digest of normalized sequence"
+        },
+        {
+            "Parameter": "--sizeout",
+            "Description": "update abundance information in output"
+        },
+        {
+            "Parameter": "--xsize",
+            "Description": "strip abundance information in output"
+        },
+        {
+            "Parameter": "--sintax FILENAME",
+            "Description": "classify sequences in given FASTA/FASTQ file"
+        },
+        {
+            "Parameter": "--db FILENAME",
+            "Description": "taxonomic reference db in given FASTA or UDB file"
+        },
+        {
+            "Parameter": "--sintax_cutoff REAL",
+            "Description": "confidence value cutoff level (0.0)"
+        },
+        {
+            "Parameter": "--tabbedout FILENAME",
+            "Description": "write results to given tab-delimited file"
+        },
+        {
+            "Parameter": "--makeudb_usearch FILENAME",
+            "Description": "make UDB file from given FASTA file"
+        },
+        {
+            "Parameter": "--udb2fasta FILENAME",
+            "Description": "output FASTA file from given UDB file"
+        },
+        {
+            "Parameter": "--udbinfo FILENAME",
+            "Description": "show information about UDB file"
+        },
+        {
+            "Parameter": "--udbstats FILENAME",
+            "Description": "report statistics about indexed words in UDB file"
+        },
+        {
+            "Parameter": "--dbmask none|dust|soft",
+            "Description": "mask db with dust, soft or no method (dust)"
+        },
+        {
+            "Parameter": "--hardmask",
+            "Description": "mask by replacing with N instead of lower case"
+        },
+        {
+            "Parameter": "--wordlength INT",
+            "Description": "length of words for database index 3-15 (8)"
+        },
+        {
+            "Parameter": "--output FILENAME",
+            "Description": "UDB or FASTA output file"
+        }
+    ]
+}

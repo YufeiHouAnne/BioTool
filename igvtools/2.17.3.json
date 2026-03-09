@@ -1,0 +1,36 @@
+{
+    "Command": [
+        {
+            "Parameter": "version",
+            "Description": "print the version number"
+        },
+        {
+            "Parameter": "sort",
+            "Description": "sort an alignment file by start position."
+        },
+        {
+            "Parameter": "index",
+            "Description": "index an alignment file"
+        },
+        {
+            "Parameter": "toTDF",
+            "Description": "convert an input file (cn, gct, wig) to tiled data format (tdf)"
+        },
+        {
+            "Parameter": "count",
+            "Description": "compute coverage density for an alignment file"
+        },
+        {
+            "Parameter": "formatexp",
+            "Description": "center, scale, and log2 normalize an expression file"
+        },
+        {
+            "Parameter": "gui",
+            "Description": "Start the gui"
+        },
+        {
+            "Parameter": "help <command>",
+            "Description": "display this help message, or help on a specific command"
+        }
+    ]
+}

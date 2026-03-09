@@ -1,0 +1,16 @@
+{
+    "Command": [
+        {
+            "Parameter": "-i",
+            "Description": "Force interactive mode Non-interactive mode is the default when a filename is given Interactive mode is the default when no filename is given"
+        },
+        {
+            "Parameter": "-v",
+            "Description": "Display version information and exit"
+        },
+        {
+            "Parameter": "-h",
+            "Description": "Display this short help text and exit"
+        }
+    ]
+}

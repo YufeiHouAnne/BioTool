@@ -1,0 +1,56 @@
+{
+    "Command": [
+        {
+            "Parameter": "-h, --help",
+            "Description": "Display this message and exit."
+        },
+        {
+            "Parameter": "-v, --verbose",
+            "Description": "Verbosity level."
+        },
+        {
+            "Parameter": "-V, --version",
+            "Description": "Output version information and exit."
+        },
+        {
+            "Parameter": "f2s or fast5toslow5",
+            "Description": "convert fast5 file(s) to SLOW5/BLOW5"
+        },
+        {
+            "Parameter": "s2f or slow5tofast5",
+            "Description": "convert SLOW5/BLOW5 file(s) to fast5"
+        },
+        {
+            "Parameter": "merge",
+            "Description": "merge SLOW5/BLOW5 files"
+        },
+        {
+            "Parameter": "split",
+            "Description": "split SLOW5/BLOW5 files"
+        },
+        {
+            "Parameter": "index",
+            "Description": "create a SLOW5/BLOW5 index file"
+        },
+        {
+            "Parameter": "get",
+            "Description": "display the read entry for each specified read id"
+        },
+        {
+            "Parameter": "view",
+            "Description": "view the contents of a SLOW5/BLOW5 file or convert between different SLOW5/BLOW5 formats and compressions"
+        },
+        {
+            "Parameter": "stats",
+            "Description": "prints statistics of a SLOW5/BLOW5 file to the stdout"
+        },
+        {
+            "Parameter": "cat",
+            "Description": "quickly concatenate SLOW5/BLOW5 files of same type (same header, extension, compression) [experimental]"
+        },
+        {
+            "Parameter": "quickcheck",
+            "Description": "quickly checks if a SLOW5/BLOW5 file is intact"
+        }
+    ]
+}

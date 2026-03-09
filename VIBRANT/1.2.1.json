@@ -1,0 +1,52 @@
+{
+    "Command": [
+        {
+            "Parameter": "-h",
+            "Description": "show this help message and exit"
+        },
+        {
+            "Parameter": "--version",
+            "Description": "show program's version number and exit"
+        },
+        {
+            "Parameter": "-i I",
+            "Description": "input fasta file"
+        },
+        {
+            "Parameter": "-f {prot,nucl}",
+            "Description": "format of input [default=\"nucl\"]"
+        },
+        {
+            "Parameter": "-folder FOLDER",
+            "Description": "path to deposit output folder and temporary files, will create if doesn't exist [default= working directory]"
+        },
+        {
+            "Parameter": "-t T",
+            "Description": "number of parallel VIBRANT runs, each occupies 1 CPU [default=1, max of 1 CPU per scaffold]"
+        },
+        {
+            "Parameter": "-l L",
+            "Description": "length in basepairs to limit input sequences [default=1000, can increase but not decrease]"
+        },
+        {
+            "Parameter": "-o O",
+            "Description": "number of ORFs per scaffold to limit input sequences [default=4, can increase but not decrease]"
+        },
+        {
+            "Parameter": "-virome",
+            "Description": "use this setting if dataset is known to be comprised mainly of viruses. More sensitive to viruses, less sensitive to false identifications [default=off]"
+        },
+        {
+            "Parameter": "-no_plot",
+            "Description": "suppress the generation of summary plots [default=off]"
+        },
+        {
+            "Parameter": "-d D",
+            "Description": "path to original \"databases\" directory that contains .HMM files (if moved from default location)"
+        },
+        {
+            "Parameter": "-m M",
+            "Description": "path to original \"files\" directory that contains .tsv and model files (if moved from default location)"
+        }
+    ]
+}

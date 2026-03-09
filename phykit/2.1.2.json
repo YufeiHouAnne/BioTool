@@ -1,0 +1,188 @@
+{
+    "Command": [
+        {
+            "Parameter": "alignment_length (alias: aln_len; al)",
+            "Description": "- calculates alignment length"
+        },
+        {
+            "Parameter": "alignment_length_no_gaps (alias: aln_len_no_gaps; alng)",
+            "Description": "- calculates alignment length after removing sites with gaps"
+        },
+        {
+            "Parameter": "alignment_recoding (alias: aln_recoding, recode)",
+            "Description": "- recode alignments using reduced character schemes"
+        },
+        {
+            "Parameter": "column_score (alias: cs)",
+            "Description": "- calculate column score between a reference and query alignment"
+        },
+        {
+            "Parameter": "compositional_bias_per_site (alias: comp_bias_per_site; cbps)",
+            "Description": "- detects site-wise compositional biases in an alignment"
+        },
+        {
+            "Parameter": "create_concatenation_matrix (alias: create_concat; cc)",
+            "Description": "- create concatenation matrix from a set of alignments"
+        },
+        {
+            "Parameter": "evolutionary_rate_per_site (alias: evo_rate_per_site; erps)",
+            "Description": "- estimate evolutionary per site in an alignment"
+        },
+        {
+            "Parameter": "faidx (alias: get_entry; ge)",
+            "Description": "- extract query fasta entry from multi-fasta file"
+        },
+        {
+            "Parameter": "gc_content (alias: gc)",
+            "Description": "- calculate GC content of a fasta entries or entries thereof"
+        },
+        {
+            "Parameter": "pairwise_identity (alias: pairwise_id, pi)",
+            "Description": "- calculates average pairwise identify among sequences in an alignment file. This is a proxy for evolutionary rate"
+        },
+        {
+            "Parameter": "parsimony_informative_sites (alias: pis)",
+            "Description": "- calculates the number and percentage of parsimony informative sites in an alignment"
+        },
+        {
+            "Parameter": "relative_composition_variability (alias: rel_comp_var, rcv)",
+            "Description": "- calculates relative composition variability in an alignment"
+        },
+        {
+            "Parameter": "relative_composition_variability_taxon (alias: rel_comp_var_taxon, rcvt)",
+            "Description": "- calculates relative composition variability of each taxa in an alignment"
+        },
+        {
+            "Parameter": "rename_fasta_entries (alias: rename_fasta)",
+            "Description": "- rename entries in a fasta file"
+        },
+        {
+            "Parameter": "sum_of_pairs_score (alias: sops; sop)",
+            "Description": "- calculate sum-of-pairs score between a reference and query alignment"
+        },
+        {
+            "Parameter": "thread_dna (alias: pal2nal; p2n)",
+            "Description": "- thread dna sequences over a protein alignment"
+        },
+        {
+            "Parameter": "variable_sites (alias: vs)",
+            "Description": "- calculates the number and percentage of variable sites in an alignment"
+        },
+        {
+            "Parameter": "bipartition_support_stats (alias: bss)",
+            "Description": "- calculates summary statistics for bipartition support"
+        },
+        {
+            "Parameter": "branch_length_multiplier (alias: blm)",
+            "Description": "- multiply all branch lengths by a specified factor"
+        },
+        {
+            "Parameter": "collapse_branches (alias: collapse; cb)",
+            "Description": "- collapses branches according to bipartition support"
+        },
+        {
+            "Parameter": "covarying_evolutionary_rates (alias: cover)",
+            "Description": "- calculates correlation in the evolutionary rate of two trees"
+        },
+        {
+            "Parameter": "degree_of_violation_of_a_molecular_clock (alias: dvmc)",
+            "Description": "- reports the degree of violation of the molecular clock"
+        },
+        {
+            "Parameter": "evolutionary_rate (alias: evo_rate)",
+            "Description": "- reports a tree-based estimation of evolutionary rate for a gene"
+        },
+        {
+            "Parameter": "hidden_paralogy_check (alias: clan_check)",
+            "Description": "- check for monophyly of specific clades of taxa"
+        },
+        {
+            "Parameter": "internal_branch_stats (alias: ibs)",
+            "Description": "- calculates summary statistics for internal branch lengths"
+        },
+        {
+            "Parameter": "internode_labeler (alias: il)",
+            "Description": "- create labels at internodes in a phylogeny"
+        },
+        {
+            "Parameter": "last_common_ancestor_subtree (alias: lca_subtree)",
+            "Description": "- get last common ancestor of a set of taxa"
+        },
+        {
+            "Parameter": "long_branch_score (alias: lb_score; lbs)",
+            "Description": "- calculates lb (long branch) score for taxa in a phylogeny"
+        },
+        {
+            "Parameter": "monophyly_check (alias: is_monophyletic)",
+            "Description": "- determines if a set of tip names are monophyletic"
+        },
+        {
+            "Parameter": "nearest_neighbor_interchange (alias: nni)",
+            "Description": "- make nearest neighbor interchange moves on a tree"
+        },
+        {
+            "Parameter": "patristic_distances (alias: pd)",
+            "Description": "- calculate all pairwise distances between tips in a tree"
+        },
+        {
+            "Parameter": "polytomy_test (alias: polyt_test; polyt; ptt)",
+            "Description": "- conducts a polytomy test using gene support frequencies"
+        },
+        {
+            "Parameter": "print_tree (alias: print; pt)",
+            "Description": "- prints ascii tree"
+        },
+        {
+            "Parameter": "prune_tree (alias: prune)",
+            "Description": "- prune taxa from a phylogeny"
+        },
+        {
+            "Parameter": "rename_tree_tips (alias: rename_tree; rename_tips)",
+            "Description": "- renames tips in a phylogeny according to a file with the desired new tip names"
+        },
+        {
+            "Parameter": "robinson_foulds_distance (alias: rf_distance; rf_dist; rf)",
+            "Description": "- calculates Robinson-Foulds distance between two trees"
+        },
+        {
+            "Parameter": "root_tree (alias: root; rt)",
+            "Description": "- roots tree on user-specified taxa or taxon"
+        },
+        {
+            "Parameter": "spurious_sequence (alias: spurious_seq; ss)",
+            "Description": "- identifies putatively spurious sequences by identifying branch lengths that are atypically long"
+        },
+        {
+            "Parameter": "tip_labels (alias: tree_labels; labels; tl)",
+            "Description": "- print leaf names in a phylogeny"
+        },
+        {
+            "Parameter": "tip_to_tip_distance (alias: t2t_dist; t2t)",
+            "Description": "- calculate tip-to-tip distance in a phylogeny"
+        },
+        {
+            "Parameter": "tip_to_tip_node_distance (alias: t2t_node_dist; t2t_nd)",
+            "Description": "- calculate tip-to-tip node distance in a phylogeny"
+        },
+        {
+            "Parameter": "total_tree_length (alias: tree_len)",
+            "Description": "- calculates total tree length"
+        },
+        {
+            "Parameter": "treeness (alias: tness)",
+            "Description": "- reports treeness or stemminess, a measure of signal-to- noise ratio in a phylogeny"
+        },
+        {
+            "Parameter": "saturation (alias: sat)",
+            "Description": "- calculates saturation by examining the slope of patristic distance and uncorrected distances"
+        },
+        {
+            "Parameter": "treeness_over_rcv (alias: toverr)",
+            "Description": "- calculates treeness/rcv, treeness, and rcv"
+        },
+        {
+            "Parameter": "-h, --help",
+            "Description": "show this help message and exit"
+        }
+    ]
+}

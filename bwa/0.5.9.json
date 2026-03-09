@@ -1,0 +1,56 @@
+{
+    "Command": [
+        {
+            "Parameter": "index",
+            "Description": "index sequences in the FASTA format"
+        },
+        {
+            "Parameter": "aln",
+            "Description": "gapped/ungapped alignment"
+        },
+        {
+            "Parameter": "samse",
+            "Description": "generate alignment (single ended)"
+        },
+        {
+            "Parameter": "sampe",
+            "Description": "generate alignment (paired ended)"
+        },
+        {
+            "Parameter": "bwasw",
+            "Description": "BWA-SW for long queries"
+        },
+        {
+            "Parameter": "fa2pac",
+            "Description": "convert FASTA to PAC format"
+        },
+        {
+            "Parameter": "pac2bwt",
+            "Description": "generate BWT from PAC"
+        },
+        {
+            "Parameter": "pac2bwtgen",
+            "Description": "alternative algorithm for generating BWT"
+        },
+        {
+            "Parameter": "bwtupdate",
+            "Description": "update .bwt to the new format"
+        },
+        {
+            "Parameter": "pac_rev",
+            "Description": "generate reverse PAC"
+        },
+        {
+            "Parameter": "bwt2sa",
+            "Description": "generate SA from BWT and Occ"
+        },
+        {
+            "Parameter": "pac2cspac",
+            "Description": "convert PAC to color-space PAC"
+        },
+        {
+            "Parameter": "stdsw",
+            "Description": "standard SW/NW alignment"
+        }
+    ]
+}

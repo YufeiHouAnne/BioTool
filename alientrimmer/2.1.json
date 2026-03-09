@@ -1,0 +1,64 @@
+{
+    "Command": [
+        {
+            "Parameter": "-i <infile>",
+            "Description": "[SE] FASTQ-formatted input file; filename should end with .gz when gzipped"
+        },
+        {
+            "Parameter": "-1 <infile>",
+            "Description": "[PE] FASTQ-formatted R1 input file; filename should end with .gz when gzipped"
+        },
+        {
+            "Parameter": "-2 <infile>",
+            "Description": "[PE] FASTQ-formatted R2 input file; filename should end with .gz when gzipped"
+        },
+        {
+            "Parameter": "-a <infile>",
+            "Description": "[SE/PE] input file name containing alien sequence(s); one line per sequence; lines starting with '>', '%' or '#' are not considered"
+        },
+        {
+            "Parameter": "--a1 <infile>",
+            "Description": "[PE] same as -a for only R1 reads"
+        },
+        {
+            "Parameter": "--a2 <infile>",
+            "Description": "[PE] same as -a for only R2 reads"
+        },
+        {
+            "Parameter": "-o <name>",
+            "Description": "outfile basename: [SE] <name>.fastq[.gz] or [PE] <name>.{1,2,S}.fastq[.gz]; .gz is added when using option -z"
+        },
+        {
+            "Parameter": "-k [5-15]",
+            "Description": "k-mer length k for alien sequence occurence searching; must lie between 5 and 15 (default: 10)"
+        },
+        {
+            "Parameter": "-q [0-40]",
+            "Description": "Phred quality score cutoff to define low-quality bases; must lie between 0 and 40 (default: 13)"
+        },
+        {
+            "Parameter": "-m <int>",
+            "Description": "maximum no. allowed successive non-troublesome bases in the 5'/3' regions to be trimmed (default: k-1)"
+        },
+        {
+            "Parameter": "-l <int>",
+            "Description": "minimum allowed read length (default: 50)"
+        },
+        {
+            "Parameter": "-p [0-100]",
+            "Description": "maximum allowed percentage of low-quality bases per read (default: 50)"
+        },
+        {
+            "Parameter": "--p64",
+            "Description": "Phred+64 FASTQ input file(s) (default: Phred+33)"
+        },
+        {
+            "Parameter": "-z",
+            "Description": "gzipped output files (default: not set)"
+        },
+        {
+            "Parameter": "-v",
+            "Description": "verbose mode (default: not set)"
+        }
+    ]
+}

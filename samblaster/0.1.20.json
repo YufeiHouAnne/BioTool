@@ -1,0 +1,64 @@
+{
+    "Command": [
+        {
+            "Parameter": "-i --input",
+            "Description": "Input sam file [stdin]."
+        },
+        {
+            "Parameter": "-o --output",
+            "Description": "Output sam file for all input alignments [stdout]."
+        },
+        {
+            "Parameter": "-d --discordantFile",
+            "Description": "Output discordant read pairs to this file. [no discordant file output]"
+        },
+        {
+            "Parameter": "-s --splitterFile",
+            "Description": "Output split reads to this file abiding by paramaters below. [no splitter file output]"
+        },
+        {
+            "Parameter": "-u --unmappedFile",
+            "Description": "Output unmapped/clipped reads as FASTQ to this file abiding by parameters below. [no unmapped file output]. Requires soft clipping in input file. Will output FASTQ if QUAL information available, otherwise FASTA."
+        },
+        {
+            "Parameter": "-a --acceptDupMarks",
+            "Description": "Accept duplicate marks already in input file instead of looking for duplicates in the input."
+        },
+        {
+            "Parameter": "-e --excludeDups",
+            "Description": "Exclude reads marked as duplicates from discordant, splitter, and/or unmapped file."
+        },
+        {
+            "Parameter": "-r --removeDups",
+            "Description": "Remove duplicates reads from all output files. (Implies --excludeDups)."
+        },
+        {
+            "Parameter": "--addMateTags",
+            "Description": "Add MC and MQ tags to all output paired-end SAM lines."
+        },
+        {
+            "Parameter": "--maxSplitCount",
+            "Description": "Maximum number of split alignments for a read to be included in splitter file. [2]"
+        },
+        {
+            "Parameter": "--maxUnmappedBases",
+            "Description": "Maximum number of un-aligned bases between two alignments to be included in splitter file. [50]"
+        },
+        {
+            "Parameter": "--minIndelSize",
+            "Description": "Minimum structural variant feature size for split alignments to be included in splitter file. [50]"
+        },
+        {
+            "Parameter": "--minNonOverlap",
+            "Description": "Minimum non-overlaping base pairs between two alignments for a read to be included in splitter file. [20]"
+        },
+        {
+            "Parameter": "--minClipSize",
+            "Description": "Minumum number of bases a mapped read must be clipped to be included in unmapped file. [20]"
+        },
+        {
+            "Parameter": "-q --quiet",
+            "Description": "Output fewer statistics."
+        }
+    ]
+}

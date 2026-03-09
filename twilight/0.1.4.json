@@ -1,0 +1,144 @@
+{
+    "Command": [
+        {
+            "Parameter": "-t [ --tree ] arg",
+            "Description": "Guide Tree - Newick format (required if building MSA from raw sequences)."
+        },
+        {
+            "Parameter": "-i [ --sequences ] arg",
+            "Description": "Input tip sequences - Fasta format (required if building MSA from raw sequences)."
+        },
+        {
+            "Parameter": "-f [ --files ] arg",
+            "Description": "Path to the directory containing all MSA files. MSA files - Fasta format."
+        },
+        {
+            "Parameter": "-o [ --output ] arg",
+            "Description": "Output file name (required)."
+        },
+        {
+            "Parameter": "-C [ --cpu ] arg",
+            "Description": "Number of CPU cores. Default: all available cores."
+        },
+        {
+            "Parameter": "-G [ --gpu ] arg",
+            "Description": "Number of GPUs. Default: all available GPUs."
+        },
+        {
+            "Parameter": "--gpu-index arg",
+            "Description": "Specify the GPU to be used, separated by commas. Ex. 0,2,3"
+        },
+        {
+            "Parameter": "-m [ --max-subtree ] arg",
+            "Description": "Maximum number of leaves in a subtree."
+        },
+        {
+            "Parameter": "-g [ --max-group ] arg",
+            "Description": "Maximum number of leaves in a group within a subtree, used for performing transitivity merger in a subtree."
+        },
+        {
+            "Parameter": "-d [ --temp-dir ] arg",
+            "Description": "Directory for storing temporary files."
+        },
+        {
+            "Parameter": "-r [ --remove-gappy ] arg (=0.949999988)",
+            "Description": "Threshold for removing gappy columns. Set to 1 to disable this feature."
+        },
+        {
+            "Parameter": "--type arg",
+            "Description": "Data type. n: nucleotide, p: protein. Will be automatically inferred if not provided."
+        },
+        {
+            "Parameter": "-w [ --wildcard ]",
+            "Description": "Treat unknown or ambiguous bases as wildcards and align them to usual letters."
+        },
+        {
+            "Parameter": "-v [ --verbose ]",
+            "Description": "Print out every detail process."
+        },
+        {
+            "Parameter": "-p [ --psgop ] arg (=y)",
+            "Description": "y: Enable, n: Disable position-specific gap open penalty."
+        },
+        {
+            "Parameter": "--match arg (=18)",
+            "Description": "Match score."
+        },
+        {
+            "Parameter": "--mismatch arg (=-8)",
+            "Description": "Mismatch penalty for transversions."
+        },
+        {
+            "Parameter": "--transition arg (=-4)",
+            "Description": "Score for transitions"
+        },
+        {
+            "Parameter": "--gap-open arg (=-50)",
+            "Description": "Gap-Open penalty"
+        },
+        {
+            "Parameter": "--gap-extend arg (=-5)",
+            "Description": "Gap-Extend penalty"
+        },
+        {
+            "Parameter": "--gap-ends arg",
+            "Description": "Gap penalty at ends, default set to the same as the gap extension penalty."
+        },
+        {
+            "Parameter": "--xdrop arg (=600)",
+            "Description": "X-drop value (scale). The actual X-drop will be multiplied by the gap-extend penalty."
+        },
+        {
+            "Parameter": "-x [ --matrix ] arg",
+            "Description": "Use a user-defined substitution matrix."
+        },
+        {
+            "Parameter": "--output-type arg (=FASTA)",
+            "Description": "FASTA or CIGAR, CIGAR stands for CIGAR-like compressed format."
+        },
+        {
+            "Parameter": "--merge arg (=p)",
+            "Description": "t: Transitivity merger, p: Progressive alignment."
+        },
+        {
+            "Parameter": "-k [ --keep-temp ]",
+            "Description": "Keep the temporary directory."
+        },
+        {
+            "Parameter": "-s [ --sum-of-pairs-score ]",
+            "Description": "Calculate the sum-of-pairs score after the alignment."
+        },
+        {
+            "Parameter": "--no-align-gappy",
+            "Description": "Do not align gappy columns. This will create a longer MSA (larger file)."
+        },
+        {
+            "Parameter": "--length-deviation arg",
+            "Description": "Sequences whose lengths deviate from the average by more than the specified fraction will be deferred or excluded."
+        },
+        {
+            "Parameter": "--max-ambig arg (=0.100000001)",
+            "Description": "Sequences with an ambiguous character proportion exceeding the specified threshold will be deferred or excluded."
+        },
+        {
+            "Parameter": "--filter",
+            "Description": "Exclude sequences with high ambiguity or length deviation."
+        },
+        {
+            "Parameter": "--check",
+            "Description": "Check the final alignment. Sequences with no legal alignment will be displayed."
+        },
+        {
+            "Parameter": "--cpu-only",
+            "Description": "Run the program only on CPU."
+        },
+        {
+            "Parameter": "-h [ --help ]",
+            "Description": "Print help messages"
+        },
+        {
+            "Parameter": "--version",
+            "Description": "Show program version"
+        }
+    ]
+}

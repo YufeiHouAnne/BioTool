@@ -1,0 +1,308 @@
+{
+    "Command": [
+        {
+            "Parameter": "-h, -help",
+            "Description": "Print this message"
+        },
+        {
+            "Parameter": "-v, -version",
+            "Description": "Print out the version number"
+        },
+        {
+            "Parameter": "-memory <memsize>",
+            "Description": "allocates <memsize> megabytes of memory (default 512)"
+        },
+        {
+            "Parameter": "-n, -nogui",
+            "Description": "Command line output only"
+        },
+        {
+            "Parameter": "-q, -quiet",
+            "Description": "Quiet mode- doesnt print any warnings or information to screen"
+        },
+        {
+            "Parameter": "-log <filename>",
+            "Description": "Specify a logfile name (defaults to haploview.log if no name specified)"
+        },
+        {
+            "Parameter": "-out <fileroot>",
+            "Description": "Specify a fileroot to be used for all output files"
+        },
+        {
+            "Parameter": "-pedfile <pedfile>",
+            "Description": "Specify an input file (or http:// location) in pedigree file format"
+        },
+        {
+            "Parameter": "-hapmap <hapmapfile>",
+            "Description": "Specify an input file (or http:// location) in HapMap format"
+        },
+        {
+            "Parameter": "-phasedhmpdata <phasedfile>",
+            "Description": "Specify a HapMap PHASE data file (or http:// location)"
+        },
+        {
+            "Parameter": "-phasedhmpsample <samplefile>",
+            "Description": "Specify a HapMap PHASE sample file (or http:// location)"
+        },
+        {
+            "Parameter": "-phasedhmplegend <legendfile>",
+            "Description": "Specify a HapMap PHASE legend file (or http:// location)"
+        },
+        {
+            "Parameter": "-gzip",
+            "Description": "Indicates that phased input files use GZIP compression"
+        },
+        {
+            "Parameter": "-hapmapDownload",
+            "Description": "Specify a phased HapMap download"
+        },
+        {
+            "Parameter": "-haps <hapsfile>",
+            "Description": "Specify an input file (or http:// location) in .haps format"
+        },
+        {
+            "Parameter": "-info <infofile>",
+            "Description": "Specify a marker info file (or http:// location)"
+        },
+        {
+            "Parameter": "-plink <plinkfile>",
+            "Description": "Specify a PLINK or other results file (or http:// location)"
+        },
+        {
+            "Parameter": "-map <mapfile>",
+            "Description": "Specify a map file or binary map file (or http:// location)"
+        },
+        {
+            "Parameter": "-nonSNP",
+            "Description": "Specify that the accompanying PLINK file is non-SNP based output"
+        },
+        {
+            "Parameter": "-selectCols",
+            "Description": "Activate the preloading column filter for PLINK loads"
+        },
+        {
+            "Parameter": "-batch <batchfile>",
+            "Description": "Batch mode. Each line in batch file should contain a genotype file followed by an optional info file, separated by a space."
+        },
+        {
+            "Parameter": "-blocks <blockfile>",
+            "Description": "Blocks file (or http:// location), one block per line, will force output for these blocks"
+        },
+        {
+            "Parameter": "-track <trackfile>",
+            "Description": "Specify an input analysis track file (or http:// location)"
+        },
+        {
+            "Parameter": "-excludeMarkers <markers>",
+            "Description": "Specify markers (in range 1-N where N is total number of markers) to be skipped for all analyses. Format: 1,2,5..12"
+        },
+        {
+            "Parameter": "-skipcheck",
+            "Description": "Skips the various genotype file checks"
+        },
+        {
+            "Parameter": "-chromosome <1-22,X,Y>",
+            "Description": "Specifies the chromosome for this file or download"
+        },
+        {
+            "Parameter": "-panel <CEU,YRI,CHB+JPT>",
+            "Description": "Specifies the analysis panel for this HapMap download"
+        },
+        {
+            "Parameter": "-startpos <integer>",
+            "Description": "Specifies the start position in kb for this HapMap download"
+        },
+        {
+            "Parameter": "-endpos <integer>",
+            "Description": "Specifies the end position in kb for this HapMap download"
+        },
+        {
+            "Parameter": "-release <16a,21,22>",
+            "Description": "Specifies the HapMap phase for this HapMap download (defaults to 21)"
+        },
+        {
+            "Parameter": "-dprime",
+            "Description": "Outputs LD text to <fileroot>.LD"
+        },
+        {
+            "Parameter": "-png",
+            "Description": "Outputs LD display to <fileroot>.LD.PNG"
+        },
+        {
+            "Parameter": "-compressedpng",
+            "Description": "Outputs compressed LD display to <fileroot>.LD.PNG"
+        },
+        {
+            "Parameter": "-svg",
+            "Description": "Outputs svg format LD display to <fileroot>.LD.SVG"
+        },
+        {
+            "Parameter": "-infoTrack",
+            "Description": "Downloads and displays HapMap info track on PNG image output"
+        },
+        {
+            "Parameter": "-ldcolorscheme <argument>",
+            "Description": "Specify an LD color scheme. <argument> should be one of: DEFAULT, RSQ, DPALT, GAB, GAM"
+        },
+        {
+            "Parameter": "-ldvalues <DPRIME,RSQ,NONE>",
+            "Description": "Specify what to print in LD image output. default is DPrime"
+        },
+        {
+            "Parameter": "-check",
+            "Description": "Outputs marker checks to <fileroot>.CHECK note: -dprime and -check default to no blocks output. Use -blockoutput to also output blocks"
+        },
+        {
+            "Parameter": "-indcheck",
+            "Description": "Outputs genotype percent per individual to <fileroot>.INDCHECK"
+        },
+        {
+            "Parameter": "-mendel",
+            "Description": "Outputs Mendel error information to <fileroot>.MENDEL"
+        },
+        {
+            "Parameter": "-malehets",
+            "Description": "Outputs male heterozygote information to <fileroot>.MALEHETS"
+        },
+        {
+            "Parameter": "-blockoutput <GAB,GAM,SPI,ALL>",
+            "Description": "Output type. Gabriel, 4 gamete, spine output or all 3. default is Gabriel."
+        },
+        {
+            "Parameter": "-blockCutHighCI <thresh>",
+            "Description": "Gabriel 'Strong LD' high confidence interval D' cutoff."
+        },
+        {
+            "Parameter": "-blockCutLowCI <thresh>",
+            "Description": "Gabriel 'Strong LD' low confidence interval D' cutoff."
+        },
+        {
+            "Parameter": "-blockMAFThresh <thresh>",
+            "Description": "Gabriel MAF threshold."
+        },
+        {
+            "Parameter": "-blockRecHighCI <thresh>",
+            "Description": "Gabriel recombination high confidence interval D' cutoff."
+        },
+        {
+            "Parameter": "-blockInformFrac <thresh>",
+            "Description": "Gabriel fraction of informative markers required to be in LD."
+        },
+        {
+            "Parameter": "-block4GamCut <thresh>",
+            "Description": "4 Gamete block cutoff for frequency of 4th pairwise haplotype."
+        },
+        {
+            "Parameter": "-blockSpineDP <thresh>",
+            "Description": "Solid Spine blocks D' cutoff for 'Strong LD"
+        },
+        {
+            "Parameter": "-maxdistance <distance>",
+            "Description": "Maximum comparison distance in kilobases (integer). Default is 500"
+        },
+        {
+            "Parameter": "-hapthresh <frequency>",
+            "Description": "Only output haps with at least this frequency"
+        },
+        {
+            "Parameter": "-spacing <threshold>",
+            "Description": "Proportional spacing of markers in LD display. <threshold> is a value between 0 (no spacing) and 1 (max spacing). Default is 0"
+        },
+        {
+            "Parameter": "-minMAF <threshold>",
+            "Description": "Minimum minor allele frequency to include a marker. <threshold> is a value between 0 and 0.5. Default is .001"
+        },
+        {
+            "Parameter": "-maxMendel <integer>",
+            "Description": "Markers with more than <integer> Mendel errors will be excluded. Default is 1."
+        },
+        {
+            "Parameter": "-minGeno <threshold>",
+            "Description": "Exclude markers with less than <threshold> valid data. <threshold> is a value between 0 and 1. Default is .75"
+        },
+        {
+            "Parameter": "-hwcutoff <threshold>",
+            "Description": "Exclude markers with a HW p-value smaller than <threshold>. <threshold> is a value between 0 and 1. Default is .001"
+        },
+        {
+            "Parameter": "-missingCutoff <threshold>",
+            "Description": "Exclude individuals with more than <threshold> fraction missing data. <threshold> is a value between 0 and 1. Default is .5"
+        },
+        {
+            "Parameter": "-assocCC",
+            "Description": "Outputs case control association results to <fileroot>.ASSOC and <fileroot>.HAPASSOC"
+        },
+        {
+            "Parameter": "-assocTDT",
+            "Description": "Outputs trio association results to <fileroot>.ASSOC and <fileroot>.HAPASSOC"
+        },
+        {
+            "Parameter": "-customAssoc <file>",
+            "Description": "Loads a set of custom tests for association."
+        },
+        {
+            "Parameter": "-permtests <numtests>",
+            "Description": "Performs <numtests> permutations on default association tests (or custom tests if a custom association file is specified) and writes to <fileroot>.PERMUT"
+        },
+        {
+            "Parameter": "-pairwiseTagging",
+            "Description": "Generates pairwise tagging information in <fileroot>.TAGS and .TESTS"
+        },
+        {
+            "Parameter": "-aggressiveTagging",
+            "Description": "As above but generates 2-marker haplotype tags unless specified otherwise by -aggressiveNumMarkers"
+        },
+        {
+            "Parameter": "-aggressiveNumMarkers <2,3>",
+            "Description": "Specifies whether to use 2-marker haplotype tags or 2 and 3-marker haplotype tags."
+        },
+        {
+            "Parameter": "-maxNumTags <n>",
+            "Description": "Only selects <n> best tags."
+        },
+        {
+            "Parameter": "-dontaddtags",
+            "Description": "Only uses forced in tags."
+        },
+        {
+            "Parameter": "-includeTags <markers>",
+            "Description": "Forces in a comma separated list of marker names as tags."
+        },
+        {
+            "Parameter": "-includeTagsFile <file>",
+            "Description": "Forces in a file (or http:// location) of one marker name per line as tags."
+        },
+        {
+            "Parameter": "-excludeTags <markers>",
+            "Description": "Excludes a comma separated list of marker names from being used as tags."
+        },
+        {
+            "Parameter": "-excludeTagsFile <file>",
+            "Description": "Excludes a file (or http:// location) of one marker name per line from being used as tags."
+        },
+        {
+            "Parameter": "-captureAlleles <file>",
+            "Description": "Capture only the alleles contained in a file (or http:// location) of one marker name per line."
+        },
+        {
+            "Parameter": "-designScores <file>",
+            "Description": "Specify design scores in a file (or http:// location) of one marker name and one score per line"
+        },
+        {
+            "Parameter": "-mindesignscores <threshold>",
+            "Description": "Specify a minimum design score threshold."
+        },
+        {
+            "Parameter": "-mintagdistance <distance>",
+            "Description": "Specify a Minimum distance in bases between picked tags."
+        },
+        {
+            "Parameter": "-taglodcutoff <thresh>",
+            "Description": "Tagger LOD cutoff for creating multimarker tag haplotypes."
+        },
+        {
+            "Parameter": "-tagrsqcutoff <thresh>",
+            "Description": "Tagger r^2 cutoff."
+        }
+    ]
+}

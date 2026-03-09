@@ -1,0 +1,40 @@
+{
+    "Command": [
+        {
+            "Parameter": "<ASSEMBLY>",
+            "Description": "Assembly to polish (one file in FASTA format)"
+        },
+        {
+            "Parameter": "<SAM>...",
+            "Description": "Short read alignments (one or more files in SAM format)"
+        },
+        {
+            "Parameter": "-d, --min_depth <MIN_DEPTH>",
+            "Description": "A base must occur at least this many times in the pileup to be considered valid"
+        },
+        {
+            "Parameter": "--debug <DEBUG>",
+            "Description": "Optional file to store per-base information for debugging purposes"
+        },
+        {
+            "Parameter": "-h, --help",
+            "Description": "Print help information"
+        },
+        {
+            "Parameter": "-i, --fraction_invalid <FRACTION_INVALID>",
+            "Description": "A base must make up less than this fraction of the read depth to be considered invalid"
+        },
+        {
+            "Parameter": "-m, --max_errors <MAX_ERRORS>",
+            "Description": "Ignore alignments with more than this many mismatches and indels"
+        },
+        {
+            "Parameter": "-v, --fraction_valid <FRACTION_VALID>",
+            "Description": "A base must make up at least this fraction of the read depth to be considered valid"
+        },
+        {
+            "Parameter": "-V, --version",
+            "Description": "Print version information"
+        }
+    ]
+}

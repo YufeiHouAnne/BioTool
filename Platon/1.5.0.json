@@ -1,0 +1,44 @@
+{
+    "Command": [
+        {
+            "Parameter": "<genome>",
+            "Description": "draft genome in fasta format"
+        },
+        {
+            "Parameter": "-h, --help",
+            "Description": "show this help message and exit"
+        },
+        {
+            "Parameter": "--db, -d DB",
+            "Description": "database path (default = <platon_path>/db)"
+        },
+        {
+            "Parameter": "--mode, -m {sensitivity,accuracy,specificity}",
+            "Description": "applied filter mode: sensitivity: RDS only (>= 95% sensitivity); specificity: RDS only (>=99.9% specificity); accuracy: RDS & characterization heuristics (highest accuracy) (default = accuracy)"
+        },
+        {
+            "Parameter": "--characterize, -c",
+            "Description": "deactivate filters; characterize all contigs"
+        },
+        {
+            "Parameter": "--output, -o OUTPUT",
+            "Description": "output directory (default = current working directory)"
+        },
+        {
+            "Parameter": "--prefix, -p PREFIX",
+            "Description": "file prefix (default = input file name)"
+        },
+        {
+            "Parameter": "--threads, -t THREADS",
+            "Description": "number of threads to use (default = number of available CPUs)"
+        },
+        {
+            "Parameter": "--verbose, -v",
+            "Description": "print verbose information"
+        },
+        {
+            "Parameter": "--version, -V",
+            "Description": "show program's version number and exit"
+        }
+    ]
+}

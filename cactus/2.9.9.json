@@ -1,0 +1,436 @@
+{
+    "Command": [
+        {
+            "Parameter": "seqFile",
+            "Description": "Seq file"
+        },
+        {
+            "Parameter": "outputHal",
+            "Description": "Output HAL file"
+        },
+        {
+            "Parameter": "-h, --help",
+            "Description": "show this help message and exit"
+        },
+        {
+            "Parameter": "--configFile CONFIGFILE",
+            "Description": "Specify cactus configuration file (default: /home/houyufei/miniconda3/envs/tmp_cactus_f6d4bb20/lib/python3.12/site-packages/cactus/cactus_progressive_config.xml)"
+        },
+        {
+            "Parameter": "--root ROOT",
+            "Description": "Name of ancestral node (which must appear in NEWICK tree in <seqfile>) to use as a root for the alignment. Any genomes not below this node in the tree may be used as outgroups but will never appear in the output. If no root is specifed then the root of the tree is used. (default: None)"
+        },
+        {
+            "Parameter": "--latest",
+            "Description": "Use the latest version of the docker container rather than pulling one matching this version of cactus (default: False)"
+        },
+        {
+            "Parameter": "--containerImage CONTAINERIMAGE",
+            "Description": "Use the the specified pre-built containter image rather than pulling one from quay.io (default: None)"
+        },
+        {
+            "Parameter": "--binariesMode {docker,local,singularity}",
+            "Description": "The way to run the Cactus binaries (default: None)"
+        },
+        {
+            "Parameter": "--gpu [GPU]",
+            "Description": "toggle on GPU-enabled lastz, and specify number of GPUs (all available if no value provided) (default: None)"
+        },
+        {
+            "Parameter": "--lastzCores LASTZCORES",
+            "Description": "Number of cores for each lastz/segalign job, only relevant when running with --gpu (default: None)"
+        },
+        {
+            "Parameter": "--lastzMemory LASTZMEMORY",
+            "Description": "Memory in bytes for each lastz/segalign job (defaults to an estimate based on the input data size). Standard suffixes like K, Ki, M, Mi, G or Gi are supported (default=bytes)) (default: None)"
+        },
+        {
+            "Parameter": "--fastga",
+            "Description": "[EXPERIMENTAL] use FastGA instead of lastz (default: False)"
+        },
+        {
+            "Parameter": "--consCores CONSCORES",
+            "Description": "Number of cores for each cactus_consolidated job (defaults to all available / maxCores on single_machine) (default: None)"
+        },
+        {
+            "Parameter": "--consMemory CONSMEMORY",
+            "Description": "Memory in bytes for each cactus_consolidated job (defaults to an estimate based on the input data size). Standard suffixes like K, Ki, M, Mi, G or Gi are supported (default=bytes)) (default: None)"
+        },
+        {
+            "Parameter": "--intermediateResultsUrl INTERMEDIATERESULTSURL",
+            "Description": "URL prefix to save intermediate results like DB dumps to (e.g. prefix-dump-caf, prefix-dump-avg, etc.) (default: None)"
+        },
+        {
+            "Parameter": "--skipPreprocessor",
+            "Description": "Do not run any preprocessor jobs (default: False)"
+        },
+        {
+            "Parameter": "--maxOutgroups MAXOUTGROUPS",
+            "Description": "Number of outgroups to use for each alignment. Overrides `max_num_outgroups` from the config XML. Using many outgroups can significantly increase alignment time, especially around long branchecs. (default: None)"
+        },
+        {
+            "Parameter": "--chromInfo CHROMINFO",
+            "Description": "Two-column file mapping genome (col 1) to comma- separated list of sex chromosomes. This information will be used to guide outgroup selection so that, where possible, all chromosomes are present in at least one outgroup. (default: None)"
+        },
+        {
+            "Parameter": "--config PATH",
+            "Description": "Get options from a config file. (default: None)"
+        },
+        {
+            "Parameter": "--logCritical",
+            "Description": "Turn on loglevel Critical. Default: INFO. (default: INFO)"
+        },
+        {
+            "Parameter": "--logError",
+            "Description": "Turn on loglevel Error. Default: INFO. (default: INFO)"
+        },
+        {
+            "Parameter": "--logWarning",
+            "Description": "Turn on loglevel Warning. Default: INFO. (default: INFO)"
+        },
+        {
+            "Parameter": "--logDebug",
+            "Description": "Turn on loglevel Debug. Default: INFO. (default: INFO)"
+        },
+        {
+            "Parameter": "--logInfo",
+            "Description": "Turn on loglevel Info. Default: INFO. (default: INFO)"
+        },
+        {
+            "Parameter": "--logOff",
+            "Description": "Same as --logCRITICAL. (default: INFO)"
+        },
+        {
+            "Parameter": "--logLevel {Critical,Error,Warning,Debug,Info,critical,error,warning,debug,info,CRITICAL,ERROR,WARNING,DEBUG,INFO}",
+            "Description": "Set the log level. Default: INFO. Options: ['Critical', 'Error', 'Warning', 'Debug', 'Info', 'critical', 'error', 'warning', 'debug', 'info', 'CRITICAL', 'ERROR', 'WARNING', 'DEBUG', 'INFO']. (default: INFO)"
+        },
+        {
+            "Parameter": "--logFile LOGFILE",
+            "Description": "File to log in. (default: None)"
+        },
+        {
+            "Parameter": "--rotatingLogging",
+            "Description": "Turn on rotating logging, which prevents log files from getting too big. (default: False)"
+        },
+        {
+            "Parameter": "--logColors BOOL",
+            "Description": "Enable or disable colored logging. Default: True"
+        },
+        {
+            "Parameter": "jobStore",
+            "Description": "The location of the job store for the workflow. A job store holds persistent information about the jobs, stats, and files in a workflow. If the workflow is run with a distributed batch system, the job store must be accessible by all worker nodes. Depending on the desired job store implementation, the location should be formatted according to one of the following schemes: file:<path> where <path> points to a directory on the file system aws:<region>:<prefix> where <region> is the name of an AWS region like us- west-2 and <prefix> will be prepended to the names of any top-level AWS resources in use by job store, e.g. S3 buckets. google:<project_id>:<prefix> TODO: explain For backwards compatibility, you may also specify ./foo (equivalent to file:./foo or just file:foo) or /bar (equivalent to file:/bar)."
+        },
+        {
+            "Parameter": "--workDir PATH",
+            "Description": "Absolute path to directory where temporary files generated during the Toil run should be placed. Standard output and error from batch system jobs (unless --noStdOutErr is set) will be placed in this directory. A cache directory may be placed in this directory. Temp files and folders will be placed in a directory toil-<workflowID> within workDir. The workflowID is generated by Toil and will be reported in the workflow logs. Default is determined by the variables (TMPDIR, TEMP, TMP) via mkdtemp. This directory needs to exist on all machines running jobs; if capturing standard output and error from batch system jobs is desired, it will generally need to be on a shared file system. When sharing a cache between containers on a host, this directory must be shared between the containers. [env var: TOIL_WORKDIR] (default: None)"
+        },
+        {
+            "Parameter": "--coordinationDir PATH",
+            "Description": "Absolute path to directory where Toil will keep state and lock files.When sharing a cache between containers on a host, this directory must be shared between the containers. [env var: TOIL_COORDINATION_DIR] (default: None)"
+        },
+        {
+            "Parameter": "--noStdOutErr",
+            "Description": "Do not capture standard output and error from batch system jobs. (default: False)"
+        },
+        {
+            "Parameter": "--stats",
+            "Description": "Records statistics about the toil workflow to be used by 'toil stats'. (default: False)"
+        },
+        {
+            "Parameter": "--clean {always,onError,never,onSuccess}",
+            "Description": "Determines the deletion of the jobStore upon completion of the program. Choices: ['always', 'onError', 'never', 'onSuccess']. The --stats option requires information from the jobStore upon completion so the jobStore will never be deleted with that flag. If you wish to be able to restart the run, choose 'never' or 'onSuccess'. Default is 'never' if stats is enabled, and 'onSuccess' otherwise. (default: onSuccess)"
+        },
+        {
+            "Parameter": "--cleanWorkDir {always,onError,never,onSuccess}",
+            "Description": "Determines deletion of temporary worker directory upon completion of a job. Choices: ['always', 'onError', 'never', 'onSuccess']. Default = always. WARNING: This option should be changed for debugging only. Running a full pipeline with this option could fill your disk with excessive intermediate data. (default: always)"
+        },
+        {
+            "Parameter": "--clusterStats [OPT_PATH]",
+            "Description": "If enabled, writes out JSON resource usage statistics to a file. The default location for this file is the current working directory, but an absolute path can also be passed to specify where this file should be written. This options only applies when using scalable batch systems. (default: None)"
+        },
+        {
+            "Parameter": "--restart",
+            "Description": "If --restart is specified then will attempt to restart existing workflow at the location pointed to by the --jobStore option. Will raise an exception if the workflow does not exist (default: False)"
+        },
+        {
+            "Parameter": "--batchSystem {aws_batch,single_machine,grid_engine,lsf,mesos,slurm,torque,htcondor,kubernetes}",
+            "Description": "The type of batch system to run the job(s) with, currently can be one of aws_batch, single_machine, grid_engine, lsf, mesos, slurm, torque, htcondor, kubernetes. Default = single_machine (default: single_machine)"
+        },
+        {
+            "Parameter": "--disableHotDeployment",
+            "Description": "Hot-deployment was renamed to auto-deployment. Option now redirects to --disableAutoDeployment. Left in for backwards compatibility. (default: False)"
+        },
+        {
+            "Parameter": "--disableAutoDeployment DISABLEAUTODEPLOYMENT",
+            "Description": "Should auto-deployment of Toil Python workflows be deactivated? If True, the workflow's Python code should be present at the same location on all workers. Default = False. (default: False)"
+        },
+        {
+            "Parameter": "--maxJobs MAX_JOBS",
+            "Description": "Specifies the maximum number of jobs to submit to the backing scheduler at once. Not supported on Mesos or AWS Batch. Use 0 for unlimited. Defaults to unlimited. (default: 9223372036854775807)"
+        },
+        {
+            "Parameter": "--maxLocalJobs MAX_LOCAL_JOBS",
+            "Description": "Specifies the maximum number of housekeeping jobs to run sumultaneously on the local system. Use 0 for unlimited. Defaults to the number of local cores (160). (default: None)"
+        },
+        {
+            "Parameter": "--manualMemArgs",
+            "Description": "Do not add the default arguments: 'hv=MEMORY' & 'h_vmem=MEMORY' to the qsub call, and instead rely on TOIL_GRIDGENGINE_ARGS to supply alternative arguments. Requires that TOIL_GRIDGENGINE_ARGS be set. (default: False)"
+        },
+        {
+            "Parameter": "--runLocalJobsOnWorkers, --runCwlInternalJobsOnWorkers",
+            "Description": "Whether to run jobs marked as local (e.g. CWLScatter) on the worker nodes instead of the leader node. If false (default), then all such jobs are run on the leader node. Setting this to true can speed up CWL pipelines for very large workflows with many sub- workflows and/or scatters, provided that the worker pool is large enough. (default: False)"
+        },
+        {
+            "Parameter": "--coalesceStatusCalls",
+            "Description": "Ask for job statuses from the batch system in a batch. Deprecated; now always enabled where supported. (default: True)"
+        },
+        {
+            "Parameter": "--statePollingWait STATEPOLLINGWAIT",
+            "Description": "Time, in seconds, to wait before doing a scheduler query for job state. Return cached results if within the waiting period. Only works for grid engine batch systems such as gridengine, htcondor, torque, slurm, and lsf. (default: None)"
+        },
+        {
+            "Parameter": "--statePollingTimeout STATE_POLLING_TIMEOUT",
+            "Description": "Time, in seconds, to retry against a broken scheduler. Only works for grid engine batch systems such as gridengine, htcondor, torque, slurm, and lsf. (default: 1200)"
+        },
+        {
+            "Parameter": "--batchLogsDir BATCH_LOGS_DIR",
+            "Description": "Directory to tell the backing batch system to log into. Should be available on both the leader and the workers, if the backing batch system writes logs to the worker machines' filesystems, as many HPC schedulers do. If unset, the Toil work directory will be used. Only works for grid engine batch systems such as gridengine, htcondor, torque, slurm, and lsf. [env var: TOIL_BATCH_LOGS_DIR] (default: None)"
+        },
+        {
+            "Parameter": "--scale SCALE",
+            "Description": "A scaling factor to change the value of all submitted tasks's submitted cores. Used in the single_machine batch system. Useful for running workflows on smaller machines than they were designed for, by setting a value less than 1. (default: 1)"
+        },
+        {
+            "Parameter": "--dont_allocate_mem",
+            "Description": "A flag that can block allocating memory with '--mem' for job submissions on SLURM since some system servers may reject any job request that explicitly specifies the memory allocation. The default is to always allocate memory. (default: True)"
+        },
+        {
+            "Parameter": "--allocate_mem",
+            "Description": "A flag that can block allocating memory with '--mem' for job submissions on SLURM since some system servers may reject any job request that explicitly specifies the memory allocation. The default is to always allocate memory. (default: True)"
+        },
+        {
+            "Parameter": "--kubernetesHostPath KUBERNETES_HOST_PATH",
+            "Description": "Path on Kubernetes hosts to use as shared inter-pod temp directory. (default: None) [env var: TOIL_KUBERNETES_HOST_PATH]"
+        },
+        {
+            "Parameter": "--kubernetesOwner KUBERNETES_OWNER",
+            "Description": "Username to mark Kubernetes jobs with. If the provided value is None, the value will be generated at runtime. (Generated default: houyufei) [env var: TOIL_KUBERNETES_OWNER] (default: None)"
+        },
+        {
+            "Parameter": "--kubernetesServiceAccount KUBERNETES_SERVICE_ACCOUNT",
+            "Description": "Service account to run jobs as. (default: None) [env var: TOIL_KUBERNETES_SERVICE_ACCOUNT]"
+        },
+        {
+            "Parameter": "--kubernetesPodTimeout KUBERNETES_POD_TIMEOUT",
+            "Description": "Seconds to wait for a scheduled Kubernetes pod to start running. (default: 120) [env var: TOIL_KUBERNETES_POD_TIMEOUT]"
+        },
+        {
+            "Parameter": "--kubernetesPrivileged KUBERNETES_PRIVILEGED",
+            "Description": "Whether to ask worker pods to run in privileged mode. This should be used to access privileged operations, such as FUSE. On Toil-managed clusters with --enableFuse, this is set to True. (default: False) [env var: TOIL_KUBERNETES_PRIVILEGED]"
+        },
+        {
+            "Parameter": "--symlinkImports BOOL",
+            "Description": "When using a filesystem based job store, CWL input files are by default symlinked in. Setting this option to True instead copies the files into the job store, which may protect them from being modified externally. When set to False, as long as caching is enabled, Toil will protect the file automatically by changing the permissions to read-only.default=True"
+        },
+        {
+            "Parameter": "--moveOutputs BOOL",
+            "Description": "When using a filesystem based job store, output files are by default moved to the output directory, and a symlink to the moved exported file is created at the initial location. Setting this option to True instead copies the files into the output directory. Applies to filesystem-based job stores only.default=False"
+        },
+        {
+            "Parameter": "--caching BOOL",
+            "Description": "Enable or disable caching for your workflow, specifying this overrides default from job store (default: None)"
+        },
+        {
+            "Parameter": "--provisioner {aws,gce,None}, -p {aws,gce,None}",
+            "Description": "The provisioner for cluster auto-scaling. This is the main Toil '--provisioner' option, and defaults to None for running on single machine and non-auto-scaling batch systems. The currently supported choices are ['aws', 'gce', None]. The default is None."
+        },
+        {
+            "Parameter": "--nodeTypes NODETYPES",
+            "Description": "Specifies a list of comma-separated node types, each of which is composed of slash-separated instance types, and an optional spot bid set off by a colon, making the node type preemptible. Instance types may appear in multiple node types, and the same node type may appear as both preemptible and non-preemptible. Valid argument specifying two node types: c5.4xlarge/c5a.4xlarge:0.42,t2.large Node types: c5.4xlarge/c5a.4xlarge:0.42 and t2.large Instance types: c5.4xlarge, c5a.4xlarge, and t2.large Semantics: Bid $0.42/hour for either c5.4xlarge or c5a.4xlarge instances, treated interchangeably, while they are available at that price, and buy t2.large instances at full price. default=[]"
+        },
+        {
+            "Parameter": "--maxNodes INT[,INT...]",
+            "Description": "Maximum number of nodes of each type in the cluster, if using autoscaling, provided as a comma-separated list. The first value is used as a default if the list length is less than the number of nodeTypes. default=[10]"
+        },
+        {
+            "Parameter": "--minNodes INT[,INT...]",
+            "Description": "Mininum number of nodes of each type in the cluster, if using auto-scaling. This should be provided as a comma-separated list of the same length as the list of node types. default=[0]"
+        },
+        {
+            "Parameter": "--targetTime INT",
+            "Description": "Sets how rapidly you aim to complete jobs in seconds. Shorter times mean more aggressive parallelization. The autoscaler attempts to scale up/down so that it expects all queued jobs will complete within targetTime seconds. default=1800"
+        },
+        {
+            "Parameter": "--betaInertia FLOAT",
+            "Description": "A smoothing parameter to prevent unnecessary oscillations in the number of provisioned nodes. This controls an exponentially weighted moving average of the estimated number of nodes. A value of 0.0 disables any smoothing, and a value of 0.9 will smooth so much that few changes will ever be made. Must be between 0.0 and 0.9. default=0.1"
+        },
+        {
+            "Parameter": "--scaleInterval INT",
+            "Description": "The interval (seconds) between assessing if the scale of the cluster needs to change. default=60"
+        },
+        {
+            "Parameter": "--preemptibleCompensation FLOAT, --preemptableCompensation FLOAT",
+            "Description": "The preference of the autoscaler to replace preemptible nodes with non-preemptible nodes, when preemptible nodes cannot be started for some reason. This value must be between 0.0 and 1.0, inclusive. A value of 0.0 disables such compensation, a value of 0.5 compensates two missing preemptible nodes with a non-preemptible one. A value of 1.0 replaces every missing pre-emptable node with a non-preemptible one. default=0.0"
+        },
+        {
+            "Parameter": "--nodeStorage INT",
+            "Description": "Specify the size of the root volume of worker nodes when they are launched in gigabytes. You may want to set this if your jobs require a lot of disk space. (default=50)."
+        },
+        {
+            "Parameter": "--nodeStorageOverrides NODETYPE:NODESTORAGE[,NODETYPE:NODESTORAGE...]",
+            "Description": "Comma-separated list of nodeType:nodeStorage that are used to override the default value from --nodeStorage for the specified nodeType(s). This is useful for heterogeneous jobs where some tasks require much more disk than others. (default: [])"
+        },
+        {
+            "Parameter": "--metrics BOOL",
+            "Description": "Enable the prometheus/grafana dashboard for monitoring CPU/RAM usage, queue size, and issued jobs. (default: False)"
+        },
+        {
+            "Parameter": "--assumeZeroOverhead BOOL",
+            "Description": "Ignore scheduler and OS overhead and assume jobs can use every last byte of memory and disk on a node when autoscaling. (default: False)"
+        },
+        {
+            "Parameter": "--maxServiceJobs INT",
+            "Description": "The maximum number of service jobs that can be run concurrently, excluding service jobs running on preemptible nodes. default=9223372036854775807"
+        },
+        {
+            "Parameter": "--maxPreemptibleServiceJobs INT",
+            "Description": "The maximum number of service jobs that can run concurrently on preemptible nodes. default=9223372036854775807"
+        },
+        {
+            "Parameter": "--deadlockWait INT",
+            "Description": "Time, in seconds, to tolerate the workflow running only the same service jobs, with no jobs to use them, before declaring the workflow to be deadlocked and stopping. default=60"
+        },
+        {
+            "Parameter": "--deadlockCheckInterval INT",
+            "Description": "Time, in seconds, to wait between checks to see if the workflow is stuck running only service jobs, with no jobs to use them. Should be shorter than --deadlockWait. May need to be increased if the batch system cannot enumerate running jobs quickly enough, or if polling for running jobs is placing an unacceptable load on a shared cluster.default=30"
+        },
+        {
+            "Parameter": "--defaultMemory DEFAULTMEMORY",
+            "Description": "The default amount of memory to request for a job. Only applicable to jobs that do not specify an explicit value for this requirement. Standard suffixes like K, Ki, M, Mi, G or Gi are supported. Default is 2.0 Gi. (default: 2.0 Gi)"
+        },
+        {
+            "Parameter": "--defaultCores FLOAT",
+            "Description": "The default amount of cpu to request for a job. Only applicable to jobs that do not specify an explicit value for this requirement. Fractions of a core (for example 0.1) are supported on some batch systems [mesos, single_machine]. Default is 1. (default: 1)"
+        },
+        {
+            "Parameter": "--defaultDisk INT",
+            "Description": "The default amount of disk to request for a job. Only applicable to jobs that do not specify an explicit value for this requirement. Standard suffixes like K, Ki, M, Mi, G or Gi are supported. Default is 2.0 Gi. (default: 2.0 Gi)"
+        },
+        {
+            "Parameter": "--defaultAccelerators ACCELERATOR[,ACCELERATOR...]",
+            "Description": "The default amount of accelerators to request for a job. Only applicable to jobs that do not specify an explicit value for this requirement. Each accelerator specification can have a type (gpu [default], nvidia, amd, cuda, rocm, opencl, or a specific model like nvidia-tesla-k80), and a count [default: 1]. If both a type and a count are used, they must be separated by a colon. If multiple types of accelerators are used, the specifications are separated by commas. Default is []. (default: [])"
+        },
+        {
+            "Parameter": "--defaultPreemptible [BOOL], --defaultPreemptable [BOOL]",
+            "Description": "Make all jobs able to run on preemptible (spot) nodes by default. (default: False)"
+        },
+        {
+            "Parameter": "--maxCores INT",
+            "Description": "The max amount of cpu to request for a job. Only applicable to jobs that do not specify an explicit value for this requirement. Fractions of a core (for example 0.1) are supported on some batch systems [mesos, single_machine]. Default is 9223372036854775807. (default: 9223372036854775807)"
+        },
+        {
+            "Parameter": "--maxMemory INT",
+            "Description": "The max amount of memory to request for a job. Only applicable to jobs that do not specify an explicit value for this requirement. Standard suffixes like K, Ki, M, Mi, G or Gi are supported. Default is 8.0 Ei. (default: 9223372036854775807)"
+        },
+        {
+            "Parameter": "--maxDisk INT",
+            "Description": "The max amount of disk to request for a job. Only applicable to jobs that do not specify an explicit value for this requirement. Standard suffixes like K, Ki, M, Mi, G or Gi are supported. Default is 8.0 Ei. (default: 9223372036854775807)"
+        },
+        {
+            "Parameter": "--retryCount INT",
+            "Description": "Number of times to retry a failing job before giving up and labeling job failed. default=1 (default: 1)"
+        },
+        {
+            "Parameter": "--enableUnlimitedPreemptibleRetries BOOL, --enableUnlimitedPreemptableRetries BOOL",
+            "Description": "If set, preemptible failures (or any failure due to an instance getting unexpectedly terminated) will not count towards job failures and --retryCount. (default: False)"
+        },
+        {
+            "Parameter": "--doubleMem BOOL",
+            "Description": "If set, batch jobs which die to reaching memory limit on batch schedulers will have their memory doubled and they will be retried. The remaining retry count will be reduced by 1. Currently supported by LSF. (default: False)"
+        },
+        {
+            "Parameter": "--maxJobDuration INT",
+            "Description": "Maximum runtime of a job (in seconds) before we kill it (this is a lower bound, and the actual time before killing the job may be longer). default=9223372036854775807"
+        },
+        {
+            "Parameter": "--rescueJobsFrequency INT",
+            "Description": "Period of time to wait (in seconds) between checking for missing/overlong jobs, that is jobs which get lost by the batch system. Expert parameter. default=60"
+        },
+        {
+            "Parameter": "--jobStoreTimeout FLOAT",
+            "Description": "Maximum time (in seconds) to wait for a job's update to the job store before declaring it failed. default=30"
+        },
+        {
+            "Parameter": "--maxLogFileSize MAXLOGFILESIZE",
+            "Description": "The maximum size of a job log file to keep (in bytes), log files larger than this will be truncated to the last X bytes. Setting this option to zero will prevent any truncation. Setting this option to a negative value will truncate from the beginning. Default=100.0 Mi (default: 104857600)"
+        },
+        {
+            "Parameter": "--writeLogs [OPT_PATH]",
+            "Description": "Write worker logs received by the leader into their own files at the specified path. Any non-empty standard output and error from failed batch system jobs will also be written into files at this path. The current working directory will be used if a path is not specified explicitly. Note: By default only the logs of failed jobs are returned to leader. Set log level to 'debug' or enable '--writeLogsFromAllJobs' to get logs back from successful jobs, and adjust 'maxLogFileSize' to control the truncation limit for worker logs. (default: None)"
+        },
+        {
+            "Parameter": "--writeLogsGzip [OPT_PATH]",
+            "Description": "Identical to --writeLogs except the logs files are gzipped on the leader. (default: None)"
+        },
+        {
+            "Parameter": "--writeLogsFromAllJobs BOOL",
+            "Description": "Whether to write logs from all jobs (including the successful ones) without necessarily setting the log level to 'debug'. Ensure that either --writeLogs or --writeLogsGzip is set if enabling this option. (default: False)"
+        },
+        {
+            "Parameter": "--writeMessages PATH",
+            "Description": "File to send messages from the leader's message bus to. (default: None)"
+        },
+        {
+            "Parameter": "--realTimeLogging REALTIMELOGGING",
+            "Description": "Enable real-time logging from workers to leader (default: False)"
+        },
+        {
+            "Parameter": "--disableChaining BOOL",
+            "Description": "Disables chaining of jobs (chaining uses one job's resource allocation for its successor job if possible). (default: False)"
+        },
+        {
+            "Parameter": "--disableJobStoreChecksumVerification BOOL",
+            "Description": "Disables checksum verification for files transferred to/from the job store. Checksum verification is a safety check to ensure the data is not corrupted during transfer. Currently only supported for non- streaming AWS files. (default: False)"
+        },
+        {
+            "Parameter": "--sseKey PATH",
+            "Description": "Path to file containing 32 character key to be used for server-side encryption on awsJobStore or googleJobStore. SSE will not be used if this flag is not passed. (default: None)"
+        },
+        {
+            "Parameter": "--setEnv NAME=VALUE or NAME, -e NAME=VALUE or NAME",
+            "Description": "Set an environment variable early on in the worker. If VALUE is null, it will be looked up in the current environment. Independently of this option, the worker will try to emulate the leader's environment before running a job, except for some variables known to vary across systems. Using this option, a variable can be injected into the worker process itself before it is started. (default: {})"
+        },
+        {
+            "Parameter": "--servicePollingInterval FLOAT",
+            "Description": "Interval of time service jobs wait between polling for the existence of the keep-alive flag. Default: 60.0 (default: 60.0)"
+        },
+        {
+            "Parameter": "--forceDockerAppliance BOOL",
+            "Description": "Disables sanity checking the existence of the docker image specified by TOIL_APPLIANCE_SELF, which Toil uses to provision mesos for autoscaling. (default: False)"
+        },
+        {
+            "Parameter": "--statusWait INT",
+            "Description": "Seconds to wait between reports of running jobs. (default: 3600)"
+        },
+        {
+            "Parameter": "--disableProgress",
+            "Description": "Disables the progress bar shown when standard error is a terminal. (default: False)"
+        },
+        {
+            "Parameter": "--debugWorker",
+            "Description": "Experimental no forking mode for local debugging. Specifically, workers are not forked and stderr/stdout are not redirected to the log. (default: False)"
+        },
+        {
+            "Parameter": "--disableWorkerOutputCapture",
+            "Description": "Let worker output go to worker's standard out/error instead of per-job logs. (default: False)"
+        },
+        {
+            "Parameter": "--badWorker FLOAT",
+            "Description": "For testing purposes randomly kill --badWorker proportion of jobs using SIGKILL. default=0.0 (default: 0.0)"
+        },
+        {
+            "Parameter": "--badWorkerFailInterval FLOAT",
+            "Description": "When killing the job pick uniformly within the interval from 0.0 to --badWorkerFailInterval seconds after the worker starts. default=0.01 (default: 0.01)"
+        }
+    ]
+}

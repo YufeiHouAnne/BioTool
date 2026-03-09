@@ -1,0 +1,76 @@
+{
+    "Command": [
+        {
+            "Parameter": "-m --aln-mode",
+            "Description": "alignment mode [0] 0: global, 1: local, 2: extension"
+        },
+        {
+            "Parameter": "-M --match",
+            "Description": "match score [2]"
+        },
+        {
+            "Parameter": "-X --mismatch",
+            "Description": "mismatch penalty [4]"
+        },
+        {
+            "Parameter": "-O --gap-open",
+            "Description": "gap opening penalty (O1,O2) [4,24]"
+        },
+        {
+            "Parameter": "-E --gap-ext",
+            "Description": "gap extension penalty (E1,E2) [2,1] abPOA provides three gap penalty modes, cost of a g-long gap: - convex (default): min{O1+g*E1, O2+g*E2} - affine (set O2 as 0): O1+g*E1 - linear (set O1 as 0): g*E1"
+        },
+        {
+            "Parameter": "-s --amb-strand",
+            "Description": "ambiguous strand mode [False] for each input sequence, try the reverse complement if the current alignment score is too low, and pick the strand with a higher score"
+        },
+        {
+            "Parameter": "-b --extra-b",
+            "Description": "first adaptive banding parameter [10] set b as < 0 to disable adaptive banded DP"
+        },
+        {
+            "Parameter": "-f --extra-f",
+            "Description": "second adaptive banding parameter [0.01] the number of extra bases added on both sites of the band is b+f*L, where L is the length of the aligned sequence"
+        },
+        {
+            "Parameter": "-l --in-list",
+            "Description": "input file is a list of sequence file names [False] each line is one sequence file containing a set of sequences which will be aligned by abPOA to generate a consensus sequence"
+        },
+        {
+            "Parameter": "-o --output",
+            "Description": "ouput to FILE [stdout]"
+        },
+        {
+            "Parameter": "-r --result",
+            "Description": "output result mode [0] - 0: consensus (FASTA format) - 1: MSA (PIR format) - 2: both 0 & 1 - 3: graph (GFA format) - 4: graph with consensus path (GFA format)"
+        },
+        {
+            "Parameter": "-A --msa-header",
+            "Description": "add read ID as header of each sequence in MSA output [False]"
+        },
+        {
+            "Parameter": "-g --out-pog",
+            "Description": "dump final alignment graph to FILE (.pdf/.png) [Null]"
+        },
+        {
+            "Parameter": "-h --help",
+            "Description": "print this help usage information"
+        },
+        {
+            "Parameter": "-v --version",
+            "Description": "show version number"
+        },
+        {
+            "Parameter": "-a --cons-alg",
+            "Description": "algorithm to use for consensus calling [0] - 0: heaviest bundling - 1: heaviest in column"
+        },
+        {
+            "Parameter": "-d --diploid",
+            "Description": "input data is diploid [False] -a/--cons-alg will be set as 1 when input is diploid and at most two consensus sequences will be generated"
+        },
+        {
+            "Parameter": "-q --min-freq",
+            "Description": "min frequency of each consensus for diploid input [0.30]"
+        }
+    ]
+}

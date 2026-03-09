@@ -1,0 +1,28 @@
+{
+    "Command": [
+        {
+            "Parameter": "-v",
+            "Description": "verbose output"
+        },
+        {
+            "Parameter": "-h",
+            "Description": "show this help message and exit"
+        },
+        {
+            "Parameter": "link",
+            "Description": "generate link matrix for pairs of contigs"
+        },
+        {
+            "Parameter": "build",
+            "Description": "generate a scaffolding graph with links"
+        },
+        {
+            "Parameter": "gets",
+            "Description": "get scaffolds from a scaffolding graph"
+        },
+        {
+            "Parameter": "break",
+            "Description": "break at potential mis-assemblies"
+        }
+    ]
+}

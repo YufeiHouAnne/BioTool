@@ -1,0 +1,152 @@
+{
+    "Command": [
+        {
+            "Parameter": "-h",
+            "Description": "Display this information"
+        },
+        {
+            "Parameter": "-H <option>",
+            "Description": "Display detailed information on <option>"
+        },
+        {
+            "Parameter": "-v",
+            "Description": "Show version"
+        },
+        {
+            "Parameter": "-a",
+            "Description": "Shape folding (standard mode)"
+        },
+        {
+            "Parameter": "-s",
+            "Description": "Complete suboptimal folding"
+        },
+        {
+            "Parameter": "-p",
+            "Description": "Shape probabilities"
+        },
+        {
+            "Parameter": "-q",
+            "Description": "Shape probabilities (including shreps)"
+        },
+        {
+            "Parameter": "-P <value>",
+            "Description": "Shape probabilities for mfe-best shapes"
+        },
+        {
+            "Parameter": "-i <value>",
+            "Description": "Sampling with <value> iterations"
+        },
+        {
+            "Parameter": "-C",
+            "Description": "Consensus shapes (RNAcast)"
+        },
+        {
+            "Parameter": "-r",
+            "Description": "Calculate structure probabilities"
+        },
+        {
+            "Parameter": "-w <value>",
+            "Description": "Specify window size"
+        },
+        {
+            "Parameter": "-W <value>",
+            "Description": "Specify window position increment (use with -w) [1]"
+        },
+        {
+            "Parameter": "-m <shape>",
+            "Description": "Match shape (use with -a, -s, -p, -q or -C)"
+        },
+        {
+            "Parameter": "-e <value>",
+            "Description": "Set energy range (kcal/mol)"
+        },
+        {
+            "Parameter": "-c <value>",
+            "Description": "Set energy range (%) [10]"
+        },
+        {
+            "Parameter": "-t <value>",
+            "Description": "Specify shape type (1-5) [5]"
+        },
+        {
+            "Parameter": "-y <value>",
+            "Description": "Set minimal shape length"
+        },
+        {
+            "Parameter": "-F <value>",
+            "Description": "Set probability cutoff filter (use with -p, -q or -P)"
+        },
+        {
+            "Parameter": "-T <value>",
+            "Description": "Set probability output filter (use with -p, -q or -P)"
+        },
+        {
+            "Parameter": "-M <value>",
+            "Description": "Set maximum loop length [30] (use -M n for unrestricted)"
+        },
+        {
+            "Parameter": "-l",
+            "Description": "Allow lonely base pairs"
+        },
+        {
+            "Parameter": "-u",
+            "Description": "Ignore unstable structures (use with -a, -s or -C)"
+        },
+        {
+            "Parameter": "-o <value>",
+            "Description": "Specify output type (1-4,f) [2]"
+        },
+        {
+            "Parameter": "-O <string>",
+            "Description": "Specify output format string"
+        },
+        {
+            "Parameter": "-S <value>",
+            "Description": "Specify output width for structures"
+        },
+        {
+            "Parameter": "-# <value>",
+            "Description": "Print only the first <value> results"
+        },
+        {
+            "Parameter": "-g <value>",
+            "Description": "Generate structure graphs for first <value> structures"
+        },
+        {
+            "Parameter": "-L",
+            "Description": "Highlight upper case characters in structure graphs"
+        },
+        {
+            "Parameter": "-N",
+            "Description": "Do not include additional information in graph output file"
+        },
+        {
+            "Parameter": "-A",
+            "Description": "Omit samples in Output in sampling mode (-i)"
+        },
+        {
+            "Parameter": "-f <file>",
+            "Description": "Read input from <file>"
+        },
+        {
+            "Parameter": "-B",
+            "Description": "Show progress bar (use with -p, -q or -P)"
+        },
+        {
+            "Parameter": "-z",
+            "Description": "Enable colors (in interactive mode: disable colors)"
+        },
+        {
+            "Parameter": "-Z",
+            "Description": "Enable colors for dotbracket and shape strings"
+        },
+        {
+            "Parameter": "-D <string>",
+            "Description": "Convert dotbracket-string to shape (choose type with -t)"
+        },
+        {
+            "Parameter": "-U",
+            "Description": "Start graphical user interface"
+        }
+    ]
+}

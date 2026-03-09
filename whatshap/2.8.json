@@ -1,0 +1,64 @@
+{
+    "Command": [
+        {
+            "Parameter": "compare",
+            "Description": "Compare two or more phased variant files"
+        },
+        {
+            "Parameter": "find_snv_candidates",
+            "Description": "Generate candidate SNP positions."
+        },
+        {
+            "Parameter": "genotype",
+            "Description": "Genotype variants"
+        },
+        {
+            "Parameter": "hapcut2vcf",
+            "Description": "Convert hapCUT output format to VCF"
+        },
+        {
+            "Parameter": "haplotag",
+            "Description": "Tag reads by haplotype"
+        },
+        {
+            "Parameter": "haplotagphase",
+            "Description": "Phase variants in VCF based on information from haplotagged reads"
+        },
+        {
+            "Parameter": "learn",
+            "Description": "Generate sequencing technology specific error profiles"
+        },
+        {
+            "Parameter": "phase",
+            "Description": "Phase variants in a VCF with the WhatsHap algorithm"
+        },
+        {
+            "Parameter": "polyphase",
+            "Description": "Phase variants in a polyploid VCF using a clustering+threading algorithm."
+        },
+        {
+            "Parameter": "polyphasegenetic",
+            "Description": "Phase variants in a polyploid VCF using a clustering+threading algorithm."
+        },
+        {
+            "Parameter": "split",
+            "Description": "Split reads by haplotype"
+        },
+        {
+            "Parameter": "stats",
+            "Description": "Print phasing statistics of a single VCF file"
+        },
+        {
+            "Parameter": "unphase",
+            "Description": "Remove phasing information from a VCF file"
+        },
+        {
+            "Parameter": "-h, --help",
+            "Description": "show this help message and exit"
+        },
+        {
+            "Parameter": "--version",
+            "Description": "show program's version number and exit"
+        }
+    ]
+}

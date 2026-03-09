@@ -1,0 +1,88 @@
+{
+    "Command": [
+        {
+            "Parameter": "-h",
+            "Description": "show this help message and exit"
+        },
+        {
+            "Parameter": "--help",
+            "Description": "show this help message and exit"
+        },
+        {
+            "Parameter": "--version",
+            "Description": "show program's version number and exit"
+        },
+        {
+            "Parameter": "-i",
+            "Description": "input fasta file"
+        },
+        {
+            "Parameter": "-f",
+            "Description": "format of input [default=\"nucl\"]"
+        },
+        {
+            "Parameter": "-folder",
+            "Description": "path to deposit output folder and temporary files, will create if doesn't exist [default= working directory]"
+        },
+        {
+            "Parameter": "-t",
+            "Description": "number of parallel VIBRANT runs, each occupies 1 CPU [default=1, max of 1 CPU per scaffold]"
+        },
+        {
+            "Parameter": "-l",
+            "Description": "length in basepairs to limit input sequences [default=1000, can increase but not decrease]"
+        },
+        {
+            "Parameter": "-o",
+            "Description": "number of ORFs per scaffold to limit input sequences [default=4, can increase but not decrease]"
+        },
+        {
+            "Parameter": "-virome",
+            "Description": "use this setting if dataset is known to be comprised mainly of viruses. More sensitive to viruses, less sensitive to false identifications [default=off]"
+        },
+        {
+            "Parameter": "-no_plot",
+            "Description": "suppress the generation of summary plots [default=off]"
+        },
+        {
+            "Parameter": "-k",
+            "Description": "path to KEGG HMMs (if moved from default location)"
+        },
+        {
+            "Parameter": "-p",
+            "Description": "path to Pfam HMMs (if moved from default location)"
+        },
+        {
+            "Parameter": "-v",
+            "Description": "path to VOG HMMs (if moved from default location)"
+        },
+        {
+            "Parameter": "-e",
+            "Description": "path to plasmid HMMs (if moved from default location)"
+        },
+        {
+            "Parameter": "-a",
+            "Description": "path to viral-subset Pfam HMMs (if moved from default location)"
+        },
+        {
+            "Parameter": "-c",
+            "Description": "path to VIBRANT categories file (if moved from default location)"
+        },
+        {
+            "Parameter": "-n",
+            "Description": "path to VIBRANT annotation to name file (if moved from default location)"
+        },
+        {
+            "Parameter": "-s",
+            "Description": "path to VIBRANT summary of KEGG metabolism file (if moved from default location)"
+        },
+        {
+            "Parameter": "-m",
+            "Description": "path to VIBRANT neural network machine learning model (if moved from default location)"
+        },
+        {
+            "Parameter": "-g",
+            "Description": "path to VIBRANT AMGs file (if moved from default location)"
+        }
+    ]
+}

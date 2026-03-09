@@ -1,0 +1,32 @@
+{
+    "Command": [
+        {
+            "Parameter": "--version",
+            "Description": "show program's version number and exit"
+        },
+        {
+            "Parameter": "-h, --help",
+            "Description": "show this help message and exit"
+        },
+        {
+            "Parameter": "-1 READFILE1",
+            "Description": "File name of #1 mates (uncompressed or gzipped fastq)"
+        },
+        {
+            "Parameter": "-2 READFILE2",
+            "Description": "File name of #2 mates (uncompressed or gzipped fastq)"
+        },
+        {
+            "Parameter": "-r RUNNAME, --runName=RUNNAME",
+            "Description": "Name of this HLA typing run. Wil be used throughout this process as part of the name of the newly created files."
+        },
+        {
+            "Parameter": "-p THREADS, --threads=THREADS",
+            "Description": "Bowtie option: Launch <int> parallel search threads. Default (seq2HLA): 6"
+        },
+        {
+            "Parameter": "-3 TRIM3, --trim3=TRIM3",
+            "Description": "Bowtie option: -3 <int> trims <int> bases from the low quality 3' end of each read. Default: 0"
+        }
+    ]
+}

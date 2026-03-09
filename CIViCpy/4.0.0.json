@@ -1,0 +1,20 @@
+{
+    "Command": [
+        {
+            "Parameter": "-h, --help",
+            "Description": "Show this message and exit."
+        },
+        {
+            "Parameter": "annotate-vcf",
+            "Description": "Annotate a VCF with information from CIViC"
+        },
+        {
+            "Parameter": "create-vcf",
+            "Description": "Create a VCF file of CIViC variants"
+        },
+        {
+            "Parameter": "update",
+            "Description": "Updates CIViC content from server and stores to local..."
+        }
+    ]
+}

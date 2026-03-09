@@ -1,0 +1,72 @@
+{
+    "Command": [
+        {
+            "Parameter": "-a",
+            "Description": "annotation file in GTF format"
+        },
+        {
+            "Parameter": "-r",
+            "Description": "reads in BAM/SAM format"
+        },
+        {
+            "Parameter": "-o",
+            "Description": "output file (default: stdout)"
+        },
+        {
+            "Parameter": "-c",
+            "Description": "configuration file (default: config.txt)"
+        },
+        {
+            "Parameter": "-n",
+            "Description": "short name for each of the reads files"
+        },
+        {
+            "Parameter": "-s",
+            "Description": "strand: string (U, F, R, FR, RF, FF, defaut: F) (use several strand types if the library strategies differ)"
+        },
+        {
+            "Parameter": "-f",
+            "Description": "format (SAM or BAM): format of the read files (default: guess from file extension)"
+        },
+        {
+            "Parameter": "-l",
+            "Description": "overlap type (<0: read is included, <1: % overlap, otherwise: # nt, default: -1)"
+        },
+        {
+            "Parameter": "-d",
+            "Description": "upstream region size (default: 1000)"
+        },
+        {
+            "Parameter": "-D",
+            "Description": "downstream region size (default: 1000)"
+        },
+        {
+            "Parameter": "-y",
+            "Description": "quantification strategy, valid values are: default, unique, random, ratio (default: default)"
+        },
+        {
+            "Parameter": "-e",
+            "Description": "attribute a read to a feature if at least N% of the hits map to the feature (default: 100%)"
+        },
+        {
+            "Parameter": "-p",
+            "Description": "print progress"
+        },
+        {
+            "Parameter": "-m",
+            "Description": "print mapping statistics for each read (slow, only work with 1 input file)"
+        },
+        {
+            "Parameter": "-M",
+            "Description": "print mapping statistics for each interval (slow, only work with 1 input file)"
+        },
+        {
+            "Parameter": "-t",
+            "Description": "# threads (default: 1)"
+        },
+        {
+            "Parameter": "-h",
+            "Description": "this help"
+        }
+    ]
+}

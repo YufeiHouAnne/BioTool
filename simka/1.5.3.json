@@ -1,0 +1,104 @@
+{
+    "Command": [
+        {
+            "Parameter": "-in",
+            "Description": "input file of samples. One sample per line: id1: filename1..."
+        },
+        {
+            "Parameter": "-out",
+            "Description": "output directory for result files (distance matrices)  [default './simka_results']"
+        },
+        {
+            "Parameter": "-out-tmp",
+            "Description": "output directory for temporary files"
+        },
+        {
+            "Parameter": "-keep-tmp",
+            "Description": "keep temporary files"
+        },
+        {
+            "Parameter": "-data-info",
+            "Description": "compute (and display) information before running Simka, such as the number of reads per dataset"
+        },
+        {
+            "Parameter": "-verbose",
+            "Description": "verbosity level  [default '1']"
+        },
+        {
+            "Parameter": "-version",
+            "Description": "version"
+        },
+        {
+            "Parameter": "-help",
+            "Description": "help"
+        },
+        {
+            "Parameter": "-simple-dist",
+            "Description": "compute all simple distances (Chord, Hellinger...)"
+        },
+        {
+            "Parameter": "-complex-dist",
+            "Description": "compute all complex distances (Jensen-Shannon...)"
+        },
+        {
+            "Parameter": "-kmer-size",
+            "Description": "size of a kmer  [default '21']"
+        },
+        {
+            "Parameter": "-abundance-min",
+            "Description": "min abundance a kmer need to be considered  [default '2']"
+        },
+        {
+            "Parameter": "-abundance-max",
+            "Description": "max abundance a kmer can have to be considered  [default '999999999']"
+        },
+        {
+            "Parameter": "-kmer-shannon-index",
+            "Description": "minimal Shannon index a kmer should have to be kept. Float in [0,2]  [default '0']"
+        },
+        {
+            "Parameter": "-max-reads",
+            "Description": "maximum number of reads per sample to process. Can be -1: use all reads. Can be 0: estimate it  [default '-1']"
+        },
+        {
+            "Parameter": "-min-read-size",
+            "Description": "minimal size a read should have to be kept  [default '0']"
+        },
+        {
+            "Parameter": "-min-shannon-index",
+            "Description": "minimal Shannon index a read should have to be kept. Float in [0,2]  [default '0']"
+        },
+        {
+            "Parameter": "-nb-cores",
+            "Description": "number of cores  [default '0']"
+        },
+        {
+            "Parameter": "-max-memory",
+            "Description": "max memory (MB)  [default '5000']"
+        },
+        {
+            "Parameter": "-max-count",
+            "Description": "maximum number of simultaneous counting jobs (a higher value improve execution time but increase temporary disk usage)  [default '']"
+        },
+        {
+            "Parameter": "-max-merge",
+            "Description": "maximum number of simultaneous merging jobs (1 job = 1 core)  [default '']"
+        },
+        {
+            "Parameter": "-count-cmd",
+            "Description": "command to submit counting job  [default '']"
+        },
+        {
+            "Parameter": "-merge-cmd",
+            "Description": "command to submit merging job  [default '']"
+        },
+        {
+            "Parameter": "-count-file",
+            "Description": "filename to the couting job template  [default '']"
+        },
+        {
+            "Parameter": "-merge-file",
+            "Description": "filename to the merging job template  [default '']"
+        }
+    ]
+}

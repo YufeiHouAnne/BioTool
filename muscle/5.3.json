@@ -1,0 +1,84 @@
+{
+    "Command": [
+        {
+            "Parameter": "-align",
+            "Description": "Align FASTA input, write aligned FASTA (AFA) output."
+        },
+        {
+            "Parameter": "-output",
+            "Description": "Output file for the alignment."
+        },
+        {
+            "Parameter": "-super5",
+            "Description": "Align large input using Super5 algorithm if -align is too expensive, typically needed with more than a few hundred sequences."
+        },
+        {
+            "Parameter": "-perm",
+            "Description": "Guide tree permutation: none, abc, acb, bca (default none). For single replicate alignment."
+        },
+        {
+            "Parameter": "-perturb",
+            "Description": "Perturbation seed: 0, 1, 2... (default 0 = don't perturb). For single replicate alignment."
+        },
+        {
+            "Parameter": "-stratified",
+            "Description": "Generate an ensemble of replicate alignments using a stratified approach, output in Ensemble FASTA (EFA) format."
+        },
+        {
+            "Parameter": "-diversified",
+            "Description": "Generate an ensemble of replicate alignments using a diversified approach, output in Ensemble FASTA (EFA) format."
+        },
+        {
+            "Parameter": "-replicates",
+            "Description": "Number of replicates, defaults 4, 100, 100 for stratified, diversified, resampled. With -stratified there is one replicate per guide tree permutation, total is 4 x N."
+        },
+        {
+            "Parameter": "-resample",
+            "Description": "Generate resampled ensemble from existing ensemble by sampling columns with replacement."
+        },
+        {
+            "Parameter": "-maxgapfract",
+            "Description": "Maximum fraction of gaps in a column (F=0..1, default 0.5)."
+        },
+        {
+            "Parameter": "-minconf",
+            "Description": "Minimum column confidence (CC=0..1, default 0.5)."
+        },
+        {
+            "Parameter": "-disperse",
+            "Description": "Calculate dispersion of an ensemble."
+        },
+        {
+            "Parameter": "-maxcc",
+            "Description": "Extract replicate with highest total CC (diversified input recommended)."
+        },
+        {
+            "Parameter": "-efa_explode",
+            "Description": "Extract aligned FASTA files from EFA file."
+        },
+        {
+            "Parameter": "-fa2efa",
+            "Description": "Convert FASTA to EFA, input has one filename per line."
+        },
+        {
+            "Parameter": "-addconfseq",
+            "Description": "Update ensemble by adding two sequences of digits to each replicate, digits are column confidence (CC) values, e.g. \"73\" means CC=0.73, \"++\" is CC=1.0."
+        },
+        {
+            "Parameter": "-letterconf",
+            "Description": "Calculate letter confidence (LC) values, -ref specifies the alignment to compare against the ensemble (e.g. from -maxcc), output is in aligned FASTA format with LC values 0, 1 ... 9 instead of letters."
+        },
+        {
+            "Parameter": "-ref",
+            "Description": "Specifies the alignment to compare against the ensemble (e.g. from -maxcc) when calculating letter confidence."
+        },
+        {
+            "Parameter": "-html",
+            "Description": "Alignment colored by LC in HTML format."
+        },
+        {
+            "Parameter": "-jalview",
+            "Description": "Jalview feature file with LC values and colors."
+        }
+    ]
+}

@@ -1,0 +1,20 @@
+{
+    "Command": [
+        {
+            "Parameter": "mbias",
+            "Description": "Determine the position-dependent methylation bias in a dataset, producing diagnostic SVG images."
+        },
+        {
+            "Parameter": "extract",
+            "Description": "Extract methylation metrics from an alignment file in BAM/CRAM format."
+        },
+        {
+            "Parameter": "mergeContext",
+            "Description": "Combine single Cytosine metrics from 'MethylDackel extract' into per-CpG/CHG metrics."
+        },
+        {
+            "Parameter": "perRead",
+            "Description": "Generate a per-read methylation summary."
+        }
+    ]
+}

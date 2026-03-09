@@ -1,0 +1,32 @@
+{
+    "Command": [
+        {
+            "Parameter": "build",
+            "Description": "Build Olivar design reference."
+        },
+        {
+            "Parameter": "tiling",
+            "Description": "Design tiled amplicons based on a previously generated Olivar reference."
+        },
+        {
+            "Parameter": "save",
+            "Description": "Load from a previous Olivar design file (.olvd) and save output files."
+        },
+        {
+            "Parameter": "specificity",
+            "Description": "Specify existing multiplexed PCR primers."
+        },
+        {
+            "Parameter": "sensitivity",
+            "Description": "Visualize an MSA, along with its primers/probes (if provided), and validate their alignment and sensitivity."
+        },
+        {
+            "Parameter": "-h, --help",
+            "Description": "show this help message and exit"
+        },
+        {
+            "Parameter": "--version, -v",
+            "Description": "show program's version number and exit"
+        }
+    ]
+}

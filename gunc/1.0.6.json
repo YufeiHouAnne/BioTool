@@ -1,0 +1,40 @@
+{
+    "Command": [
+        {
+            "Parameter": "-h",
+            "Description": "show this help message and exit"
+        },
+        {
+            "Parameter": "--help",
+            "Description": "show this help message and exit"
+        },
+        {
+            "Parameter": "-v",
+            "Description": "Print version number and exit."
+        },
+        {
+            "Parameter": "--version",
+            "Description": "Print version number and exit."
+        },
+        {
+            "Parameter": "run",
+            "Description": "Run chimerism detection."
+        },
+        {
+            "Parameter": "download_db",
+            "Description": "Download GUNC db."
+        },
+        {
+            "Parameter": "merge_checkm",
+            "Description": "Merge GUNC and CheckM outputs."
+        },
+        {
+            "Parameter": "plot",
+            "Description": "Create interactive visualisation."
+        },
+        {
+            "Parameter": "summarise",
+            "Description": "Reevaluate results using a different contamination_portion cutoff."
+        }
+    ]
+}

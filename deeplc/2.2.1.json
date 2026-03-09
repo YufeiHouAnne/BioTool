@@ -1,0 +1,52 @@
+{
+    "Command": [
+        {
+            "Parameter": "--file_pred",
+            "Description": "path to peptide CSV file for which to make predictions (required)"
+        },
+        {
+            "Parameter": "--file_cal",
+            "Description": "path to peptide CSV file with retention times to use for calibration"
+        },
+        {
+            "Parameter": "--file_pred_out",
+            "Description": "path to write output file with predictions"
+        },
+        {
+            "Parameter": "--file_model",
+            "Description": "path to prediction model(s); leave empty to select the best of the default models based on the calibration peptides"
+        },
+        {
+            "Parameter": "--transfer_learning",
+            "Description": "use transfer learning as calibration method"
+        },
+        {
+            "Parameter": "--split_cal",
+            "Description": "number of splits in the chromatogram for piecewise linear calibration fit"
+        },
+        {
+            "Parameter": "--dict_divider",
+            "Description": "sets precision for fast-lookup of retention times for calibration; e.g. 10 means a precision of 0.1 between the calibration anchor points"
+        },
+        {
+            "Parameter": "--batch_num",
+            "Description": "prediction batch size (in peptides); lower to decrease memory footprint; default=250000"
+        },
+        {
+            "Parameter": "--n_threads",
+            "Description": "number of CPU threads to use; default=all with max of 16"
+        },
+        {
+            "Parameter": "--log_level",
+            "Description": "verbosity of logging messages; default=info"
+        },
+        {
+            "Parameter": "-v, --version",
+            "Description": "show program's version number and exit"
+        },
+        {
+            "Parameter": "-h, --help",
+            "Description": "show this help message and exit"
+        }
+    ]
+}

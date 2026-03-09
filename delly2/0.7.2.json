@@ -1,0 +1,56 @@
+{
+    "Command": [
+        {
+            "Parameter": "-? [ --help ]",
+            "Description": "show help message"
+        },
+        {
+            "Parameter": "-t [ --type ] arg (=DEL)",
+            "Description": "SV type (DEL, DUP, INV, TRA, INS)"
+        },
+        {
+            "Parameter": "-o [ --outfile ] arg (=\"sv.vcf\")",
+            "Description": "SV output file"
+        },
+        {
+            "Parameter": "-x [ --exclude ] arg (=\"\")",
+            "Description": "file with chr to exclude"
+        },
+        {
+            "Parameter": "-q [ --map-qual ] arg (=1)",
+            "Description": "min. paired-end mapping quality"
+        },
+        {
+            "Parameter": "-s [ --mad-cutoff ] arg (=9)",
+            "Description": "insert size cutoff, median+s*MAD (deletions only)"
+        },
+        {
+            "Parameter": "-f [ --flanking ] arg (=90)",
+            "Description": "quality of the consensus alignment"
+        },
+        {
+            "Parameter": "-g [ --genome ] arg",
+            "Description": "genome fasta file"
+        },
+        {
+            "Parameter": "-m [ --min-flank ] arg (=13)",
+            "Description": "minimum flanking sequence size"
+        },
+        {
+            "Parameter": "-n [ --noindels ]",
+            "Description": "no small InDel calling"
+        },
+        {
+            "Parameter": "-i [ --indelsize ] arg (=500)",
+            "Description": "max. small InDel size"
+        },
+        {
+            "Parameter": "-v [ --vcfgeno ] arg (=\"site.vcf\")",
+            "Description": "input vcf file for genotyping only"
+        },
+        {
+            "Parameter": "-u [ --geno-qual ] arg (=5)",
+            "Description": "min. mapping quality for genotyping"
+        }
+    ]
+}

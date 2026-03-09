@@ -1,0 +1,88 @@
+{
+    "Command": [
+        {
+            "Parameter": "-h",
+            "Description": "show this help message and exit"
+        },
+        {
+            "Parameter": "--help",
+            "Description": "show this help message and exit"
+        },
+        {
+            "Parameter": "-d",
+            "Description": "Path to data file in tabulated format (txt or tsv)"
+        },
+        {
+            "Parameter": "--data",
+            "Description": "Path to data file in tabulated format (txt or tsv)"
+        },
+        {
+            "Parameter": "-c",
+            "Description": "Path to config file in yaml format"
+        },
+        {
+            "Parameter": "--config",
+            "Description": "Path to config file in yaml format"
+        },
+        {
+            "Parameter": "-m",
+            "Description": "Which model should be chosen. Useful only if generating related config file"
+        },
+        {
+            "Parameter": "--model",
+            "Description": "Which model should be chosen. Useful only if generating related config file"
+        },
+        {
+            "Parameter": "-g",
+            "Description": "Is the CLI being used on the galaxy platform"
+        },
+        {
+            "Parameter": "--galaxy",
+            "Description": "Is the CLI being used on the galaxy platform"
+        },
+        {
+            "Parameter": "--list",
+            "Description": "Return the list of models in model folder"
+        },
+        {
+            "Parameter": "-v",
+            "Description": "Activate the debug logs"
+        },
+        {
+            "Parameter": "--debug_mode",
+            "Description": "Activate the debug logs"
+        },
+        {
+            "Parameter": "-op",
+            "Description": "Path to output the pdf file containing plots"
+        },
+        {
+            "Parameter": "--output_pdf",
+            "Description": "Path to output the pdf file containing plots"
+        },
+        {
+            "Parameter": "-of",
+            "Description": "Path to output the flux results"
+        },
+        {
+            "Parameter": "--output_fluxes",
+            "Description": "Path to output the flux results"
+        },
+        {
+            "Parameter": "-os",
+            "Description": "Path to output the khi\u00b2 test"
+        },
+        {
+            "Parameter": "--output_stats",
+            "Description": "Path to output the khi\u00b2 test"
+        },
+        {
+            "Parameter": "-oc",
+            "Description": "Path to output the yaml config file"
+        },
+        {
+            "Parameter": "--output_config",
+            "Description": "Path to output the yaml config file"
+        }
+    ]
+}

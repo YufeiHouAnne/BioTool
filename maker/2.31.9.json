@@ -1,0 +1,88 @@
+{
+    "Command": [
+        {
+            "Parameter": "-genome|g",
+            "Description": "Overrides the genome file path in the control files"
+        },
+        {
+            "Parameter": "-RM_off|R",
+            "Description": "Turns all repeat masking options off."
+        },
+        {
+            "Parameter": "-datastore/ nodatastore",
+            "Description": "Forcably turn on/off MAKER's two deep directory structure for output. Always on by default."
+        },
+        {
+            "Parameter": "-old_struct",
+            "Description": "Use the old directory styles (MAKER 2.26 and lower)"
+        },
+        {
+            "Parameter": "-base",
+            "Description": "Set the base name MAKER uses to save output files. MAKER uses the input genome file name by default."
+        },
+        {
+            "Parameter": "-tries|t",
+            "Description": "Run contigs up to the specified number of tries."
+        },
+        {
+            "Parameter": "-cpus|c",
+            "Description": "Tells how many cpus to use for BLAST analysis. Note: this is for BLAST and not for MPI!"
+        },
+        {
+            "Parameter": "-force|f",
+            "Description": "Forces MAKER to delete old files before running again. This will require all blast analyses to be rerun."
+        },
+        {
+            "Parameter": "-again|a",
+            "Description": "recaculate all annotations and output files even if no settings have changed. Does not delete old analyses."
+        },
+        {
+            "Parameter": "-quiet|q",
+            "Description": "Regular quiet. Only a handlful of status messages."
+        },
+        {
+            "Parameter": "-qq",
+            "Description": "Even more quiet. There are no status messages."
+        },
+        {
+            "Parameter": "-dsindex",
+            "Description": "Quickly generate datastore index file. Note that this will not check if run settings have changed on contigs"
+        },
+        {
+            "Parameter": "-nolock",
+            "Description": "Turn off file locks. May be usful on some file systems, but can cause race conditions if running in parallel."
+        },
+        {
+            "Parameter": "-TMP",
+            "Description": "Specify temporary directory to use."
+        },
+        {
+            "Parameter": "-CTL",
+            "Description": "Generate empty control files in the current directory."
+        },
+        {
+            "Parameter": "-OPTS",
+            "Description": "Generates just the maker_opts.ctl file."
+        },
+        {
+            "Parameter": "-BOPTS",
+            "Description": "Generates just the maker_bopts.ctl file."
+        },
+        {
+            "Parameter": "-EXE",
+            "Description": "Generates just the maker_exe.ctl file."
+        },
+        {
+            "Parameter": "-MWAS",
+            "Description": "Easy way to control mwas_server for web-based GUI"
+        },
+        {
+            "Parameter": "-version",
+            "Description": "Prints the MAKER version."
+        },
+        {
+            "Parameter": "-help|?",
+            "Description": "Prints this usage statement."
+        }
+    ]
+}

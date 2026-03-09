@@ -1,0 +1,36 @@
+{
+    "Command": [
+        {
+            "Parameter": "-h, --help",
+            "Description": "show this help message and exit"
+        },
+        {
+            "Parameter": "--version",
+            "Description": "show program's version number and exit"
+        },
+        {
+            "Parameter": "--verbose",
+            "Description": "Prints verbose text while running"
+        },
+        {
+            "Parameter": "LIB",
+            "Description": "Pathoscope taxon level reference genome Library creation Module"
+        },
+        {
+            "Parameter": "MAP",
+            "Description": "Pathoscope MAP Module"
+        },
+        {
+            "Parameter": "ID",
+            "Description": "Pathoscope ID Module"
+        },
+        {
+            "Parameter": "REP",
+            "Description": "Pathoscope Report Module"
+        },
+        {
+            "Parameter": "QC",
+            "Description": "PathoQC: Quality control program for high throughput sequencing reads"
+        }
+    ]
+}

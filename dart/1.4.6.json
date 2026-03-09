@@ -1,0 +1,68 @@
+{
+    "Command": [
+        {
+            "Parameter": "-i",
+            "Description": "Index_Prefix"
+        },
+        {
+            "Parameter": "-f",
+            "Description": "files with #1 mates reads"
+        },
+        {
+            "Parameter": "-f2",
+            "Description": "files with #2 mates reads"
+        },
+        {
+            "Parameter": "-o",
+            "Description": "alignment filename in SAM format"
+        },
+        {
+            "Parameter": "-bo",
+            "Description": "alignment filename in BAM format"
+        },
+        {
+            "Parameter": "-t",
+            "Description": "number of threads [4]"
+        },
+        {
+            "Parameter": "-mis",
+            "Description": "maximal number of mismatches in an alignment"
+        },
+        {
+            "Parameter": "-max_dup",
+            "Description": "maximal number of repetitive fragments (between 100-10000) [100]"
+        },
+        {
+            "Parameter": "-j",
+            "Description": "splice junction output filename [junctions.tab]"
+        },
+        {
+            "Parameter": "-m",
+            "Description": "output multiple alignments [false]"
+        },
+        {
+            "Parameter": "-all_sj",
+            "Description": "detect all splice junction regardless of mapq score [false]"
+        },
+        {
+            "Parameter": "-p",
+            "Description": "paired-end reads are interlaced in the same file"
+        },
+        {
+            "Parameter": "-unique",
+            "Description": "output unique alignments"
+        },
+        {
+            "Parameter": "-max_intron",
+            "Description": "the maximal intron size [500000]"
+        },
+        {
+            "Parameter": "-min_intron",
+            "Description": "the minimal intron size [10]"
+        },
+        {
+            "Parameter": "-v",
+            "Description": "version"
+        }
+    ]
+}

@@ -1,0 +1,68 @@
+{
+    "Command": [
+        {
+            "Parameter": "--version",
+            "Description": "show program's version number and exit"
+        },
+        {
+            "Parameter": "-h, --help",
+            "Description": "show this help message and exit"
+        },
+        {
+            "Parameter": "-g GENE_FILE, --gene=GENE_FILE",
+            "Description": "Genomic sequnence(s) of RNA in FASTA (https://en.wikipedia.org/wiki/FASTA_format) or standard 12-column BED (https://genome.ucsc.edu/FAQ/FAQformat.html#format1) format. It is recommended to use *short* and *unique* sequence identifiers (such as Ensembl transcript id) in FASTA and BED file. If this is a BED file, reference genome ('-r/--ref') should be specified. The input FASTA or BED file could be a regular text file or compressed file (*.gz, *.bz2) or accessible URL (http://, https://, ftp://). URL file cannot be a compressed file."
+        },
+        {
+            "Parameter": "-o OUT_FILE, --outfile=OUT_FILE",
+            "Description": "The prefix of output files."
+        },
+        {
+            "Parameter": "-d LOGIT_MODEL, --logitModel=LOGIT_MODEL",
+            "Description": "Logistic regression model. The prebuilt models for Human, Mouse, Fly, Zebrafish are availablel. Run 'make_logitModel.py' to build logistic regression model for your own training datset."
+        },
+        {
+            "Parameter": "-x HEXAMER_DAT, --hex=HEXAMER_DAT",
+            "Description": "The hexamer frequency table. The prebuilt tables for Human, Mouse, Fly, Zebrafish are availablel. Run 'make_hexamer_tab.py' to make this table for your own training dataset."
+        },
+        {
+            "Parameter": "-r REF_GENOME, --ref=REF_GENOME",
+            "Description": "Reference genome sequences in FASTA format. Reference genome file will be indexed automatically if the index file ( *.fai) does not exist. Will be ignored if FASTA file was provided to '-g/--gene'."
+        },
+        {
+            "Parameter": "--antisense",
+            "Description": "Logical to determine whether to search for ORFs from the anti-sense strand. *Sense strand* (or coding strand) is DNA strand that carries the translatable code in the 5\u2032 to 3\u2032 direction. default=False (i.e. only search for ORFs from the sense strand)"
+        },
+        {
+            "Parameter": "--start=START_CODONS",
+            "Description": "Start codon (use 'T' instead of 'U') used to define the start of open reading frame (ORF). default=ATG"
+        },
+        {
+            "Parameter": "--stop=STOP_CODONS",
+            "Description": "Stop codon (use 'T' instead of 'U') used to define the end of open reading frame (ORF). Multiple stop codons are separated by ','. default=TAG, TAA, TGA"
+        },
+        {
+            "Parameter": "--min-orf=MIN_ORF_LEN",
+            "Description": "Minimum ORF length in nucleotides. default=75"
+        },
+        {
+            "Parameter": "--top-orf=N_TOP_ORF",
+            "Description": "Number of ORF candidates reported. RNAs may have dozens of putative ORFs, in most cases, the real ORF is ranked (by size) in the top several. It is not necessary to calculate \"Fickett score\", \"Hexamer score\" and \"coding probability\" for every ORF. default=5"
+        },
+        {
+            "Parameter": "--width=LINE_WIDTH",
+            "Description": "Line width of output ORFs in FASTA format. default=100"
+        },
+        {
+            "Parameter": "--log-file=LOG_FILE",
+            "Description": "Name of log file. default=\"CPAT_run_info.log\""
+        },
+        {
+            "Parameter": "--best-orf=MODE",
+            "Description": "Criteria to select the best ORF: \"l\"=length, selection according to the \"ORF length\"; \"p\"=probability, selection according to the \"coding probability\". default=\"p\""
+        },
+        {
+            "Parameter": "--verbose",
+            "Description": "Logical to determine if detailed running information is printed to screen."
+        }
+    ]
+}

@@ -1,0 +1,24 @@
+{
+    "Command": [
+        {
+            "Parameter": "-input",
+            "Description": "Path to the sequence data file in FASTQ, FASTA, SAM or ELAND3 format."
+        },
+        {
+            "Parameter": "-species",
+            "Description": "Specify the genus_species for annotation. Use -supp_spec to display a list of all supported species/strains. Can also be used with 'x' to indicate custom reference sequences."
+        },
+        {
+            "Parameter": "-supp_spec",
+            "Description": "Display a list of all supported species/strains."
+        },
+        {
+            "Parameter": "-refseq",
+            "Description": "Provide your own reference sequence file(s) in FASTA format. Can be used multiple times for multiple files."
+        },
+        {
+            "Parameter": "-show_options",
+            "Description": "Display a list with all available command line options."
+        }
+    ]
+}

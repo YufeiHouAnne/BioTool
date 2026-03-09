@@ -1,0 +1,24 @@
+{
+    "Command": [
+        {
+            "Parameter": "-h",
+            "Description": "show this help message and exit"
+        },
+        {
+            "Parameter": "--help",
+            "Description": "show this help message and exit"
+        },
+        {
+            "Parameter": "binding",
+            "Description": "infer TF binding sites in enhancer peaks"
+        },
+        {
+            "Parameter": "network",
+            "Description": "built network for each sample"
+        },
+        {
+            "Parameter": "influence",
+            "Description": "infer key TFs between two samples"
+        }
+    ]
+}

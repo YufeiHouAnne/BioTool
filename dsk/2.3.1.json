@@ -1,0 +1,104 @@
+{
+    "Command": [
+        {
+            "Parameter": "-nb-cores",
+            "Description": "number of cores  [default '0']"
+        },
+        {
+            "Parameter": "-verbose",
+            "Description": "verbosity level  [default '1']"
+        },
+        {
+            "Parameter": "-version",
+            "Description": "version"
+        },
+        {
+            "Parameter": "-help",
+            "Description": "help"
+        },
+        {
+            "Parameter": "-file",
+            "Description": "reads file"
+        },
+        {
+            "Parameter": "-kmer-size",
+            "Description": "size of a kmer  [default '31']"
+        },
+        {
+            "Parameter": "-abundance-min",
+            "Description": "min abundance threshold for solid kmers  [default '2']"
+        },
+        {
+            "Parameter": "-abundance-max",
+            "Description": "max abundance threshold for solid kmers  [default '2147483647']"
+        },
+        {
+            "Parameter": "-abundance-min-threshold",
+            "Description": "min abundance hard threshold (only used when min abundance is \"auto\")  [default '2']"
+        },
+        {
+            "Parameter": "-histo-max",
+            "Description": "max number of values in kmers histogram  [default '10000']"
+        },
+        {
+            "Parameter": "-solidity-kind",
+            "Description": "way to compute counts of several files (sum, min, max, one, all, custom)  [default 'sum']"
+        },
+        {
+            "Parameter": "-solidity-custom",
+            "Description": "when solidity-kind is custom, specifies list of files where kmer must be present  [default '']"
+        },
+        {
+            "Parameter": "-max-memory",
+            "Description": "max memory (in MBytes)  [default '5000']"
+        },
+        {
+            "Parameter": "-max-disk",
+            "Description": "max disk   (in MBytes)  [default '0']"
+        },
+        {
+            "Parameter": "-solid-kmers-out",
+            "Description": "output file for solid kmers (only when constructing a graph)  [default '']"
+        },
+        {
+            "Parameter": "-out",
+            "Description": "output file  [default '']"
+        },
+        {
+            "Parameter": "-out-dir",
+            "Description": "output directory  [default '.']"
+        },
+        {
+            "Parameter": "-out-tmp",
+            "Description": "output directory for temporary files  [default '.']"
+        },
+        {
+            "Parameter": "-out-compress",
+            "Description": "h5 compression level (0:none, 9:best)  [default '0']"
+        },
+        {
+            "Parameter": "-storage-type",
+            "Description": "storage type of kmer counts ('hdf5' or 'file')  [default 'hdf5']"
+        },
+        {
+            "Parameter": "-histo2D",
+            "Description": "compute the 2D histogram (with first file = genome, remaining files = reads)  [default '0']"
+        },
+        {
+            "Parameter": "-histo",
+            "Description": "output the kmer abundance histogram  [default '0']"
+        },
+        {
+            "Parameter": "-minimizer-type",
+            "Description": "minimizer type (0=lexi, 1=freq)  [default '0']"
+        },
+        {
+            "Parameter": "-minimizer-size",
+            "Description": "size of a minimizer  [default '10']"
+        },
+        {
+            "Parameter": "-repartition-type",
+            "Description": "minimizer repartition (0=unordered, 1=ordered)  [default '0']"
+        }
+    ]
+}

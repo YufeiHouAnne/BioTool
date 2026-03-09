@@ -1,0 +1,48 @@
+{
+    "Command": [
+        {
+            "Parameter": "-d<n>",
+            "Description": "DNA compression mode: 0-3, default: 0"
+        },
+        {
+            "Parameter": "-q<n>",
+            "Description": "Quality compression mode: 0-2, default: 0"
+        },
+        {
+            "Parameter": "-f<1,..>",
+            "Description": "keep only those fields no. in tag field string, default: keep all"
+        },
+        {
+            "Parameter": "-b<n>",
+            "Description": "FASTQ input buffer size in MB, default: 8"
+        },
+        {
+            "Parameter": "-o<n>",
+            "Description": "Quality offset, default: 0"
+        },
+        {
+            "Parameter": "-l",
+            "Description": "use Quality lossy mode (Illumina binning scheme), default: 0"
+        },
+        {
+            "Parameter": "-c",
+            "Description": "calculate and check CRC32 checksum calculation per block, default: 0"
+        },
+        {
+            "Parameter": "-m<n>",
+            "Description": "compression mode, where n: 0 - fast version with decent ratio (-d0 -q0 -b16), 1 - slower version with better ratio (-d2 -q2 -b64), 2 - slow version with best ratio (-d3 -q2 -b256)"
+        },
+        {
+            "Parameter": "-t<n>",
+            "Description": "processing threads number, default (available h/w threads): 160, max: 64"
+        },
+        {
+            "Parameter": "-s",
+            "Description": "use stdin/stdout for reading/writing raw FASTQ data"
+        },
+        {
+            "Parameter": "-v",
+            "Description": "verbose mode, default: false"
+        }
+    ]
+}

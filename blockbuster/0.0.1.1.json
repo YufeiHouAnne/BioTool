@@ -1,0 +1,36 @@
+{
+    "Command": [
+        {
+            "Parameter": "-format",
+            "Description": "file format of input file (default: 1)\n                            (1) bed\n                            (2) segemehl-output"
+        },
+        {
+            "Parameter": "-distance",
+            "Description": "minimum distance between two clusters (default: 30)"
+        },
+        {
+            "Parameter": "-minClusterHeight",
+            "Description": "minimum height of a cluster (default: 10)"
+        },
+        {
+            "Parameter": "-minBlockHeight",
+            "Description": "minimum height of a block (default: 2)"
+        },
+        {
+            "Parameter": "-scale",
+            "Description": "scale stddev for a single read (default: 0.2)"
+        },
+        {
+            "Parameter": "-merge",
+            "Description": "merge reads with almost similar means (default: 0)"
+        },
+        {
+            "Parameter": "-tagFilter",
+            "Description": "skip tags with expression smaller than this value (default: 0)"
+        },
+        {
+            "Parameter": "-print",
+            "Description": "print out: (1) blocks (2) reads (default: 1)"
+        }
+    ]
+}

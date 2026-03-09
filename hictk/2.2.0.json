@@ -1,0 +1,72 @@
+{
+    "Command": [
+        {
+            "Parameter": "-h, --help",
+            "Description": "Print this help message and exit"
+        },
+        {
+            "Parameter": "-V, --version",
+            "Description": "Display program version information and exit"
+        },
+        {
+            "Parameter": "--help-cite",
+            "Description": "Print hictk's citation in Bibtex format and exit."
+        },
+        {
+            "Parameter": "--help-build-meta",
+            "Description": "Print information regarding hictk's build options and third-party dependencies, and exit."
+        },
+        {
+            "Parameter": "--help-docs",
+            "Description": "Print the URL to hictk's documentation and exit."
+        },
+        {
+            "Parameter": "--help-license",
+            "Description": "Print the hictk license and exit."
+        },
+        {
+            "Parameter": "--help-telemetry",
+            "Description": "Print information regarding telemetry collection and exit."
+        },
+        {
+            "Parameter": "balance",
+            "Description": "Balance Hi-C files using ICE, SCALE, or VC."
+        },
+        {
+            "Parameter": "convert",
+            "Description": "Convert Hi-C files between different formats."
+        },
+        {
+            "Parameter": "dump",
+            "Description": "Read interactions and other kinds of data from .hic and Cooler files and write them to stdout."
+        },
+        {
+            "Parameter": "fix-mcool",
+            "Description": "Fix corrupted .mcool files."
+        },
+        {
+            "Parameter": "load",
+            "Description": "Build .cool and .hic files from interactions in various text formats."
+        },
+        {
+            "Parameter": "merge",
+            "Description": "Merge multiple Cooler or .hic files into a single file."
+        },
+        {
+            "Parameter": "metadata",
+            "Description": "Print file metadata to stdout."
+        },
+        {
+            "Parameter": "rename-chromosomes, rename-chroms",
+            "Description": "Rename chromosomes found in Cooler files."
+        },
+        {
+            "Parameter": "validate",
+            "Description": "Validate .hic and Cooler files."
+        },
+        {
+            "Parameter": "zoomify",
+            "Description": "Convert single-resolution Cooler and .hic files to multi-resolution by coarsening."
+        }
+    ]
+}

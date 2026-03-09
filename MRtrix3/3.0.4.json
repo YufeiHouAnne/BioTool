@@ -1,0 +1,128 @@
+{
+    "Command": [
+        {
+            "Parameter": "input",
+            "Description": "the input image."
+        },
+        {
+            "Parameter": "output",
+            "Description": "the output image."
+        },
+        {
+            "Parameter": "-coord",
+            "Description": "retain data from the input image only at the coordinates specified in the selection along the specified axis. The selection argument expects a number sequence, which can also include the 'end' keyword."
+        },
+        {
+            "Parameter": "-vox",
+            "Description": "change the voxel dimensions reported in the output image header"
+        },
+        {
+            "Parameter": "-axes",
+            "Description": "specify the axes from the input image that will be used to form the output image"
+        },
+        {
+            "Parameter": "-scaling",
+            "Description": "specify the data scaling parameters used to rescale the intensity values"
+        },
+        {
+            "Parameter": "-json_import",
+            "Description": "import data from a JSON file into header key-value pairs"
+        },
+        {
+            "Parameter": "-json_export",
+            "Description": "export data from an image header key-value pairs into a JSON file"
+        },
+        {
+            "Parameter": "-clear_property",
+            "Description": "remove the specified key from the image header altogether."
+        },
+        {
+            "Parameter": "-set_property",
+            "Description": "set the value of the specified key in the image header."
+        },
+        {
+            "Parameter": "-append_property",
+            "Description": "append the given value to the specified key in the image header (this adds the value specified as a new line in the header value)."
+        },
+        {
+            "Parameter": "-copy_properties",
+            "Description": "clear all generic properties and replace with the properties from the image / file specified."
+        },
+        {
+            "Parameter": "-strides",
+            "Description": "specify the strides of the output data in memory; either as a comma-separated list of (signed) integers, or as a template image from which the strides shall be extracted and used. The actual strides produced will depend on whether the output image format can support it."
+        },
+        {
+            "Parameter": "-datatype",
+            "Description": "specify output image data type. Valid choices are: float32, float32le, float32be, float64, float64le, float64be, int64, uint64, int64le, uint64le, int64be, uint64be, int32, uint32, int32le, uint32le, int32be, uint32be, int16, uint16, int16le, uint16le, int16be, uint16be, cfloat32, cfloat32le, cfloat32be, cfloat64, cfloat64le, cfloat64be, int8, uint8, bit."
+        },
+        {
+            "Parameter": "-grad",
+            "Description": "Provide the diffusion-weighted gradient scheme used in the acquisition in a text file. This should be supplied as a 4xN text file with each line is in the format [ X Y Z b ], where [ X Y Z ] describe the direction of the applied gradient, and b gives the b-value in units of s/mm^2. If a diffusion gradient scheme is present in the input image header, the data provided with this option will be instead used."
+        },
+        {
+            "Parameter": "-fslgrad",
+            "Description": "Provide the diffusion-weighted gradient scheme used in the acquisition in FSL bvecs/bvals format files. If a diffusion gradient scheme is present in the input image header, the data provided with this option will be instead used."
+        },
+        {
+            "Parameter": "-bvalue_scaling",
+            "Description": "enable or disable scaling of diffusion b-values by the square of the corresponding DW gradient norm (see Desciption). Valid choices are yes/no, true/false, 0/1 (default: automatic)."
+        },
+        {
+            "Parameter": "-export_grad_mrtrix",
+            "Description": "export the diffusion-weighted gradient table to file in MRtrix format"
+        },
+        {
+            "Parameter": "-export_grad_fsl",
+            "Description": "export the diffusion-weighted gradient table to files in FSL (bvecs / bvals) format"
+        },
+        {
+            "Parameter": "-import_pe_table",
+            "Description": "import a phase-encoding table from file"
+        },
+        {
+            "Parameter": "-import_pe_eddy",
+            "Description": "import phase-encoding information from an EDDY-style config / index file pair"
+        },
+        {
+            "Parameter": "-export_pe_table",
+            "Description": "export phase-encoding table to file"
+        },
+        {
+            "Parameter": "-export_pe_eddy",
+            "Description": "export phase-encoding information to an EDDY-style config / index file pair"
+        },
+        {
+            "Parameter": "-info",
+            "Description": "display information messages."
+        },
+        {
+            "Parameter": "-quiet",
+            "Description": "do not display information messages or progress status; alternatively, this can be achieved by setting the MRTRIX_QUIET environment variable to a non-empty string."
+        },
+        {
+            "Parameter": "-debug",
+            "Description": "display debugging messages."
+        },
+        {
+            "Parameter": "-force",
+            "Description": "force overwrite of output files (caution: using the same file as input and output might cause unexpected behaviour)."
+        },
+        {
+            "Parameter": "-nthreads",
+            "Description": "use this number of threads in multi-threaded applications (set to 0 to disable multi-threading)."
+        },
+        {
+            "Parameter": "-config",
+            "Description": "temporarily set the value of an MRtrix config file entry."
+        },
+        {
+            "Parameter": "-help",
+            "Description": "display this information page and exit."
+        },
+        {
+            "Parameter": "-version",
+            "Description": "display version information and exit."
+        }
+    ]
+}

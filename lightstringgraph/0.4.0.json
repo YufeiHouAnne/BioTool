@@ -1,0 +1,24 @@
+{
+    "Command": [
+        {
+            "Parameter": "-B, --basename",
+            "Description": "<basename>     # (required)"
+        },
+        {
+            "Parameter": "-G, --GSA",
+            "Description": "<GSAFilename>  # (default: '<basename>.pairSA')"
+        },
+        {
+            "Parameter": "-T, --TAU",
+            "Description": "<TAU>          # (default: 0)"
+        },
+        {
+            "Parameter": "-C, --CycNum",
+            "Description": "<CycNum>       # (default: 0)"
+        },
+        {
+            "Parameter": "-l, --read-length",
+            "Description": "<readLength>   # 0 if unknown or not fixed (default: 0)"
+        }
+    ]
+}

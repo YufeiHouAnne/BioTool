@@ -1,0 +1,92 @@
+{
+    "Command": [
+        {
+            "Parameter": "--sam",
+            "Description": "Filename of the aligned reads (sam format)."
+        },
+        {
+            "Parameter": "--reference",
+            "Description": "Filename of reference sequence (FASTA)."
+        },
+        {
+            "Parameter": "--prefix",
+            "Description": "Prefix of output files."
+        },
+        {
+            "Parameter": "--visualization_level",
+            "Description": "do_visualize (1 = true, 0 = false)."
+        },
+        {
+            "Parameter": "--have_true_haplotypes",
+            "Description": "have_true_haplotypes (1 = true, 0 = false)."
+        },
+        {
+            "Parameter": "--true_haplotypes",
+            "Description": "Filename of the true haplotypes (MSA in FASTA format) (fill in any dummy filename if there is no \"true\" haplotypes)."
+        },
+        {
+            "Parameter": "--do_local_Analysis",
+            "Description": "do_local_analysis (1 = true, 0 = false) (must be 1 in the first run)."
+        },
+        {
+            "Parameter": "--max_reads_in_window",
+            "Description": "..."
+        },
+        {
+            "Parameter": "--entropy_threshold",
+            "Description": "..."
+        },
+        {
+            "Parameter": "--reconstruction_start",
+            "Description": "..."
+        },
+        {
+            "Parameter": "--reconstruction_stop",
+            "Description": "..."
+        },
+        {
+            "Parameter": "--min_mapping_qual",
+            "Description": "..."
+        },
+        {
+            "Parameter": "--min_readlength",
+            "Description": "..."
+        },
+        {
+            "Parameter": "--max_gap_fraction",
+            "Description": "Relative to alignment length."
+        },
+        {
+            "Parameter": "--min_align_score_fraction",
+            "Description": "Relative to read length."
+        },
+        {
+            "Parameter": "--alpha_MN_local",
+            "Description": "Prior parameter for multinomial tables over the nucleotides."
+        },
+        {
+            "Parameter": "--min_overlap_factor",
+            "Description": "Reads must have an overlap with the local reconstruction window of at least this factor times the window size."
+        },
+        {
+            "Parameter": "--local_window_size_factor",
+            "Description": "Size of  local reconstruction window relative to the median of the read lengths."
+        },
+        {
+            "Parameter": "--cluster_number",
+            "Description": "Max number of clusters (in the truncated Dirichlet process)."
+        },
+        {
+            "Parameter": "--nSample",
+            "Description": "MCMC iterations."
+        },
+        {
+            "Parameter": "--include_deletions",
+            "Description": "Include deletions (0 = no, 1 = yes)."
+        },
+        {
+            "Parameter": "--help",
+            "Description": "Show this message and exit."
+        }
+    ]
+}

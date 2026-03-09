@@ -1,0 +1,356 @@
+{
+    "Command": [
+        {
+            "Parameter": "-h",
+            "Description": "Print detailed descriptions of command line arguments"
+        },
+        {
+            "Parameter": "-help",
+            "Description": "Print detailed descriptions of command line arguments"
+        },
+        {
+            "Parameter": "-xmlhelp",
+            "Description": "Print detailed descriptions of command line arguments"
+        },
+        {
+            "Parameter": "-pm",
+            "Description": "param"
+        },
+        {
+            "Parameter": "-d",
+            "Description": "blastdb"
+        },
+        {
+            "Parameter": "-umm",
+            "Description": ""
+        },
+        {
+            "Parameter": "-f",
+            "Description": "infile"
+        },
+        {
+            "Parameter": "-fx",
+            "Description": "xmlinfile"
+        },
+        {
+            "Parameter": "-fb",
+            "Description": "dtainfile"
+        },
+        {
+            "Parameter": "-fp",
+            "Description": "pklinfile"
+        },
+        {
+            "Parameter": "-fm",
+            "Description": "pklinfile"
+        },
+        {
+            "Parameter": "-foms",
+            "Description": "omsinfile"
+        },
+        {
+            "Parameter": "-fomx",
+            "Description": "omxinfile"
+        },
+        {
+            "Parameter": "-fbz2",
+            "Description": "bz2infile"
+        },
+        {
+            "Parameter": "-fxml",
+            "Description": "omxinfile"
+        },
+        {
+            "Parameter": "-o",
+            "Description": "textasnoutfile"
+        },
+        {
+            "Parameter": "-ob",
+            "Description": "binaryasnoutfile"
+        },
+        {
+            "Parameter": "-ox",
+            "Description": "xmloutfile"
+        },
+        {
+            "Parameter": "-obz2",
+            "Description": "bz2outfile"
+        },
+        {
+            "Parameter": "-op",
+            "Description": "pepxmloutfile"
+        },
+        {
+            "Parameter": "-oc",
+            "Description": "csvfile"
+        },
+        {
+            "Parameter": "-w",
+            "Description": ""
+        },
+        {
+            "Parameter": "-to",
+            "Description": "pretol"
+        },
+        {
+            "Parameter": "-te",
+            "Description": "protol"
+        },
+        {
+            "Parameter": "-tom",
+            "Description": "promass"
+        },
+        {
+            "Parameter": "-tem",
+            "Description": "premass"
+        },
+        {
+            "Parameter": "-tez",
+            "Description": "prozdep"
+        },
+        {
+            "Parameter": "-ti",
+            "Description": "isotopes"
+        },
+        {
+            "Parameter": "-teppm",
+            "Description": ""
+        },
+        {
+            "Parameter": "-ta",
+            "Description": "autotol"
+        },
+        {
+            "Parameter": "-tex",
+            "Description": "exact"
+        },
+        {
+            "Parameter": "-i",
+            "Description": "ions"
+        },
+        {
+            "Parameter": "-cl",
+            "Description": "cutlo"
+        },
+        {
+            "Parameter": "-ch",
+            "Description": "cuthi"
+        },
+        {
+            "Parameter": "-ci",
+            "Description": "cutinc"
+        },
+        {
+            "Parameter": "-cp",
+            "Description": "precursorcull"
+        },
+        {
+            "Parameter": "-v",
+            "Description": "cleave"
+        },
+        {
+            "Parameter": "-x",
+            "Description": "taxid"
+        },
+        {
+            "Parameter": "-w1",
+            "Description": "window1"
+        },
+        {
+            "Parameter": "-w2",
+            "Description": "window2"
+        },
+        {
+            "Parameter": "-h1",
+            "Description": "hit1"
+        },
+        {
+            "Parameter": "-h2",
+            "Description": "hit2"
+        },
+        {
+            "Parameter": "-hl",
+            "Description": "hitlist"
+        },
+        {
+            "Parameter": "-hc",
+            "Description": "hitcount"
+        },
+        {
+            "Parameter": "-ht",
+            "Description": "tophitnum"
+        },
+        {
+            "Parameter": "-hm",
+            "Description": "minhit"
+        },
+        {
+            "Parameter": "-hs",
+            "Description": "minspectra"
+        },
+        {
+            "Parameter": "-he",
+            "Description": "evalcut"
+        },
+        {
+            "Parameter": "-mf",
+            "Description": "fixedmod"
+        },
+        {
+            "Parameter": "-mv",
+            "Description": "variablemod"
+        },
+        {
+            "Parameter": "-mnm",
+            "Description": ""
+        },
+        {
+            "Parameter": "-mm",
+            "Description": "maxmod"
+        },
+        {
+            "Parameter": "-e",
+            "Description": "enzyme"
+        },
+        {
+            "Parameter": "-zh",
+            "Description": "maxcharge"
+        },
+        {
+            "Parameter": "-zl",
+            "Description": "mincharge"
+        },
+        {
+            "Parameter": "-zoh",
+            "Description": "maxprodcharge"
+        },
+        {
+            "Parameter": "-zt",
+            "Description": "chargethresh"
+        },
+        {
+            "Parameter": "-z1",
+            "Description": "plusone"
+        },
+        {
+            "Parameter": "-zc",
+            "Description": "calcplusone"
+        },
+        {
+            "Parameter": "-zcc",
+            "Description": "calccharge"
+        },
+        {
+            "Parameter": "-zn",
+            "Description": "negions"
+        },
+        {
+            "Parameter": "-pc",
+            "Description": "pseudocount"
+        },
+        {
+            "Parameter": "-sb1",
+            "Description": "searchb1"
+        },
+        {
+            "Parameter": "-sct",
+            "Description": "searchcterm"
+        },
+        {
+            "Parameter": "-sp",
+            "Description": "productnum"
+        },
+        {
+            "Parameter": "-scorr",
+            "Description": "corrscore"
+        },
+        {
+            "Parameter": "-scorp",
+            "Description": "corrprob"
+        },
+        {
+            "Parameter": "-no",
+            "Description": "minno"
+        },
+        {
+            "Parameter": "-nox",
+            "Description": "maxno"
+        },
+        {
+            "Parameter": "-is",
+            "Description": "subsetthresh"
+        },
+        {
+            "Parameter": "-ir",
+            "Description": "replacethresh"
+        },
+        {
+            "Parameter": "-ii",
+            "Description": "iterativethresh"
+        },
+        {
+            "Parameter": "-p",
+            "Description": "prolineruleions"
+        },
+        {
+            "Parameter": "-il",
+            "Description": ""
+        },
+        {
+            "Parameter": "-el",
+            "Description": ""
+        },
+        {
+            "Parameter": "-ml",
+            "Description": ""
+        },
+        {
+            "Parameter": "-mx",
+            "Description": "modinputfile"
+        },
+        {
+            "Parameter": "-mux",
+            "Description": "usermodinputfile"
+        },
+        {
+            "Parameter": "-nt",
+            "Description": "numthreads"
+        },
+        {
+            "Parameter": "-ni",
+            "Description": ""
+        },
+        {
+            "Parameter": "-ns",
+            "Description": ""
+        },
+        {
+            "Parameter": "-os",
+            "Description": ""
+        },
+        {
+            "Parameter": "-nrs",
+            "Description": ""
+        },
+        {
+            "Parameter": "-logfile",
+            "Description": "File_Name"
+        },
+        {
+            "Parameter": "-conffile",
+            "Description": "File_Name"
+        },
+        {
+            "Parameter": "-version",
+            "Description": ""
+        },
+        {
+            "Parameter": "-version-full",
+            "Description": ""
+        },
+        {
+            "Parameter": "-dryrun",
+            "Description": ""
+        }
+    ]
+}

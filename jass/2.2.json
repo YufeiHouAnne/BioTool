@@ -1,0 +1,44 @@
+{
+    "Command": [
+        {
+            "Parameter": "serve",
+            "Description": "run JASS web server"
+        },
+        {
+            "Parameter": "list-phenotypes",
+            "Description": "list phenotypes available in a data file"
+        },
+        {
+            "Parameter": "create-project-data",
+            "Description": "compute joint statistics and generate plots for a given set of phenotypes"
+        },
+        {
+            "Parameter": "create-inittable",
+            "Description": "import data into an initial data file"
+        },
+        {
+            "Parameter": "create-worktable",
+            "Description": "compute joint statistics for a given set of phenotypes"
+        },
+        {
+            "Parameter": "plot-manhattan",
+            "Description": "generate genome-wide manhattan plot for a given set of phenotypes"
+        },
+        {
+            "Parameter": "plot-quadrant",
+            "Description": "generate a quadrant plot for a given set of phenotypes"
+        },
+        {
+            "Parameter": "add-gene-annotation",
+            "Description": "add information about genes ansd exons to the inittable"
+        },
+        {
+            "Parameter": "-h",
+            "Description": "show this help message and exit"
+        },
+        {
+            "Parameter": "--help",
+            "Description": "show this help message and exit"
+        }
+    ]
+}

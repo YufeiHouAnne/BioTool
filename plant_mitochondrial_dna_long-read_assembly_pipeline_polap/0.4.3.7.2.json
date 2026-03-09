@@ -1,0 +1,20 @@
+{
+    "Command": [
+        {
+            "Parameter": "-o",
+            "Description": "output folder"
+        },
+        {
+            "Parameter": "-l",
+            "Description": "a long-read fastq data file"
+        },
+        {
+            "Parameter": "-a",
+            "Description": "a short-read fastq data file"
+        },
+        {
+            "Parameter": "-b",
+            "Description": "another short-read fastq data file"
+        }
+    ]
+}

@@ -1,0 +1,92 @@
+{
+    "Command": [
+        {
+            "Parameter": "-nThreads",
+            "Description": "Number of threads allocated to the program"
+        },
+        {
+            "Parameter": "-P",
+            "Description": "Number of threads allocated to the program"
+        },
+        {
+            "Parameter": "-GL",
+            "Description": "Estimate genotype likelihoods"
+        },
+        {
+            "Parameter": "-doCounts",
+            "Description": "Calculate various counts statistics"
+        },
+        {
+            "Parameter": "-doAsso",
+            "Description": "Perform association study"
+        },
+        {
+            "Parameter": "-doMaf",
+            "Description": "Estimate allele frequencies"
+        },
+        {
+            "Parameter": "-doError",
+            "Description": "Estimate the type specific error rates"
+        },
+        {
+            "Parameter": "-doAncError",
+            "Description": "Estimate the errorrate based on perfect fastas"
+        },
+        {
+            "Parameter": "-HWE_pval",
+            "Description": "Est inbreeding per site or use as filter"
+        },
+        {
+            "Parameter": "-doGeno",
+            "Description": "Call genotypes"
+        },
+        {
+            "Parameter": "-doFasta",
+            "Description": "Generate a fasta for a BAM file"
+        },
+        {
+            "Parameter": "-doAbbababa",
+            "Description": "Perform an ABBA-BABA test"
+        },
+        {
+            "Parameter": "-sites",
+            "Description": "Analyse specific sites (can force major/minor)"
+        },
+        {
+            "Parameter": "-doSaf",
+            "Description": "Estimate the SFS and/or neutrality tests genotype calling"
+        },
+        {
+            "Parameter": "-doHetPlas",
+            "Description": "Estimate hetplasmy by calculating a pooled haploid frequency"
+        },
+        {
+            "Parameter": "-bam",
+            "Description": "Options relating to bam reading"
+        },
+        {
+            "Parameter": "-doMajorMinor",
+            "Description": "Infer the major/minor using different approaches"
+        },
+        {
+            "Parameter": "-ref",
+            "Description": "Read reference or ancestral genome"
+        },
+        {
+            "Parameter": "-anc",
+            "Description": "Read reference or ancestral genome"
+        },
+        {
+            "Parameter": "-doSNPstat",
+            "Description": "Calculate various SNPstat"
+        },
+        {
+            "Parameter": "-cigstat",
+            "Description": "Printout CIGAR stat across readlength"
+        },
+        {
+            "Parameter": "-doBcf",
+            "Description": "Wrapper around -dopost -domajorminor -dofreq -gl -dovcf docounts"
+        }
+    ]
+}

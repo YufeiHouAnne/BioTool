@@ -1,0 +1,48 @@
+{
+    "Command": [
+        {
+            "Parameter": "-h",
+            "Description": "show this help message and exit"
+        },
+        {
+            "Parameter": "--help",
+            "Description": "show this help message and exit"
+        },
+        {
+            "Parameter": "profile",
+            "Description": "Run whole pipeline"
+        },
+        {
+            "Parameter": "reprofile",
+            "Description": "Reformat json results into text or pdf"
+        },
+        {
+            "Parameter": "reformat",
+            "Description": "Reformat json results into text or pdf"
+        },
+        {
+            "Parameter": "load_library",
+            "Description": "Load new library"
+        },
+        {
+            "Parameter": "update_tbdb",
+            "Description": "Load new library"
+        },
+        {
+            "Parameter": "lineage",
+            "Description": "Profile only lineage"
+        },
+        {
+            "Parameter": "collate",
+            "Description": "Collate results form multiple samples together"
+        },
+        {
+            "Parameter": "test",
+            "Description": "Output program version and exit"
+        },
+        {
+            "Parameter": "version",
+            "Description": "Output program version and exit"
+        }
+    ]
+}

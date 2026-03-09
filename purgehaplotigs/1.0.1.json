@@ -1,0 +1,24 @@
+{
+    "Command": [
+        {
+            "Parameter": "readhist",
+            "Description": "First step, generate a read-depth histogram for the genome"
+        },
+        {
+            "Parameter": "contigcov",
+            "Description": "Second step, get contig coverage stats and flag 'suspect' contigs"
+        },
+        {
+            "Parameter": "purge",
+            "Description": "Third step, identify and reassign haplotigs"
+        },
+        {
+            "Parameter": "ncbiplace",
+            "Description": "Generate a placement file for submission to NCBI"
+        },
+        {
+            "Parameter": "test",
+            "Description": "Test everything!"
+        }
+    ]
+}

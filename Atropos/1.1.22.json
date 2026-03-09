@@ -1,0 +1,28 @@
+{
+    "Command": [
+        {
+            "Parameter": "--config <config file>",
+            "Description": "provide options in a config file"
+        },
+        {
+            "Parameter": "detect",
+            "Description": "Detect adapter sequences directly from read sequences. Use this command if you are unsure if your data has adapters, or if you know that it has adapters but you don't know what are the adapter sequences."
+        },
+        {
+            "Parameter": "error",
+            "Description": "Estimate the sequencing error rate. Use this command to help determine the quality of your data, and to decide the value for the max error rate (-e) parameter. Normal error for an Illumina experiment is around 1% or less. We recommend setting -e to 10x the empirical error rate."
+        },
+        {
+            "Parameter": "qc",
+            "Description": "Compute read-level statistics. The output is identical to running the 'trim' command with '--stats pre'. Use this command to get an idea of the quality of your raw data."
+        },
+        {
+            "Parameter": "trim",
+            "Description": "Trim adapters and low-quality bases, and perform other NGS preprocessing. This command provides most of Atropos' functionality."
+        },
+        {
+            "Parameter": "-h, --help",
+            "Description": "show this help message and exit"
+        }
+    ]
+}

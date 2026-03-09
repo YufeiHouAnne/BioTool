@@ -1,0 +1,12 @@
+{
+    "Command": [
+        {
+            "Parameter": "blast_file",
+            "Description": "BLAST output in m8 format."
+        },
+        {
+            "Parameter": "fasta_files_dir",
+            "Description": "a directory of compliant fasta files as produced by orthomclAdjustFasta"
+        }
+    ]
+}

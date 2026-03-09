@@ -1,0 +1,52 @@
+{
+    "Command": [
+        {
+            "Parameter": "-h",
+            "Description": "Display the help"
+        },
+        {
+            "Parameter": "--help",
+            "Description": "Display the help"
+        },
+        {
+            "Parameter": "--version",
+            "Description": "Display the AGAT version"
+        },
+        {
+            "Parameter": "-v",
+            "Description": "Display the AGAT version"
+        },
+        {
+            "Parameter": "--tools",
+            "Description": "Display the AGAT tools available"
+        },
+        {
+            "Parameter": "-t",
+            "Description": "Display the AGAT tools available"
+        },
+        {
+            "Parameter": "--info",
+            "Description": "Display information on how AGAT works"
+        },
+        {
+            "Parameter": "-i",
+            "Description": "Display information on how AGAT works"
+        },
+        {
+            "Parameter": "levels",
+            "Description": "Handle feature types and relationships"
+        },
+        {
+            "Parameter": "config",
+            "Description": "Handle agat configuration used by _sp_ scripts"
+        },
+        {
+            "Parameter": "help",
+            "Description": "print a help message"
+        },
+        {
+            "Parameter": "commands",
+            "Description": "list sub-commands"
+        }
+    ]
+}

@@ -1,0 +1,28 @@
+{
+    "Command": [
+        {
+            "Parameter": "-h",
+            "Description": "show this help message and exit"
+        },
+        {
+            "Parameter": "--help",
+            "Description": "show this help message and exit"
+        },
+        {
+            "Parameter": "--debug",
+            "Description": ""
+        },
+        {
+            "Parameter": "--version",
+            "Description": "show program's version number and exit"
+        },
+        {
+            "Parameter": "databases",
+            "Description": "Check for databases and optionally download and prepare them for use. By default, only check their status."
+        },
+        {
+            "Parameter": "annotate",
+            "Description": "The main annotation pipeline. Calculates assembly stats; runs BUSCO; runs LAST against OrthoDB (and optionally uniref90), HMMER against Pfam, Inferal against Rfam, and Conditional Reciprocal Best-hit Blast against user databases; and aggregates all results in a properly formatted GFF3 file."
+        }
+    ]
+}

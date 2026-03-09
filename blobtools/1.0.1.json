@@ -1,0 +1,48 @@
+{
+    "Command": [
+        {
+            "Parameter": "create",
+            "Description": "create a BlobDB"
+        },
+        {
+            "Parameter": "view",
+            "Description": "generate tabular view, CONCOCT input or COV files from BlobDB"
+        },
+        {
+            "Parameter": "plot",
+            "Description": "generate a BlobPlot from a BlobDB"
+        },
+        {
+            "Parameter": "covplot",
+            "Description": "generate a CovPlot from a BlobDB and a COV file"
+        },
+        {
+            "Parameter": "map2cov",
+            "Description": "generate a COV file from BAM file"
+        },
+        {
+            "Parameter": "taxify",
+            "Description": "generate a BlobTools compatible HITS file (TSV)"
+        },
+        {
+            "Parameter": "bamfilter",
+            "Description": "subset paired-end reads from a BAM file"
+        },
+        {
+            "Parameter": "seqfilter",
+            "Description": "subset sequences in FASTA file based sequence IDs in list"
+        },
+        {
+            "Parameter": "nodesdb",
+            "Description": "create nodesdb based on NCBI Taxdump's names.dmp and nodes.dmp"
+        },
+        {
+            "Parameter": "-h, --help",
+            "Description": "show this"
+        },
+        {
+            "Parameter": "-v, --version",
+            "Description": "show version number"
+        }
+    ]
+}

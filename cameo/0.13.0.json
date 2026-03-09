@@ -1,0 +1,20 @@
+{
+    "Command": [
+        {
+            "Parameter": "--version",
+            "Description": "Display version information."
+        },
+        {
+            "Parameter": "--help",
+            "Description": "Show this message and exit."
+        },
+        {
+            "Parameter": "design",
+            "Description": "Compute strain designs for desired product."
+        },
+        {
+            "Parameter": "search",
+            "Description": "Search for available products."
+        }
+    ]
+}

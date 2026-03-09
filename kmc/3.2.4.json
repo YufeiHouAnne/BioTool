@@ -1,0 +1,104 @@
+{
+    "Command": [
+        {
+            "Parameter": "input_file_name",
+            "Description": "single file in specified (-f switch) format (gziped or not)"
+        },
+        {
+            "Parameter": "@input_file_names",
+            "Description": "file name with list of input files in specified (-f switch) format (gziped or not)"
+        },
+        {
+            "Parameter": "-v",
+            "Description": "verbose mode (shows all parameter settings); default: false"
+        },
+        {
+            "Parameter": "-k<len>",
+            "Description": "k-mer length (k from 1 to 256; default: 25)"
+        },
+        {
+            "Parameter": "-m<size>",
+            "Description": "max amount of RAM in GB (from 1 to 1024); default: 12"
+        },
+        {
+            "Parameter": "-sm",
+            "Description": "use strict memory mode (memory limit from -m<n> switch will not be exceeded)"
+        },
+        {
+            "Parameter": "-hc",
+            "Description": "count homopolymer compressed k-mers (approximate and experimental)"
+        },
+        {
+            "Parameter": "-p<par>",
+            "Description": "signature length (5, 6, 7, 8, 9, 10, 11); default: 9"
+        },
+        {
+            "Parameter": "-f<a/q/m/bam/kmc>",
+            "Description": "input in FASTA format (-fa), FASTQ format (-fq), multi FASTA (-fm) or BAM (-fbam) or KMC (-fkmc); default: FASTQ"
+        },
+        {
+            "Parameter": "-ci<value>",
+            "Description": "exclude k-mers occurring less than <value> times (default: 2)"
+        },
+        {
+            "Parameter": "-cs<value>",
+            "Description": "maximal value of a counter (default: 255)"
+        },
+        {
+            "Parameter": "-cx<value>",
+            "Description": "exclude k-mers occurring more of than <value> times (default: 1e9)"
+        },
+        {
+            "Parameter": "-b",
+            "Description": "turn off transformation of k-mers into canonical form"
+        },
+        {
+            "Parameter": "-r",
+            "Description": "turn on RAM-only mode"
+        },
+        {
+            "Parameter": "-n<value>",
+            "Description": "number of bins"
+        },
+        {
+            "Parameter": "-t<value>",
+            "Description": "total number of threads (default: no. of CPU cores)"
+        },
+        {
+            "Parameter": "-sf<value>",
+            "Description": "number of FASTQ reading threads"
+        },
+        {
+            "Parameter": "-sp<value>",
+            "Description": "number of splitting threads"
+        },
+        {
+            "Parameter": "-sr<value>",
+            "Description": "number of threads for 2nd stage"
+        },
+        {
+            "Parameter": "-j<file_name>",
+            "Description": "file name with execution summary in JSON format"
+        },
+        {
+            "Parameter": "-w",
+            "Description": "without output"
+        },
+        {
+            "Parameter": "-o<kmc/kff>",
+            "Description": "output in KMC of KFF format; default: KMC"
+        },
+        {
+            "Parameter": "-hp",
+            "Description": "hide percentage progress (default: false)"
+        },
+        {
+            "Parameter": "-e",
+            "Description": "only estimate histogram of k-mers occurrences instead of exact k-mer counting"
+        },
+        {
+            "Parameter": "--opt-out-size",
+            "Description": "optimize output database size (may increase running time)"
+        }
+    ]
+}

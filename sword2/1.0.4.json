@@ -1,0 +1,68 @@
+{
+    "Command": [
+        {
+            "Parameter": "-i, --query",
+            "Description": "(required)\n        input fasta database query file"
+        },
+        {
+            "Parameter": "-j, --target",
+            "Description": "(required)\n        input fasta database target file"
+        },
+        {
+            "Parameter": "-g, --gap-open",
+            "Description": "default: 10\n        gap opening penalty, must be given as a positive integer"
+        },
+        {
+            "Parameter": "-e, --gap-extend",
+            "Description": "default: 1\n        gap extension penalty, must be given as a positive integer and\n        must be less or equal to gap opening penalty"
+        },
+        {
+            "Parameter": "-m, --matrix",
+            "Description": "default: BLOSUM_62\n        similarity matrix, can be one of the following:\n            BLOSUM_45\n            BLOSUM_50\n            BLOSUM_62\n            BLOSUM_80\n            BLOSUM_90\n            PAM_30\n            PAM_70\n            PAM_250"
+        },
+        {
+            "Parameter": "-o, --out",
+            "Description": "default: stdout\n        output file for the alignment"
+        },
+        {
+            "Parameter": "-f, --outfmt",
+            "Description": "default: bm9\n        out format for the output file, must be one of the following:\n            bm0      - blast m0 output format\n            bm8      - blast m8 tabular output format\n            bm9      - blast m9 commented tabular output format"
+        },
+        {
+            "Parameter": "-v, --evalue",
+            "Description": "default: 10.0\n        evalue threshold, alignments with higher evalue are filtered,\n        must be given as a positive float"
+        },
+        {
+            "Parameter": "-a, --max-aligns",
+            "Description": "default: 10\n        maximum number of alignments to be outputted"
+        },
+        {
+            "Parameter": "-A, --algorithm",
+            "Description": "default: SW\n        algorithm used for alignment, must be one of the following:\n            SW - Smith-Waterman local alignment\n            NW - Needleman-Wunsch global alignment\n            HW - semiglobal alignment\n            OV - overlap alignment"
+        },
+        {
+            "Parameter": "-k, --kmer-length",
+            "Description": "default: 3\n        length of kmers used for database search\n        possible values: 3, 4, 5"
+        },
+        {
+            "Parameter": "-c, --max-candidates",
+            "Description": "default: 30000\n        number of target sequences (per query sequence) passed\n        to the alignment part"
+        },
+        {
+            "Parameter": "-T, --threshold",
+            "Description": "default: 13\n        minimum score for two kmers to trigger a hit\n        if 0 given, only exact matching kmers are checked"
+        },
+        {
+            "Parameter": "-t, --threads",
+            "Description": "default: hardware concurrency / 2\n        number of threads used in thread pool"
+        },
+        {
+            "Parameter": "--version",
+            "Description": "prints the version number"
+        },
+        {
+            "Parameter": "-h, --help",
+            "Description": "prints out the help"
+        }
+    ]
+}

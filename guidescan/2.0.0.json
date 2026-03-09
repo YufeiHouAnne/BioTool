@@ -1,0 +1,20 @@
+{
+    "Command": [
+        {
+            "Parameter": "-h,--help",
+            "Description": "Print this help message and exit"
+        },
+        {
+            "Parameter": "--version",
+            "Description": "Display program version information and exit"
+        },
+        {
+            "Parameter": "enumerate",
+            "Description": "Enumerates off-targets against a reference."
+        },
+        {
+            "Parameter": "index",
+            "Description": "Builds an genomic index over a FASTA file."
+        }
+    ]
+}

@@ -1,0 +1,112 @@
+{
+    "Command": [
+        {
+            "Parameter": "newick_file",
+            "Description": "Input Newick tree file."
+        },
+        {
+            "Parameter": "fasta_file",
+            "Description": "Input FASTA alignment file."
+        },
+        {
+            "Parameter": "output_file",
+            "Description": "Output file prefix."
+        },
+        {
+            "Parameter": "-em",
+            "Description": "true (default) or false   Estimate parameters by a Baum-Welch expectation maximization algorithm."
+        },
+        {
+            "Parameter": "-embranch",
+            "Description": "true or false (default)   Estimate parameters for each branch using the EM algorithm."
+        },
+        {
+            "Parameter": "-rescale_no_recombination",
+            "Description": "true or false (default)   Rescale branch lengths for given sites with no recombination model."
+        },
+        {
+            "Parameter": "-imputation_only",
+            "Description": "true or false (default)   Perform only ancestral state reconstruction and imputation."
+        },
+        {
+            "Parameter": "-kappa",
+            "Description": "value > 0 (default 2.0)   Relative rate of transitions vs transversions in substitution model"
+        },
+        {
+            "Parameter": "-fasta_file_list",
+            "Description": "true or false (default)   Take fasta_file to be a white-space separated file list."
+        },
+        {
+            "Parameter": "-xmfa_file",
+            "Description": "true or false (default)   Take fasta_file to be an XMFA file."
+        },
+        {
+            "Parameter": "-ignore_user_sites",
+            "Description": "sites_file                Ignore sites listed in whitespace-separated sites_file."
+        },
+        {
+            "Parameter": "-ignore_incomplete_sites",
+            "Description": "true or false (default)   Ignore sites with any ambiguous bases."
+        },
+        {
+            "Parameter": "-use_incompatible_sites",
+            "Description": "true (default) or false   Use homoplasious and multiallelic sites to correct branch lengths."
+        },
+        {
+            "Parameter": "-show_progress",
+            "Description": "true or false (default)   Output the progress of the maximum likelihood routines."
+        },
+        {
+            "Parameter": "-chromosome_name",
+            "Description": "name, eg \"chr\"            Output importation status file in BED format using given chromosome name."
+        },
+        {
+            "Parameter": "-min_branch_length",
+            "Description": "value > 0 (default 1e-7)  Minimum branch length."
+        },
+        {
+            "Parameter": "-reconstruct_invariant_sites",
+            "Description": "true or false (default)   Reconstruct the ancestral states at invariant sites."
+        },
+        {
+            "Parameter": "-label_uncorrected_tree",
+            "Description": "true or false (default)   Regurgitate the uncorrected Newick tree with internal nodes labelled."
+        },
+        {
+            "Parameter": "-prior_mean",
+            "Description": "df \"0.1 0.001 0.1 0.0001\" Prior mean for R/theta, 1/delta, nu and M."
+        },
+        {
+            "Parameter": "-prior_sd",
+            "Description": "df \"0.1 0.001 0.1 0.0001\" Prior standard deviation for R/theta, 1/delta, nu and M."
+        },
+        {
+            "Parameter": "-initial_values",
+            "Description": "default \"0.1 0.001 0.05\"  Initial values for R/theta, 1/delta and nu."
+        },
+        {
+            "Parameter": "-guess_initial_m",
+            "Description": "true (default) or false   Initialize M and nu jointly in the EM algorithms."
+        },
+        {
+            "Parameter": "-emsim",
+            "Description": "value >= 0  (default 0)   Number of simulations to estimate uncertainty in the EM results."
+        },
+        {
+            "Parameter": "-embranch_dispersion",
+            "Description": "value > 0 (default .01)   Dispersion in parameters among branches in the -embranch model."
+        },
+        {
+            "Parameter": "-output_filtered",
+            "Description": "true of false (default)   Output a filtered alignment including only non-recombinant sites."
+        },
+        {
+            "Parameter": "-brent_tolerance",
+            "Description": "tolerance (default .001)  Set the tolerance of the Brent routine for -rescale_no_recombination."
+        },
+        {
+            "Parameter": "-powell_tolerance",
+            "Description": "tolerance (default .001)  Set the tolerance of the Powell routine for -rescale_no_recombination."
+        }
+    ]
+}

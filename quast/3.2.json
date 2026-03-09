@@ -1,0 +1,220 @@
+{
+    "Command": [
+        {
+            "Parameter": "-o",
+            "Description": "Directory to store all result files [default: quast_results/results_<datetime>]"
+        },
+        {
+            "Parameter": "--output-dir",
+            "Description": "Directory to store all result files [default: quast_results/results_<datetime>]"
+        },
+        {
+            "Parameter": "-R",
+            "Description": "Reference genome file"
+        },
+        {
+            "Parameter": "-G",
+            "Description": "File with gene coordinates in the reference"
+        },
+        {
+            "Parameter": "--genes",
+            "Description": "File with gene coordinates in the reference"
+        },
+        {
+            "Parameter": "-O",
+            "Description": "File with operon coordinates in the reference"
+        },
+        {
+            "Parameter": "--operons",
+            "Description": "File with operon coordinates in the reference"
+        },
+        {
+            "Parameter": "-m",
+            "Description": "Lower threshold for contig length [default: 500]"
+        },
+        {
+            "Parameter": "--min-contig",
+            "Description": "Lower threshold for contig length [default: 500]"
+        },
+        {
+            "Parameter": "-t",
+            "Description": "Maximum number of threads [default: 25% of CPUs]"
+        },
+        {
+            "Parameter": "--threads",
+            "Description": "Maximum number of threads [default: 25% of CPUs]"
+        },
+        {
+            "Parameter": "-s",
+            "Description": "Assemblies are scaffolds, split them and add contigs to the comparison"
+        },
+        {
+            "Parameter": "--scaffolds",
+            "Description": "Assemblies are scaffolds, split them and add contigs to the comparison"
+        },
+        {
+            "Parameter": "-l",
+            "Description": "Names of assemblies to use in reports, comma-separated. If contain spaces, use quotes"
+        },
+        {
+            "Parameter": "--labels",
+            "Description": "Names of assemblies to use in reports, comma-separated. If contain spaces, use quotes"
+        },
+        {
+            "Parameter": "-L",
+            "Description": "Take assembly names from their parent directory names"
+        },
+        {
+            "Parameter": "-f",
+            "Description": "Predict genes (with GeneMark.hmm for prokaryotes (default), GeneMark-ES for eukaryotes (--eukaryote), or MetaGeneMark for metagenomes (--meta)"
+        },
+        {
+            "Parameter": "--gene-finding",
+            "Description": "Predict genes (with GeneMark.hmm for prokaryotes (default), GeneMark-ES for eukaryotes (--eukaryote), or MetaGeneMark for metagenomes (--meta)"
+        },
+        {
+            "Parameter": "--glimmer",
+            "Description": "Predict genes with GlimmerHMM instead of GeneMark-ES"
+        },
+        {
+            "Parameter": "--gene-thresholds",
+            "Description": "Comma-separated list of threshold lengths of genes to search with Gene Finding module [default: 0,300,1500,3000]"
+        },
+        {
+            "Parameter": "-e",
+            "Description": "Genome is eukaryotic"
+        },
+        {
+            "Parameter": "--eukaryote",
+            "Description": "Genome is eukaryotic"
+        },
+        {
+            "Parameter": "--meta",
+            "Description": "Use MetaGeneMark for gene prediction."
+        },
+        {
+            "Parameter": "--est-ref-size",
+            "Description": "Estimated reference size (for computing NGx metrics without a reference)"
+        },
+        {
+            "Parameter": "--gage",
+            "Description": "Use GAGE (results are in gage_report.txt)"
+        },
+        {
+            "Parameter": "--contig-thresholds",
+            "Description": "Comma-separated list of contig length thresholds [default: 0,1000,5000,10000,25000,50000]"
+        },
+        {
+            "Parameter": "-u",
+            "Description": "Compute genome fraction, # genes, # operons in QUAST v.1.* style. By default, QUAST filters Nucmer's alignments to keep only best ones"
+        },
+        {
+            "Parameter": "--use-all-alignments",
+            "Description": "Compute genome fraction, # genes, # operons in QUAST v.1.* style. By default, QUAST filters Nucmer's alignments to keep only best ones"
+        },
+        {
+            "Parameter": "-i",
+            "Description": "Nucmer's parameter: the minimum alignment length [default: 0]"
+        },
+        {
+            "Parameter": "--min-alignment",
+            "Description": "Nucmer's parameter: the minimum alignment length [default: 0]"
+        },
+        {
+            "Parameter": "-a",
+            "Description": "Use none, one, or all alignments (or aligned fragments internal overlaps) of a contig when all of them are equally good. [default: one]"
+        },
+        {
+            "Parameter": "--ambiguity-usage",
+            "Description": "Use none, one, or all alignments (or aligned fragments internal overlaps) of a contig when all of them are equally good. [default: one]"
+        },
+        {
+            "Parameter": "--strict-NA",
+            "Description": "Break contigs in any misassembly event when compute NAx and NGAx By default, QUAST breaks contigs only by extensive misassemblies (not local ones)"
+        },
+        {
+            "Parameter": "-x",
+            "Description": "Lower threshold for extensive misassembly size. All relocations with inconsistency less than extensive-mis-size are counted as local misassemblies. [default: 1000]"
+        },
+        {
+            "Parameter": "--extensive-mis-size",
+            "Description": "Lower threshold for extensive misassembly size. All relocations with inconsistency less than extensive-mis-size are counted as local misassemblies. [default: 1000]"
+        },
+        {
+            "Parameter": "--plots-format",
+            "Description": "Save plots in specified format. [default: pdf] Supported formats: emf, eps, pdf, png, ps, raw, rgba, svg, svgz."
+        },
+        {
+            "Parameter": "--memory-efficient",
+            "Description": "Run Nucmer using one thread, separately per each assembly and each chromosome. This may significantly reduce memory consumption on large genomes."
+        },
+        {
+            "Parameter": "-1",
+            "Description": "File with forward reads (in FASTQ format, may be gzipped)."
+        },
+        {
+            "Parameter": "--reads1",
+            "Description": "File with forward reads (in FASTQ format, may be gzipped)."
+        },
+        {
+            "Parameter": "-2",
+            "Description": "File with reverse reads (in FASTQ format, may be gzipped). Reads are used for structural variant detection."
+        },
+        {
+            "Parameter": "--reads2",
+            "Description": "File with reverse reads (in FASTQ format, may be gzipped). Reads are used for structural variant detection."
+        },
+        {
+            "Parameter": "--no-check",
+            "Description": "Do not check and correct input fasta files. Use at your own risk (see manual)"
+        },
+        {
+            "Parameter": "--no-plots",
+            "Description": "Do not draw plots"
+        },
+        {
+            "Parameter": "--no-html",
+            "Description": "Do not build html report"
+        },
+        {
+            "Parameter": "--no-snps",
+            "Description": "Do not report SNPs (may significantly reduce memory consumption on large genomes)"
+        },
+        {
+            "Parameter": "--no-gc",
+            "Description": "Do not compute GC% and GC-distribution"
+        },
+        {
+            "Parameter": "--fast",
+            "Description": "A combination of all speedup options except --no-check"
+        },
+        {
+            "Parameter": "--silent",
+            "Description": "Do not print detailed information about each step in stdout (log file is not affected)."
+        },
+        {
+            "Parameter": "--test",
+            "Description": "Run QUAST on the data from the test_data folder, output to quast_test_output"
+        },
+        {
+            "Parameter": "--test-sv",
+            "Description": "Run QUAST with structural variants detection on the data from the test_data folder, output to quast_test_output."
+        },
+        {
+            "Parameter": "-h",
+            "Description": "Print full usage message"
+        },
+        {
+            "Parameter": "--help",
+            "Description": "Print full usage message"
+        },
+        {
+            "Parameter": "-v",
+            "Description": "Print version"
+        },
+        {
+            "Parameter": "--version",
+            "Description": "Print version"
+        }
+    ]
+}

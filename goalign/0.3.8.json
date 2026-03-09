@@ -1,0 +1,64 @@
+{
+    "Command": [
+        {
+            "Parameter": "--align",
+            "Description": "Alignment input file (default \"stdin\")"
+        },
+        {
+            "Parameter": "--alphabet",
+            "Description": "Alignment/Sequences alphabet: auto (default), aa, or nt (default \"auto\")"
+        },
+        {
+            "Parameter": "--auto-detect",
+            "Description": "Auto detects input format (overrides -p, -x and -u)"
+        },
+        {
+            "Parameter": "--clustal",
+            "Description": "Alignment is in clustal? default fasta"
+        },
+        {
+            "Parameter": "--help",
+            "Description": "help for goalign"
+        },
+        {
+            "Parameter": "--ignore-identical",
+            "Description": "Ignore duplicated sequences that have the same name and potentially have same sequences, 0 : Does not ignore anything, 1: Ignore sequences having the same name (keep the first one whatever their sequence), 2: Ignore sequences having the same name and the same sequence"
+        },
+        {
+            "Parameter": "--input-strict",
+            "Description": "Strict phylip input format (only used with -p)"
+        },
+        {
+            "Parameter": "--nexus",
+            "Description": "Alignment is in nexus? default fasta"
+        },
+        {
+            "Parameter": "--no-block",
+            "Description": "Write Phylip sequences without space separated blocks (only used with -p)"
+        },
+        {
+            "Parameter": "--one-line",
+            "Description": "Write Phylip sequences on 1 line (only used with -p)"
+        },
+        {
+            "Parameter": "--output-strict",
+            "Description": "Strict phylip output format (only used with -p)"
+        },
+        {
+            "Parameter": "--phylip",
+            "Description": "Alignment is in phylip? default fasta"
+        },
+        {
+            "Parameter": "--seed",
+            "Description": "Random Seed: -1 = nano seconds since 1970/01/01 00:00:00 (default -1)"
+        },
+        {
+            "Parameter": "--stockholm",
+            "Description": "Alignment is in stockholm? default fasta"
+        },
+        {
+            "Parameter": "--threads",
+            "Description": "Number of threads (default 1)"
+        }
+    ]
+}

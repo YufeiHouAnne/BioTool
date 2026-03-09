@@ -1,0 +1,108 @@
+{
+    "Command": [
+        {
+            "Parameter": "-h",
+            "Description": "show this help message and exit"
+        },
+        {
+            "Parameter": "--help",
+            "Description": "show this help message and exit"
+        },
+        {
+            "Parameter": "-f FILE",
+            "Description": "Input OMAmer file - obtained as output from an OMAmer search."
+        },
+        {
+            "Parameter": "--file FILE",
+            "Description": "Input OMAmer file - obtained as output from an OMAmer search."
+        },
+        {
+            "Parameter": "-c",
+            "Description": "Switch OMArk mode to only computing a list of conserved HOGs and output it as list. Can be used to obtain a set of genes on which to train"
+        },
+        {
+            "Parameter": "--output_cHOGs",
+            "Description": "Switch OMArk mode to only computing a list of conserved HOGs and output it as list. Can be used to obtain a set of genes on which to train"
+        },
+        {
+            "Parameter": "-s",
+            "Description": "Switch OMArk mode to summarize the clade content of the OMAmer DB (Number of species per clade, number of HOGs used,...). This mode will take a few hours to run. Refer to the data availableat https://omabrowser.org/oma/current/ if you are using the default database."
+        },
+        {
+            "Parameter": "--summarize_db",
+            "Description": "Switch OMArk mode to summarize the clade content of the OMAmer DB (Number of species per clade, number of HOGs used,...). This mode will take a few hours to run. Refer to the data availableat https://omabrowser.org/oma/current/ if you are using the default database."
+        },
+        {
+            "Parameter": "-d DATABASE",
+            "Description": "The OMAmer database."
+        },
+        {
+            "Parameter": "--database DATABASE",
+            "Description": "The OMAmer database."
+        },
+        {
+            "Parameter": "-t TAXID",
+            "Description": "Taxonomic identifier"
+        },
+        {
+            "Parameter": "--taxid TAXID",
+            "Description": "Taxonomic identifier"
+        },
+        {
+            "Parameter": "-o OUTPUTFOLDER",
+            "Description": "The folder containing output data the script wilp generate."
+        },
+        {
+            "Parameter": "--outputFolder OUTPUTFOLDER",
+            "Description": "The folder containing output data the script wilp generate."
+        },
+        {
+            "Parameter": "-n MIN_N_SPECIES",
+            "Description": "The minimal number of species in the database belonging to a clade to select it as an ancestral lineage"
+        },
+        {
+            "Parameter": "--min_n_species MIN_N_SPECIES",
+            "Description": "The minimal number of species in the database belonging to a clade to select it as an ancestral lineage"
+        },
+        {
+            "Parameter": "-r TAXONOMIC_RANK",
+            "Description": "The narrowest taxonomic rank (genus, order, family...) that should be used as ancestral lineage."
+        },
+        {
+            "Parameter": "--taxonomic_rank TAXONOMIC_RANK",
+            "Description": "The narrowest taxonomic rank (genus, order, family...) that should be used as ancestral lineage."
+        },
+        {
+            "Parameter": "-e ETE_NCBI_DB",
+            "Description": "Path to the ete3 NCBI database to be used. Default will use the default location at ~/.etetoolkit/taxa.sqlite"
+        },
+        {
+            "Parameter": "--ete_ncbi_db ETE_NCBI_DB",
+            "Description": "Path to the ete3 NCBI database to be used. Default will use the default location at ~/.etetoolkit/taxa.sqlite"
+        },
+        {
+            "Parameter": "-of OG_FASTA",
+            "Description": "Original FASTA file"
+        },
+        {
+            "Parameter": "--og_fasta OG_FASTA",
+            "Description": "Original FASTA file"
+        },
+        {
+            "Parameter": "-i ISOFORM_FILE",
+            "Description": "A semi-colon separated file, listing all isoforoms of each genes, with one gene per line."
+        },
+        {
+            "Parameter": "--isoform_file ISOFORM_FILE",
+            "Description": "A semi-colon separated file, listing all isoforoms of each genes, with one gene per line."
+        },
+        {
+            "Parameter": "-v",
+            "Description": "Turn on logging information about OMArk process"
+        },
+        {
+            "Parameter": "--verbose",
+            "Description": "Turn on logging information about OMArk process"
+        }
+    ]
+}

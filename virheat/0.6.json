@@ -1,0 +1,56 @@
+{
+    "Command": [
+        {
+            "Parameter": "input",
+            "Description": "folder containing input files and output folder"
+        },
+        {
+            "Parameter": "-h, --help",
+            "Description": "show this help message and exit"
+        },
+        {
+            "Parameter": "--name virHEAT_plot.pdf",
+            "Description": "plot name and file type (pdf, png, svg, jpg). Default: virHEAT_plot.pdf"
+        },
+        {
+            "Parameter": "-l None, --genome-length None",
+            "Description": "length of the genome (needed if gff3 is not provided)"
+        },
+        {
+            "Parameter": "-g None, --gff3-path None",
+            "Description": "path to gff3 (needed if length is not provided)"
+        },
+        {
+            "Parameter": "-a [gene ...], --gff3-annotations [gene ...]",
+            "Description": "annotations to display from gff3 file (standard: gene). Multiple possible."
+        },
+        {
+            "Parameter": "-t 0, --threshold 0",
+            "Description": "display frequencies above this threshold (0-1)"
+        },
+        {
+            "Parameter": "--delete, --no-delete",
+            "Description": "delete mutations that are present in all samples and their maximum frequency divergence is smaller than 0.5"
+        },
+        {
+            "Parameter": "-n None, --delete-n None",
+            "Description": "do not show mutations that occur n times or less (default: Do not delete)"
+        },
+        {
+            "Parameter": "-z start stop, --zoom start stop",
+            "Description": "restrict the plot to a specific genomic region."
+        },
+        {
+            "Parameter": "--sort, --no-sort",
+            "Description": "sort sample names alphanumerically"
+        },
+        {
+            "Parameter": "--min-cov 20",
+            "Description": "display mutations covered at least x time (only if per base cov tsv files are provided)"
+        },
+        {
+            "Parameter": "-v, --version",
+            "Description": "show program's version number and exit"
+        }
+    ]
+}

@@ -1,0 +1,108 @@
+{
+    "Command": [
+        {
+            "Parameter": "fasta",
+            "Description": "FASTA file"
+        },
+        {
+            "Parameter": "regions",
+            "Description": "space separated regions of sequence to fetch e.g. chr1:1-1000"
+        },
+        {
+            "Parameter": "-h, --help",
+            "Description": "show this help message and exit"
+        },
+        {
+            "Parameter": "--no-rebuild",
+            "Description": "do not rebuild the .fai index even if it is out of date. default: False"
+        },
+        {
+            "Parameter": "--version",
+            "Description": "print pyfaidx version number"
+        },
+        {
+            "Parameter": "-b, --bed BED",
+            "Description": "bed file of regions (zero-based start coordinate)"
+        },
+        {
+            "Parameter": "-o, --out OUT",
+            "Description": "output file name (default: stdout)"
+        },
+        {
+            "Parameter": "-i, --transform {bed,chromsizes,nucleotide,transposed}",
+            "Description": "transform the requested regions into another format. default: None"
+        },
+        {
+            "Parameter": "-c, --complement",
+            "Description": "complement the sequence. default: False"
+        },
+        {
+            "Parameter": "-r, --reverse",
+            "Description": "reverse the sequence. default: False"
+        },
+        {
+            "Parameter": "-y, --auto-strand",
+            "Description": "reverse complement the sequence when start > end coordinate. default: False"
+        },
+        {
+            "Parameter": "-a, --size-range SIZE_RANGE",
+            "Description": "selected sequences are in the size range [low, high]. example: 1,1000 default: None"
+        },
+        {
+            "Parameter": "-x, --split-files",
+            "Description": "write each region to a separate file (names are derived from regions)"
+        },
+        {
+            "Parameter": "-l, --lazy",
+            "Description": "fill in --default-seq for missing ranges. default: False"
+        },
+        {
+            "Parameter": "-s, --default-seq DEFAULT_SEQ",
+            "Description": "default base for missing positions and masking. default: None"
+        },
+        {
+            "Parameter": "-m, --mask-with-default-seq",
+            "Description": "mask the FASTA file using --default-seq default: False"
+        },
+        {
+            "Parameter": "-M, --mask-by-case",
+            "Description": "mask the FASTA file by changing to lowercase. default: False"
+        },
+        {
+            "Parameter": "--no-output",
+            "Description": "do not output any sequence. default: False"
+        },
+        {
+            "Parameter": "-n, --no-names",
+            "Description": "omit sequence names from output. default: False"
+        },
+        {
+            "Parameter": "-f, --long-names",
+            "Description": "output full (long) names from the input fasta headers. default: headers are truncated after the first whitespace"
+        },
+        {
+            "Parameter": "-t, --no-coords",
+            "Description": "omit coordinates (e.g. chr:start-end) from output headers. default: False"
+        },
+        {
+            "Parameter": "-d, --delimiter DELIMITER",
+            "Description": "delimiter for splitting names to multiple values (duplicate names will be discarded). default: None"
+        },
+        {
+            "Parameter": "-e, --header-function HEADER_FUNCTION",
+            "Description": "python function to modify header lines e.g: \"lambda x: x.split(\"|\")[0]\". default: lambda x: x.split()[0]"
+        },
+        {
+            "Parameter": "-u, --duplicates-action {stop,first,last,longest,shortest}",
+            "Description": "entry to take when duplicate sequence names are encountered. default: stop"
+        },
+        {
+            "Parameter": "-g, --regex REGEX",
+            "Description": "selected sequences are those matching regular expression. default: .*"
+        },
+        {
+            "Parameter": "-v, --invert-match",
+            "Description": "selected sequences are those not matching 'regions' argument. default: False"
+        }
+    ]
+}

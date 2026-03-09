@@ -1,0 +1,200 @@
+{
+    "Command": [
+        {
+            "Parameter": "--normal=NORMAL",
+            "Description": "path to table with normal coverages"
+        },
+        {
+            "Parameter": "--tumor=TUMOR",
+            "Description": "path to table with tumor coverages"
+        },
+        {
+            "Parameter": "--normalOfftarget=NORMALOFFTARGET",
+            "Description": "path to table with normal offtarget coverages"
+        },
+        {
+            "Parameter": "--tumorOfftarget=TUMOROFFTARGET",
+            "Description": "path to table with tumor offtarget coverages"
+        },
+        {
+            "Parameter": "--out=OUT",
+            "Description": "output folder path [default= ./result/]"
+        },
+        {
+            "Parameter": "--pair=PAIR",
+            "Description": "file with pairing information, 1st column = tumor, 2nd column = normal [default= pairs.txt]"
+        },
+        {
+            "Parameter": "--bed=BED",
+            "Description": "bed file with panel description (chr \t start \t end \t gc_content \t annotation). has to use same notation as .cov files."
+        },
+        {
+            "Parameter": "--bedOfftarget=BEDOFFTARGET",
+            "Description": "offtarget bed file with panel description (chr \t start \t end \t gc_content \t annotation). has to use same notation as .cov files."
+        },
+        {
+            "Parameter": "--colNum=COLNUM",
+            "Description": "column where coverages start"
+        },
+        {
+            "Parameter": "--folderWithScript=FOLDERWITHSCRIPT",
+            "Description": "folder where you put script"
+        },
+        {
+            "Parameter": "--reanalyseCohort",
+            "Description": "if specified, reanalyses whole cohort [default= NULL]"
+        },
+        {
+            "Parameter": "--scoreG=SCOREG",
+            "Description": "minimum threshold for significance germline variants"
+        },
+        {
+            "Parameter": "--lengthG=LENGTHG",
+            "Description": "minimum threshold for length of germline variants"
+        },
+        {
+            "Parameter": "--scoreS=SCORES",
+            "Description": "minimum threshold for significance somatic variants"
+        },
+        {
+            "Parameter": "--lengthS=LENGTHS",
+            "Description": "minimum threshold for length of somatic variants"
+        },
+        {
+            "Parameter": "--maxNumGermCNVs=MAXNUMGERMCNVS",
+            "Description": "maximum number of germline CNVs allowed (increase thresholds if does not meet criteria)"
+        },
+        {
+            "Parameter": "--maxNumSomCNAs=MAXNUMSOMCNAS",
+            "Description": "maximum number of somatic CNAs allowed (increase thresholds if does not meet criteria)"
+        },
+        {
+            "Parameter": "--maxNumIter=MAXNUMITER",
+            "Description": "maximum number of iterations of variant calling"
+        },
+        {
+            "Parameter": "--bafFolder=BAFFOLDER",
+            "Description": "folder where you put BAF frequencies (one per normal, one per tumor sample)"
+        },
+        {
+            "Parameter": "--normalSample=NORMALSAMPLE",
+            "Description": "name of normal sample to analyse (if only one sample has to be analysed)"
+        },
+        {
+            "Parameter": "--tumorSample=TUMORSAMPLE",
+            "Description": "name of tumor sample to analyse (if only one sample has to be analysed, normal has to be provided too)"
+        },
+        {
+            "Parameter": "--triosFile=TRIOSFILE",
+            "Description": "file with information about trios, child-father-mother"
+        },
+        {
+            "Parameter": "--fdrGermline=FDRGERMLINE",
+            "Description": "number of iterations for FDR check (more - better, but slower, 0 = no FDR correction)"
+        },
+        {
+            "Parameter": "--numberOfThreads=NUMBEROFTHREADS",
+            "Description": "number of threads used for some bottleneck parts, default=1"
+        },
+        {
+            "Parameter": "--minimumNumOfElemsInCluster=NUMBER",
+            "Description": "minimum number of elements in cluster (done for germline), default=100, clustering happens only if number of samples bigger than 3 by number of elements in cluster"
+        },
+        {
+            "Parameter": "--visulizationIGV",
+            "Description": "if you dont need IGV tracks as output, specify this flag (as printing out IGV tracks slows down the program)"
+        },
+        {
+            "Parameter": "--clonePenalty=CLONEPENALTY",
+            "Description": "penalty for each additional clone (if you feel that you have some false positive clones, increase this value from default 300)"
+        },
+        {
+            "Parameter": "--purityStep=NUMBER",
+            "Description": "step of purity we investigate (from 5% to 100% with the step you specify, default=2.5)"
+        },
+        {
+            "Parameter": "--degreesOfFreedomStudent=DEGREESOFFREEDOMSTUDENT",
+            "Description": "number of degrees of freedom of Student's distribution for somatic analysis (a lot of outliers => reduce the default value of 1000 to e.g. 10)"
+        },
+        {
+            "Parameter": "--polymorphicCalling=POLYMORPHICCALLING",
+            "Description": "should calling of polymorphic regions be performed, YES = calling is performed, NO = no polymorphic calling (default), any other string = mCNVs taken from the file with that path (it must have at least 3 columns chrom-start-end)"
+        },
+        {
+            "Parameter": "--mosaicism",
+            "Description": "if mosaic calling should be performed"
+        },
+        {
+            "Parameter": "--minimumPurity=MINIMUMPURITY",
+            "Description": "minimum purity for somatic samples"
+        },
+        {
+            "Parameter": "--superRecall=SUPERRECALL",
+            "Description": "Super recall mode - after calling normal CNVs it tries to find CNVs with any length that are better than pre-specified threshold"
+        },
+        {
+            "Parameter": "--clonalityForChecking=CLONALITYFORCHECKING",
+            "Description": "Starting from which clonality BAF-based QC-control has to be applied (no allelic balanced variants with smaller purity will be detected!)"
+        },
+        {
+            "Parameter": "--shiftToTry=SHIFTTOTRY",
+            "Description": "change only if you have a sample with lots of allelic imbalance (if you think that the diploid baseline should be different, number of options for choosing will be provided during calling)"
+        },
+        {
+            "Parameter": "--filterStep=FILTERSTEP",
+            "Description": "This value indicates if ClinCNV should perform QC internally (starting from threshold specified by --clonalityForChecking). Value 0 means no, value 1 - only for finding clonality, value 2 - for clonality and final calls too"
+        },
+        {
+            "Parameter": "--guideBaseline=GUIDEBASELINE",
+            "Description": "For complex samples with potential whole-genome duplication - string denoting which region you suspect to be diploid so tool will take it is a baseline (format chrN:12345-67890)"
+        },
+        {
+            "Parameter": "--notComplexTumor",
+            "Description": "Sometimes some CNAs happen in the same region twice and leave the signature unrecognizable by simple models. Specify this flag if you don't want the 2nd CNAs to be recognized by ClinCNV."
+        },
+        {
+            "Parameter": "--pnealtyHigherCopy=PNEALTYHIGHERCOPY",
+            "Description": "How big should be penalty for higher copy? This is penalty for each additional copy, one per CNV. (smaller values: more big copy-number allowed, lower clonal cancer cell fraction)"
+        },
+        {
+            "Parameter": "--pnealtyHigherCopyOneSegment=PNEALTYHIGHERCOPYONESEGMENT",
+            "Description": "How big should be penalty for higher copy? This is penalty for each additional copy, one per region in CNV. (smaller values: more big copy-number allowed, lower clonal cancer cell fraction)"
+        },
+        {
+            "Parameter": "--par=PAR",
+            "Description": "coordinates of chrX paralogous regions (format chrX:60001-2699520;chrX:154931044-155260560 )"
+        },
+        {
+            "Parameter": "--sex=SEX",
+            "Description": "override the sample's gender (active only when you specify --normalSample flag)"
+        },
+        {
+            "Parameter": "--clusterProvided=CLUSTERPROVIDED",
+            "Description": "Use external clustering (file with lines, sample ID \t cluster ID"
+        },
+        {
+            "Parameter": "--maximumSomaticCN=MAXIMUMSOMATICCN",
+            "Description": "The highest allowed somatic copy-number (higher = more accurate, but slower), [default= 30]"
+        },
+        {
+            "Parameter": "--onlyTumor",
+            "Description": "if tumor only calling is to be performed"
+        },
+        {
+            "Parameter": "--noPlot",
+            "Description": "Do not perform additional plotting"
+        },
+        {
+            "Parameter": "--hg38",
+            "Description": "Work with hg38 cytobands switch"
+        },
+        {
+            "Parameter": "-d, --debug",
+            "Description": "Print debugging information while running."
+        },
+        {
+            "Parameter": "-h, --help",
+            "Description": "Show this help message and exit"
+        }
+    ]
+}

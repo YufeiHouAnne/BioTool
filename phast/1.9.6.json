@@ -1,0 +1,8 @@
+{
+    "Command": [
+        {
+            "Parameter": "-h",
+            "Description": "For help, type the program's name followed by -h in your command line window."
+        }
+    ]
+}

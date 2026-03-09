@@ -1,0 +1,80 @@
+{
+    "Command": [
+        {
+            "Parameter": "-h",
+            "Description": "show this help message and exit"
+        },
+        {
+            "Parameter": "--help",
+            "Description": "show this help message and exit"
+        },
+        {
+            "Parameter": "-d DATA",
+            "Description": "Path to data file in tabulated format (txt or tsv)"
+        },
+        {
+            "Parameter": "--data DATA",
+            "Description": "Path to data file in tabulated format (txt or tsv)"
+        },
+        {
+            "Parameter": "-c CONFIG",
+            "Description": "Path to config file in yaml format"
+        },
+        {
+            "Parameter": "--config CONFIG",
+            "Description": "Path to config file in yaml format"
+        },
+        {
+            "Parameter": "-m MODEL",
+            "Description": "Which model should be chosen. Useful only if generating related config file"
+        },
+        {
+            "Parameter": "--model MODEL",
+            "Description": "Which model should be chosen. Useful only if generating related config file"
+        },
+        {
+            "Parameter": "-g",
+            "Description": "Is the CLI being used on the galaxy platform"
+        },
+        {
+            "Parameter": "--galaxy",
+            "Description": "Is the CLI being used on the galaxy platform"
+        },
+        {
+            "Parameter": "--list",
+            "Description": "Return the list of models in model folder"
+        },
+        {
+            "Parameter": "-v",
+            "Description": "Activate the debug logs"
+        },
+        {
+            "Parameter": "--debug_mode",
+            "Description": "Activate the debug logs"
+        },
+        {
+            "Parameter": "-oc OUTPUT_CONFIG",
+            "Description": "Path to output the yaml config file"
+        },
+        {
+            "Parameter": "--output_config OUTPUT_CONFIG",
+            "Description": "Path to output the yaml config file"
+        },
+        {
+            "Parameter": "-or OUTPUT_RECAP",
+            "Description": "Path to output the summary"
+        },
+        {
+            "Parameter": "--output_recap OUTPUT_RECAP",
+            "Description": "Path to output the summary"
+        },
+        {
+            "Parameter": "-oz OUTPUT_ZIP",
+            "Description": "Path to export zip file"
+        },
+        {
+            "Parameter": "--output_zip OUTPUT_ZIP",
+            "Description": "Path to export zip file"
+        }
+    ]
+}

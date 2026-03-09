@@ -1,0 +1,256 @@
+{
+    "Command": [
+        {
+            "Parameter": "--ids",
+            "Description": "discard records/transcripts if their IDs are not listed in <IDs.lst>"
+        },
+        {
+            "Parameter": "--nids",
+            "Description": "discard records/transcripts if their IDs are listed in <IDs.lst>"
+        },
+        {
+            "Parameter": "-i",
+            "Description": "discard transcripts having an intron larger than <maxintron>"
+        },
+        {
+            "Parameter": "-l",
+            "Description": "discard transcripts shorter than <minlen> bases"
+        },
+        {
+            "Parameter": "-r",
+            "Description": "only show transcripts overlapping coordinate range <start>..<end> (on chromosome/contig <chr>, strand <strand> if provided)"
+        },
+        {
+            "Parameter": "-R",
+            "Description": "for -r option, discard all transcripts that are not fully contained within the given range"
+        },
+        {
+            "Parameter": "--jmatch",
+            "Description": "only output transcripts matching the given junction"
+        },
+        {
+            "Parameter": "-U",
+            "Description": "discard single-exon transcripts"
+        },
+        {
+            "Parameter": "-C",
+            "Description": "coding only: discard mRNAs that have no CDS features"
+        },
+        {
+            "Parameter": "--nc",
+            "Description": "non-coding only: discard mRNAs that have CDS features"
+        },
+        {
+            "Parameter": "--ignore-locus",
+            "Description": "discard locus features and attributes found in the input"
+        },
+        {
+            "Parameter": "-A",
+            "Description": "use the description field from <seq_info.fsize> and add it as the value for a 'descr' attribute to the GFF record"
+        },
+        {
+            "Parameter": "-s",
+            "Description": "<seq_info.fsize> is a tab-delimited file providing this info for each of the mapped sequences: <seq-name> <seq-length> <seq-description> (useful for -A option with mRNA/EST/protein mappings)"
+        },
+        {
+            "Parameter": "--sort-alpha",
+            "Description": "chromosomes (reference sequences) are sorted alphabetically"
+        },
+        {
+            "Parameter": "--sort-by",
+            "Description": "sort the reference sequences by the order in which their names are given in the <refseq.lst> file"
+        },
+        {
+            "Parameter": "-F",
+            "Description": "keep all GFF attributes (for non-exon features)"
+        },
+        {
+            "Parameter": "--keep-exon-attrs",
+            "Description": "for -F option, do not attempt to reduce redundant exon/CDS attributes"
+        },
+        {
+            "Parameter": "-G",
+            "Description": "do not keep exon attributes, move them to the transcript feature (for GFF3 output)"
+        },
+        {
+            "Parameter": "--attrs",
+            "Description": "<attr-list> only output the GTF/GFF attributes listed in <attr-list> which is a comma delimited list of attribute names to"
+        },
+        {
+            "Parameter": "--keep-genes",
+            "Description": "in transcript-only mode (default), also preserve gene records"
+        },
+        {
+            "Parameter": "--keep-comments",
+            "Description": "for GFF3 input/output, try to preserve comments"
+        },
+        {
+            "Parameter": "-O",
+            "Description": "process other non-transcript GFF records (by default non-transcript records are ignored)"
+        },
+        {
+            "Parameter": "-V",
+            "Description": "discard any mRNAs with CDS having in-frame stop codons (requires -g)"
+        },
+        {
+            "Parameter": "-H",
+            "Description": "for -V option, check and adjust the starting CDS phase if the original phase leads to a translation with an in-frame stop codon"
+        },
+        {
+            "Parameter": "-B",
+            "Description": "for -V option, single-exon transcripts are also checked on the opposite strand (requires -g)"
+        },
+        {
+            "Parameter": "-P",
+            "Description": "add transcript level GFF attributes about the coding status of each transcript, including partialness or in-frame stop codons (requires -g)"
+        },
+        {
+            "Parameter": "--add-hasCDS",
+            "Description": "add a \"hasCDS\" attribute with value \"true\" for transcripts that have CDS features"
+        },
+        {
+            "Parameter": "--adj-stop",
+            "Description": "stop codon adjustment: enables -P and performs automatic adjustment of the CDS stop coordinate if premature or downstream"
+        },
+        {
+            "Parameter": "-N",
+            "Description": "discard multi-exon mRNAs that have any intron with a non-canonical splice site consensus (i.e. not GT-AG, GC-AG or AT-AC)"
+        },
+        {
+            "Parameter": "-J",
+            "Description": "discard any mRNAs that either lack initial START codon or the terminal STOP codon, or have an in-frame stop codon (i.e. only print mRNAs with a complete CDS)"
+        },
+        {
+            "Parameter": "--no-pseudo",
+            "Description": "filter out records matching the 'pseudo' keyword"
+        },
+        {
+            "Parameter": "--in-bed",
+            "Description": "input should be parsed as BED format (automatic if the input filename ends with .bed*)"
+        },
+        {
+            "Parameter": "--in-tlf",
+            "Description": "input GFF-like one-line-per-transcript format without exon/CDS features (see --tlf option below); automatic if the input filename ends with .tlf)"
+        },
+        {
+            "Parameter": "--stream",
+            "Description": "fast processing of input GFF/BED transcripts as they are received ((no sorting, exons must be grouped by transcript in the input data)"
+        },
+        {
+            "Parameter": "-M/--merge",
+            "Description": "cluster the input transcripts into loci, discarding \"redundant\" transcripts (those with the same exact introns and fully contained or equal boundaries)"
+        },
+        {
+            "Parameter": "-d",
+            "Description": "for -M option, write duplication info to file <dupinfo>"
+        },
+        {
+            "Parameter": "--cluster-only",
+            "Description": "same as -M/--merge but without discarding any of the \"duplicate\" transcripts, only create \"locus\" features"
+        },
+        {
+            "Parameter": "-K",
+            "Description": "for -M option: also discard as redundant the shorter, fully contained transcripts (intron chains matching a part of the container)"
+        },
+        {
+            "Parameter": "-Q",
+            "Description": "for -M option, no longer require boundary containment when assessing redundancy (can be combined with -K); only introns have to match for multi-exon transcripts, and >=80% overlap for single-exon transcripts"
+        },
+        {
+            "Parameter": "-Y",
+            "Description": "for -M option, enforce -Q but also discard overlapping single-exon transcripts, even on the opposite strand (can be combined with -K)"
+        },
+        {
+            "Parameter": "--force-exons",
+            "Description": "make sure that the lowest level GFF features are considered \"exon\" features"
+        },
+        {
+            "Parameter": "--gene2exon",
+            "Description": "for single-line genes not parenting any transcripts, add an exon feature spanning the entire gene (treat it as a transcript)"
+        },
+        {
+            "Parameter": "--t-adopt",
+            "Description": "try to find a parent gene overlapping/containing a transcript that does not have any explicit gene Parent"
+        },
+        {
+            "Parameter": "-D",
+            "Description": "decode url encoded characters within attributes"
+        },
+        {
+            "Parameter": "-Z",
+            "Description": "merge very close exons into a single exon (when intron size<4)"
+        },
+        {
+            "Parameter": "-g",
+            "Description": "full path to a multi-fasta file with the genomic sequences for all input mappings, OR a directory with single-fasta files (one per genomic sequence, with file names matching sequence names)"
+        },
+        {
+            "Parameter": "-j",
+            "Description": "output the junctions and the corresponding transcripts"
+        },
+        {
+            "Parameter": "-w",
+            "Description": "write a fasta file with spliced exons for each transcript"
+        },
+        {
+            "Parameter": "--w-add",
+            "Description": "for the -w option, extract additional <N> bases both upstream and downstream of the transcript boundaries"
+        },
+        {
+            "Parameter": "--w-nocds",
+            "Description": "for -w, disable the output of CDS info in the FASTA file"
+        },
+        {
+            "Parameter": "-x",
+            "Description": "write a fasta file with spliced CDS for each GFF transcript"
+        },
+        {
+            "Parameter": "-y",
+            "Description": "write a protein fasta file with the translation of CDS for each record"
+        },
+        {
+            "Parameter": "-W",
+            "Description": "for -w, -x and -y options, write in the FASTA defline all the exon coordinates projected onto the spliced sequence;"
+        },
+        {
+            "Parameter": "-S",
+            "Description": "for -y option, use '*' instead of '.' as stop codon translation"
+        },
+        {
+            "Parameter": "-L",
+            "Description": "Ensembl GTF to GFF3 conversion, adds version to IDs"
+        },
+        {
+            "Parameter": "-m",
+            "Description": "<chr_replace> is a name mapping table for converting reference sequence names, having this 2-column format: <original_ref_ID> <new_ref_ID>"
+        },
+        {
+            "Parameter": "-t",
+            "Description": "use <trackname> in the 2nd column of each GFF/GTF output line"
+        },
+        {
+            "Parameter": "-o",
+            "Description": "write the output records into <outfile> instead of stdout"
+        },
+        {
+            "Parameter": "-T",
+            "Description": "main output will be GTF instead of GFF3"
+        },
+        {
+            "Parameter": "--bed",
+            "Description": "output records in BED format instead of default GFF3"
+        },
+        {
+            "Parameter": "--tlf",
+            "Description": "output \"transcript line format\" which is like GFF but with exons and CDS related features stored as GFF attributes in the transcript feature line, like this: exoncount=N;exons=<exons>;CDSphase=<N>;CDS=<CDScoords> <exons> is a comma-delimited list of exon_start-exon_end coordinates; <CDScoords> is CDS_start:CDS_end coordinates or a list like <exons>"
+        },
+        {
+            "Parameter": "--table",
+            "Description": "output a simple tab delimited format instead of GFF, with columns having the values of GFF attributes given in <attrlist>; special pseudo-attributes (prefixed by @) are recognized: @id, @geneid, @chr, @start, @end, @strand, @numexons, @exons, @cds, @covlen, @cdslen If any of -w/-y/-x FASTA output files are enabled, the same fields (excluding @id) are appended to the definition line of corresponding FASTA records"
+        },
+        {
+            "Parameter": "-v,-E",
+            "Description": "expose (warn about) duplicate transcript IDs and other potential problems with the given GFF/GTF records"
+        }
+    ]
+}

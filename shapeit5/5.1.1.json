@@ -1,0 +1,108 @@
+{
+    "Command": [
+        {
+            "Parameter": "--help",
+            "Description": "Produce help message"
+        },
+        {
+            "Parameter": "--seed arg (=15052011)",
+            "Description": "Seed of the random number generator"
+        },
+        {
+            "Parameter": "-T [ --thread ] arg (=1)",
+            "Description": "Number of thread used"
+        },
+        {
+            "Parameter": "--progress",
+            "Description": "Verbose progress percentages on screen for longer tasks"
+        },
+        {
+            "Parameter": "-I [ --input ] arg",
+            "Description": "Genotypes to be phased in VCF/BCF format"
+        },
+        {
+            "Parameter": "-H [ --reference ] arg",
+            "Description": "Reference panel of haplotypes in VCF/BCF format"
+        },
+        {
+            "Parameter": "-S [ --scaffold ] arg",
+            "Description": "Scaffold of haplotypes in VCF/BCF format"
+        },
+        {
+            "Parameter": "-M [ --map ] arg",
+            "Description": "Genetic map"
+        },
+        {
+            "Parameter": "--pedigree arg",
+            "Description": "Pedigree information (kid father mother)"
+        },
+        {
+            "Parameter": "--haploids arg",
+            "Description": "List of haploid samples (e.g. chrX for males). One sample ID per line."
+        },
+        {
+            "Parameter": "-R [ --region ] arg",
+            "Description": "Target region"
+        },
+        {
+            "Parameter": "--mcmc-iterations arg (=5b,1p,1b,1p,1b,1p,5m)",
+            "Description": "Iteration scheme of the MCMC"
+        },
+        {
+            "Parameter": "--mcmc-prune arg (=0.999)",
+            "Description": "Pruning threshold for genotype graphs"
+        },
+        {
+            "Parameter": "--mcmc-noinit",
+            "Description": "Disable phasing initialization by PBWT sweep"
+        },
+        {
+            "Parameter": "--pbwt-modulo arg (=0.10000000000000001)",
+            "Description": "Storage frequency of PBWT indexes in cM (i.e. storage every 0.1cM by default)"
+        },
+        {
+            "Parameter": "--pbwt-depth arg (=4)",
+            "Description": "Depth of PBWT indexes to condition on (default 4)"
+        },
+        {
+            "Parameter": "--pbwt-mac arg (=5)",
+            "Description": "Minimal Minor Allele Count at which PBWT is evaluated (default 5)"
+        },
+        {
+            "Parameter": "--pbwt-mdr arg (=0.10000000000000001)",
+            "Description": "Maximal Missing Data Rate at which PBWT is evaluated (default 10%)"
+        },
+        {
+            "Parameter": "--pbwt-window arg (=4)",
+            "Description": "Run PBWT selection in windows of this size (default 4cM)"
+        },
+        {
+            "Parameter": "--hmm-window arg (=4)",
+            "Description": "Minimal size of the phasing window in cM (default 4cM)"
+        },
+        {
+            "Parameter": "--hmm-ne arg (=15000)",
+            "Description": "Effective size of the population (default 15,000)"
+        },
+        {
+            "Parameter": "--filter-snp",
+            "Description": "Only consider SNPs"
+        },
+        {
+            "Parameter": "--filter-maf arg (=0)",
+            "Description": "Only retains variants with a MAF above the specified value, requires AC/AN tags"
+        },
+        {
+            "Parameter": "-O [ --output ] arg",
+            "Description": "Phased haplotypes output file"
+        },
+        {
+            "Parameter": "--output-format arg (=bcf)",
+            "Description": "Output file format"
+        },
+        {
+            "Parameter": "--log arg",
+            "Description": "Log file"
+        }
+    ]
+}

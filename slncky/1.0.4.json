@@ -1,0 +1,116 @@
+{
+    "Command": [
+        {
+            "Parameter": "bedfile",
+            "Description": "bed12 file of transcripts"
+        },
+        {
+            "Parameter": "assembly",
+            "Description": "assembly"
+        },
+        {
+            "Parameter": "out_prefix",
+            "Description": "out_prefix"
+        },
+        {
+            "Parameter": "-h, --help",
+            "Description": "show this help message and exit"
+        },
+        {
+            "Parameter": "--config CONFIG, -c CONFIG",
+            "Description": "path to assembly.config file. default uses config file in same directory as slncky"
+        },
+        {
+            "Parameter": "--no_orth_search, -1",
+            "Description": "flag if you only want to filter lncs but don't want to search for orthologs"
+        },
+        {
+            "Parameter": "--no_filter, -2",
+            "Description": "flag if you don't want lncs to be filtered before searching for ortholog"
+        },
+        {
+            "Parameter": "--overwrite, -o",
+            "Description": "forces overwrite of out_prefix.bed"
+        },
+        {
+            "Parameter": "--threads THREADS, -n THREADS",
+            "Description": "number of threads. default = 5"
+        },
+        {
+            "Parameter": "--min_overlap MIN_OVERLAP",
+            "Description": "remove any transcript that overlap annotated coding gene > min_overlap%. default = 0%"
+        },
+        {
+            "Parameter": "--min_cluster MIN_CLUSTER",
+            "Description": "min size of duplication clusters to remove. default=2"
+        },
+        {
+            "Parameter": "--min_coding MIN_CODING",
+            "Description": "min exonic identity to filter out transcript that aligns to orthologous coding gene. default is set by learning coding alignment distribution from data"
+        },
+        {
+            "Parameter": "--no_overlap",
+            "Description": "flag if you don't want to overlap with coding"
+        },
+        {
+            "Parameter": "--no_collapse",
+            "Description": "flag if you don't want to collapse isoforms"
+        },
+        {
+            "Parameter": "--no_dup",
+            "Description": "flag if don't want to align to duplicates"
+        },
+        {
+            "Parameter": "--no_self",
+            "Description": "flag if you don't want to self-align for duplicates"
+        },
+        {
+            "Parameter": "--no_coding",
+            "Description": "flag if you don't want to align to orthologous coding"
+        },
+        {
+            "Parameter": "--min_noncoding MIN_NONCODING",
+            "Description": "min exonic identity to filter out transcript that aligns to orthologous noncoding gene. default=0"
+        },
+        {
+            "Parameter": "--no_bg",
+            "Description": "flag if you don't want to compare lnc-to-ortholog alignments to a background. This flag may be useful if you want to do a 'quick-and-dirty' run of the ortholog search."
+        },
+        {
+            "Parameter": "--no_orf",
+            "Description": "flag if you don't want to search for orfs"
+        },
+        {
+            "Parameter": "--bedtools BEDTOOLS",
+            "Description": "path to bedtools"
+        },
+        {
+            "Parameter": "--liftover LIFTOVER",
+            "Description": "path to liftOver"
+        },
+        {
+            "Parameter": "--minMatch MINMATCH",
+            "Description": "minMatch parameter for liftover. default=0.1"
+        },
+        {
+            "Parameter": "--pad PAD",
+            "Description": "# of basepairs to search up- and down-stream when lifting over lnc to ortholog"
+        },
+        {
+            "Parameter": "--lastz LASTZ",
+            "Description": "path to lastz"
+        },
+        {
+            "Parameter": "--gap_open GAP_OPEN",
+            "Description": ""
+        },
+        {
+            "Parameter": "--gap_extend GAP_EXTEND",
+            "Description": ""
+        },
+        {
+            "Parameter": "--web",
+            "Description": "flag for if you want slncky to create a website visualizing results"
+        }
+    ]
+}

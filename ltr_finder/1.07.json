@@ -1,0 +1,128 @@
+{
+    "Command": [
+        {
+            "Parameter": "-o",
+            "Description": "gap open penalty, default is 3"
+        },
+        {
+            "Parameter": "-t",
+            "Description": "gap extension penalty, default is 1"
+        },
+        {
+            "Parameter": "-e",
+            "Description": "gap end penalty, default is 1"
+        },
+        {
+            "Parameter": "-m",
+            "Description": "match score, default is 2"
+        },
+        {
+            "Parameter": "-u",
+            "Description": "unmatch score, default is -2"
+        },
+        {
+            "Parameter": "-D",
+            "Description": "Max distance between 5'&3'LTR, default is 20000"
+        },
+        {
+            "Parameter": "-d",
+            "Description": "Min distance between 5'&3'LTR, default is 1000"
+        },
+        {
+            "Parameter": "-L",
+            "Description": "Max length of 5'&3'LTR, default is 3500"
+        },
+        {
+            "Parameter": "-l",
+            "Description": "Min length of 5'&3'LTR, default is 100"
+        },
+        {
+            "Parameter": "-p",
+            "Description": "min length of exact match pair, default is 20"
+        },
+        {
+            "Parameter": "-g",
+            "Description": "Max gap between joined pairs, default is 50"
+        },
+        {
+            "Parameter": "-G",
+            "Description": "Max gap between RT sub-domains, default is 2"
+        },
+        {
+            "Parameter": "-T",
+            "Description": "Min sub-domains found in a RT domain, default is 4"
+        },
+        {
+            "Parameter": "-j",
+            "Description": "Threshold for join new sequence in existed alignment new alignment similarity higher than this will be joined, default is 0.70"
+        },
+        {
+            "Parameter": "-J",
+            "Description": "Threshold for split existed alignment to two part new alignment similarity lower than this will be split, set this threshold lower than -j, means turn it off, default is 0.90"
+        },
+        {
+            "Parameter": "-S",
+            "Description": "output Score limit, default is 6.00, [0,10]"
+        },
+        {
+            "Parameter": "-M",
+            "Description": "min LTR similarity threshold, default is 0.00, [0,1]"
+        },
+        {
+            "Parameter": "-B",
+            "Description": "Boundary alignment sharpness threshold, higher one. one of the two edge's sharpness must higher than this threshold, default is 0.400, [0,1]"
+        },
+        {
+            "Parameter": "-b",
+            "Description": "Boundary alignment sharpness threshold, lower one. both of the two edge's sharpness must higher than this threshold, default is 0.400, [0,1]"
+        },
+        {
+            "Parameter": "-r",
+            "Description": "PBS detecting threshold, min tRNA match length: 14, [1,18]"
+        },
+        {
+            "Parameter": "-w",
+            "Description": "output format: [0]-full, 1-summary, 2-table."
+        },
+        {
+            "Parameter": "-O",
+            "Description": "output alignment length(only affect -w0), default is 40"
+        },
+        {
+            "Parameter": "-P",
+            "Description": "SeqIDs, will only calculate matched SeqID POSIX style regular express is supported."
+        },
+        {
+            "Parameter": "-s",
+            "Description": "tRNA sequence file(FASTA format)"
+        },
+        {
+            "Parameter": "-f",
+            "Description": "data file used to draw figure"
+        },
+        {
+            "Parameter": "-a",
+            "Description": "Use ps_scan to predict protein domain"
+        },
+        {
+            "Parameter": "-x",
+            "Description": "Output in html format"
+        },
+        {
+            "Parameter": "-E",
+            "Description": "LTR must have edge signal (at least two of PBS,PPT,TSR)"
+        },
+        {
+            "Parameter": "-C",
+            "Description": "detect Centriole, delete highly repeat regions"
+        },
+        {
+            "Parameter": "-F",
+            "Description": "Filter to choose desired result,default is 0 10000000000 5'-LTR must have TG 01000000000 5'-LTR must have CA 00100000000 3'-LTR must have TG 00010000000 3'-LTR must have CA 00001000000 TSR must be found 00000100000 PBS must be found 00000010000 PPT must be found 00000001000 RT domain muse be found 00000000100 Integrase core must be found 00000000010 Integrase c-term must be found 00000000001 RNase H must be found"
+        },
+        {
+            "Parameter": "-h",
+            "Description": "help"
+        }
+    ]
+}

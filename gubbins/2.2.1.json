@@ -1,0 +1,80 @@
+{
+    "Command": [
+        {
+            "Parameter": "alignment_filename",
+            "Description": "Multifasta alignment file"
+        },
+        {
+            "Parameter": "-h, --help",
+            "Description": "show this help message and exit"
+        },
+        {
+            "Parameter": "--outgroup OUTGROUP, -o OUTGROUP",
+            "Description": "Outgroup name for rerooting. A list of comma separated names can be used if they form a clade"
+        },
+        {
+            "Parameter": "--starting_tree STARTING_TREE, -s STARTING_TREE",
+            "Description": "Starting tree"
+        },
+        {
+            "Parameter": "--use_time_stamp, -u",
+            "Description": "Use a time stamp in file names"
+        },
+        {
+            "Parameter": "--verbose, -v",
+            "Description": "Turn on debugging"
+        },
+        {
+            "Parameter": "--no_cleanup, -n",
+            "Description": "Dont cleanup intermediate files"
+        },
+        {
+            "Parameter": "--tree_builder TREE_BUILDER, -t TREE_BUILDER",
+            "Description": "Application to use for tree building [raxml|fasttree|hybrid], default RAxML"
+        },
+        {
+            "Parameter": "--iterations ITERATIONS, -i ITERATIONS",
+            "Description": "Maximum No. of iterations, default is 5"
+        },
+        {
+            "Parameter": "--min_snps MIN_SNPS, -m MIN_SNPS",
+            "Description": "Min SNPs to identify a recombination block, default is 3"
+        },
+        {
+            "Parameter": "--filter_percentage FILTER_PERCENTAGE, -f FILTER_PERCENTAGE",
+            "Description": "Filter out taxa with more than this percentage of gaps, default is 25"
+        },
+        {
+            "Parameter": "--prefix PREFIX, -p PREFIX",
+            "Description": "Add a prefix to the final output filenames"
+        },
+        {
+            "Parameter": "--threads THREADS, -c THREADS",
+            "Description": "Number of threads to run with RAXML, but only if a PTHREADS version is available"
+        },
+        {
+            "Parameter": "--converge_method CONVERGE_METHOD, -z CONVERGE_METHOD",
+            "Description": "Criteria to use to know when to halt iterations [weigh ted_robinson_foulds|robinson_foulds|recombination]"
+        },
+        {
+            "Parameter": "--version",
+            "Description": "show program's version number and exit"
+        },
+        {
+            "Parameter": "--min_window_size MIN_WINDOW_SIZE, -a MIN_WINDOW_SIZE",
+            "Description": "Minimum window size, default 100"
+        },
+        {
+            "Parameter": "--max_window_size MAX_WINDOW_SIZE, -b MAX_WINDOW_SIZE",
+            "Description": "Maximum window size, default 10000"
+        },
+        {
+            "Parameter": "--raxml_model RAXML_MODEL, -r RAXML_MODEL",
+            "Description": "RAxML model [GTRGAMMA|GTRCAT], default GTRCAT"
+        },
+        {
+            "Parameter": "--remove_identical_sequences, -d",
+            "Description": "Remove identical sequences"
+        }
+    ]
+}

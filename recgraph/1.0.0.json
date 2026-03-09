@@ -1,0 +1,72 @@
+{
+    "Command": [
+        {
+            "Parameter": "-h, --help",
+            "Description": "Print help information"
+        },
+        {
+            "Parameter": "-V, --version",
+            "Description": "Print version information"
+        },
+        {
+            "Parameter": "-o, --out_file <OUT_FILE>",
+            "Description": "Output alignment file [default: \"standard output\"]"
+        },
+        {
+            "Parameter": "<GRAPH_PATH>",
+            "Description": "Input graph (in .gfa format)"
+        },
+        {
+            "Parameter": "<SEQUENCE_PATH>",
+            "Description": "Input sequences (in .fasta format)"
+        },
+        {
+            "Parameter": "-B, --rec-band-width <REC_BAND_WIDTH>",
+            "Description": "Recombination band width [default: 1]"
+        },
+        {
+            "Parameter": "-E, --gap-ext <GAP_EXTENSION>",
+            "Description": "Gap extension penalty [default: 2]"
+        },
+        {
+            "Parameter": "-m, --aln-mode <ALIGNMENT_MODE>",
+            "Description": "0: global POA, 1: local POA, 2: affine gap POA, 3: local gap POA,\n            4: global pathwise alignment, 5: semiglobal pathwise alignment,\n            6: global pathwise alignment with affine gap (EXPERIMENTAL),\n            7: semiglobal pathwise alignment with affine gap (EXPERIMENTAL),\n            8: global recombination alignment, 9: semiglobal recombination alignment [default: 0]"
+        },
+        {
+            "Parameter": "-M, --match <MATCH_SCORE>",
+            "Description": "Match score [default: 2]"
+        },
+        {
+            "Parameter": "-O, --gap-open <GAP_OPEN>",
+            "Description": "Gap opening penalty [default: 4]"
+        },
+        {
+            "Parameter": "-r, --multi-rec-cost <MULTI_REC_COST>",
+            "Description": "Displacement multiplier [default: 0.1]"
+        },
+        {
+            "Parameter": "-R, --base-rec-cost <BASE_REC_COST>",
+            "Description": "Recombination cost, determined with -r as R + r*(displacement_length) [default: 4]"
+        },
+        {
+            "Parameter": "-s, --amb-strand <AMB_STRAND>",
+            "Description": "Ambigous strand mode (experimental): try reverse complement if alignment score is too\n            low [default: false] [possible values: true, false]"
+        },
+        {
+            "Parameter": "-t, --matrix <MATRIX>",
+            "Description": "Scoring matrix file, if '-t' is used, '-M' and '-X' are not used and you should set gap\n            penalties in this case [default: none]"
+        },
+        {
+            "Parameter": "-X, --mismatch <MISMATCH_SCORE>",
+            "Description": "Mismatch penalty [default: 4]"
+        },
+        {
+            "Parameter": "-b, --extra-b <EXTRA_B>",
+            "Description": "First adaptive banding par, set < 0 to disable adaptive banded\n                               [default: 1]"
+        },
+        {
+            "Parameter": "-f, --extra-f <EXTRA_F>",
+            "Description": "Second adaptive banding par, number of basis added to both side of\n                               the band = b+f*L, l = length of the sequence [default: 0.01]"
+        }
+    ]
+}

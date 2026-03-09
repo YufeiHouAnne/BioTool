@@ -1,0 +1,28 @@
+{
+    "Command": [
+        {
+            "Parameter": "classify",
+            "Description": "Assigning taxonomy label to query reads"
+        },
+        {
+            "Parameter": "databases",
+            "Description": "List and download databases"
+        },
+        {
+            "Parameter": "build",
+            "Description": "Build database based on the list of FASTA files."
+        },
+        {
+            "Parameter": "add-to-library",
+            "Description": "It bins sequences into files according to their species."
+        },
+        {
+            "Parameter": "binning2report",
+            "Description": "It generates Kraken style report file from binning results"
+        },
+        {
+            "Parameter": "database-report",
+            "Description": "It generates a report of taxa in a database."
+        }
+    ]
+}

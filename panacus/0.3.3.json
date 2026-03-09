@@ -1,0 +1,56 @@
+{
+    "Command": [
+        {
+            "Parameter": "report",
+            "Description": "Create an html report from a YAML config file"
+        },
+        {
+            "Parameter": "hist",
+            "Description": "Calculate coverage histogram"
+        },
+        {
+            "Parameter": "growth",
+            "Description": "Calculate growth curve from coverage histogram"
+        },
+        {
+            "Parameter": "histgrowth",
+            "Description": "Run hist and growth. Return the growth curve"
+        },
+        {
+            "Parameter": "info",
+            "Description": "Return general graph and paths info"
+        },
+        {
+            "Parameter": "ordered-histgrowth",
+            "Description": "Calculate growth curve based on group file order (if order is unspecified, use path order in GFA)"
+        },
+        {
+            "Parameter": "table",
+            "Description": "Compute coverage table for count type"
+        },
+        {
+            "Parameter": "node-distribution",
+            "Description": "Return the list of bins with there coverages, log10-lengths and log10-sizes. Due to this being the values for the centers of the hexagons shown in the html plot and not real values, some values might be negative."
+        },
+        {
+            "Parameter": "similarity",
+            "Description": "Compute coverage table for count type"
+        },
+        {
+            "Parameter": "help",
+            "Description": "Print this message or the help of the given subcommand(s)"
+        },
+        {
+            "Parameter": "-t",
+            "Description": "Set the number of threads used (default: use all threads)"
+        },
+        {
+            "Parameter": "-v, --verbose",
+            "Description": "Set the number of threads used (default: use all threads)"
+        },
+        {
+            "Parameter": "-h, --help",
+            "Description": "Print help"
+        }
+    ]
+}

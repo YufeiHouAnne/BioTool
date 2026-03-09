@@ -1,0 +1,140 @@
+{
+    "Command": [
+        {
+            "Parameter": "-mol",
+            "Description": "Type of molecule(s) to align.\nauto: (default) align both protein and nucleic acids.\nprot: only align proteins in a structure.\nRNA : only align RNA and DNA in a structure."
+        },
+        {
+            "Parameter": "-mm",
+            "Description": "Multimeric alignment option:\n0: (default) alignment of two monomeric structures\n1: alignment of two multi-chain oligomeric structures\n2: alignment of individual chains to an oligomeric structure\n   $ USalign -dir1 monomers/ list oligomer.pdb -ter 0 -mm 2\n3: alignment of circularly permuted structure\n4: alignment of multiple monomeric chains into a consensus alignment\n   $ USalign -dir chains/ list -suffix .pdb -mm 4\n5: fully non-sequential (fNS) alignment\n6: semi-non-sequential (sNS) alignment\nTo use -mm 1 or -mm 2, '-ter' option must be 0 or 1."
+        },
+        {
+            "Parameter": "-ter",
+            "Description": "Number of chains to align.\n3: only align the first chain, or the first segment of the\n   first chain as marked by the 'TER' string in PDB file\n2: (default) only align the first chain\n1: align all chains of the first model (recommended for aligning\n   asymmetric units)\n0: align all chains from all models (recommended for aligning\n   biological assemblies, i.e. biounits)"
+        },
+        {
+            "Parameter": "-TMscore",
+            "Description": "Whether to perform TM-score superposition without structure-based\nalignment. The same as -byresi.\n0: (default) sequence independent structure alignment\n1: superpose two structures by assuming that a pair of residues\n   with the same residue index are equivalent between the two\n   structures\n2: superpose two complex structures, assuming that a pair of\n   residues with the same residue index and the same chain ID\n   are equivalent between the two structures\n5: sequence dependent alignment: perform glocal sequence\n   alignment followed by TM-score superposition.\n   -byresi 5 is the same as -seq\n6: superpose two complex structures by first deriving optimal\n   chain mapping, followed by TM-score superposition for residues\n   with the same residue ID\n7: sequence dependent alignment of two complex structures:\n   perform global sequence alignment of each chain pair, derive\n   optimal chain mapping, and then superpose two complex\n   structures by TM-score"
+        },
+        {
+            "Parameter": "-I",
+            "Description": "Use the final alignment specified by FASTA file 'align.txt'"
+        },
+        {
+            "Parameter": "-i",
+            "Description": "Use alignment specified by 'align.txt' as an initial alignment"
+        },
+        {
+            "Parameter": "-m",
+            "Description": "Output rotation matrix for superposition, e.g., '-m matrix.txt'\nprints the matrix to 'matrix.txt'; '-m -' prints to stdout."
+        },
+        {
+            "Parameter": "-d",
+            "Description": "TM-score scaled by an assigned d0, e.g., '-d 3.5' reports MaxSub\nscore, where d0 is 3.5 Angstrom. -d does not change final alignment."
+        },
+        {
+            "Parameter": "-u",
+            "Description": "TM-score normalized by an assigned length. It should be >= length\nof protein to avoid TM-score >1. -u does not change final alignment."
+        },
+        {
+            "Parameter": "-o",
+            "Description": "Output superposed structure1 to sup.* for PyMOL viewing.\n$ USalign structure1.pdb structure2.pdb -o sup\n$ pymol -d @sup.pml                # C-alpha trace aligned region\n$ pymol -d @sup_all.pml            # C-alpha trace whole chain\n$ pymol -d @sup_atm.pml            # full-atom aligned region\n$ pymol -d @sup_all_atm.pml        # full-atom whole chain\n$ pymol -d @sup_all_atm_lig.pml    # full-atom with all molecules"
+        },
+        {
+            "Parameter": "-rasmol",
+            "Description": "Output superposed structure1 to sup.* for RasMol viewing.\n$ USalign structure1.pdb structure2.pdb -rasmol sup\n$ rasmol -script sup               # C-alpha trace aligned region\n$ rasmol -script sup_all           # C-alpha trace whole chain\n$ rasmol -script sup_atm           # full-atom aligned region\n$ rasmol -script sup_all_atm       # full-atom whole chain\n$ rasmol -script sup_all_atm_lig   # full-atom with all molecules"
+        },
+        {
+            "Parameter": "-do",
+            "Description": "Output distance of aligned residue pairs"
+        },
+        {
+            "Parameter": "-v",
+            "Description": "Print the version of US-align"
+        },
+        {
+            "Parameter": "-a",
+            "Description": "TM-score normalized by the average length of two structures\nT or F, (default F). -a does not change the final alignment."
+        },
+        {
+            "Parameter": "-fast",
+            "Description": "Fast but slightly inaccurate alignment"
+        },
+        {
+            "Parameter": "-dir",
+            "Description": "Perform all-against-all alignment among the list of PDB\nchains listed by 'chain_list' under 'chain_folder'.\n$ USalign -dir chain_folder/ chain_list"
+        },
+        {
+            "Parameter": "-dir1",
+            "Description": "Use chain2 to search a list of PDB chains listed by 'chain1_list'\nunder 'chain1_folder'.\n$ USalign -dir1 chain1_folder/ chain1_list chain2"
+        },
+        {
+            "Parameter": "-dir2",
+            "Description": "Use chain1 to search a list of PDB chains listed by 'chain2_list'\nunder 'chain2_folder'\n$ USalign chain1 -dir2 chain2_folder/ chain2_list"
+        },
+        {
+            "Parameter": "-suffix",
+            "Description": "(Only when -dir1 and/or -dir2 are set, default is empty)\nadd file name suffix to files listed by chain1_list or chain2_list"
+        },
+        {
+            "Parameter": "-atom",
+            "Description": "4-character atom name used to represent a residue.\nDefault is \" C3'\" for RNA/DNA and \" CA \" for proteins\n(note the spaces before and after CA)."
+        },
+        {
+            "Parameter": "-split",
+            "Description": "Whether to split PDB file into multiple chains\n0: treat the whole structure as one single chain\n1: treat each MODEL as a separate chain\n2: (default) treat each chain as a separate chain"
+        },
+        {
+            "Parameter": "-outfmt",
+            "Description": "Output format\n0: (default) full output\n1: fasta format compact output\n2: tabular format very compact output\n-1: full output, but without version or citation information"
+        },
+        {
+            "Parameter": "-TMcut",
+            "Description": "-1: (default) do not consider TMcut\nValues in [0.5,1): Do not proceed with TM-align for this\nstructure pair if TM-score is unlikely to reach TMcut.\nTMcut is normalized as set by -a option:\n-2: normalized by longer structure length\n-1: normalized by shorter structure length\n0: (default, same as F) normalized by second structure\n1: same as T, normalized by average structure length"
+        },
+        {
+            "Parameter": "-mirror",
+            "Description": "Whether to align the mirror image of input structure\n0: (default) do not align mirrored structure\n1: align mirror of Structure_1 to origin Structure_2,\n   which usually requires the '-het 1' option:\n   $ USalign 4glu.pdb 3p9w.pdb -mirror 1 -het 1"
+        },
+        {
+            "Parameter": "-het",
+            "Description": "Whether to align residues marked as 'HETATM' in addition to 'ATOM  '\n0: (default) only align 'ATOM  ' residues\n1: align both 'ATOM  ' and 'HETATM' residues\n2: align both 'ATOM  ' and MSE residues"
+        },
+        {
+            "Parameter": "-full",
+            "Description": "Whether to show full pairwise alignment of individual chains for\n-mm 2 or 4. T or F, (default F)"
+        },
+        {
+            "Parameter": "-se",
+            "Description": "Do not perform superposition. Useful for extracting alignment from\nsuperposed structure pairs"
+        },
+        {
+            "Parameter": "-infmt1",
+            "Description": "Input format for structure_1"
+        },
+        {
+            "Parameter": "-infmt2",
+            "Description": "Input format for structure_2\n-1: (default) automatically detect PDB or PDBx/mmCIF format\n0: PDB format\n1: SPICKER format\n3: PDBx/mmCIF format"
+        },
+        {
+            "Parameter": "-chainmap",
+            "Description": "(only useful for -mm 1) use the final chain mapping 'chainmap.txt'\nspecified by user. 'chainmap.txt' is a tab-seperated text with two\ncolumns, one for each complex"
+        },
+        {
+            "Parameter": "-chain1",
+            "Description": "Chains to parse in structure_1"
+        },
+        {
+            "Parameter": "-chain2",
+            "Description": "Chains to parse in structure_2. Use _ for a chain without chain ID.\nMultiple chains can be separated by commas, e.g.,\nUSalign -chain1 C,D,E,F 5jdo.pdb -chain2 A,B,C,D 3wtg.pdb -ter 0"
+        },
+        {
+            "Parameter": "-model1",
+            "Description": "Models to parse in structure_1"
+        },
+        {
+            "Parameter": "-model2",
+            "Description": "Models to parse in structure_2.\nMultiple models can be separated by commas, e.g.,\nUSalign -model1 1,2 1a03.pdb -model2 3,4 1a0n.pdb -ter 0"
+        }
+    ]
+}

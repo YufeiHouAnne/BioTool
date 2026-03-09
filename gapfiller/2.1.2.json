@@ -1,0 +1,88 @@
+{
+    "Command": [
+        {
+            "Parameter": "--help",
+            "Description": "produce help message"
+        },
+        {
+            "Parameter": "--k",
+            "Description": "length of the word used to hash (default: 12)"
+        },
+        {
+            "Parameter": "--block-length",
+            "Description": "length of perfect match (default: 15)"
+        },
+        {
+            "Parameter": "--output-prefix",
+            "Description": "output files prefix (default: \"GapFiller_output\")"
+        },
+        {
+            "Parameter": "--gz",
+            "Description": "compress output with gzip"
+        },
+        {
+            "Parameter": "--bz2",
+            "Description": "compress output with bzip2"
+        },
+        {
+            "Parameter": "--seed1",
+            "Description": "seed1 fasta file (can be compressed with gzip or bzip2, or a pipe)"
+        },
+        {
+            "Parameter": "--seed2",
+            "Description": "seed2 fasta file (can be compressed with gzip or bzip2, or a pipe)"
+        },
+        {
+            "Parameter": "--seed-sam",
+            "Description": "seed sam file sorted by ID, with header (sam or bam format; can be repeated multiple times)"
+        },
+        {
+            "Parameter": "--query",
+            "Description": "query fasta file: use different reads for extension instead of seeds (can be compressed with gzip or bzip2, or a pipe)"
+        },
+        {
+            "Parameter": "--query-sam",
+            "Description": "query sam file: use different reads for extension instead of sam seeds (sam or bam format; can be repeated multiple times)"
+        },
+        {
+            "Parameter": "--seed-ins",
+            "Description": "seed reads insert size"
+        },
+        {
+            "Parameter": "--seed-var",
+            "Description": "seed reads insert variation"
+        },
+        {
+            "Parameter": "--store-layout",
+            "Description": "store contigs layout (default: false)"
+        },
+        {
+            "Parameter": "--overlap",
+            "Description": "minimum suffix-prefix overlap (default: 30)"
+        },
+        {
+            "Parameter": "--mismatch-rate",
+            "Description": "maximum number of mismatches every 100 bp (default: 5)"
+        },
+        {
+            "Parameter": "--extThreshold",
+            "Description": "number of reads needed to extend a contig (default: 2)"
+        },
+        {
+            "Parameter": "--limit",
+            "Description": "limits the number of extended reads (useful for tests)"
+        },
+        {
+            "Parameter": "--no-read-cycle",
+            "Description": "allow reads to be used multiple times within the same contig (default: false)"
+        },
+        {
+            "Parameter": "--mate-pairs",
+            "Description": "default: paired-ends"
+        },
+        {
+            "Parameter": "--verbose",
+            "Description": "print a lot of information! Use with --limit option"
+        }
+    ]
+}

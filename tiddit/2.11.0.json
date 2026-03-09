@@ -1,0 +1,12 @@
+{
+    "Command": [
+        {
+            "Parameter": "--sv",
+            "Description": "call structural variation"
+        },
+        {
+            "Parameter": "--cov",
+            "Description": "generate a coverage bed file"
+        }
+    ]
+}

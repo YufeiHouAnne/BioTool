@@ -1,0 +1,36 @@
+{
+    "Command": [
+        {
+            "Parameter": "generateEvents",
+            "Description": "Calculates the Alternative Splicing events from an annotation file."
+        },
+        {
+            "Parameter": "psiPerEvent",
+            "Description": "Calculates the PSI value for each event previously generated."
+        },
+        {
+            "Parameter": "psiPerIsoform",
+            "Description": "Calculates the PSI value for each isoform."
+        },
+        {
+            "Parameter": "diffSplice",
+            "Description": "Calculates differentially spliced events across multiple conditions."
+        },
+        {
+            "Parameter": "clusterEvents",
+            "Description": "Calculates clusters of events across conditions."
+        },
+        {
+            "Parameter": "joinFiles",
+            "Description": "Join multiple tab separated files into a single file."
+        },
+        {
+            "Parameter": "-h, --help",
+            "Description": "show this help message and exit"
+        },
+        {
+            "Parameter": "-v, --version",
+            "Description": "show program's version number and exit"
+        }
+    ]
+}

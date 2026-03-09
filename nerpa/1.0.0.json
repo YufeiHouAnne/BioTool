@@ -1,0 +1,80 @@
+{
+    "Command": [
+        {
+            "Parameter": "-h, --help",
+            "Description": "show this help message and exit"
+        },
+        {
+            "Parameter": "--rban-monomers-db RBAN_MONOMERS",
+            "Description": "file with custom monomers in rBAN compatible format"
+        },
+        {
+            "Parameter": "--process-hybrids",
+            "Description": "process NRP-PK hybrid monomers (requires use of rBAN)"
+        },
+        {
+            "Parameter": "--antismash-path ANTISMASH_PATH",
+            "Description": "path to antismash source directory"
+        },
+        {
+            "Parameter": "--threads THREADS",
+            "Description": "number of threads for running Nerpa"
+        },
+        {
+            "Parameter": "--output_dir OUTPUT_DIR, -o OUTPUT_DIR",
+            "Description": "output dir [default: nerpa_results/results_<datetime>]"
+        },
+        {
+            "Parameter": "--antismash_output_list ANTISMASH_OUT",
+            "Description": "file with list of paths to antiSMASH output directories"
+        },
+        {
+            "Parameter": "--antismash ANTISMASH, -a ANTISMASH",
+            "Description": "single antiSMASH output directory or directory with many antiSMASH outputs"
+        },
+        {
+            "Parameter": "--sequences SEQS",
+            "Description": "GenBank/EMBL/FASTA file containing DNA sequences"
+        },
+        {
+            "Parameter": "--rban-json RBAN_OUTPUT",
+            "Description": "json file with rBAN-preprocessed NRP structures"
+        },
+        {
+            "Parameter": "--smiles [SMILES ...]",
+            "Description": "string (or several strings) with structures in the SMILES format"
+        },
+        {
+            "Parameter": "--smiles-tsv SMILES_TSV",
+            "Description": "multi-column file containing structures in the SMILES format"
+        },
+        {
+            "Parameter": "--col-smiles COL_SMILES",
+            "Description": "column name in smiles-tsv for structures in the SMILES format [default: 'SMILES']"
+        },
+        {
+            "Parameter": "--col-id COL_ID",
+            "Description": "column name in smiles-tsv for structure identifier (if not provided, row index will be used)"
+        },
+        {
+            "Parameter": "--sep SEP",
+            "Description": "column separator in smiles-tsv"
+        },
+        {
+            "Parameter": "--predictions PREDICTIONS, -p PREDICTIONS",
+            "Description": "file with paths to preprocessed BGC prediction files"
+        },
+        {
+            "Parameter": "--structures STRUCTURES, -s STRUCTURES",
+            "Description": "file with Nerpa-preprocessed NRP structures"
+        },
+        {
+            "Parameter": "--configs_dir CONFIGS_DIR",
+            "Description": "custom directory with adjusted Nerpa configs"
+        },
+        {
+            "Parameter": "--force-existing-outdir",
+            "Description": "don't crash if the output dir already exists"
+        }
+    ]
+}

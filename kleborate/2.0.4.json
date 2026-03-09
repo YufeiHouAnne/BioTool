@@ -1,0 +1,92 @@
+{
+    "Command": [
+        {
+            "Parameter": "-a",
+            "Description": "FASTA file(s) for assemblies"
+        },
+        {
+            "Parameter": "--assemblies",
+            "Description": "FASTA file(s) for assemblies"
+        },
+        {
+            "Parameter": "-r",
+            "Description": "Turn on resistance genes screening (default: no resistance gene screening)"
+        },
+        {
+            "Parameter": "--resistance",
+            "Description": "Turn on resistance genes screening (default: no resistance gene screening)"
+        },
+        {
+            "Parameter": "--kaptive_k",
+            "Description": "Turn on Kaptive screening of K loci (default: do not run Kaptive for K loci)"
+        },
+        {
+            "Parameter": "--kaptive_o",
+            "Description": "Turn on Kaptive screening of O loci (default: do not run Kaptive for O loci)"
+        },
+        {
+            "Parameter": "-k",
+            "Description": "Equivalent to --kaptive_k --kaptive_o"
+        },
+        {
+            "Parameter": "--kaptive",
+            "Description": "Equivalent to --kaptive_k --kaptive_o"
+        },
+        {
+            "Parameter": "--all",
+            "Description": "Equivalent to --resistance --kaptive"
+        },
+        {
+            "Parameter": "-o",
+            "Description": "File for detailed output (default: Kleborate_results.txt)"
+        },
+        {
+            "Parameter": "--outfile",
+            "Description": "File for detailed output (default: Kleborate_results.txt)"
+        },
+        {
+            "Parameter": "--kaptive_k_outfile",
+            "Description": "File for full Kaptive K locus output (default: do not save Kaptive K locus results to separate file)"
+        },
+        {
+            "Parameter": "--kaptive_o_outfile",
+            "Description": "File for full Kaptive O locus output (default: do not save Kaptive O locus results to separate file)"
+        },
+        {
+            "Parameter": "--min_identity",
+            "Description": "Minimum alignment percent identity for main results (default: 90.0)"
+        },
+        {
+            "Parameter": "--min_coverage",
+            "Description": "Minimum alignment percent coverage for main results (default: 80.0)"
+        },
+        {
+            "Parameter": "--min_spurious_identity",
+            "Description": "Minimum alignment percent identity for spurious results (default: 80.0)"
+        },
+        {
+            "Parameter": "--min_spurious_coverage",
+            "Description": "Minimum alignment percent coverage for spurious results (default: 40.0)"
+        },
+        {
+            "Parameter": "--min_kaptive_confidence",
+            "Description": "Minimum Kaptive confidence to call K/O loci - confidence levels below this will be reported as unknown (default: Good)"
+        },
+        {
+            "Parameter": "--force_index",
+            "Description": "Rebuild the BLAST index at the start of execution (default: only build BLAST indices when they are missing)"
+        },
+        {
+            "Parameter": "-h",
+            "Description": "Show this help message and exit"
+        },
+        {
+            "Parameter": "--help",
+            "Description": "Show this help message and exit"
+        },
+        {
+            "Parameter": "--version",
+            "Description": "Show program's version number and exit"
+        }
+    ]
+}

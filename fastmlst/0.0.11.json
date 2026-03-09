@@ -1,0 +1,72 @@
+{
+    "Command": [
+        {
+            "Parameter": "genomes",
+            "Description": ""
+        },
+        {
+            "Parameter": "-h, --help",
+            "Description": "show this help message and exit"
+        },
+        {
+            "Parameter": "-t THREADS, --threads THREADS",
+            "Description": "Number of threads to use (default 160)"
+        },
+        {
+            "Parameter": "-v {0,1,2}, --verbose {0,1,2}",
+            "Description": "Verbose output level choices: [0, 1, 2]"
+        },
+        {
+            "Parameter": "-s SEPARATOR, --separator SEPARATOR",
+            "Description": "Choose a character to use as a separator (default \",\")"
+        },
+        {
+            "Parameter": "-sch SCHEME, --scheme SCHEME",
+            "Description": "Set a scheme target (I am not dumb, let me choose a scheme by myself!)"
+        },
+        {
+            "Parameter": "--scheme-list",
+            "Description": "Show all schemes supported"
+        },
+        {
+            "Parameter": "-fo FASTAOUTPUT, --fastaoutput FASTAOUTPUT",
+            "Description": "File name of the concatenated alleles output (default mlst.fasta)"
+        },
+        {
+            "Parameter": "-to TABLEOUTPUT, --tableoutput TABLEOUTPUT",
+            "Description": "File name of the MLST table output (default STDOUT)"
+        },
+        {
+            "Parameter": "-cov COVERAGE, --coverage COVERAGE",
+            "Description": "DNA %Cov to report high quality partial allele [?] (default 99%)"
+        },
+        {
+            "Parameter": "-pid IDENTITY, --identity IDENTITY",
+            "Description": "DNA %Identity of full allelle to consider 'similar' [~] (default 95%)"
+        },
+        {
+            "Parameter": "--update-mlst",
+            "Description": "Perform an update of the PubMLST database"
+        },
+        {
+            "Parameter": "--fasta2line",
+            "Description": "The fasta files will be in fasta2line format"
+        },
+        {
+            "Parameter": "--longheader",
+            "Description": "If --longheader is invoked, the header of FASTA file contain a long description"
+        },
+        {
+            "Parameter": "--legacy",
+            "Description": "If --legacy is invoked, the csv reported contain the gene name and the allele id in the row [adk(1),atpA(4) ,dxr(7),glyA(1),recA(1),sodA(3),tpi(3)]. This option is only available when the --scheme is defined"
+        },
+        {
+            "Parameter": "-n NOVEL, --novel NOVEL",
+            "Description": "File name of the novel alleles"
+        },
+        {
+            "Parameter": "-V, --version",
+            "Description": "Show program's version number and exit"
+        }
+    ]
+}

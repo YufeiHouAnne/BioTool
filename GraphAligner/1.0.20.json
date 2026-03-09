@@ -1,0 +1,124 @@
+{
+    "Command": [
+        {
+            "Parameter": "-g, --graph",
+            "Description": "input graph (.gfa / .vg)"
+        },
+        {
+            "Parameter": "-f, --reads",
+            "Description": "input reads (fasta or fastq, uncompressed or gzipped, or bam)"
+        },
+        {
+            "Parameter": "-a, --alignments-out",
+            "Description": "output alignment file (.gaf/.gam/.json)"
+        },
+        {
+            "Parameter": "--corrected-out",
+            "Description": "output corrected reads file (.fa/.fa.gz)"
+        },
+        {
+            "Parameter": "--corrected-clipped-out",
+            "Description": "output corrected clipped reads file (.fa/.fa.gz)"
+        },
+        {
+            "Parameter": "-x, --preset",
+            "Description": "use parameter preset"
+        },
+        {
+            "Parameter": "-h, --help",
+            "Description": "help message"
+        },
+        {
+            "Parameter": "--version",
+            "Description": "print version"
+        },
+        {
+            "Parameter": "-t, --threads",
+            "Description": "number of threads (int) (default 1)"
+        },
+        {
+            "Parameter": "--verbose",
+            "Description": "print progress messages"
+        },
+        {
+            "Parameter": "--E-cutoff",
+            "Description": "discard alignments with E-value > arg (double)"
+        },
+        {
+            "Parameter": "--min-alignment-score",
+            "Description": "discard alignments with alignment score < arg (double) (default 0)"
+        },
+        {
+            "Parameter": "--multimap-score-fraction",
+            "Description": "discard alignments whose alignment score is less than this fraction of the best overlapping alignment (double) (default 0.9)"
+        },
+        {
+            "Parameter": "--keep-sequence-name-tags",
+            "Description": "Keep tags in input sequence names"
+        },
+        {
+            "Parameter": "--max-cluster-extend",
+            "Description": "extend up to arg seed clusters (int) (-1 for all) (default 10)"
+        },
+        {
+            "Parameter": "--seeds-clustersize",
+            "Description": "discard seed clusters with fewer than arg seeds (int)"
+        },
+        {
+            "Parameter": "--seeds-minimizer-length",
+            "Description": "k-mer length for minimizer seeding (int)"
+        },
+        {
+            "Parameter": "--seeds-minimizer-windowsize",
+            "Description": "window size for minimizer seeding (int)"
+        },
+        {
+            "Parameter": "--seeds-minimizer-density",
+            "Description": "keep approximately (arg * sequence length) least frequent minimizers (double) (-1 for all)"
+        },
+        {
+            "Parameter": "--seeds-minimizer-ignore-frequent",
+            "Description": "ignore arg most frequent fraction of minimizers (double)"
+        },
+        {
+            "Parameter": "--seeds-mum-count",
+            "Description": "arg longest maximal unique matches (int) (-1 for all)"
+        },
+        {
+            "Parameter": "--seeds-mem-count",
+            "Description": "arg longest maximal exact matches (int) (-1 for all)"
+        },
+        {
+            "Parameter": "--seeds-mxm-length",
+            "Description": "minimum length for maximal unique / exact matches (int)"
+        },
+        {
+            "Parameter": "--seeds-mxm-cache-prefix",
+            "Description": "store the mum/mem seeding index to the disk for reuse, or reuse it if it exists (filename prefix)"
+        },
+        {
+            "Parameter": "--seeds-mxm-windowsize",
+            "Description": "window size for mem/mum seeding (int) (0 for no windowing)"
+        },
+        {
+            "Parameter": "-b, --bandwidth",
+            "Description": "alignment bandwidth (int)"
+        },
+        {
+            "Parameter": "-C, --tangle-effort",
+            "Description": "tangle effort limit (int) (-1 for unlimited)"
+        },
+        {
+            "Parameter": "--X-drop",
+            "Description": "X-drop alignment ending score cutoff (int)"
+        },
+        {
+            "Parameter": "--precise-clipping",
+            "Description": "clip the alignment ends with arg as the identity cutoff between correct / wrong alignments (double) (default 0.66)"
+        },
+        {
+            "Parameter": "--max-trace-count",
+            "Description": "backtrace from up to arg highest scoring local maxima per cluster (int) (-1 for all)"
+        }
+    ]
+}

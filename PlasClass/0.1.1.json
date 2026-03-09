@@ -1,0 +1,20 @@
+{
+    "Command": [
+        {
+            "Parameter": "-h, --help",
+            "Description": "show this help message and exit"
+        },
+        {
+            "Parameter": "-f FASTA, --fasta FASTA",
+            "Description": "fasta file of the sequences to be classified (default: None)"
+        },
+        {
+            "Parameter": "-o OUTFILE, --outfile OUTFILE",
+            "Description": "output file prefix (default: None)"
+        },
+        {
+            "Parameter": "-p NUM_PROCESSES, --num_processes NUM_PROCESSES",
+            "Description": "Number of processes to use (default: 8)"
+        }
+    ]
+}

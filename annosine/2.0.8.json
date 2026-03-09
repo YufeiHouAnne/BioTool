@@ -1,0 +1,84 @@
+{
+    "Command": [
+        {
+            "Parameter": "mode",
+            "Description": "[1 | 2 | 3]\n                        Choose the running mode of the program.\n                        \t1--Homology-based method;\n                        \t2--Structure-based method;\n                        \t3--Hybrid of homology-based and structure-based method."
+        },
+        {
+            "Parameter": "input_filename",
+            "Description": "input genome assembly path"
+        },
+        {
+            "Parameter": "output_filename",
+            "Description": "output files path"
+        },
+        {
+            "Parameter": "-h, --help",
+            "Description": "show this help message and exit"
+        },
+        {
+            "Parameter": "-e, --hmmer_evalue",
+            "Description": "Expectation value threshold for saving hits of homology search (default: 1e-10)"
+        },
+        {
+            "Parameter": "-v, --blast_evalue",
+            "Description": "Expectation value threshold for sequences alignment search (default: 1e-10)"
+        },
+        {
+            "Parameter": "-l, --length_factor",
+            "Description": "Threshold of the local alignment length relative to the the BLAST query length (default: 0.3)"
+        },
+        {
+            "Parameter": "-c, --copy_number_factor",
+            "Description": "Threshold of the copy number that determines the SINE boundary (default: 0.15)"
+        },
+        {
+            "Parameter": "-s, --shift",
+            "Description": "Maximum threshold of the boundary shift (default: 50)"
+        },
+        {
+            "Parameter": "-g, --gap",
+            "Description": "Maximum threshold of the truncated gap (default: 10)"
+        },
+        {
+            "Parameter": "-minc, --copy_number",
+            "Description": "Minimum threshold of the copy number for each element (default: 20)"
+        },
+        {
+            "Parameter": "-numa, --num_alignments",
+            "Description": "--num_alignments value for blast alignments (default: 50000)"
+        },
+        {
+            "Parameter": "-a, --animal",
+            "Description": "If set to 1, then Hmmer will search SINE using the animal hmm files from Dfam. If set to 2, then Hmmer will search SINE using both the plant and animal hmm files. (default: 0)"
+        },
+        {
+            "Parameter": "-b, --boundary",
+            "Description": "Output SINE seed boundaries based on TSD or MSA (default: msa)"
+        },
+        {
+            "Parameter": "-f, --figure",
+            "Description": "Output the SINE seed MSA figures and copy number profiles (y/n). Please note that this step may take a long time to process. (default: n)"
+        },
+        {
+            "Parameter": "-auto, --automatically_continue",
+            "Description": "If set to 1, then the program will skip finished steps and continue unifinished steps for a previously processed output dir. (default: 0)"
+        },
+        {
+            "Parameter": "-r, --non_redundant",
+            "Description": "Annotate SINE in the whole genome based on the non-redundant library (y/n) (default: y)"
+        },
+        {
+            "Parameter": "-t, --threads",
+            "Description": "Threads for each tool in AnnoSINE (default: 36)"
+        },
+        {
+            "Parameter": "-irf, --irf_path",
+            "Description": "Path to the irf program (default: '')"
+        },
+        {
+            "Parameter": "-rpm, --RepeatMasker_enable",
+            "Description": "If set to 0, then will not run RepearMasker (Step 8 for the code). (default: 1)"
+        }
+    ]
+}

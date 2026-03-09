@@ -1,0 +1,116 @@
+{
+    "Command": [
+        {
+            "Parameter": "filter",
+            "Description": "Filter reads based on specified criteria."
+        },
+        {
+            "Parameter": "split",
+            "Description": "Split a SAM/BAM/CRAM file into multiple files."
+        },
+        {
+            "Parameter": "merge",
+            "Description": "Merge multiple SAM/BAM/CRAM files into a single file."
+        },
+        {
+            "Parameter": "sam-file",
+            "Description": "Input SAM file for filtering."
+        },
+        {
+            "Parameter": "sam-output-file",
+            "Description": "Output SAM file for filtering."
+        },
+        {
+            "Parameter": "--replace-reference-sequences",
+            "Description": "Replace reference sequences from a given SAM file."
+        },
+        {
+            "Parameter": "--filter-unmapped-reads",
+            "Description": "Filter out unmapped reads."
+        },
+        {
+            "Parameter": "--filter-unmapped-reads-strict",
+            "Description": "Strictly filter out unmapped reads."
+        },
+        {
+            "Parameter": "--filter-non-exact-mapping-reads",
+            "Description": "Filter out reads that do not have an exact mapping."
+        },
+        {
+            "Parameter": "--filter-non-exact-mapping-reads-strict",
+            "Description": "Strictly filter out reads that do not have an exact mapping."
+        },
+        {
+            "Parameter": "--filter-non-overlapping-reads",
+            "Description": "Filter out reads that do not overlap with regions specified in a BED file."
+        },
+        {
+            "Parameter": "--replace-read-group",
+            "Description": "Replace the read group with a new string."
+        },
+        {
+            "Parameter": "--mark-duplicates",
+            "Description": "Mark duplicate reads."
+        },
+        {
+            "Parameter": "--remove-duplicates",
+            "Description": "Remove duplicate reads."
+        },
+        {
+            "Parameter": "--remove-optional-fields",
+            "Description": "Remove optional fields. Can be 'all' or a list of fields."
+        },
+        {
+            "Parameter": "--keep-optional-fields",
+            "Description": "Keep optional fields. Can be 'none' or a list of fields."
+        },
+        {
+            "Parameter": "--sorting-order",
+            "Description": "Specify the sorting order. Options: 'keep', 'unknown', 'unsorted', 'queryname', 'coordinate'."
+        },
+        {
+            "Parameter": "--clean-sam",
+            "Description": "Clean SAM records."
+        },
+        {
+            "Parameter": "--nr-of-threads",
+            "Description": "Number of threads to use."
+        },
+        {
+            "Parameter": "--timed",
+            "Description": "Enable timing of operations."
+        },
+        {
+            "Parameter": "--reference-t",
+            "Description": "Reference FAI file."
+        },
+        {
+            "Parameter": "--reference-T",
+            "Description": "Reference FASTA file."
+        },
+        {
+            "Parameter": "/path/to/input/",
+            "Description": "Input directory for splitting."
+        },
+        {
+            "Parameter": "/path/to/output/",
+            "Description": "Output directory for splitting."
+        },
+        {
+            "Parameter": "--output-prefix",
+            "Description": "Prefix for output file names when splitting."
+        },
+        {
+            "Parameter": "--output-type",
+            "Description": "Output file type. Options: 'sam', 'bam', 'cram'."
+        },
+        {
+            "Parameter": "--single-end",
+            "Description": "Process as single-end reads."
+        },
+        {
+            "Parameter": "/path/to/input",
+            "Description": "Input directory for merging."
+        }
+    ]
+}

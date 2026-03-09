@@ -1,0 +1,28 @@
+{
+    "Command": [
+        {
+            "Parameter": "-v, --verbose",
+            "Description": "Enables verbose mode."
+        },
+        {
+            "Parameter": "--ver, --version",
+            "Description": "Show the version and exit."
+        },
+        {
+            "Parameter": "--help",
+            "Description": "Show this message and exit."
+        },
+        {
+            "Parameter": "assemble",
+            "Description": "Assemble reads."
+        },
+        {
+            "Parameter": "evaluate",
+            "Description": "Evaluates the quality of an assembly."
+        },
+        {
+            "Parameter": "updatedb",
+            "Description": "Attempts to update the databases used by Proksee."
+        }
+    ]
+}

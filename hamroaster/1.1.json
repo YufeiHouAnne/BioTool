@@ -1,0 +1,48 @@
+{
+    "Command": [
+        {
+            "Parameter": "-h",
+            "Description": "show this help message and exit"
+        },
+        {
+            "Parameter": "--help",
+            "Description": "show this help message and exit"
+        },
+        {
+            "Parameter": "--version",
+            "Description": "show program's version number and exit"
+        },
+        {
+            "Parameter": "--fargene",
+            "Description": "full path to fARGene output, if included"
+        },
+        {
+            "Parameter": "--shortbred",
+            "Description": "full path to shortBRED output (tsv), if included"
+        },
+        {
+            "Parameter": "--shortbred_map",
+            "Description": "full path to shortBRED mapping file, if included and not using default"
+        },
+        {
+            "Parameter": "--abx_map",
+            "Description": "full path to Abx:drug class mapping file, if included"
+        },
+        {
+            "Parameter": "--db_files",
+            "Description": "Path to ontology index files, exclude \"/\" on end of path"
+        },
+        {
+            "Parameter": "--AMR_key",
+            "Description": "full path to key with known AMR phenotypes, REQUIRED"
+        },
+        {
+            "Parameter": "--name",
+            "Description": "an identifier for this analysis run, REQUIRED"
+        },
+        {
+            "Parameter": "--ham_out",
+            "Description": "output file from hAMRonization (tsv), REQUIRED"
+        }
+    ]
+}

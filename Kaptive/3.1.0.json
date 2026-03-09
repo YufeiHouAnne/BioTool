@@ -1,0 +1,28 @@
+{
+    "Command": [
+        {
+            "Parameter": "assembly",
+            "Description": "In silico serotyping of assemblies"
+        },
+        {
+            "Parameter": "extract",
+            "Description": "Extract entries from a Kaptive database"
+        },
+        {
+            "Parameter": "convert",
+            "Description": "Convert Kaptive results into different formats"
+        },
+        {
+            "Parameter": "-V, --verbose",
+            "Description": "Print debug messages to stderr"
+        },
+        {
+            "Parameter": "-v, --version",
+            "Description": "Show version number and exit"
+        },
+        {
+            "Parameter": "-h, --help",
+            "Description": "Show this help message and exit"
+        }
+    ]
+}

@@ -1,0 +1,36 @@
+{
+    "Command": [
+        {
+            "Parameter": "<genome>",
+            "Description": "draft genome in fasta format"
+        },
+        {
+            "Parameter": "-h, --help",
+            "Description": "show this help message and exit"
+        },
+        {
+            "Parameter": "--db DB, -d DB",
+            "Description": "database path (default = <platon_path>/db)"
+        },
+        {
+            "Parameter": "--threads THREADS, -t THREADS",
+            "Description": "number of threads to use (default = number of available CPUs)"
+        },
+        {
+            "Parameter": "--verbose, -v",
+            "Description": "print verbose information"
+        },
+        {
+            "Parameter": "--characterize, -c",
+            "Description": "deactivate filters; characterize all contigs"
+        },
+        {
+            "Parameter": "--output OUTPUT, -o OUTPUT",
+            "Description": "output directory (default = current working directory)"
+        },
+        {
+            "Parameter": "--version, -V",
+            "Description": "show program's version number and exit"
+        }
+    ]
+}

@@ -1,0 +1,100 @@
+{
+    "Command": [
+        {
+            "Parameter": "-r",
+            "Description": "reference sequence in a single fasta file"
+        },
+        {
+            "Parameter": "-q",
+            "Description": "contigs in multi-fasta format"
+        },
+        {
+            "Parameter": "-p",
+            "Description": "MUMmer program to use: 'nucmer' or 'promer'"
+        },
+        {
+            "Parameter": "-s",
+            "Description": "With arguments"
+        },
+        {
+            "Parameter": "-i",
+            "Description": "With arguments"
+        },
+        {
+            "Parameter": "-v",
+            "Description": "With arguments"
+        },
+        {
+            "Parameter": "-V",
+            "Description": "With arguments"
+        },
+        {
+            "Parameter": "-l",
+            "Description": "With arguments"
+        },
+        {
+            "Parameter": "-g",
+            "Description": "With arguments"
+        },
+        {
+            "Parameter": "-o",
+            "Description": "With arguments"
+        },
+        {
+            "Parameter": "-f",
+            "Description": "With arguments"
+        },
+        {
+            "Parameter": "-u",
+            "Description": "With arguments"
+        },
+        {
+            "Parameter": "-h",
+            "Description": "for help"
+        },
+        {
+            "Parameter": "-d",
+            "Description": "Boolean (without arguments)"
+        },
+        {
+            "Parameter": "-m",
+            "Description": "Boolean (without arguments)"
+        },
+        {
+            "Parameter": "-b",
+            "Description": "Boolean (without arguments)"
+        },
+        {
+            "Parameter": "-N",
+            "Description": "Boolean (without arguments)"
+        },
+        {
+            "Parameter": "-t",
+            "Description": "Boolean (without arguments)"
+        },
+        {
+            "Parameter": "-a",
+            "Description": "Boolean (without arguments)"
+        },
+        {
+            "Parameter": "-P",
+            "Description": "Boolean (without arguments)"
+        },
+        {
+            "Parameter": "-R",
+            "Description": "Boolean (without arguments)"
+        },
+        {
+            "Parameter": "-e",
+            "Description": "to escape contig ordering and go directly to primer design"
+        },
+        {
+            "Parameter": "-c",
+            "Description": "Boolean (without arguments)"
+        },
+        {
+            "Parameter": "-D",
+            "Description": "Boolean (without arguments)"
+        }
+    ]
+}

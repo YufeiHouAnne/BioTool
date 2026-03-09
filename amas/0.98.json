@@ -1,0 +1,12 @@
+{
+    "Command": [
+        {
+            "Parameter": "command",
+            "Description": "Subcommand to run"
+        },
+        {
+            "Parameter": "-h, --help",
+            "Description": "show this help message and exit"
+        }
+    ]
+}

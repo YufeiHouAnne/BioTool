@@ -1,0 +1,32 @@
+{
+    "Command": [
+        {
+            "Parameter": "-h",
+            "Description": "show this help message and exit"
+        },
+        {
+            "Parameter": "--help",
+            "Description": "show this help message and exit"
+        },
+        {
+            "Parameter": "-v",
+            "Description": "print software version and exit"
+        },
+        {
+            "Parameter": "--version",
+            "Description": "print software version and exit"
+        },
+        {
+            "Parameter": "init",
+            "Description": "init project"
+        },
+        {
+            "Parameter": "mag_wf",
+            "Description": "metagenome-assembly-genome pipeline"
+        },
+        {
+            "Parameter": "gene_wf",
+            "Description": "metagenome-assembly-gene pipeline"
+        }
+    ]
+}

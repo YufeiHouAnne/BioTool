@@ -1,0 +1,60 @@
+{
+    "Command": [
+        {
+            "Parameter": "-inS",
+            "Description": "single read filenames (comma seperated fasta/fastq/fastq.gz files)."
+        },
+        {
+            "Parameter": "-in1",
+            "Description": "forward paired read filename (single fasta/fastq/fastq.gz file)."
+        },
+        {
+            "Parameter": "-in2",
+            "Description": "reverse paired read filename (single fasta/fastq/fastq.gz file)."
+        },
+        {
+            "Parameter": "-inP",
+            "Description": "interleaved paired read filenames (comma seperated fasta/fastq/fastq.gz files)."
+        },
+        {
+            "Parameter": "-d",
+            "Description": "output directory path.(DEFAULT: current directory)"
+        },
+        {
+            "Parameter": "-o",
+            "Description": "output filename prefix.(DEFAULT: disco)"
+        },
+        {
+            "Parameter": "-h",
+            "Description": "help."
+        },
+        {
+            "Parameter": "-m",
+            "Description": "maximum memory to be used (DEFAULT: 1007 GB)."
+        },
+        {
+            "Parameter": "-n",
+            "Description": "number of threads (DEFAULT: 160)."
+        },
+        {
+            "Parameter": "-obg",
+            "Description": "only build overlap graph (DEFAULT: False)."
+        },
+        {
+            "Parameter": "-osg",
+            "Description": "only simplify existing overlap graph (DEFAULT: False)."
+        },
+        {
+            "Parameter": "-p",
+            "Description": "assembly parameter file for 1st assembly iteration."
+        },
+        {
+            "Parameter": "-p2",
+            "Description": "assembly parameter file for 2nd assembly iteration."
+        },
+        {
+            "Parameter": "-p3",
+            "Description": "assembly parameter file for 3rd assembly iteration."
+        }
+    ]
+}

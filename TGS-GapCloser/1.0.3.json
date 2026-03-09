@@ -1,0 +1,8 @@
+{
+    "Command": [
+        {
+            "Parameter": "-h/--help",
+            "Description": "Display usage information."
+        }
+    ]
+}

@@ -1,0 +1,44 @@
+{
+    "Command": [
+        {
+            "Parameter": "-h, --help",
+            "Description": "Show this message and exit."
+        },
+        {
+            "Parameter": "cbioportal-downloader",
+            "Description": "Command to download the the cbioportal studies"
+        },
+        {
+            "Parameter": "cbioportal-to-proteindb",
+            "Description": "Command to translate cbioportal mutation data into proteindb"
+        },
+        {
+            "Parameter": "cosmic-downloader",
+            "Description": "Command to download the cosmic mutation database"
+        },
+        {
+            "Parameter": "cosmic-to-proteindb",
+            "Description": "Command to translate Cosmic mutation data into proteindb"
+        },
+        {
+            "Parameter": "dnaseq-to-proteindb",
+            "Description": "Generate peptides based on DNA sequences"
+        },
+        {
+            "Parameter": "ensembl-downloader",
+            "Description": "Command to download the ensembl information"
+        },
+        {
+            "Parameter": "generate-decoy",
+            "Description": "Create decoy protein sequences. Each protein is reversed and the cleavage sites switched with preceding amino acid. Peptides are checked for existence in target sequences if foundthe tool will attempt to shuffle them. James.Wright@sanger.ac.uk 2015"
+        },
+        {
+            "Parameter": "threeframe-translation",
+            "Description": "Command to perform 3'frame translation"
+        },
+        {
+            "Parameter": "vcf-to-proteindb",
+            "Description": "Generate peptides based on DNA variants from ENSEMBL VEP VCF files"
+        }
+    ]
+}

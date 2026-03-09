@@ -1,0 +1,36 @@
+{
+    "Command": [
+        {
+            "Parameter": "compare",
+            "Description": "Perform rapid pair-wise comparison on a list of genomes"
+        },
+        {
+            "Parameter": "dereplicate",
+            "Description": "De-replicate a list of genomes"
+        },
+        {
+            "Parameter": "filter",
+            "Description": "Filter a genome list based on size, completeness, and/or contamination"
+        },
+        {
+            "Parameter": "cluster",
+            "Description": "Compare and cluster a genome list based on MASH and ANIn/gANI"
+        },
+        {
+            "Parameter": "choose",
+            "Description": "Choose the best genome from each genome cluster"
+        },
+        {
+            "Parameter": "evaluate",
+            "Description": "Evaluate genome de-replication"
+        },
+        {
+            "Parameter": "bonus",
+            "Description": "Other random operations (determine taxonomy / check dependencies)"
+        },
+        {
+            "Parameter": "analyze",
+            "Description": "Make figures"
+        }
+    ]
+}

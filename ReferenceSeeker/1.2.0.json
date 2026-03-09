@@ -1,0 +1,36 @@
+{
+    "Command": [
+        {
+            "Parameter": "<database>",
+            "Description": "ReferenceSeeker database path"
+        },
+        {
+            "Parameter": "<genome>",
+            "Description": "Target draft genome in fasta format"
+        },
+        {
+            "Parameter": "-h, --help",
+            "Description": "show this help message and exit"
+        },
+        {
+            "Parameter": "--crg, -c CRG",
+            "Description": "Max number of candidate reference genomes to assess (default = 100)"
+        },
+        {
+            "Parameter": "--unfiltered, -u",
+            "Description": "Set kmer prefilter to extremely conservative values and skip species level ANI cutoffs (ANI >= 0.95 and conserved DNA >= 0.69"
+        },
+        {
+            "Parameter": "--verbose, -v",
+            "Description": "Print verbose information"
+        },
+        {
+            "Parameter": "--threads, -t THREADS",
+            "Description": "Number of threads to use (default = number of available CPUs)"
+        },
+        {
+            "Parameter": "--version, -V",
+            "Description": "show program's version number and exit"
+        }
+    ]
+}

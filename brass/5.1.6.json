@@ -1,0 +1,232 @@
+{
+    "Command": [
+        {
+            "Parameter": "-outdir",
+            "Description": "Folder to output result to."
+        },
+        {
+            "Parameter": "-o",
+            "Description": "Folder to output result to."
+        },
+        {
+            "Parameter": "-tumour",
+            "Description": "Tumour BAM file"
+        },
+        {
+            "Parameter": "-t",
+            "Description": "Tumour BAM file"
+        },
+        {
+            "Parameter": "-normal",
+            "Description": "Normal BAM file"
+        },
+        {
+            "Parameter": "-n",
+            "Description": "Normal BAM file"
+        },
+        {
+            "Parameter": "-depth",
+            "Description": "Regions of excessive sequencing depth to be ignored"
+        },
+        {
+            "Parameter": "-d",
+            "Description": "Regions of excessive sequencing depth to be ignored"
+        },
+        {
+            "Parameter": "-genome",
+            "Description": "Genome fasta file"
+        },
+        {
+            "Parameter": "-g",
+            "Description": "Genome fasta file"
+        },
+        {
+            "Parameter": "-species",
+            "Description": "Species name"
+        },
+        {
+            "Parameter": "-s",
+            "Description": "Species name"
+        },
+        {
+            "Parameter": "-assembly",
+            "Description": "Assembly name"
+        },
+        {
+            "Parameter": "-as",
+            "Description": "Assembly name"
+        },
+        {
+            "Parameter": "-protocol",
+            "Description": "Sequencing protocol (WGS|WXS|RNA)"
+        },
+        {
+            "Parameter": "-pr",
+            "Description": "Sequencing protocol (WGS|WXS|RNA)"
+        },
+        {
+            "Parameter": "-g_cache",
+            "Description": "Genome cache file."
+        },
+        {
+            "Parameter": "-gc",
+            "Description": "Genome cache file."
+        },
+        {
+            "Parameter": "-viral",
+            "Description": "Virus sequences from NCBI"
+        },
+        {
+            "Parameter": "-vi",
+            "Description": "Virus sequences from NCBI"
+        },
+        {
+            "Parameter": "-microbe",
+            "Description": "Microbe sequences file prefix from NCBI, please exclude '.N.fa.2bit'"
+        },
+        {
+            "Parameter": "-mi",
+            "Description": "Microbe sequences file prefix from NCBI, please exclude '.N.fa.2bit'"
+        },
+        {
+            "Parameter": "-gcbins",
+            "Description": "5 column bed coord file, col 4 number of non-N bases, col 5 GC fraction."
+        },
+        {
+            "Parameter": "-b",
+            "Description": "5 column bed coord file, col 4 number of non-N bases, col 5 GC fraction."
+        },
+        {
+            "Parameter": "-centtel",
+            "Description": "TSV file of usable regions of the chromosome"
+        },
+        {
+            "Parameter": "-ct",
+            "Description": "TSV file of usable regions of the chromosome"
+        },
+        {
+            "Parameter": "-mingroup",
+            "Description": "Minimum reads to call group [2]."
+        },
+        {
+            "Parameter": "-j",
+            "Description": "Minimum reads to call group [2]."
+        },
+        {
+            "Parameter": "-mincn",
+            "Description": "Minimum CN change for copynumber_flag [0.3]."
+        },
+        {
+            "Parameter": "-repeats",
+            "Description": "Repeat file, see 'make-repeat-file' (legacy)"
+        },
+        {
+            "Parameter": "-r",
+            "Description": "Repeat file, see 'make-repeat-file' (legacy)"
+        },
+        {
+            "Parameter": "-sampstat",
+            "Description": "ASCAT sample statistics file or file containing NormalContamination 0.XXXXX [0.25] Ploidy X.XXX [2.0]"
+        },
+        {
+            "Parameter": "-ss",
+            "Description": "ASCAT sample statistics file or file containing NormalContamination 0.XXXXX [0.25] Ploidy X.XXX [2.0]"
+        },
+        {
+            "Parameter": "-platform",
+            "Description": "Sequencing platform (when not defined in BAM header)"
+        },
+        {
+            "Parameter": "-pl",
+            "Description": "Sequencing platform (when not defined in BAM header)"
+        },
+        {
+            "Parameter": "-tum_name",
+            "Description": "Tumour sample name (when not defined in BAM header)"
+        },
+        {
+            "Parameter": "-tn",
+            "Description": "Tumour sample name (when not defined in BAM header)"
+        },
+        {
+            "Parameter": "-norm_name",
+            "Description": "Normal sample name (when not defined in BAM header)"
+        },
+        {
+            "Parameter": "-nn",
+            "Description": "Normal sample name (when not defined in BAM header)"
+        },
+        {
+            "Parameter": "-filter",
+            "Description": "bgzip tabix-ed normal panel groups file"
+        },
+        {
+            "Parameter": "-f",
+            "Description": "bgzip tabix-ed normal panel groups file"
+        },
+        {
+            "Parameter": "-noclean",
+            "Description": "Don't tidyup the processing areas."
+        },
+        {
+            "Parameter": "-x",
+            "Description": "Don't tidyup the processing areas."
+        },
+        {
+            "Parameter": "-cpus",
+            "Description": "Number of cores to use. [1] - recommend max 2 during 'input' process."
+        },
+        {
+            "Parameter": "-c",
+            "Description": "Number of cores to use. [1] - recommend max 2 during 'input' process."
+        },
+        {
+            "Parameter": "-process",
+            "Description": "Only process this step then exit, optionally set -index"
+        },
+        {
+            "Parameter": "-p",
+            "Description": "Only process this step then exit, optionally set -index"
+        },
+        {
+            "Parameter": "-index",
+            "Description": "Optionally restrict '-p' to single job"
+        },
+        {
+            "Parameter": "-i",
+            "Description": "Optionally restrict '-p' to single job"
+        },
+        {
+            "Parameter": "-limit",
+            "Description": "Define with -p and -i, see below"
+        },
+        {
+            "Parameter": "-l",
+            "Description": "Define with -p and -i, see below"
+        },
+        {
+            "Parameter": "-help",
+            "Description": "Brief help message."
+        },
+        {
+            "Parameter": "-h",
+            "Description": "Brief help message."
+        },
+        {
+            "Parameter": "-man",
+            "Description": "Full documentation."
+        },
+        {
+            "Parameter": "-m",
+            "Description": "Full documentation."
+        },
+        {
+            "Parameter": "-version",
+            "Description": "Version"
+        },
+        {
+            "Parameter": "-v",
+            "Description": "Version"
+        }
+    ]
+}

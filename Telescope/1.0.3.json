@@ -1,0 +1,16 @@
+{
+    "Command": [
+        {
+            "Parameter": "{assign,resume,test}",
+            "Description": "sub-command help"
+        },
+        {
+            "Parameter": "-h, --help",
+            "Description": "show this help message and exit"
+        },
+        {
+            "Parameter": "--version",
+            "Description": "show program's version number and exit"
+        }
+    ]
+}

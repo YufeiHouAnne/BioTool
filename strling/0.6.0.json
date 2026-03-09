@@ -1,0 +1,24 @@
+{
+    "Command": [
+        {
+            "Parameter": "extract",
+            "Description": "extract informative STR reads from a BAM/CRAM. This is a required first step."
+        },
+        {
+            "Parameter": "merge",
+            "Description": "merge putitive STR loci from multiple samples. Only required for joint calling."
+        },
+        {
+            "Parameter": "call",
+            "Description": "call STRs"
+        },
+        {
+            "Parameter": "index",
+            "Description": "identify large STRs in the reference genome, to produce ref.fasta.str."
+        },
+        {
+            "Parameter": "pull_region",
+            "Description": "for debugging; pull all reads (and mates) for a given regions"
+        }
+    ]
+}

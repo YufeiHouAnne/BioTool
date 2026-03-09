@@ -1,0 +1,120 @@
+{
+    "Command": [
+        {
+            "Parameter": "-h",
+            "Description": "show this help message and exit"
+        },
+        {
+            "Parameter": "--help",
+            "Description": "show this help message and exit"
+        },
+        {
+            "Parameter": "-g REFPATH",
+            "Description": "Path to genome (default: None)"
+        },
+        {
+            "Parameter": "--genome REFPATH",
+            "Description": "Path to genome (default: None)"
+        },
+        {
+            "Parameter": "-a ANNOPATH",
+            "Description": "Path to annotation (default: None)"
+        },
+        {
+            "Parameter": "--annotation ANNOPATH",
+            "Description": "Path to annotation (default: None)"
+        },
+        {
+            "Parameter": "-s SAMPLE1PATH",
+            "Description": "Path to sample (1) (default: None)"
+        },
+        {
+            "Parameter": "--sample SAMPLE1PATH",
+            "Description": "Path to sample (1) (default: None)"
+        },
+        {
+            "Parameter": "-o OUTPUTPATH",
+            "Description": "Path to output folder (default: None)"
+        },
+        {
+            "Parameter": "--output OUTPUTPATH",
+            "Description": "Path to output folder (default: None)"
+        },
+        {
+            "Parameter": "-s2 SAMPLE2PATH",
+            "Description": "Path to sample (2) (default: -)"
+        },
+        {
+            "Parameter": "--sample2 SAMPLE2PATH",
+            "Description": "Path to sample (2) (default: -)"
+        },
+        {
+            "Parameter": "-t TRANSPATH",
+            "Description": "Path to transcripts (default: -)"
+        },
+        {
+            "Parameter": "--transcripts TRANSPATH",
+            "Description": "Path to transcripts (default: -)"
+        },
+        {
+            "Parameter": "-l L",
+            "Description": "MEMs length (default: 15)"
+        },
+        {
+            "Parameter": "--L L",
+            "Description": "MEMs length (default: 15)"
+        },
+        {
+            "Parameter": "-e E",
+            "Description": "Error rate (default: 3)"
+        },
+        {
+            "Parameter": "--erate E",
+            "Description": "Error rate (default: 3)"
+        },
+        {
+            "Parameter": "-w W",
+            "Description": "Minimum intron coverage (default: 3)"
+        },
+        {
+            "Parameter": "--support W",
+            "Description": "Minimum intron coverage (default: 3)"
+        },
+        {
+            "Parameter": "--allevents",
+            "Description": "Use this if you want to detect all events, also annotated ones (default: False)"
+        },
+        {
+            "Parameter": "--multi",
+            "Description": "Use this to run ASGAL in genome-wide mode (default: False)"
+        },
+        {
+            "Parameter": "--verbose",
+            "Description": "Add some prints to stderr (default: False)"
+        },
+        {
+            "Parameter": "--debug",
+            "Description": "Add debug prints to stderr (default: False)"
+        },
+        {
+            "Parameter": "--split-only",
+            "Description": "Only split files per gene, do not run ASGAL (default: False)"
+        },
+        {
+            "Parameter": "-@ THREADS",
+            "Description": "Number of threads to use for salmon mapping and parallel gene computation (default: 2)"
+        },
+        {
+            "Parameter": "--threads THREADS",
+            "Description": "Number of threads to use for salmon mapping and parallel gene computation (default: 2)"
+        },
+        {
+            "Parameter": "-v",
+            "Description": "show program's version number and exit"
+        },
+        {
+            "Parameter": "--version",
+            "Description": "show program's version number and exit"
+        }
+    ]
+}

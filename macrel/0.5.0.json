@@ -1,0 +1,68 @@
+{
+    "Command": [
+        {
+            "Parameter": "command",
+            "Description": "Macrel command to execute (see documentation)"
+        },
+        {
+            "Parameter": "-h, --help",
+            "Description": "show this help message and exit"
+        },
+        {
+            "Parameter": "-t THREADS, --threads THREADS",
+            "Description": "Number of threads to use (default: 1)"
+        },
+        {
+            "Parameter": "-o OUTPUT, --output OUTPUT",
+            "Description": "path to the output directory (default: None)"
+        },
+        {
+            "Parameter": "--file-output OUTPUT_FILE",
+            "Description": "path to the output file (default: None)"
+        },
+        {
+            "Parameter": "--tag OUTTAG",
+            "Description": "Set output tag (default: macrel.out)"
+        },
+        {
+            "Parameter": "-f FASTA_FILE, --fasta FASTA_FILE",
+            "Description": "path to the input FASTA file. This is used in both the peptides command (where the file is expected to contain short amino-acid sequences) and in the contigs command (where the file is expected to contain longer nucleotide contigs) (default: None)"
+        },
+        {
+            "Parameter": "-1 READS1, --reads1 READS1",
+            "Description": ""
+        },
+        {
+            "Parameter": "-2 READS2, --reads2 READS2",
+            "Description": ""
+        },
+        {
+            "Parameter": "--mem MEM",
+            "Description": ""
+        },
+        {
+            "Parameter": "--cluster",
+            "Description": "Whether to pre-cluster the smORFs (at 100% identity) to avoid repeats (default: False)"
+        },
+        {
+            "Parameter": "--force",
+            "Description": ""
+        },
+        {
+            "Parameter": "--keep-fasta-headers",
+            "Description": "Keep complete FASTA headers [get-smorfs command] (default: False)"
+        },
+        {
+            "Parameter": "--tmpdir TMPDIR",
+            "Description": "Temporary directory to use (default: $TMPDIR in the environment or /tmp) (default: None)"
+        },
+        {
+            "Parameter": "--keep-negatives",
+            "Description": "Whether to keep non-AMPs in the output (default: False)"
+        },
+        {
+            "Parameter": "--version, -v",
+            "Description": "show program's version number and exit"
+        }
+    ]
+}

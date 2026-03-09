@@ -1,0 +1,44 @@
+{
+    "Command": [
+        {
+            "Parameter": "-a, --annotaion string",
+            "Description": "element annotation file"
+        },
+        {
+            "Parameter": "-c, --cpu int",
+            "Description": "number of cpus to be used (default 160)"
+        },
+        {
+            "Parameter": "-h, --help",
+            "Description": "help for bamstats"
+        },
+        {
+            "Parameter": "-i, --input string",
+            "Description": "input file (required)"
+        },
+        {
+            "Parameter": "--loglevel string",
+            "Description": "logging level (default \"warn\")"
+        },
+        {
+            "Parameter": "--max-buf int",
+            "Description": "maximum number of buffered records (default 1000000)"
+        },
+        {
+            "Parameter": "-o, --output string",
+            "Description": "output file (default \"-\")"
+        },
+        {
+            "Parameter": "-n, --reads int",
+            "Description": "number of records to process (default -1)"
+        },
+        {
+            "Parameter": "-u, --uniq",
+            "Description": "output genomic coverage statistics for uniqely mapped reads too"
+        },
+        {
+            "Parameter": "--version",
+            "Description": "version for bamstats"
+        }
+    ]
+}

@@ -1,0 +1,72 @@
+{
+    "Command": [
+        {
+            "Parameter": "-h",
+            "Description": "show this help message and exit"
+        },
+        {
+            "Parameter": "--help",
+            "Description": "show this help message and exit"
+        },
+        {
+            "Parameter": "--genome",
+            "Description": "Input genome file to map reads to"
+        },
+        {
+            "Parameter": "-g",
+            "Description": "Input genome file to map reads to"
+        },
+        {
+            "Parameter": "--pe1",
+            "Description": "Fastq.gz paired-end file (pair 1, can be given multiple times)"
+        },
+        {
+            "Parameter": "--pe2",
+            "Description": "Fastq.gz paired-end file (pair 2, can be given multiple times)"
+        },
+        {
+            "Parameter": "--single",
+            "Description": "Use long reads instead of short reads (can only be given one time, please concatenate all read files into one)"
+        },
+        {
+            "Parameter": "-b",
+            "Description": "Skip mapping step and provide a sorted bam file. Important: the BAM file must not contain secondary alignments, please use the 'secondary=no' option in Minimap2."
+        },
+        {
+            "Parameter": "-u",
+            "Description": "Include unpolished sequences in final output"
+        },
+        {
+            "Parameter": "--output",
+            "Description": "Output directory name"
+        },
+        {
+            "Parameter": "-o",
+            "Description": "Output directory name"
+        },
+        {
+            "Parameter": "--threads",
+            "Description": "Number of threads (used in BWA, Samtools and Hapo-G)"
+        },
+        {
+            "Parameter": "-t",
+            "Description": "Number of threads (used in BWA, Samtools and Hapo-G)"
+        },
+        {
+            "Parameter": "--hapog-threads",
+            "Description": "Maximum number of Hapo-G jobs to launch in parallel (Defaults to the same value as --threads)"
+        },
+        {
+            "Parameter": "--bin",
+            "Description": "Use a different Hapo-G binary (for debug purposes)"
+        },
+        {
+            "Parameter": "--samtools-mem",
+            "Description": "Amount of memory to use per samtools thread (Default: '5G')"
+        },
+        {
+            "Parameter": "--chunk-list",
+            "Description": "Comma-separated list of chunk numbers to process (e.g., '12,18'). Useful for rerunning failed chunks."
+        }
+    ]
+}

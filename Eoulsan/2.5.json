@@ -1,0 +1,100 @@
+{
+    "Command": [
+        {
+            "Parameter": "-about",
+            "Description": "display information about this software"
+        },
+        {
+            "Parameter": "-conf <file>",
+            "Description": "configuration file to use"
+        },
+        {
+            "Parameter": "-h,--help",
+            "Description": "display this help"
+        },
+        {
+            "Parameter": "-j <path>",
+            "Description": "JAVA_HOME path"
+        },
+        {
+            "Parameter": "-J <args>",
+            "Description": "JVM arguments (-server by default)"
+        },
+        {
+            "Parameter": "-license",
+            "Description": "display information about the license of this software"
+        },
+        {
+            "Parameter": "-log <file>",
+            "Description": "external log file"
+        },
+        {
+            "Parameter": "-loglevel <level>",
+            "Description": "log level"
+        },
+        {
+            "Parameter": "-m <size>",
+            "Description": "maximal memory usage for JVM in MB (4096 by default)"
+        },
+        {
+            "Parameter": "-p <classpath>",
+            "Description": "additional classpath for eoulsan plugins"
+        },
+        {
+            "Parameter": "-s <property=value>",
+            "Description": "set a configuration setting. This option can be used several times"
+        },
+        {
+            "Parameter": "-version",
+            "Description": "show version of the software"
+        },
+        {
+            "Parameter": "-w <path>",
+            "Description": "JVM working directory"
+        },
+        {
+            "Parameter": "- createdesign",
+            "Description": "create a design file from a list of files."
+        },
+        {
+            "Parameter": "- formats",
+            "Description": "show information about formats configuration."
+        },
+        {
+            "Parameter": "- hadoopexec",
+            "Description": "execute Eoulsan on local hadoop cluster."
+        },
+        {
+            "Parameter": "- s3upload",
+            "Description": "upload data on Amazon S3."
+        },
+        {
+            "Parameter": "- it",
+            "Description": "integration test Eoulsan version."
+        },
+        {
+            "Parameter": "- modules",
+            "Description": "show information about modules configuration."
+        },
+        {
+            "Parameter": "- emrexec",
+            "Description": "execute eoulsan on Amazon Elastic MapReduce service."
+        },
+        {
+            "Parameter": "- clusterexec",
+            "Description": "execute Eoulsan on a cluster."
+        },
+        {
+            "Parameter": "- createhadoopjar",
+            "Description": "create a jar file for hadoop with all dependencies include."
+        },
+        {
+            "Parameter": "- exec",
+            "Description": "execute Eoulsan in local mode."
+        },
+        {
+            "Parameter": "- info",
+            "Description": "show information about info configuration."
+        }
+    ]
+}

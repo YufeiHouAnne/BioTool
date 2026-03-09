@@ -1,0 +1,48 @@
+{
+    "Command": [
+        {
+            "Parameter": "<read_file>",
+            "Description": "Input read file."
+        },
+        {
+            "Parameter": "--diploid",
+            "Description": "use the diploid model (default: haploid model)"
+        },
+        {
+            "Parameter": "--one-pass",
+            "Description": "skip the second pass to estimate k at 2 bp resolution (default: two passes)"
+        },
+        {
+            "Parameter": "-k <value>",
+            "Description": "largest k-mer size to consider (default: 121)"
+        },
+        {
+            "Parameter": "-l <value>",
+            "Description": "smallest k-mer size to consider (default: 15)"
+        },
+        {
+            "Parameter": "-s <value>",
+            "Description": "interval between consecutive kmer sizes (default: 10)"
+        },
+        {
+            "Parameter": "-e <value>",
+            "Description": "k-mer sampling value (default: auto-detected to use ~200 MB memory/thread)"
+        },
+        {
+            "Parameter": "-t <value>",
+            "Description": "number of threads (default: number of cores minus one)"
+        },
+        {
+            "Parameter": "-o <prefix>",
+            "Description": "prefix of the output files (default: histograms)"
+        },
+        {
+            "Parameter": "--debug",
+            "Description": "developer output of R scripts"
+        },
+        {
+            "Parameter": "--orig-hist",
+            "Description": "legacy histogram estimation method (slower, less accurate)"
+        }
+    ]
+}

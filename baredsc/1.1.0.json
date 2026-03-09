@@ -1,0 +1,152 @@
+{
+    "Command": [
+        {
+            "Parameter": "-h",
+            "Description": "show this help message and exit"
+        },
+        {
+            "Parameter": "--help",
+            "Description": "show this help message and exit"
+        },
+        {
+            "Parameter": "--version",
+            "Description": "show program's version number and exit"
+        },
+        {
+            "Parameter": "--input",
+            "Description": "Input table with one line per cell columns with raw counts and one column nCount_RNA with total number of UMI per cell optionally other meta data to filter."
+        },
+        {
+            "Parameter": "--inputAnnData",
+            "Description": "Input annData (for example from Scanpy)."
+        },
+        {
+            "Parameter": "--geneColName",
+            "Description": "Name of the column with gene counts."
+        },
+        {
+            "Parameter": "--output",
+            "Description": "Ouput file basename (will be npz) with results of mcmc."
+        },
+        {
+            "Parameter": "--metadata1ColName",
+            "Description": "Name of the column with metadata1 to filter."
+        },
+        {
+            "Parameter": "--metadata1Values",
+            "Description": "Comma separated values for metadata1."
+        },
+        {
+            "Parameter": "--metadata2ColName",
+            "Description": "Name of the column with metadata2 to filter."
+        },
+        {
+            "Parameter": "--metadata2Values",
+            "Description": "Comma separated values for metadata2."
+        },
+        {
+            "Parameter": "--metadata3ColName",
+            "Description": "Name of the column with metadata3 to filter."
+        },
+        {
+            "Parameter": "--metadata3Values",
+            "Description": "Comma separated values for metadata3."
+        },
+        {
+            "Parameter": "--xmin",
+            "Description": "Minimum value to consider in x axis."
+        },
+        {
+            "Parameter": "--xmax",
+            "Description": "Maximum value to consider in x axis."
+        },
+        {
+            "Parameter": "--xscale",
+            "Description": "scale for the x-axis: Seurat (log(1+targetSum*X)) or log (log(X))"
+        },
+        {
+            "Parameter": "--targetSum",
+            "Description": "factor when Seurat scale is used: (log(1+targetSum*X)) (default is 10^4, use 0 for the median of nRNA_Counts)"
+        },
+        {
+            "Parameter": "--nx",
+            "Description": "Number of values in x to check how your evaluated pdf is compatible with the model."
+        },
+        {
+            "Parameter": "--osampx",
+            "Description": "Oversampling factor of x values when evaluating pdf of Poisson distribution."
+        },
+        {
+            "Parameter": "--osampxpdf",
+            "Description": "Oversampling factor of x values when evaluating pdf at each step of the MCMC."
+        },
+        {
+            "Parameter": "--minScale",
+            "Description": "Minimal value of the scale of gaussians (Default is 0.1 but cannot be smaller than max of twice the bin size of pdf evaluation and half the bin size)."
+        },
+        {
+            "Parameter": "--nnorm",
+            "Description": "Number of gaussian to fit."
+        },
+        {
+            "Parameter": "--nsampMCMC",
+            "Description": "Number of samplings (iteractions) of mcmc."
+        },
+        {
+            "Parameter": "--nsampBurnMCMC",
+            "Description": "Number of samplings (iteractions) in the burning phase of mcmc (Default is nsampMCMC / 4)."
+        },
+        {
+            "Parameter": "--nsplitBurnMCMC",
+            "Description": "Number of steps in the burning phase of mcmc."
+        },
+        {
+            "Parameter": "--T0BurnMCMC",
+            "Description": "Initial temperature in the burning phase of mcmc (>1)."
+        },
+        {
+            "Parameter": "--seed",
+            "Description": "Change seed for another output."
+        },
+        {
+            "Parameter": "--minNeff",
+            "Description": "Will redo the MCMC with 10 times more samples until Neff is greater that this value (Default is not set so will not rerun MCMC)."
+        },
+        {
+            "Parameter": "--force",
+            "Description": "Force to redo the mcmc even if output exists."
+        },
+        {
+            "Parameter": "--figure",
+            "Description": "Ouput figure filename."
+        },
+        {
+            "Parameter": "--title",
+            "Description": "Title in figures."
+        },
+        {
+            "Parameter": "--removeFirstSamples",
+            "Description": "Number of samples to ignore before making the plots (default is nsampMCMC / 4)."
+        },
+        {
+            "Parameter": "--nsampInPlot",
+            "Description": "Approximate number of samples to use in plots."
+        },
+        {
+            "Parameter": "--prettyBins",
+            "Description": "Number of bins to use in plots (Default is nx)."
+        },
+        {
+            "Parameter": "--logevidence",
+            "Description": "Ouput file to put logevidence value."
+        },
+        {
+            "Parameter": "--coviscale",
+            "Description": "Scale factor to apply to covariance of parameters to get random parameters in logevidence evaluation."
+        },
+        {
+            "Parameter": "--nis",
+            "Description": "Size of sampling of random parameters in logevidence evaluation."
+        }
+    ]
+}

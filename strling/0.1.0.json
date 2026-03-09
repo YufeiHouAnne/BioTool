@@ -1,0 +1,16 @@
+{
+    "Command": [
+        {
+            "Parameter": "extract",
+            "Description": "extract informative STR reads from a BAM/CRAM. This is a required first step."
+        },
+        {
+            "Parameter": "merge",
+            "Description": "merge putitive STR loci from multiple samples. Only required for joint calling."
+        },
+        {
+            "Parameter": "call",
+            "Description": "call STRs"
+        }
+    ]
+}

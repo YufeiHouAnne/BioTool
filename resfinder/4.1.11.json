@@ -1,0 +1,100 @@
+{
+    "Command": [
+        {
+            "Parameter": "-h, --help",
+            "Description": "show this help message and exit"
+        },
+        {
+            "Parameter": "-ifa INPUTFASTA, --inputfasta INPUTFASTA",
+            "Description": "Input fasta file."
+        },
+        {
+            "Parameter": "-ifq INPUTFASTQ [INPUTFASTQ ...], --inputfastq INPUTFASTQ [INPUTFASTQ ...]",
+            "Description": "Input fastq file(s). Assumed to be single-end fastq if only one file is provided, and assumed to be paired-end data if two files are provided."
+        },
+        {
+            "Parameter": "-o OUT_PATH, --outputPath OUT_PATH",
+            "Description": "Path to blast output"
+        },
+        {
+            "Parameter": "-b BLAST_PATH, --blastPath BLAST_PATH",
+            "Description": "Path to blastn"
+        },
+        {
+            "Parameter": "-k KMA_PATH, --kmaPath KMA_PATH",
+            "Description": "Path to KMA"
+        },
+        {
+            "Parameter": "-s SPECIES, --species SPECIES",
+            "Description": "Species in the sample"
+        },
+        {
+            "Parameter": "-db_res DB_PATH_RES, --db_path_res DB_PATH_RES",
+            "Description": "Path to the databases for ResFinder"
+        },
+        {
+            "Parameter": "-db_res_kma DB_PATH_RES_KMA, --db_path_res_kma DB_PATH_RES_KMA",
+            "Description": "Path to the ResFinder databases indexed with KMA. Defaults to the 'kma_indexing' directory inside the given database directory."
+        },
+        {
+            "Parameter": "-d DATABASES, --databases DATABASES",
+            "Description": "Databases chosen to search in - if none is specified all is used"
+        },
+        {
+            "Parameter": "-acq, --acquired",
+            "Description": "Run resfinder for acquired resistance genes"
+        },
+        {
+            "Parameter": "-ao ACQ_OVERLAP, --acq_overlap ACQ_OVERLAP",
+            "Description": "Genes are allowed to overlap this number of nucleotides. Default: 30."
+        },
+        {
+            "Parameter": "-l MIN_COV, --min_cov MIN_COV",
+            "Description": "Minimum (breadth-of) coverage of ResFinder within the range 0-1."
+        },
+        {
+            "Parameter": "-t THRESHOLD, --threshold THRESHOLD",
+            "Description": "Threshold for identity of ResFinder within the range 0-1."
+        },
+        {
+            "Parameter": "-nano, --nanopore",
+            "Description": "If nanopore data is used"
+        },
+        {
+            "Parameter": "-c, --point",
+            "Description": "Run pointfinder for chromosomal mutations"
+        },
+        {
+            "Parameter": "-db_point DB_PATH_POINT, --db_path_point DB_PATH_POINT",
+            "Description": "Path to the databases for PointFinder"
+        },
+        {
+            "Parameter": "-db_point_kma DB_PATH_POINT_KMA, --db_path_point_kma DB_PATH_POINT_KMA",
+            "Description": "Path to the PointFinder databases indexed with KMA. Defaults to the 'kma_indexing' directory inside the given database directory."
+        },
+        {
+            "Parameter": "-g SPECIFIC_GENE [SPECIFIC_GENE ...]",
+            "Description": "Specify genes existing in the database to search for - if none is specified all genes are included in the search."
+        },
+        {
+            "Parameter": "-u, --unknown_mut",
+            "Description": "Show all mutations found even if in unknown to the resistance database"
+        },
+        {
+            "Parameter": "-l_p MIN_COV_POINT, --min_cov_point MIN_COV_POINT",
+            "Description": "Minimum (breadth-of) coverage of Pointfinder within the range 0-1. If None is selected, the minimum coverage of ResFinder will be used."
+        },
+        {
+            "Parameter": "-t_p THRESHOLD_POINT, --threshold_point THRESHOLD_POINT",
+            "Description": "Threshold for identity of Pointfinder within the range 0-1. If None is selected, the minimum coverage of ResFinder will be used."
+        },
+        {
+            "Parameter": "-v, --version",
+            "Description": "Show program's version number and exit"
+        },
+        {
+            "Parameter": "--pickle",
+            "Description": "Create a pickle dump of the Isolate object. Currently needed in the CGE webserver. Dependency and this option is being removed."
+        }
+    ]
+}

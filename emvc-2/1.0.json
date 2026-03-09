@@ -1,0 +1,76 @@
+{
+    "Command": [
+        {
+            "Parameter": "-h",
+            "Description": "show this help message and exit"
+        },
+        {
+            "Parameter": "--help",
+            "Description": "show this help message and exit"
+        },
+        {
+            "Parameter": "-i",
+            "Description": "The bam file"
+        },
+        {
+            "Parameter": "--bam_file",
+            "Description": "The bam file"
+        },
+        {
+            "Parameter": "-r",
+            "Description": "The reference fasta file"
+        },
+        {
+            "Parameter": "--ref_file",
+            "Description": "The reference fasta file"
+        },
+        {
+            "Parameter": "-p",
+            "Description": "The number of parallel threads (default 8)"
+        },
+        {
+            "Parameter": "--threads",
+            "Description": "The number of parallel threads (default 8)"
+        },
+        {
+            "Parameter": "-t",
+            "Description": "The number of EM iterations (default 5)"
+        },
+        {
+            "Parameter": "--iterations",
+            "Description": "The number of EM iterations (default 5)"
+        },
+        {
+            "Parameter": "-m",
+            "Description": "The number of learners (default 7)"
+        },
+        {
+            "Parameter": "--learners",
+            "Description": "The number of learners (default 7)"
+        },
+        {
+            "Parameter": "-v",
+            "Description": "Make output verbose (default 0)"
+        },
+        {
+            "Parameter": "--verbose",
+            "Description": "Make output verbose (default 0)"
+        },
+        {
+            "Parameter": "-b",
+            "Description": "Bypass Decision Tree filter (default False=0)"
+        },
+        {
+            "Parameter": "--bypass_dt",
+            "Description": "Bypass Decision Tree filter (default False=0)"
+        },
+        {
+            "Parameter": "-o",
+            "Description": "The output file name"
+        },
+        {
+            "Parameter": "--out_file",
+            "Description": "The output file name"
+        }
+    ]
+}

@@ -1,0 +1,36 @@
+{
+    "Command": [
+        {
+            "Parameter": "-h, --help",
+            "Description": "show this help message and exit"
+        },
+        {
+            "Parameter": "-t file, --transcripts=file",
+            "Description": "Mandatory - input transcripts file (FASTA format), /path/to/transcripts.fa"
+        },
+        {
+            "Parameter": "-m model, --model=model",
+            "Description": "Mandatory - path to model, /path/to/model"
+        },
+        {
+            "Parameter": "-s string, --strand=string",
+            "Description": "Optional - strand of sequence to predict genes (plus, minus or both) [default=plus]"
+        },
+        {
+            "Parameter": "-c int, --cpu=int",
+            "Description": "Optional - number of threads to be used [default=1]"
+        },
+        {
+            "Parameter": "-o folder, --output=folder",
+            "Description": "Optional - path to output folder, /path/to/output/folder/ if not declared, it will be created at the transcripts input folder [default=\"CodAn_output\"]"
+        },
+        {
+            "Parameter": "-b proteinDB, --blastdb=proteinDB",
+            "Description": "Optional - path to blastDB of known protein sequences, /path/to/blast/DB/DB_name"
+        },
+        {
+            "Parameter": "-H int, --HSP=int",
+            "Description": "Optional - used in the \"-qcov_hsp_perc\" option of blastx [default=80]"
+        }
+    ]
+}

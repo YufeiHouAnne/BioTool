@@ -1,0 +1,28 @@
+{
+    "Command": [
+        {
+            "Parameter": "-h",
+            "Description": "Print help message"
+        },
+        {
+            "Parameter": "-v",
+            "Description": "Print version number"
+        },
+        {
+            "Parameter": "-c,--min_coverage",
+            "Description": "If coverage are minus or equal to this create a gap [0]"
+        },
+        {
+            "Parameter": "-i,--in",
+            "Description": "Maping input file in PAF or MHAP format (with .paf or .mhap extension)"
+        },
+        {
+            "Parameter": "-f,--filter",
+            "Description": "File contain data need to be filter (fasta|fastq|paf) output option need to be set"
+        },
+        {
+            "Parameter": "-o,--output",
+            "Description": "File where filtered data are write (fasta|fastq|paf) filter option need to be set"
+        }
+    ]
+}

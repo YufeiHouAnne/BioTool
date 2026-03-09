@@ -1,0 +1,64 @@
+{
+    "Command": [
+        {
+            "Parameter": "BinarizeBam",
+            "Description": "Mode for binarizing BAM files."
+        },
+        {
+            "Parameter": "BinarizeBed",
+            "Description": "Mode for binarizing BED files."
+        },
+        {
+            "Parameter": "BinarizeSignal",
+            "Description": "Mode for binarizing signal files."
+        },
+        {
+            "Parameter": "CompareModels",
+            "Description": "Mode for comparing models."
+        },
+        {
+            "Parameter": "ConvertGeneTable",
+            "Description": "Mode for converting gene tables."
+        },
+        {
+            "Parameter": "EvalSubset",
+            "Description": "Mode for evaluating subsets."
+        },
+        {
+            "Parameter": "LearnModel",
+            "Description": "Mode for learning models."
+        },
+        {
+            "Parameter": "MakeBrowserFiles",
+            "Description": "Mode for making browser files."
+        },
+        {
+            "Parameter": "MakeSegmentation",
+            "Description": "Mode for making segmentation."
+        },
+        {
+            "Parameter": "MergeBinary",
+            "Description": "Mode for merging binary files."
+        },
+        {
+            "Parameter": "NeighborhoodEnrichment",
+            "Description": "Mode for neighborhood enrichment analysis."
+        },
+        {
+            "Parameter": "StatePruning",
+            "Description": "Mode for state pruning."
+        },
+        {
+            "Parameter": "OverlapEnrichment",
+            "Description": "Mode for overlap enrichment analysis."
+        },
+        {
+            "Parameter": "Reorder",
+            "Description": "Mode for reordering."
+        },
+        {
+            "Parameter": "Version",
+            "Description": "Mode for displaying the version."
+        }
+    ]
+}

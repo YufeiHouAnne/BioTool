@@ -1,0 +1,240 @@
+{
+    "Command": [
+        {
+            "Parameter": "-FLIP",
+            "Description": "add H and rotate and flip NQH groups"
+        },
+        {
+            "Parameter": "-NOFLIP",
+            "Description": "add H and rotate groups with no NQH flips"
+        },
+        {
+            "Parameter": "-Trim",
+            "Description": "remove (rather than add) hydrogens and skip all optimizations"
+        },
+        {
+            "Parameter": "-FLIP",
+            "Description": "Same as -HIS -OH -ROTEXOH plus demand flipping all HNQs Use other -NO* flags later to turn off individual behaviors if needed"
+        },
+        {
+            "Parameter": "-BUILD",
+            "Description": "Same as -FLIP"
+        },
+        {
+            "Parameter": "-NUClear",
+            "Description": "use nuclear X-H distances rather than default electron cloud distances"
+        },
+        {
+            "Parameter": "-NOOH",
+            "Description": "remove hydrogens on OH and SH groups"
+        },
+        {
+            "Parameter": "-OH",
+            "Description": "add hydrogens on OH and SH groups (default)"
+        },
+        {
+            "Parameter": "-HIS",
+            "Description": "create NH hydrogens on HIS rings (usually used with -HIS)"
+        },
+        {
+            "Parameter": "-NOHETh",
+            "Description": "do not attempt to add NH proton on Het groups"
+        },
+        {
+            "Parameter": "-ROTNH3",
+            "Description": "allow lysine NH3 to rotate (default)"
+        },
+        {
+            "Parameter": "-NOROTNH3",
+            "Description": "do not allow lysine NH3 to rotate"
+        },
+        {
+            "Parameter": "-ROTEXist",
+            "Description": "allow existing rotatable groups (OH, SH, Met-CH3) to rotate (default)"
+        },
+        {
+            "Parameter": "-NOROTEXist",
+            "Description": "do not allow existing rotatable groups (OH, SH, Met-CH3) to rotate"
+        },
+        {
+            "Parameter": "-ROTEXOH",
+            "Description": "allow existing OH & SH groups to rotate (default)"
+        },
+        {
+            "Parameter": "-NOROTEXOH",
+            "Description": "do not allow existing OH & SH groups to rotate"
+        },
+        {
+            "Parameter": "-ALLALT",
+            "Description": "process adjustments for all conformations (default)"
+        },
+        {
+            "Parameter": "-ONLYA",
+            "Description": "only adjust 'A' conformations"
+        },
+        {
+            "Parameter": "-CHARGEs",
+            "Description": "output charge state for appropriate hydrogen records"
+        },
+        {
+            "Parameter": "-NOADJust",
+            "Description": "do not process any rot or flip adjustments"
+        },
+        {
+            "Parameter": "-NOBUILD#.#",
+            "Description": "build with a given penalty often 200 or 999"
+        },
+        {
+            "Parameter": "-BUILD",
+            "Description": "add H, including His sc NH, then rotate and flip groups (except for pre-existing methionine methyl hydrogens) (same as: -OH -ROTEXOH -HIS -FLIP)"
+        },
+        {
+            "Parameter": "-Keep",
+            "Description": "keep bond lengths as found"
+        },
+        {
+            "Parameter": "-MAXAromdih#",
+            "Description": "dihedral angle cutoff for aromatic ring planarity check (default=10)"
+        },
+        {
+            "Parameter": "-NBonds#",
+            "Description": "remove dots if cause within n bonds (default=3)"
+        },
+        {
+            "Parameter": "-Nterm#",
+            "Description": "max number of nterm residue (default=1)"
+        },
+        {
+            "Parameter": "-DENSity#.#",
+            "Description": "dot density (in dots/A^2) for VDW calculations (Real, default=16)"
+        },
+        {
+            "Parameter": "-RADius#.#",
+            "Description": "probe radius (in A) for VDW calculations (Real, default=0.25)"
+        },
+        {
+            "Parameter": "-OCCcutoff#.#",
+            "Description": "occupancy cutoff for adjustments (default=0.01)"
+        },
+        {
+            "Parameter": "-H2OOCCcutoff#.#",
+            "Description": "occupancy cutoff for water atoms (default=0.66)"
+        },
+        {
+            "Parameter": "-H2OBcutoff#",
+            "Description": "B-factor cutoff for water atoms (Integer, default=40)"
+        },
+        {
+            "Parameter": "-PENalty#.#",
+            "Description": "fraction of std. bias towards original orientation (default=1)"
+        },
+        {
+            "Parameter": "-HBREGcutoff#.#",
+            "Description": "over this gap regular HBonds bump (default=0.6)"
+        },
+        {
+            "Parameter": "-HBCHargedcut#.#",
+            "Description": "over this gap charged HBonds bump (default=0.8)"
+        },
+        {
+            "Parameter": "-BADBumpcut#.#",
+            "Description": "at this gap a bump is 'bad' (default=0.4)"
+        },
+        {
+            "Parameter": "-METALBump#.#",
+            "Description": "H 'bumps' metals at radius plus this (default=0.865)"
+        },
+        {
+            "Parameter": "-NONMETALBump#.#",
+            "Description": "'bumps' nonmetal at radius plus this (default=0.125)"
+        },
+        {
+            "Parameter": "-SEGIDmap \"seg,c...\"",
+            "Description": "assign chainID based on segment identifier field"
+        },
+        {
+            "Parameter": "-Xplor",
+            "Description": "use Xplor conventions for naming polar hydrogens"
+        },
+        {
+            "Parameter": "-OLDpdb",
+            "Description": "use the pre-remediation names for hydrogens"
+        },
+        {
+            "Parameter": "-BBmodel",
+            "Description": "expects a backbone only model and will build HA hydrogens on Calpha truncated residues"
+        },
+        {
+            "Parameter": "-NOCon",
+            "Description": "drop conect records"
+        },
+        {
+            "Parameter": "-LIMIT#",
+            "Description": "max seconds to spend in exhaustive search (default=600)"
+        },
+        {
+            "Parameter": "-NOTICKs",
+            "Description": "do not display the set orientation ticker during processing"
+        },
+        {
+            "Parameter": "-SHOWSCore",
+            "Description": "display scores for each orientation considered during processing"
+        },
+        {
+            "Parameter": "-DROP_HYDROGENS_ON_ATOM_RECORDS",
+            "Description": "drop hydrogens on incoming ATOM records before other processing"
+        },
+        {
+            "Parameter": "-DROP_HYDROGENS_ON_OTHER_RECORDS",
+            "Description": "drop hydrogens on incoming non-ATOM records before other processing"
+        },
+        {
+            "Parameter": "-NO_ADD_WATER_HYDROGENS",
+            "Description": "don't add hydrogens on incoming HOH records but do other processing (the default is to add water hydrogens even if hydrogens have been dropped)"
+        },
+        {
+            "Parameter": "-NO_ADD_OTHER_HYDROGENS",
+            "Description": "don't add hydrogens on incoming non-HOH records but do other processing (the default is to add other hydrogens even if hydrogens have been dropped)"
+        },
+        {
+            "Parameter": "-NOOPT",
+            "Description": "do not perform optimizations, only drop/add hydrogens"
+        },
+        {
+            "Parameter": "-FIX \"filename\"",
+            "Description": "if given, file specifies orientations for adjustable groups"
+        },
+        {
+            "Parameter": "-DB \"filename\"",
+            "Description": "file to search for het info (default=\"/home/houyufei/miniconda3/envs/tmp_reduce_7f3c57b3/share/reduce/reduce_wwPDB_het_dict.txt\")"
+        },
+        {
+            "Parameter": "-STRING",
+            "Description": "pass reduce a string object from a script, must be quoted"
+        },
+        {
+            "Parameter": "-DUMPATOMS FILE",
+            "Description": "dump the atoms, along with extra information about them, to FILE"
+        },
+        {
+            "Parameter": "-Quiet",
+            "Description": "do not write extra info to the console"
+        },
+        {
+            "Parameter": "-REFerence",
+            "Description": "display citation reference"
+        },
+        {
+            "Parameter": "-Version",
+            "Description": "display the version of reduce"
+        },
+        {
+            "Parameter": "-Changes",
+            "Description": "display the change log"
+        },
+        {
+            "Parameter": "-Help",
+            "Description": "the more extensive description of command line arguments"
+        }
+    ]
+}

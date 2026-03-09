@@ -1,0 +1,136 @@
+{
+    "Command": [
+        {
+            "Parameter": "<number of mismatches>",
+            "Description": "maximum edit distance allowed"
+        },
+        {
+            "Parameter": "<probe FASTA file name>",
+            "Description": "probe/tag/read sequences"
+        },
+        {
+            "Parameter": "<transcript FASTA file name>",
+            "Description": "reference sequences"
+        },
+        {
+            "Parameter": "<output file name>",
+            "Description": "name of the output file"
+        },
+        {
+            "Parameter": "[/eland[:style]]",
+            "Description": "output in eland style"
+        },
+        {
+            "Parameter": "[/output_top_matches:num_top_matches]",
+            "Description": "output the top \"num_top_matches\" targets"
+        },
+        {
+            "Parameter": "[/forward_strand]",
+            "Description": "search forward strand only"
+        },
+        {
+            "Parameter": "[/allow_insdel:num_insdel]",
+            "Description": "enable insertion and deletion"
+        },
+        {
+            "Parameter": "[/cut:start,end]",
+            "Description": "cut the probes"
+        },
+        {
+            "Parameter": "[/match_shorter_probes]",
+            "Description": "match shorter probes"
+        },
+        {
+            "Parameter": "[/skip_N]",
+            "Description": "skip probes that have N or ."
+        },
+        {
+            "Parameter": "[/no_repeats]",
+            "Description": "do not search repeat regions"
+        },
+        {
+            "Parameter": "[/silent]",
+            "Description": "disable debug information"
+        },
+        {
+            "Parameter": "[/available_memory:memory_size(in MB)]",
+            "Description": "disable memory detection and set memory size manually"
+        },
+        {
+            "Parameter": "[/zero_indexed]",
+            "Description": "output coordinates in 0-indexed manner"
+        },
+        {
+            "Parameter": "[/output_all_matches]",
+            "Description": "output all matches"
+        },
+        {
+            "Parameter": "[/exact_mismatch]",
+            "Description": "output targets with exact number of mismatches only"
+        },
+        {
+            "Parameter": "*[/output_alignment]",
+            "Description": "output alignment"
+        },
+        {
+            "Parameter": "*[/output_statistics]",
+            "Description": "output in probe order"
+        },
+        {
+            "Parameter": "*[/do_not_output_probe_without_match]",
+            "Description": "ignore non-matched probes"
+        },
+        {
+            "Parameter": "*[/no_duplicate_probes]",
+            "Description": "do not duplicate probes for reverse strand search"
+        },
+        {
+            "Parameter": "*[/use_hash]",
+            "Description": "use hash if possible"
+        },
+        {
+            "Parameter": "*[/no_hash_1bp_mismatch]",
+            "Description": "do not use hash for 1bp search"
+        },
+        {
+            "Parameter": "*[/limit_num_part:max_num_part]",
+            "Description": "maximum number of parts that a probe is splitted"
+        },
+        {
+            "Parameter": "*[/interpolation_search]",
+            "Description": "use interpolation search ,not binary search"
+        },
+        {
+            "Parameter": "*[/shift_mask]",
+            "Description": "may reduce memory usage while increase running time"
+        },
+        {
+            "Parameter": "*[/no_store_key]",
+            "Description": "may reduce memory usage while increase running time"
+        },
+        {
+            "Parameter": "*[/no_fast_index]",
+            "Description": "may reduce memory usage while increase running time"
+        },
+        {
+            "Parameter": "*[/fast_index_fraction:fraction]",
+            "Description": ""
+        },
+        {
+            "Parameter": "*[/no_filter_results]",
+            "Description": ""
+        },
+        {
+            "Parameter": "*[/filter_selected_probes:selected_probes_file]",
+            "Description": "remove the probes in file"
+        },
+        {
+            "Parameter": "*[/output_filtered_probes]",
+            "Description": "output the filtered probes"
+        },
+        {
+            "Parameter": "*[/filter_low_quality_probes]",
+            "Description": "filter low quality probes"
+        }
+    ]
+}

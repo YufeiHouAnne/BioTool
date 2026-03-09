@@ -1,0 +1,20 @@
+{
+    "Command": [
+        {
+            "Parameter": "-f",
+            "Description": "inputfile"
+        },
+        {
+            "Parameter": "-i",
+            "Description": "use intersection mode (default union)"
+        },
+        {
+            "Parameter": "-c",
+            "Description": "use reversals on the same unor. component (default false)"
+        },
+        {
+            "Parameter": "-C",
+            "Description": "circular genomes"
+        }
+    ]
+}

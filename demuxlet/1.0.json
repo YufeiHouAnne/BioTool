@@ -1,0 +1,104 @@
+{
+    "Command": [
+        {
+            "Parameter": "--sam",
+            "Description": "Input SAM/BAM/CRAM file. Must be sorted by coordinates and indexed"
+        },
+        {
+            "Parameter": "--tag-group",
+            "Description": "Tag representing readgroup or cell barcodes, in the case to partition the BAM file into multiple groups. For 10x genomics, use CB"
+        },
+        {
+            "Parameter": "--tag-UMI",
+            "Description": "Tag representing UMIs. For 10x genomiucs, use UB"
+        },
+        {
+            "Parameter": "--vcf",
+            "Description": "Input VCF/BCF file, containing the individual genotypes (GT), posterior probability (GP), or genotype likelihood (PL)"
+        },
+        {
+            "Parameter": "--field",
+            "Description": "FORMAT field to extract the genotype, likelihood, or posterior from"
+        },
+        {
+            "Parameter": "--geno-error",
+            "Description": "Genotype error rate (must be used with --field GT)"
+        },
+        {
+            "Parameter": "--min-mac",
+            "Description": "Minimum minor allele frequency"
+        },
+        {
+            "Parameter": "--min-callrate",
+            "Description": "Minimum call rate"
+        },
+        {
+            "Parameter": "--sm",
+            "Description": "List of sample IDs to compare to (default: use all)"
+        },
+        {
+            "Parameter": "--sm-list",
+            "Description": "File containing the list of sample IDs to compare"
+        },
+        {
+            "Parameter": "--out",
+            "Description": "Output file prefix"
+        },
+        {
+            "Parameter": "--alpha",
+            "Description": "Grid of alpha to search for (default is 0, 0.5)"
+        },
+        {
+            "Parameter": "--write-pair",
+            "Description": "Writing the (HUGE) pair file"
+        },
+        {
+            "Parameter": "--doublet-prior",
+            "Description": "Prior of doublet"
+        },
+        {
+            "Parameter": "--sam-verbose",
+            "Description": "Verbose message frequency for SAM/BAM/CRAM"
+        },
+        {
+            "Parameter": "--vcf-verbose",
+            "Description": "Verbose message frequency for VCF/BCF"
+        },
+        {
+            "Parameter": "--cap-BQ",
+            "Description": "Maximum base quality (higher BQ will be capped)"
+        },
+        {
+            "Parameter": "--min-BQ",
+            "Description": "Minimum base quality to consider (lower BQ will be skipped)"
+        },
+        {
+            "Parameter": "--min-MQ",
+            "Description": "Minimum mapping quality to consider (lower MQ will be ignored)"
+        },
+        {
+            "Parameter": "--min-TD",
+            "Description": "Minimum distance to the tail (lower will be ignored)"
+        },
+        {
+            "Parameter": "--excl-flag",
+            "Description": "SAM/BAM FLAGs to be excluded"
+        },
+        {
+            "Parameter": "--group-list",
+            "Description": "List of tag readgroup/cell barcode to consider in this run. All other barcodes will be ignored. This is useful for parallelized run"
+        },
+        {
+            "Parameter": "--min-total",
+            "Description": "Minimum number of total reads for a droplet/cell to be considered"
+        },
+        {
+            "Parameter": "--min-uniq",
+            "Description": "Minimum number of unique reads (determined by UMI/SNP pair) for a droplet/cell to be considered"
+        },
+        {
+            "Parameter": "--min-snp",
+            "Description": "Minimum number of SNPs with coverage for a droplet/cell to be considered"
+        }
+    ]
+}

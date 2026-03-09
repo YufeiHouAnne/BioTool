@@ -1,0 +1,184 @@
+{
+    "Command": [
+        {
+            "Parameter": "-I",
+            "Description": "Input format and format-options [auto]."
+        },
+        {
+            "Parameter": "-O",
+            "Description": "Output format and format-options [SAM]."
+        },
+        {
+            "Parameter": "-v",
+            "Description": "Increase verbosity"
+        },
+        {
+            "Parameter": "-z",
+            "Description": "Do not add an @PG SAM header line"
+        },
+        {
+            "Parameter": "-c",
+            "Description": "In highly confident regions, quality values above/below 'qual_cutoff' [25] are quantised to 'qual_lower' [5] and 'qual_upper' [40] based on agreement to consensus."
+        },
+        {
+            "Parameter": "-l",
+            "Description": "In highly confident regions, quality values above/below 'qual_cutoff' [25] are quantised to 'qual_lower' [5] and 'qual_upper' [40] based on agreement to consensus."
+        },
+        {
+            "Parameter": "-u",
+            "Description": "In highly confident regions, quality values above/below 'qual_cutoff' [25] are quantised to 'qual_lower' [5] and 'qual_upper' [40] based on agreement to consensus."
+        },
+        {
+            "Parameter": "-U",
+            "Description": "The maximum quality cap used in all bases (even if kept [60])"
+        },
+        {
+            "Parameter": "-S",
+            "Description": "Quantise qualities (with -[clu] options) in soft-clips too."
+        },
+        {
+            "Parameter": "-m",
+            "Description": "Keep qualities for seqs with mapping quality <= mqual [0]."
+        },
+        {
+            "Parameter": "-L",
+            "Description": "Whether mismatching bases can have qualities lowered [1]"
+        },
+        {
+            "Parameter": "-B",
+            "Description": "If set, replace quals in good regions with low/high [unset]"
+        },
+        {
+            "Parameter": "-i",
+            "Description": "Adjust indel size by (STR_size+add)*mul [1.0,2]"
+        },
+        {
+            "Parameter": "-s",
+            "Description": "Adjust SNP size by (STR_size+add)*mul [0.0,0]"
+        },
+        {
+            "Parameter": "-r",
+            "Description": "Limit input to region chr:pos(-pos) []"
+        },
+        {
+            "Parameter": "-R",
+            "Description": "Keep quality in regions contained in the supplied bed []"
+        },
+        {
+            "Parameter": "-t",
+            "Description": "Comma separated list of aux tags to keep []"
+        },
+        {
+            "Parameter": "-T",
+            "Description": "Comma separated list of aux tags to discard []"
+        },
+        {
+            "Parameter": "-b",
+            "Description": "Output suspicious regions to out.bed []"
+        },
+        {
+            "Parameter": "-P",
+            "Description": "Keep qual if local depth >= [999.0] times deeper than expected"
+        },
+        {
+            "Parameter": "-Y",
+            "Description": "Fraction of reads with indel to trigger STR analysis [0.00]"
+        },
+        {
+            "Parameter": "-C",
+            "Description": "Keep if >= [0.20] reads have soft-clipping"
+        },
+        {
+            "Parameter": "-M",
+            "Description": "Keep if >= [1.00] reads have low mapping quality"
+        },
+        {
+            "Parameter": "-Z",
+            "Description": "Keep if >= [1.00] indel sizes do not fit bi-modal dist."
+        },
+        {
+            "Parameter": "-V",
+            "Description": "Keep if <  [0.00] reads span indel"
+        },
+        {
+            "Parameter": "-q",
+            "Description": "Minimum snp call confidence [0]"
+        },
+        {
+            "Parameter": "-d",
+            "Description": "Minimum indel call confidence [50]"
+        },
+        {
+            "Parameter": "-x",
+            "Description": "Minimum discrepancy score [2.0]"
+        },
+        {
+            "Parameter": "-Q",
+            "Description": "Minimum snp call confidence [70]"
+        },
+        {
+            "Parameter": "-D",
+            "Description": "Minimum indel call confidence [125]"
+        },
+        {
+            "Parameter": "-X",
+            "Description": "Minimum discrepancy score [1.5]"
+        },
+        {
+            "Parameter": "-p",
+            "Description": "P-block algorithm; quality values +/- 'int' [0]"
+        },
+        {
+            "Parameter": "-f",
+            "Description": "Quantise BD:Z: tags to two values (or one if both equal). If >= 'qual_cutoff' [0] replace by 'qual_upper' [0] otherwise replace by 'qual_lower' [0]."
+        },
+        {
+            "Parameter": "-g",
+            "Description": "Quantise BD:Z: tags to two values (or one if both equal). If >= 'qual_cutoff' [0] replace by 'qual_upper' [0] otherwise replace by 'qual_lower' [0]."
+        },
+        {
+            "Parameter": "-e",
+            "Description": "Quantise BD:Z: tags to two values (or one if both equal). If >= 'qual_cutoff' [0] replace by 'qual_upper' [0] otherwise replace by 'qual_lower' [0]."
+        },
+        {
+            "Parameter": "-F",
+            "Description": "Quantise BI:Z: tags to two values (or one if both equal). If >= 'qual_cutoff' [0] replace by 'qual_upper' [0] otherwise replace by 'qual_lower' [0]."
+        },
+        {
+            "Parameter": "-G",
+            "Description": "Quantise BI:Z: tags to two values (or one if both equal). If >= 'qual_cutoff' [0] replace by 'qual_upper' [0] otherwise replace by 'qual_lower' [0]."
+        },
+        {
+            "Parameter": "-E",
+            "Description": "Quantise BI:Z: tags to two values (or one if both equal). If >= 'qual_cutoff' [0] replace by 'qual_upper' [0] otherwise replace by 'qual_lower' [0]."
+        },
+        {
+            "Parameter": "-y",
+            "Description": "Standard options application to machine type: Machine types are limited now to: illumina [NOP: use default parameters] pbccs -u50 -U50 -Y0.1 -p16"
+        },
+        {
+            "Parameter": "-1",
+            "Description": "Combination of options for compression level. Level -9 is the default level."
+        },
+        {
+            "Parameter": "-3",
+            "Description": "Combination of options for compression level. Level -9 is the default level."
+        },
+        {
+            "Parameter": "-5",
+            "Description": "Combination of options for compression level. Level -9 is the default level."
+        },
+        {
+            "Parameter": "-7",
+            "Description": "Combination of options for compression level. Level -9 is the default level."
+        },
+        {
+            "Parameter": "-8",
+            "Description": "Combination of options for compression level. Level -9 is the default level."
+        },
+        {
+            "Parameter": "-9",
+            "Description": "Combination of options for compression level. Level -9 is the default level."
+        }
+    ]
+}

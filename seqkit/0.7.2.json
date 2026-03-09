@@ -1,0 +1,148 @@
+{
+    "Command": [
+        {
+            "Parameter": "common",
+            "Description": "find common sequences of multiple files by id/name/sequence"
+        },
+        {
+            "Parameter": "concat",
+            "Description": "concatenate sequences with same ID from multiple files"
+        },
+        {
+            "Parameter": "convert",
+            "Description": "convert FASTQ quality encoding between Sanger, Solexa and Illumina"
+        },
+        {
+            "Parameter": "duplicate",
+            "Description": "duplicate sequences N times"
+        },
+        {
+            "Parameter": "faidx",
+            "Description": "create FASTA index file and extract subsequence"
+        },
+        {
+            "Parameter": "fq2fa",
+            "Description": "convert FASTQ to FASTA"
+        },
+        {
+            "Parameter": "fx2tab",
+            "Description": "convert FASTA/Q to tabular format (with length/GC content/GC skew)"
+        },
+        {
+            "Parameter": "genautocomplete",
+            "Description": "generate shell autocompletion script"
+        },
+        {
+            "Parameter": "grep",
+            "Description": "search sequences by pattern(s) of name or sequence motifs"
+        },
+        {
+            "Parameter": "head",
+            "Description": "print first N FASTA/Q records"
+        },
+        {
+            "Parameter": "help",
+            "Description": "Help about any command"
+        },
+        {
+            "Parameter": "locate",
+            "Description": "locate subsequences/motifs"
+        },
+        {
+            "Parameter": "range",
+            "Description": "print FASTA/Q records in a range (start:end)"
+        },
+        {
+            "Parameter": "rename",
+            "Description": "rename duplicated IDs"
+        },
+        {
+            "Parameter": "replace",
+            "Description": "replace name/sequence by regular expression"
+        },
+        {
+            "Parameter": "restart",
+            "Description": "reset start position for circular genome"
+        },
+        {
+            "Parameter": "rmdup",
+            "Description": "remove duplicated sequences by id/name/sequence"
+        },
+        {
+            "Parameter": "sample",
+            "Description": "sample sequences by number or proportion"
+        },
+        {
+            "Parameter": "seq",
+            "Description": "transform sequences (revserse, complement, extract ID...)"
+        },
+        {
+            "Parameter": "shuffle",
+            "Description": "shuffle sequences"
+        },
+        {
+            "Parameter": "sliding",
+            "Description": "sliding sequences, circular genome supported"
+        },
+        {
+            "Parameter": "sort",
+            "Description": "sort sequences by id/name/sequence/length"
+        },
+        {
+            "Parameter": "split",
+            "Description": "split sequences into files by id/seq region/size/parts"
+        },
+        {
+            "Parameter": "stats",
+            "Description": "simple statistics of FASTA/Q files"
+        },
+        {
+            "Parameter": "subseq",
+            "Description": "get subsequences by region/gtf/bed, including flanking sequences"
+        },
+        {
+            "Parameter": "tab2fx",
+            "Description": "convert tabular format to FASTA/Q format"
+        },
+        {
+            "Parameter": "version",
+            "Description": "print version information and check for update"
+        },
+        {
+            "Parameter": "--alphabet-guess-seq-length",
+            "Description": "length of sequence prefix of the first FASTA record based on which seqkit guesses the sequence type (0 for whole seq) (default 10000)"
+        },
+        {
+            "Parameter": "-h, --help",
+            "Description": "help for seqkit"
+        },
+        {
+            "Parameter": "--id-ncbi",
+            "Description": "FASTA head is NCBI-style, e.g. >gi|110645304|ref|NC_002516.2| Pseud..."
+        },
+        {
+            "Parameter": "--id-regexp",
+            "Description": "regular expression for parsing ID (default \"^([^\\\\s]+)\\\\s?\")"
+        },
+        {
+            "Parameter": "-w, --line-width",
+            "Description": "line width when outputing FASTA format (0 for no wrap) (default 60)"
+        },
+        {
+            "Parameter": "-o, --out-file",
+            "Description": "out file (\"-\" for stdout, suffix .gz for gzipped out) (default \"-\")"
+        },
+        {
+            "Parameter": "--quiet",
+            "Description": "be quiet and do not show extra information"
+        },
+        {
+            "Parameter": "-t, --seq-type",
+            "Description": "sequence type (dna|rna|protein|unlimit|auto) (for auto, it automatically detect by the first sequence) (default \"auto\")"
+        },
+        {
+            "Parameter": "-j, --threads",
+            "Description": "number of CPUs. (default value: 1 for single-CPU PC, 2 for others) (default 2)"
+        }
+    ]
+}

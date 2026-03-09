@@ -1,0 +1,8 @@
+{
+    "Command": [
+        {
+            "Parameter": "aroma.affymetrix-package",
+            "Description": "A cross-platform R framework that facilitates processing of any number of Affymetrix microarray samples regardless of computer system."
+        }
+    ]
+}

@@ -1,0 +1,52 @@
+{
+    "Command": [
+        {
+            "Parameter": "-p",
+            "Description": "preset: gff, bed, sam, vcf, psltbl [gff]"
+        },
+        {
+            "Parameter": "-s",
+            "Description": "sequence name column [1]"
+        },
+        {
+            "Parameter": "-b",
+            "Description": "start column [4]"
+        },
+        {
+            "Parameter": "-e",
+            "Description": "end column; can be identical to '-b' [5]"
+        },
+        {
+            "Parameter": "-S",
+            "Description": "skip first INT lines [0]"
+        },
+        {
+            "Parameter": "-c",
+            "Description": "symbol for comment/meta lines [#]"
+        },
+        {
+            "Parameter": "-r",
+            "Description": "replace the header with the content of FILE [null]"
+        },
+        {
+            "Parameter": "-B",
+            "Description": "region1 is a BED file (entire file will be read)"
+        },
+        {
+            "Parameter": "-0",
+            "Description": "zero-based coordinate"
+        },
+        {
+            "Parameter": "-h",
+            "Description": "print the header lines"
+        },
+        {
+            "Parameter": "-l",
+            "Description": "list chromosome names"
+        },
+        {
+            "Parameter": "-f",
+            "Description": "force to overwrite the index"
+        }
+    ]
+}

@@ -1,0 +1,72 @@
+{
+    "Command": [
+        {
+            "Parameter": "available",
+            "Description": "List Models available on macsy-models"
+        },
+        {
+            "Parameter": "download",
+            "Description": "Download model packages."
+        },
+        {
+            "Parameter": "install",
+            "Description": "Install Model packages."
+        },
+        {
+            "Parameter": "uninstall",
+            "Description": "Uninstall packages."
+        },
+        {
+            "Parameter": "search",
+            "Description": "Discover new packages."
+        },
+        {
+            "Parameter": "info",
+            "Description": "Show information about packages."
+        },
+        {
+            "Parameter": "list",
+            "Description": "List installed packages."
+        },
+        {
+            "Parameter": "freeze",
+            "Description": "List installed models in requirements format."
+        },
+        {
+            "Parameter": "cite",
+            "Description": "How to cite a package."
+        },
+        {
+            "Parameter": "help",
+            "Description": "get online documentation."
+        },
+        {
+            "Parameter": "check",
+            "Description": "check if the directory is ready to be publish as data package"
+        },
+        {
+            "Parameter": "show",
+            "Description": "show the structure of model package"
+        },
+        {
+            "Parameter": "definition",
+            "Description": "show a model definition"
+        },
+        {
+            "Parameter": "init",
+            "Description": "Create a template for a new data package (REQUIRE git/GitPython installation)"
+        },
+        {
+            "Parameter": "-h, --help",
+            "Description": "show this help message and exit"
+        },
+        {
+            "Parameter": "-v, --verbose",
+            "Description": "Give more output."
+        },
+        {
+            "Parameter": "--version",
+            "Description": "show program's version number and exit"
+        }
+    ]
+}

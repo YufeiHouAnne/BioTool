@@ -1,0 +1,28 @@
+{
+    "Command": [
+        {
+            "Parameter": "loci",
+            "Description": "Calculate callable sites from depth statistics"
+        },
+        {
+            "Parameter": "stat",
+            "Description": "Calculate population genetic statistics from VCF"
+        },
+        {
+            "Parameter": "collect",
+            "Description": "Collect depth from multiple files into a Zarr store"
+        },
+        {
+            "Parameter": "help",
+            "Description": "Print this message or the help of the given subcommand(s)"
+        },
+        {
+            "Parameter": "-h, --help",
+            "Description": "Print help"
+        },
+        {
+            "Parameter": "-V, --version",
+            "Description": "Print version"
+        }
+    ]
+}

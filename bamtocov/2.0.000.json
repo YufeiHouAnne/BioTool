@@ -1,0 +1,52 @@
+{
+    "Command": [
+        {
+            "Parameter": "<BAM>",
+            "Description": "the alignment file for which to calculate depth (default: STDIN)"
+        },
+        {
+            "Parameter": "-p, --physical",
+            "Description": "Calculate physical coverage"
+        },
+        {
+            "Parameter": "-s, --stranded",
+            "Description": "Report coverage separate by strand"
+        },
+        {
+            "Parameter": "-w, --wig <SPAN>",
+            "Description": "Output in wig format (using fixed <SPAN>)"
+        },
+        {
+            "Parameter": "-r, --regions <bed>",
+            "Description": "Target file in BED or GFF format (detected with the extension)"
+        },
+        {
+            "Parameter": "-t, --type <feat>",
+            "Description": "GFF feature type to parse [default: CDS]"
+        },
+        {
+            "Parameter": "-i, --id <ID>",
+            "Description": "GFF identifier [default: ID]"
+        },
+        {
+            "Parameter": "-T, --threads <threads>",
+            "Description": "BAM decompression threads [default: 0]"
+        },
+        {
+            "Parameter": "-F, --flag <FLAG>",
+            "Description": "Exclude reads with any of the bits in FLAG set [default: 1796]"
+        },
+        {
+            "Parameter": "-Q, --mapq <mapq>",
+            "Description": "Mapping quality threshold [default: 0]"
+        },
+        {
+            "Parameter": "--debug",
+            "Description": "Enable diagnostics"
+        },
+        {
+            "Parameter": "-h, --help",
+            "Description": "Show help"
+        }
+    ]
+}

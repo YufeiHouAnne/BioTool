@@ -1,0 +1,68 @@
+{
+    "Command": [
+        {
+            "Parameter": "-f",
+            "Description": "to get frequency spectrum"
+        },
+        {
+            "Parameter": "-s",
+            "Description": "to find sweeps"
+        },
+        {
+            "Parameter": "-sg",
+            "Description": "to find sweeps"
+        },
+        {
+            "Parameter": "-su",
+            "Description": "to find sweeps"
+        },
+        {
+            "Parameter": "-l",
+            "Description": "to find sweeps using a pre-computed frequency spectrum"
+        },
+        {
+            "Parameter": "-lg",
+            "Description": "to find sweeps using a pre-computed frequency spectrum"
+        },
+        {
+            "Parameter": "-lu",
+            "Description": "to find sweeps using a pre-computed frequency spectrum"
+        },
+        {
+            "Parameter": "-lr",
+            "Description": "to find sweeps using pre-computed frequency spectra given recombination map"
+        },
+        {
+            "Parameter": "-lrg",
+            "Description": "to find sweeps using pre-computed frequency spectra given recombination map"
+        },
+        {
+            "Parameter": "-lru",
+            "Description": "to find sweeps using pre-computed frequency spectra given recombination map"
+        },
+        {
+            "Parameter": "-lb",
+            "Description": "to find sweeps using pre-computed frequency spectra given B values"
+        },
+        {
+            "Parameter": "-lbg",
+            "Description": "to find sweeps using pre-computed frequency spectra given B values"
+        },
+        {
+            "Parameter": "-lbu",
+            "Description": "to find sweeps using pre-computed frequency spectra given B values"
+        },
+        {
+            "Parameter": "-lrb",
+            "Description": "to find sweeps using pre-computed frequency spectra given recombination map and B values"
+        },
+        {
+            "Parameter": "-lrbg",
+            "Description": "to find sweeps using pre-computed frequency spectra given recombination map and B values"
+        },
+        {
+            "Parameter": "-lrbu",
+            "Description": "to find sweeps using pre-computed frequency spectra given recombination map and B values"
+        }
+    ]
+}

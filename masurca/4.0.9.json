@@ -1,0 +1,44 @@
+{
+    "Command": [
+        {
+            "Parameter": "-t, --threads",
+            "Description": "ONLY to use with -i option, number of threads"
+        },
+        {
+            "Parameter": "-i, --illumina",
+            "Description": "Run assembly without creating configuration file, argument can be \n                              illumina_paired_end_forward_reads \n                                or \n                              illumina_paired_end_forward_reads,illumina_paired_end_reverse_reads\n                           if you only have single-end Illumina data. Reads file(s) could be fasta or fastq, can be gzipped."
+        },
+        {
+            "Parameter": "-r, --reads",
+            "Description": "ONLY to use with -i option, single long reads file for hybrid assembly, can be Nanopore or PacBio, \n                           fasta or fastq, can be gzipped"
+        },
+        {
+            "Parameter": "-v, --version",
+            "Description": "Report version"
+        },
+        {
+            "Parameter": "-o, --output",
+            "Description": "Assembly script (assemble.sh)"
+        },
+        {
+            "Parameter": "-g, --generate",
+            "Description": "Generate example configuration file"
+        },
+        {
+            "Parameter": "-p, --path",
+            "Description": "Prepend to PATH in assembly script"
+        },
+        {
+            "Parameter": "-l, --ld-library-path",
+            "Description": "Prepend to LD_LIBRARY_PATH in assembly script"
+        },
+        {
+            "Parameter": "--skip-checking",
+            "Description": "Skip checking availability of other executables"
+        },
+        {
+            "Parameter": "-h, --help",
+            "Description": "This message"
+        }
+    ]
+}

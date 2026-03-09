@@ -1,0 +1,72 @@
+{
+    "Command": [
+        {
+            "Parameter": "--help",
+            "Description": "Show this message and exit."
+        },
+        {
+            "Parameter": "add_uid",
+            "Description": "Adds UID:[samplebc cellbc umi] to readname for..."
+        },
+        {
+            "Parameter": "bamtag",
+            "Description": "Convert a BAM/SAM with fastqtransformed read names..."
+        },
+        {
+            "Parameter": "cb_filter",
+            "Description": "Filters reads with non-matching barcodes Expects..."
+        },
+        {
+            "Parameter": "cb_histogram",
+            "Description": "Counts the number of reads for each cellular barcode"
+        },
+        {
+            "Parameter": "demultiplex_cells",
+            "Description": "Demultiplex a fastqtransformed FASTQ file into a..."
+        },
+        {
+            "Parameter": "demultiplex_samples",
+            "Description": "Demultiplex a fastqtransformed FASTQ file into a..."
+        },
+        {
+            "Parameter": "fastqtransform",
+            "Description": "Transform input reads to the tagcounts compatible..."
+        },
+        {
+            "Parameter": "fasttagcount",
+            "Description": "Count up evidence for tagged molecules, this..."
+        },
+        {
+            "Parameter": "kallisto",
+            "Description": "Convert fastqtransformed file to output format..."
+        },
+        {
+            "Parameter": "mb_filter",
+            "Description": "Filters umis with non-ACGT bases Expects formatted..."
+        },
+        {
+            "Parameter": "sb_filter",
+            "Description": "Filters reads with non-matching sample barcodes..."
+        },
+        {
+            "Parameter": "sparse",
+            "Description": "Convert a CSV file to a sparse matrix with rows..."
+        },
+        {
+            "Parameter": "subset_bamfile",
+            "Description": "Subset a SAM/BAM file, keeping only alignments..."
+        },
+        {
+            "Parameter": "tagcount",
+            "Description": "Count up evidence for tagged molecules"
+        },
+        {
+            "Parameter": "umi_histogram",
+            "Description": "Counts the number of reads for each UMI"
+        },
+        {
+            "Parameter": "version",
+            "Description": ""
+        }
+    ]
+}

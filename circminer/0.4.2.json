@@ -1,0 +1,100 @@
+{
+    "Command": [
+        {
+            "Parameter": "-i, --index",
+            "Description": "Indicates the indexing stage."
+        },
+        {
+            "Parameter": "-m, --compact-index",
+            "Description": "Use this option only while building the index to enable compact version of the index."
+        },
+        {
+            "Parameter": "-k, --kmer",
+            "Description": "Kmer size [14..22] (default = 20)."
+        },
+        {
+            "Parameter": "-r, --reference",
+            "Description": "Reference file."
+        },
+        {
+            "Parameter": "-g, --gtf",
+            "Description": "Gene model file."
+        },
+        {
+            "Parameter": "-s, --seq",
+            "Description": "Single-end sequence file."
+        },
+        {
+            "Parameter": "-1, --seq1",
+            "Description": "1st paired-end sequence file."
+        },
+        {
+            "Parameter": "-2, --seq2",
+            "Description": "2nd paired-end sequence file."
+        },
+        {
+            "Parameter": "-l, --rlen",
+            "Description": "Max read length (default = 300)."
+        },
+        {
+            "Parameter": "-e, --max-ed",
+            "Description": "Max allowed edit distance on each mate (default = 4)."
+        },
+        {
+            "Parameter": "-c, --max-sc",
+            "Description": "Max allowed soft clipping on each mate (default = 7)."
+        },
+        {
+            "Parameter": "-w, --band",
+            "Description": "Band width for banded alignment (default = 3)."
+        },
+        {
+            "Parameter": "-S, --seed-lim",
+            "Description": "Skip seeds that have more than INT occurrences (default = 500)."
+        },
+        {
+            "Parameter": "-T, --max-tlen",
+            "Description": "Maximum template length of concordant mapping. Paired-end mode only (default = 500)."
+        },
+        {
+            "Parameter": "-I, --max-intron",
+            "Description": "Maximum length of an intron (default = 2000000)."
+        },
+        {
+            "Parameter": "-C, --max-chain-list",
+            "Description": "Maximum number of chained candidates to be processed (default = 30)."
+        },
+        {
+            "Parameter": "-o, --output",
+            "Description": "Prefix of output files (default = output)."
+        },
+        {
+            "Parameter": "-t, --thread",
+            "Description": "Number of threads (default = 1)."
+        },
+        {
+            "Parameter": "-A, --sam",
+            "Description": "Enables SAM output for aligned reads. Cannot be set along with --pam."
+        },
+        {
+            "Parameter": "-P, --pam",
+            "Description": "Enables custom pam output for aligned reads. Cannot be set along with --sam."
+        },
+        {
+            "Parameter": "-d, --verbosity",
+            "Description": "Verbosity mode: 0 or 1. Higher values output more information (default = 0)."
+        },
+        {
+            "Parameter": "-a, --scan-lev",
+            "Description": "Transcriptome/Genome scan level: 0 to 2. (default = 0) 0: Report the first mapping. 1: Continue processing the read unless it is perfectly mapped to cDNA. 2: Report the best mapping."
+        },
+        {
+            "Parameter": "-h, --help",
+            "Description": "Shows help message."
+        },
+        {
+            "Parameter": "-v, --version",
+            "Description": "Current version."
+        }
+    ]
+}

@@ -1,0 +1,248 @@
+{
+    "Command": [
+        {
+            "Parameter": "--inVcf",
+            "Description": "Input VCF File"
+        },
+        {
+            "Parameter": "--inBgen",
+            "Description": "Input BGEN File"
+        },
+        {
+            "Parameter": "--inBgenSample",
+            "Description": "Input Sample IDs for the BGEN File"
+        },
+        {
+            "Parameter": "--inKgg",
+            "Description": "Input KGG File"
+        },
+        {
+            "Parameter": "--out",
+            "Description": "Output prefix"
+        },
+        {
+            "Parameter": "--outputRaw",
+            "Description": "Output genotypes, phenotype, covariates(if any); and collapsed genotype to tabular files"
+        },
+        {
+            "Parameter": "--covar",
+            "Description": "Specify covariate file"
+        },
+        {
+            "Parameter": "--covar-name",
+            "Description": "Specify the column name in covariate file to be included in analysis"
+        },
+        {
+            "Parameter": "--sex",
+            "Description": "Include sex (5th column in the PED file) as a covariate"
+        },
+        {
+            "Parameter": "--pheno",
+            "Description": "Specify phenotype file"
+        },
+        {
+            "Parameter": "--inverseNormal",
+            "Description": "Transform phenotype like normal distribution"
+        },
+        {
+            "Parameter": "--useResidualAsPhenotype",
+            "Description": "Fit covariate ~ phenotype, use residual to replace phenotype"
+        },
+        {
+            "Parameter": "--mpheno",
+            "Description": "Specify which phenotype column to read (default: 1);"
+        },
+        {
+            "Parameter": "--pheno-name",
+            "Description": "Specify which phenotype column to read by header"
+        },
+        {
+            "Parameter": "--qtl",
+            "Description": "Treat phenotype as quantitative trait"
+        },
+        {
+            "Parameter": "--multiplePheno",
+            "Description": "Specify aa template file for analyses of more than one phenotype"
+        },
+        {
+            "Parameter": "--dosage",
+            "Description": "Specify which dosage tag to use. (e.g. EC or DS);"
+        },
+        {
+            "Parameter": "--multipleAllele",
+            "Description": "Support multi-allelic genotypes"
+        },
+        {
+            "Parameter": "--xLabel",
+            "Description": "Specify X chromosome label (default: 23|X);"
+        },
+        {
+            "Parameter": "--xParRegion",
+            "Description": "Specify PAR region (default: hg19);, can be build number e.g. hg38, b37; or specify region, e.g. '60001-2699520,154931044-155260560'"
+        },
+        {
+            "Parameter": "--peopleIncludeID",
+            "Description": "List IDs of people that will be included in study"
+        },
+        {
+            "Parameter": "--peopleIncludeFile",
+            "Description": "From given file, set IDs of people that will be included in study"
+        },
+        {
+            "Parameter": "--peopleExcludeID",
+            "Description": "List IDs of people that will be included in study"
+        },
+        {
+            "Parameter": "--peopleExcludeFile",
+            "Description": "From given file, set IDs of people that will be included in study"
+        },
+        {
+            "Parameter": "--rangeList",
+            "Description": "Specify some ranges to use, please use chr:begin-end format."
+        },
+        {
+            "Parameter": "--rangeFile",
+            "Description": "Specify the file containing ranges, please use chr:begin-end format."
+        },
+        {
+            "Parameter": "--siteFile",
+            "Description": "Specify the file containing sites to include, please use \"chr pos\" format."
+        },
+        {
+            "Parameter": "--siteDepthMin",
+            "Description": "Specify minimum depth(inclusive); to be included in analysis"
+        },
+        {
+            "Parameter": "--siteDepthMax",
+            "Description": "Specify maximum depth(inclusive); to be included in analysis"
+        },
+        {
+            "Parameter": "--siteMACMin",
+            "Description": "Specify minimum Minor Allele Count(inclusive); to be included in analysis"
+        },
+        {
+            "Parameter": "--annoType",
+            "Description": "Specify annotation type that is followed by ANNO= in the VCF INFO field, regular expression is allowed"
+        },
+        {
+            "Parameter": "--indvDepthMin",
+            "Description": "Specify minimum depth(inclusive); of a sample to be included in analysis"
+        },
+        {
+            "Parameter": "--indvDepthMax",
+            "Description": "Specify maximum depth(inclusive); of a sample to be included in analysis"
+        },
+        {
+            "Parameter": "--indvQualMin",
+            "Description": "Specify minimum depth(inclusive); of a sample to be included in analysis"
+        },
+        {
+            "Parameter": "--single",
+            "Description": "Single variant tests, choose from: score, wald, exact, famScore, famLrt, famGrammarGamma, firth"
+        },
+        {
+            "Parameter": "--burden",
+            "Description": "Burden tests, choose from: cmc, zeggini, mb, exactCMC, rarecover, cmat, cmcWald"
+        },
+        {
+            "Parameter": "--vt",
+            "Description": "Variable threshold tests, choose from: price, analytic"
+        },
+        {
+            "Parameter": "--kernel",
+            "Description": "Kernal-based tests, choose from: SKAT, KBAC, FamSKAT, SKATO"
+        },
+        {
+            "Parameter": "--meta",
+            "Description": "Meta-analysis related functions to generate summary statistics, choose from: score, cov, dominant, recessive"
+        },
+        {
+            "Parameter": "--kinship",
+            "Description": "Specify a kinship file for autosomal analysis, use vcf2kinship to generate"
+        },
+        {
+            "Parameter": "--xHemiKinship",
+            "Description": "Provide kinship for the chromosome X hemizygote region"
+        },
+        {
+            "Parameter": "--kinshipEigen",
+            "Description": "Specify eigen decomposition results of a kinship file for autosomal analysis"
+        },
+        {
+            "Parameter": "--xHemiKinshipEigen",
+            "Description": "Specify eigen decomposition results of a kinship file for X analysis"
+        },
+        {
+            "Parameter": "--boltPlink",
+            "Description": "Specify a prefix of binary PLINK inputs for BoltLMM"
+        },
+        {
+            "Parameter": "--boltPlinkNoCheck",
+            "Description": "Not checking MAF and missingness for binary PLINK file"
+        },
+        {
+            "Parameter": "--geneFile",
+            "Description": "Specify a gene file (for burden tests);"
+        },
+        {
+            "Parameter": "--gene",
+            "Description": "Specify which genes to test"
+        },
+        {
+            "Parameter": "--setList",
+            "Description": "Specify a list to test (for burden tests);"
+        },
+        {
+            "Parameter": "--setFile",
+            "Description": "Specify a list file (for burden tests, first 2 columns: setName chr:beg-end);"
+        },
+        {
+            "Parameter": "--set",
+            "Description": "Specify which set to test (1st column);"
+        },
+        {
+            "Parameter": "--freqUpper",
+            "Description": "Specify upper minor allele frequency bound to be included in analysis"
+        },
+        {
+            "Parameter": "--freqLower",
+            "Description": "Specify lower minor allele frequency bound to be included in analysis"
+        },
+        {
+            "Parameter": "--impute",
+            "Description": "Impute missing genotype (default:mean): mean, hwe, and drop"
+        },
+        {
+            "Parameter": "--imputePheno",
+            "Description": "Impute phenotype to mean of those have genotypes but no phenotypes"
+        },
+        {
+            "Parameter": "--imputeCov",
+            "Description": "Impute each covariate to its mean, instead of drop samples with missing covariates"
+        },
+        {
+            "Parameter": "--condition",
+            "Description": "Specify markers to be conditions (specify range);"
+        },
+        {
+            "Parameter": "--noweb",
+            "Description": "Skip checking new version"
+        },
+        {
+            "Parameter": "--hide-covar",
+            "Description": "Surpress output lines of covariates"
+        },
+        {
+            "Parameter": "--numThread",
+            "Description": "Specify number of threads (default:1)"
+        },
+        {
+            "Parameter": "--outputID",
+            "Description": "Output VCF IDs in single-variant assocition results"
+        },
+        {
+            "Parameter": "--help",
+            "Description": "Print detailed help message"
+        }
+    ]
+}

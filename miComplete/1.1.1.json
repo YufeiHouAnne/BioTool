@@ -1,0 +1,80 @@
+{
+    "Command": [
+        {
+            "Parameter": "sequence_tab",
+            "Description": "Sequence(s) along with type (fna, faa, gbk) provided in a tabular format"
+        },
+        {
+            "Parameter": "-h, --help",
+            "Description": "show this help message and exit"
+        },
+        {
+            "Parameter": "--lenient",
+            "Description": "By default miComplete drops hits with too high bias or too low best domain score. This argument disables that behavior, permitting any hit which meet the evalue requirements."
+        },
+        {
+            "Parameter": "--format",
+            "Description": "This argument should be used when a single sequence file is given in place of tabulated file of sequences. The argument should be followed by the format of the sequence."
+        },
+        {
+            "Parameter": "--hlist",
+            "Description": "Write list of Present, Absent and Duplicated markers for each organism to file"
+        },
+        {
+            "Parameter": "--hmms",
+            "Description": "Specifies a set of HMMs to be used for completeness check or linkage analysis. The default sets, \"Bact105\" and \"Arch131\", can be called via their respective names."
+        },
+        {
+            "Parameter": "--weights",
+            "Description": "Specify a set of weights for the HMMs specified. The default sets, \"Bact105\" and \"Arch131\", can be called via their respective names."
+        },
+        {
+            "Parameter": "--linkage",
+            "Description": "Specifies that the provided sequences should be used to calculate the weights of the provided HMMs"
+        },
+        {
+            "Parameter": "--linkage-cutoff",
+            "Description": "Cutoff fraction of the entire fasta which needs to be contained in a single contig in order to be included in linkage calculations. Disabling this is likely to result in some erroneous calculations."
+        },
+        {
+            "Parameter": "--evalue",
+            "Description": "Specify e-value cutoff to be used for completeness check. Default = 4e-10"
+        },
+        {
+            "Parameter": "--bias",
+            "Description": "Specify bias cutoff as fraction of score as defined by hmmer. Default = 0.3"
+        },
+        {
+            "Parameter": "--domain-cutoff",
+            "Description": "Specify largest allowed difference between full sequence- and domain evalues. Default = 1e-5"
+        },
+        {
+            "Parameter": "--cutoff",
+            "Description": "Specify cutoff percentage of markers required to be present in genome for it be included in linkage calculation. Default = 0.9"
+        },
+        {
+            "Parameter": "--threads",
+            "Description": "Specify number of threads to be used in parallel. Default = 1"
+        },
+        {
+            "Parameter": "--log",
+            "Description": "Log name. Default=miComplete.log"
+        },
+        {
+            "Parameter": "-v, --verbose",
+            "Description": "Enable verbose logging"
+        },
+        {
+            "Parameter": "--debug",
+            "Description": ""
+        },
+        {
+            "Parameter": "--version",
+            "Description": "Returns miComplete version and exits"
+        },
+        {
+            "Parameter": "-o OUTFILE, --outfile",
+            "Description": "Outfile can be specified. None or \"-\" will result in printing to stdout"
+        }
+    ]
+}

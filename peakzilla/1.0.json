@@ -1,0 +1,40 @@
+{
+    "Command": [
+        {
+            "Parameter": "-h, --help",
+            "Description": "show this help message and exit"
+        },
+        {
+            "Parameter": "-m N_MODEL_PEAKS, --model_peaks=N_MODEL_PEAKS",
+            "Description": "number of most highly enriched regions used to estimate peak size: default = 200"
+        },
+        {
+            "Parameter": "-c ENRICHMENT_CUTOFF, --enrichment_cutoff=ENRICHMENT_CUTOFF",
+            "Description": "minimum cutoff for fold enrichment: default = 2"
+        },
+        {
+            "Parameter": "-s SCORE_CUTOFF, --score_cutoff=SCORE_CUTOFF",
+            "Description": "minimum cutoff for peak score: default = 1"
+        },
+        {
+            "Parameter": "-f FRAGMENT_SIZE, --fragment_size=FRAGMENT_SIZE",
+            "Description": "manually set fragment size in bp: default = estimate from data"
+        },
+        {
+            "Parameter": "-e, --gaussian",
+            "Description": "use empirical model estimate instead of gaussian"
+        },
+        {
+            "Parameter": "-p, --bedpe",
+            "Description": "input is paired end and in BEDPE format"
+        },
+        {
+            "Parameter": "-l LOG, --log=LOG",
+            "Description": "directory/filename to store log file to: default = log.txt"
+        },
+        {
+            "Parameter": "-n, --negative",
+            "Description": "write negative peaks to negative_peaks.tsv"
+        }
+    ]
+}

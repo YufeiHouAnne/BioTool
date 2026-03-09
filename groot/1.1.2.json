@@ -1,0 +1,52 @@
+{
+    "Command": [
+        {
+            "Parameter": "align",
+            "Description": "Sketch sequences, align to references and weight variation graphs"
+        },
+        {
+            "Parameter": "get",
+            "Description": "Download a pre-clustered ARG database"
+        },
+        {
+            "Parameter": "help",
+            "Description": "Help about any command"
+        },
+        {
+            "Parameter": "iamgroot",
+            "Description": "I am groot"
+        },
+        {
+            "Parameter": "index",
+            "Description": "Convert a set of clustered reference sequences to variation graphs and then index them"
+        },
+        {
+            "Parameter": "report",
+            "Description": "Generate a report from the output of groot align"
+        },
+        {
+            "Parameter": "version",
+            "Description": "Prints current version number and exits"
+        },
+        {
+            "Parameter": "-h, --help",
+            "Description": "help for groot"
+        },
+        {
+            "Parameter": "-i, --indexDir string",
+            "Description": "directory for to write/read the GROOT index files"
+        },
+        {
+            "Parameter": "--log string",
+            "Description": "filename for log file (default \"groot.log\")"
+        },
+        {
+            "Parameter": "-p, --processors int",
+            "Description": "number of processors to use (default 1)"
+        },
+        {
+            "Parameter": "--profiling",
+            "Description": "create the files needed to profile GROOT using the go tool pprof"
+        }
+    ]
+}

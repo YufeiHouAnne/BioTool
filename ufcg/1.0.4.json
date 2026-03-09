@@ -1,0 +1,68 @@
+{
+    "Command": [
+        {
+            "Parameter": "profile",
+            "Description": "Extract core gene profile from genome(s)"
+        },
+        {
+            "Parameter": "profile-rna",
+            "Description": "Extract core gene profile from an RNA-seq transcriptome"
+        },
+        {
+            "Parameter": "profile-pro",
+            "Description": "Extract core gene profile from a proteome"
+        },
+        {
+            "Parameter": "convert",
+            "Description": "Convert core gene profile into a FASTA file"
+        },
+        {
+            "Parameter": "train",
+            "Description": "Train and generate a sequence model"
+        },
+        {
+            "Parameter": "align",
+            "Description": "Produce sequence alignments from core gene profiles"
+        },
+        {
+            "Parameter": "tree",
+            "Description": "Build maximum likelihood tree with core gene profiles"
+        },
+        {
+            "Parameter": "prune",
+            "Description": "Rebuild UFCG tree or single gene trees"
+        },
+        {
+            "Parameter": "download",
+            "Description": "List or download resources"
+        },
+        {
+            "Parameter": "--info",
+            "Description": "Print program information"
+        },
+        {
+            "Parameter": "--core",
+            "Description": "Print core gene list"
+        },
+        {
+            "Parameter": "-h, --help",
+            "Description": "Print this manual"
+        },
+        {
+            "Parameter": "-v, --verbose",
+            "Description": "Make program verbose"
+        },
+        {
+            "Parameter": "--nocolor",
+            "Description": "Remove ANSI escapes from standard output"
+        },
+        {
+            "Parameter": "--notime",
+            "Description": "Remove timestamp in front of the prompt string"
+        },
+        {
+            "Parameter": "--developer",
+            "Description": "Activate developer mode (For testing or debugging)"
+        }
+    ]
+}

@@ -1,0 +1,88 @@
+{
+    "Command": [
+        {
+            "Parameter": "--help",
+            "Description": "This help"
+        },
+        {
+            "Parameter": "--version",
+            "Description": "Print version and exit(default ON)"
+        },
+        {
+            "Parameter": "--check",
+            "Description": "Just check dependencies and exit (default OFF)"
+        },
+        {
+            "Parameter": "--quiet",
+            "Description": "Quiet - no stderr output (default OFF)"
+        },
+        {
+            "Parameter": "--threads [N]",
+            "Description": "Number of BLAST threads (suggest GNU Parallel instead) (default '1')"
+        },
+        {
+            "Parameter": "--debug",
+            "Description": "Verbose debug output to stderr (default OFF)"
+        },
+        {
+            "Parameter": "--scheme [X]",
+            "Description": "Don't autodetect, force this scheme on all inputs (default '')"
+        },
+        {
+            "Parameter": "--list",
+            "Description": "List available MLST scheme names (default OFF)"
+        },
+        {
+            "Parameter": "--longlist",
+            "Description": "List allelles for all MLST schemes (default OFF)"
+        },
+        {
+            "Parameter": "--exclude [X]",
+            "Description": "Ignore these schemes (comma sep. list) (default 'ecoli,abaumannii,vcholerae_2')"
+        },
+        {
+            "Parameter": "--csv",
+            "Description": "Output CSV instead of TSV (default OFF)"
+        },
+        {
+            "Parameter": "--json [X]",
+            "Description": "Also write results to this file in JSON format (default '')"
+        },
+        {
+            "Parameter": "--label [X]",
+            "Description": "Replace FILE with this name instead (default '')"
+        },
+        {
+            "Parameter": "--nopath",
+            "Description": "Strip filename paths from FILE column (default OFF)"
+        },
+        {
+            "Parameter": "--novel [X]",
+            "Description": "Save novel alleles to this FASTA file (default '')"
+        },
+        {
+            "Parameter": "--legacy",
+            "Description": "Use old legacy output with allele header row (requires --scheme) (default OFF)"
+        },
+        {
+            "Parameter": "--minid [n.n]",
+            "Description": "DNA %identity of full allelle to consider 'similar' [~] (default '95')"
+        },
+        {
+            "Parameter": "--mincov [n.n]",
+            "Description": "DNA %cov to report partial allele at all [?] (default '10')"
+        },
+        {
+            "Parameter": "--minscore [n.n]",
+            "Description": "Minumum score out of 100 to match a scheme (when auto --scheme) (default '50')"
+        },
+        {
+            "Parameter": "--blastdb [X]",
+            "Description": "BLAST database (default '/home/houyufei/miniconda3/envs/tmp_mlst_0a86ea49/db/blast/mlst.fa')"
+        },
+        {
+            "Parameter": "--datadir [X]",
+            "Description": "PubMLST data (default '/home/houyufei/miniconda3/envs/tmp_mlst_0a86ea49/db/pubmlst')"
+        }
+    ]
+}

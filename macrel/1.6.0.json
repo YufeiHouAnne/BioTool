@@ -1,0 +1,104 @@
+{
+    "Command": [
+        {
+            "Parameter": "command",
+            "Description": "Macrel command to execute (see documentation)"
+        },
+        {
+            "Parameter": "-h, --help",
+            "Description": "show this help message and exit"
+        },
+        {
+            "Parameter": "-t, --threads",
+            "Description": "Number of threads to use"
+        },
+        {
+            "Parameter": "-o, --output",
+            "Description": "path to the output directory"
+        },
+        {
+            "Parameter": "--file-output",
+            "Description": "path to the output file"
+        },
+        {
+            "Parameter": "--tag",
+            "Description": "Set output tag"
+        },
+        {
+            "Parameter": "-f, --fasta",
+            "Description": "path to the input FASTA file. This is used in both the peptides command (where the file is expected to contain short amino-acid sequences) and in the contigs command (where the file is expected to contain longer nucleotide contigs)"
+        },
+        {
+            "Parameter": "-1, --reads1",
+            "Description": ""
+        },
+        {
+            "Parameter": "-2, --reads2",
+            "Description": ""
+        },
+        {
+            "Parameter": "--mem",
+            "Description": ""
+        },
+        {
+            "Parameter": "--cluster",
+            "Description": "Whether to pre-cluster the smORFs (at 100% identity) to avoid repeats"
+        },
+        {
+            "Parameter": "--force",
+            "Description": ""
+        },
+        {
+            "Parameter": "--keep-fasta-headers",
+            "Description": "Keep complete FASTA headers [get-smorfs command]"
+        },
+        {
+            "Parameter": "--tmpdir",
+            "Description": "Temporary directory to use (default: $TMPDIR in the environment or /tmp)"
+        },
+        {
+            "Parameter": "--keep-negatives",
+            "Description": "Whether to keep non-AMPs in the output"
+        },
+        {
+            "Parameter": "--version, -v",
+            "Description": "show program's version number and exit"
+        },
+        {
+            "Parameter": "--verbose, -V",
+            "Description": "Print debug information"
+        },
+        {
+            "Parameter": "--quiet, -q",
+            "Description": "Print only errors"
+        },
+        {
+            "Parameter": "--log-file",
+            "Description": "Path to the output logfile"
+        },
+        {
+            "Parameter": "--log-append",
+            "Description": "If set, then the log file is appended to (default: overwrite existing file)"
+        },
+        {
+            "Parameter": "--query-mode",
+            "Description": "Query mode to use in the AMPSphere query (options: exact, mmseqs, hhm)"
+        },
+        {
+            "Parameter": "--local",
+            "Description": "Use local AMPSphere database"
+        },
+        {
+            "Parameter": "--re-download-database",
+            "Description": "Download the AMPSphere database even if it already was downloaded before"
+        },
+        {
+            "Parameter": "--no-download-database",
+            "Description": "Do not download the AMPSphere database"
+        },
+        {
+            "Parameter": "--cache-dir",
+            "Description": "Directory to use for caching AMPSphere data"
+        }
+    ]
+}

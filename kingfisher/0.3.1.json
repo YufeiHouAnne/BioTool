@@ -1,0 +1,16 @@
+{
+    "Command": [
+        {
+            "Parameter": "get",
+            "Description": "Download and extract sequence data from SRA or ENA"
+        },
+        {
+            "Parameter": "extract",
+            "Description": "Extract .sra format files into FASTQ or FASTA format, compressed or uncompressed."
+        },
+        {
+            "Parameter": "annotate",
+            "Description": "Annotate runs by their metadata e.g. number of sequenced bases, BioSample attributes, etc."
+        }
+    ]
+}

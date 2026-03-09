@@ -1,0 +1,48 @@
+{
+    "Command": [
+        {
+            "Parameter": "-V,--[no]Vienna",
+            "Description": "use vienna parameters"
+        },
+        {
+            "Parameter": "-b,--beamsize",
+            "Description": "set beam size"
+        },
+        {
+            "Parameter": "--[no]constraints",
+            "Description": "print out energy of a given structure"
+        },
+        {
+            "Parameter": "-d,--dangles",
+            "Description": "the way to treat `dangling end' energies for bases adjacent to helices in free ends and multi-loops (only supporting `0' or `2', default=`2')"
+        },
+        {
+            "Parameter": "--delta",
+            "Description": "compute Zuker suboptimal structures with scores or energies(-V, kcal/mol) in a centain range of the optimum"
+        },
+        {
+            "Parameter": "--[no]eval",
+            "Description": "print out energy of a given structure"
+        },
+        {
+            "Parameter": "--[no]fasta",
+            "Description": "input is in fasta format"
+        },
+        {
+            "Parameter": "--shape",
+            "Description": "specify a file name that contains SHAPE reactivity data (DEFAULT: not use SHAPE data)"
+        },
+        {
+            "Parameter": "--[no]sharpturn",
+            "Description": "enable sharp turn in prediction"
+        },
+        {
+            "Parameter": "-v,--[no]verbose",
+            "Description": "print out energy of each loop in the structure"
+        },
+        {
+            "Parameter": "--[no]zuker",
+            "Description": "output Zuker suboptimal structures"
+        }
+    ]
+}

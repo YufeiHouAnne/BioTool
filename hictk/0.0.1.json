@@ -1,0 +1,36 @@
+{
+    "Command": [
+        {
+            "Parameter": "-h,--help",
+            "Description": "Print this help message and exit"
+        },
+        {
+            "Parameter": "-V,--version",
+            "Description": "Display program version information and exit"
+        },
+        {
+            "Parameter": "convert",
+            "Description": "Convert HiC matrices to a different format."
+        },
+        {
+            "Parameter": "dump",
+            "Description": "Dump data from .hic and Cooler files to stdout."
+        },
+        {
+            "Parameter": "load",
+            "Description": "Build .cool files from interactions in various text formats."
+        },
+        {
+            "Parameter": "merge",
+            "Description": "Merge coolers."
+        },
+        {
+            "Parameter": "validate",
+            "Description": "Validate .hic and Cooler files."
+        },
+        {
+            "Parameter": "zoomify",
+            "Description": "Convert single-resolution Cooler file to multi-resolution by coarsening."
+        }
+    ]
+}

@@ -1,0 +1,120 @@
+{
+    "Command": [
+        {
+            "Parameter": "-h",
+            "Description": "show this help message and exit"
+        },
+        {
+            "Parameter": "--help",
+            "Description": "show this help message and exit"
+        },
+        {
+            "Parameter": "-i",
+            "Description": "Input file (.vcf, .vcf.gz, .bcf) (default: None)"
+        },
+        {
+            "Parameter": "--vcf",
+            "Description": "Input file (.vcf, .vcf.gz, .bcf) (default: None)"
+        },
+        {
+            "Parameter": "--dbConfig",
+            "Description": "Databases config file (default:\n./config/databases.yml)"
+        },
+        {
+            "Parameter": "--varConfig",
+            "Description": "Variant calling config file (default:\n./config/calling.yml)"
+        },
+        {
+            "Parameter": "--sample",
+            "Description": "Specify the sample ID to focus on (default: None)"
+        },
+        {
+            "Parameter": "--effGenomeSize",
+            "Description": "Effective genome size (default: None)"
+        },
+        {
+            "Parameter": "--bed",
+            "Description": "Capture design to use if effGenomeSize is not defined\n(BED file) (default: None)"
+        },
+        {
+            "Parameter": "--vaf",
+            "Description": "Filter variants with Allelic Ratio <= vaf (default:\n0.05)"
+        },
+        {
+            "Parameter": "--maf",
+            "Description": "Filter variants with MAF > maf (default: 0.001)"
+        },
+        {
+            "Parameter": "--minDepth",
+            "Description": "Filter variants with depth < minDepth (default: 5)"
+        },
+        {
+            "Parameter": "--minAltDepth",
+            "Description": "Filter variants with alternative allele depth <=\nminAltDepth (default: 2)"
+        },
+        {
+            "Parameter": "--filterLowQual",
+            "Description": "Filter low quality (i.e not PASS) variant (default:\nFalse)"
+        },
+        {
+            "Parameter": "--filterIndels",
+            "Description": "Filter insertions/deletions (default: False)"
+        },
+        {
+            "Parameter": "--filterCoding",
+            "Description": "Filter Coding variants (default: False)"
+        },
+        {
+            "Parameter": "--filterSplice",
+            "Description": "Filter Splice variants (default: False)"
+        },
+        {
+            "Parameter": "--filterNonCoding",
+            "Description": "Filter Non-coding variants (default: False)"
+        },
+        {
+            "Parameter": "--filterSyn",
+            "Description": "Filter Synonymous variants (default: False)"
+        },
+        {
+            "Parameter": "--filterNonSyn",
+            "Description": "Filter Non-Synonymous variants (default: False)"
+        },
+        {
+            "Parameter": "--filterCancerHotspot",
+            "Description": "Filter variants annotated as cancer hotspots (default:\nFalse)"
+        },
+        {
+            "Parameter": "--filterPolym",
+            "Description": "Filter polymorphism variants in genome databases. See\n--maf (default: False)"
+        },
+        {
+            "Parameter": "--filterRecurrence",
+            "Description": "Filter on recurrence values (default: False)"
+        },
+        {
+            "Parameter": "--polymDb",
+            "Description": "Databases used for polymorphisms detection (comma\nseparated) (default: gnomad)"
+        },
+        {
+            "Parameter": "--cancerDb",
+            "Description": "Databases used for cancer hotspot annotation (comma\nseparated) (default: cosmic)"
+        },
+        {
+            "Parameter": "--verbose",
+            "Description": "Active verbose mode (default: False)"
+        },
+        {
+            "Parameter": "--debug",
+            "Description": "Export original VCF with TMB_FILTER tag (default:\nFalse)"
+        },
+        {
+            "Parameter": "--export",
+            "Description": "Export a VCF with the considered variants (default:\nFalse)"
+        },
+        {
+            "Parameter": "--version",
+            "Description": "Version number"
+        }
+    ]
+}

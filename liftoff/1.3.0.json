@@ -1,0 +1,104 @@
+{
+    "Command": [
+        {
+            "Parameter": "-h",
+            "Description": "show this help message and exit"
+        },
+        {
+            "Parameter": "--help",
+            "Description": "show this help message and exit"
+        },
+        {
+            "Parameter": "-V",
+            "Description": "show program version"
+        },
+        {
+            "Parameter": "--version",
+            "Description": "show program version"
+        },
+        {
+            "Parameter": "-t <target.fasta>",
+            "Description": "target fasta genome to lift genes to"
+        },
+        {
+            "Parameter": "-r <reference.fasta>",
+            "Description": "reference fasta genome to lift genes from"
+        },
+        {
+            "Parameter": "-g <ref_annotation.gff>",
+            "Description": "annotation file to lift over in gff or gtf format"
+        },
+        {
+            "Parameter": "-chroms <chroms.txt>",
+            "Description": "comma seperated file with corresponding chromosomes in the reference,target sequences"
+        },
+        {
+            "Parameter": "-p 1",
+            "Description": "processes"
+        },
+        {
+            "Parameter": "-o <output.gff>",
+            "Description": "output file"
+        },
+        {
+            "Parameter": "-db DB",
+            "Description": "name of feature database. If none, -g argument must be provided and a database will be built automatically"
+        },
+        {
+            "Parameter": "-infer_transcripts",
+            "Description": "use if GTF file only includes exon/CDS features and does not include transcripts/mRNA"
+        },
+        {
+            "Parameter": "-u <unmapped_features.txt>",
+            "Description": "name of file to write unmapped features to"
+        },
+        {
+            "Parameter": "-infer_genes",
+            "Description": "use if GTF file only includes transcripts, exon/CDS features"
+        },
+        {
+            "Parameter": "-a 0.5",
+            "Description": "minimum alignment coverage to consider a feature mapped [0-1]"
+        },
+        {
+            "Parameter": "-s 0.5",
+            "Description": "minimum sequence identity in child features (usually exons/CDS) to consider a feature mapped [0-1]"
+        },
+        {
+            "Parameter": "-unplaced <unplaced_seq_names.txt>",
+            "Description": "text file with name(s) of unplaced sequences to map genes from after genes from chromosomes in chroms.txt are mapped"
+        },
+        {
+            "Parameter": "-copies",
+            "Description": "look for extra gene copies in the target genome"
+        },
+        {
+            "Parameter": "-sc 1.0",
+            "Description": "with -copies, minimum sequence identity in exons/CDS for which a gene is considered a copy. Must be greater than -s"
+        },
+        {
+            "Parameter": "-m PATH",
+            "Description": "Minimap2 path"
+        },
+        {
+            "Parameter": "-dir <intermediate_files_dir>",
+            "Description": "name of directory to save intermediate fasta and SAM files"
+        },
+        {
+            "Parameter": "-n 50",
+            "Description": "max number of Minimap2 alignments to consider for each feature"
+        },
+        {
+            "Parameter": "-f feature types",
+            "Description": "list of feature types to lift-over"
+        },
+        {
+            "Parameter": "-d 2",
+            "Description": "distance scaling factor. Alignment nodes father apart than this in the target genome will not be connected in the graph"
+        },
+        {
+            "Parameter": "-exclude_partial",
+            "Description": "write partial mappings below -s and -a threshold to unmapped_features.txt. If true partial/low sequence identity mappings will be included in the gff file with partial_mapaping=True, low_identity=True in comments"
+        }
+    ]
+}

@@ -1,0 +1,60 @@
+{
+    "Command": [
+        {
+            "Parameter": "reads_input",
+            "Description": "a .fastq or .fasta file. Will read from stdin if empty."
+        },
+        {
+            "Parameter": "-k",
+            "Description": "Either 1) a text file of expected barcodes in the first column, one row per barcode, or 2) a comma separate string of barcodes. Without this option, flexiplex will search and report possible barcodes. The generated list can be used for known_list in subsequent runs."
+        },
+        {
+            "Parameter": "-i",
+            "Description": "Replace read ID with barcodes+UMI, remove search strings including flanking sequenence and split read if multiple barcodes found (default: true)."
+        },
+        {
+            "Parameter": "-s",
+            "Description": "Sort reads into separate files by barcode (default: false)"
+        },
+        {
+            "Parameter": "-c",
+            "Description": "Add a _C suffix to the read identifier of any chimeric reads (default: false). For instance if, @BC_UMI#READID_+1of2 is chimeric, it will become: @BC_UMI#READID_+1of2_C"
+        },
+        {
+            "Parameter": "-n",
+            "Description": "Prefix for output filenames."
+        },
+        {
+            "Parameter": "-e",
+            "Description": "Maximum edit distance to barcode (default 2)."
+        },
+        {
+            "Parameter": "-f",
+            "Description": "Maximum edit distance to primer+polyT (default 8)."
+        },
+        {
+            "Parameter": "-p",
+            "Description": "Number of threads (default: 1)."
+        },
+        {
+            "Parameter": "-x",
+            "Description": "Append flanking sequence to search for"
+        },
+        {
+            "Parameter": "-b",
+            "Description": "Append the barcode pattern to search for"
+        },
+        {
+            "Parameter": "-u",
+            "Description": "Append the UMI pattern to search for"
+        },
+        {
+            "Parameter": "-d",
+            "Description": "Predefined search schemes: 10x3v2, 10x3v3, 10x5v2, grep"
+        },
+        {
+            "Parameter": "-h",
+            "Description": "Print this usage information."
+        }
+    ]
+}

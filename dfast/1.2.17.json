@@ -1,0 +1,188 @@
+{
+    "Command": [
+        {
+            "Parameter": "-g PATH, --genome PATH",
+            "Description": "Genomic FASTA file"
+        },
+        {
+            "Parameter": "-o PATH, --out PATH",
+            "Description": "Output directory (default:OUT)"
+        },
+        {
+            "Parameter": "-c PATH, --config PATH",
+            "Description": "Configuration file (default config will be used if not specified)"
+        },
+        {
+            "Parameter": "--organism STR",
+            "Description": "Organism name"
+        },
+        {
+            "Parameter": "--strain STR",
+            "Description": "Strain name"
+        },
+        {
+            "Parameter": "--complete BOOL",
+            "Description": "Treat the query as a complete genome. Not required unless you need INSDC submission files. [t|f(=default)]"
+        },
+        {
+            "Parameter": "--use_original_name BOOL",
+            "Description": "Use original sequence names in a query FASTA file [t|f(=default)]"
+        },
+        {
+            "Parameter": "--sort_sequence BOOL",
+            "Description": "Sort sequences by length [t(=default)|f]"
+        },
+        {
+            "Parameter": "--minimum_length INT",
+            "Description": "Minimum sequence length (default:200)"
+        },
+        {
+            "Parameter": "--fix_origin",
+            "Description": "Rotate/flip the chromosome so that the dnaA gene comes first. (ONLY FOR A FINISHED GENOME)"
+        },
+        {
+            "Parameter": "--offset INT",
+            "Description": "Offset from the start codon of the dnaA gene. (for --fix_origin option, default=0)"
+        },
+        {
+            "Parameter": "--locus_tag_prefix STR",
+            "Description": "Locus tag prefix (defaut:LOCUS)"
+        },
+        {
+            "Parameter": "--step INT",
+            "Description": "Increment step of locus tag (default:10)"
+        },
+        {
+            "Parameter": "--use_separate_tags BOOL",
+            "Description": "Use separate tags according to feature types [t(=default)|f]"
+        },
+        {
+            "Parameter": "--threshold STR",
+            "Description": "Thresholds for default database search (format: \"pident,q_cov,s_cov,e_value\", default: \"0,75,75,1e-6\")"
+        },
+        {
+            "Parameter": "--database PATH",
+            "Description": "Additional reference database to be searched against prior to the default database. (format: db_path[,db_name[,pident,q_cov,s_cov,e_value]])"
+        },
+        {
+            "Parameter": "--references PATH",
+            "Description": "Reference file(s) for OrthoSearch. Use semicolons for multiple files, e.g. 'genome1.faa;genome2.gbk'"
+        },
+        {
+            "Parameter": "--aligner STR",
+            "Description": "Aligner to use [ghostx(=default)|blastp|diamond]"
+        },
+        {
+            "Parameter": "--use_prodigal",
+            "Description": "Use Prodigal to predict CDS instead of MGA"
+        },
+        {
+            "Parameter": "--use_genemarks2 STR",
+            "Description": "Use GeneMarkS2 to predict CDS instead of MGA. [auto|bact|arch]"
+        },
+        {
+            "Parameter": "--use_trnascan STR",
+            "Description": "Use tRNAscan-SE to predict tRNA instead of Aragorn. [bact|arch]"
+        },
+        {
+            "Parameter": "--use_rnammer STR",
+            "Description": "Use RNAmmer to predict rRNA instead of Barrnap. [bact|arch]"
+        },
+        {
+            "Parameter": "--gcode INT",
+            "Description": "Genetic code [11(=default),4(=Mycoplasma)]"
+        },
+        {
+            "Parameter": "--no_func_anno",
+            "Description": "Disable all functional annotation steps"
+        },
+        {
+            "Parameter": "--no_hmm",
+            "Description": "Disable HMMscan"
+        },
+        {
+            "Parameter": "--no_cdd",
+            "Description": "Disable CDDsearch"
+        },
+        {
+            "Parameter": "--no_cds",
+            "Description": "Disable CDS prediction"
+        },
+        {
+            "Parameter": "--no_rrna",
+            "Description": "Disable rRNA prediction"
+        },
+        {
+            "Parameter": "--no_trna",
+            "Description": "Disable tRNA prediction"
+        },
+        {
+            "Parameter": "--no_crispr",
+            "Description": "Disable CRISPR prediction"
+        },
+        {
+            "Parameter": "--metagenome",
+            "Description": "Set options of MGA/Prodigal for metagenome contigs"
+        },
+        {
+            "Parameter": "--gff GFF",
+            "Description": "[Preliminary implementation] Read GFF to import structural annotation. Ignores --use_original_name, --sort_sequence, --fix_origin."
+        },
+        {
+            "Parameter": "--seq_names STR",
+            "Description": "Sequence names for each sequence (for complete genome)"
+        },
+        {
+            "Parameter": "--seq_types STR",
+            "Description": "Sequence types for each sequence (chromosome/plasmid, for complete genome)"
+        },
+        {
+            "Parameter": "--seq_topologies STR",
+            "Description": "Sequence topologies for each sequence (linear/circular, for complete genome)"
+        },
+        {
+            "Parameter": "--additional_modifiers STR",
+            "Description": "Additional modifiers for source features"
+        },
+        {
+            "Parameter": "--metadata_file PATH",
+            "Description": "Path to a metadata file (optional for DDBJ submission file)"
+        },
+        {
+            "Parameter": "--center_name STR",
+            "Description": "Genome center name (optional for GenBank submission file)"
+        },
+        {
+            "Parameter": "--cpu INT",
+            "Description": "Number of CPUs to use"
+        },
+        {
+            "Parameter": "--use_locustag_as_gene_id",
+            "Description": "Use locustag as gene ID for FASTA and GFF. (Useful when providing DFAST results to other tools such as Roary)"
+        },
+        {
+            "Parameter": "--dbroot PATH",
+            "Description": "DB root directory (default:APP_ROOT/db"
+        },
+        {
+            "Parameter": "--force",
+            "Description": "Force overwriting output"
+        },
+        {
+            "Parameter": "--debug",
+            "Description": "Run in debug mode (Extra logging and retaining temporary files)"
+        },
+        {
+            "Parameter": "--show_config",
+            "Description": "Show pipeline configuration and exit"
+        },
+        {
+            "Parameter": "--version",
+            "Description": "Show program version"
+        },
+        {
+            "Parameter": "-h, --help",
+            "Description": "Show this help message"
+        }
+    ]
+}

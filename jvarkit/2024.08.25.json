@@ -1,0 +1,16 @@
+{
+    "Command": [
+        {
+            "Parameter": "--help",
+            "Description": "show this screen"
+        },
+        {
+            "Parameter": "--help-all",
+            "Description": "show all commands, including the private ones."
+        },
+        {
+            "Parameter": "--version",
+            "Description": "print version"
+        }
+    ]
+}

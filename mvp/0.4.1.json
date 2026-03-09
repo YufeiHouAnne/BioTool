@@ -1,0 +1,32 @@
+{
+    "Command": [
+        {
+            "Parameter": "infile",
+            "Description": "vcf or vcf.gz file containing mutations (default: stdin)"
+        },
+        {
+            "Parameter": "-h, --help",
+            "Description": "show this help message and exit"
+        },
+        {
+            "Parameter": "-o, --outfile OUTFILE",
+            "Description": "results table (default: stdout)"
+        },
+        {
+            "Parameter": "-r, --reference REFERENCE",
+            "Description": "reference sequence in fasta format"
+        },
+        {
+            "Parameter": "-f, --motif-file MOTIF_FILE",
+            "Description": "file containing a list of motifs to check"
+        },
+        {
+            "Parameter": "-m, --motif-list MOTIF_LIST",
+            "Description": "a comma-delimited string of motifs to check"
+        },
+        {
+            "Parameter": "-t, --sequence-type {dna,aa}",
+            "Description": "DNA or amino acid (default: dna)"
+        }
+    ]
+}

@@ -1,0 +1,48 @@
+{
+    "Command": [
+        {
+            "Parameter": "recipe_file",
+            "Description": "path to recipe file"
+        },
+        {
+            "Parameter": "-h, --help",
+            "Description": "show this help message and exit"
+        },
+        {
+            "Parameter": "-o output_dir, --outdir output_dir",
+            "Description": "output directory (default: ragout-out)"
+        },
+        {
+            "Parameter": "-s {sibelia,maf,hal}, --synteny {sibelia,maf,hal}",
+            "Description": "backend for synteny block decomposition (default: sibelia)"
+        },
+        {
+            "Parameter": "--refine",
+            "Description": "enable refinement with assembly graph (default: False)"
+        },
+        {
+            "Parameter": "--solid-scaffolds",
+            "Description": "do not break input sequences - disables chimera detection module (default: False)"
+        },
+        {
+            "Parameter": "--overwrite",
+            "Description": "overwrite results from the previous run (default: False)"
+        },
+        {
+            "Parameter": "--repeats",
+            "Description": "enable repeat resolution algorithm (default: False)"
+        },
+        {
+            "Parameter": "--debug",
+            "Description": "enable debug output (default: False)"
+        },
+        {
+            "Parameter": "-t THREADS, --threads THREADS",
+            "Description": "number of threads for synteny backend (default: 1)"
+        },
+        {
+            "Parameter": "--version",
+            "Description": "show program's version number and exit"
+        }
+    ]
+}

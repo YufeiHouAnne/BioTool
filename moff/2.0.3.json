@@ -1,0 +1,108 @@
+{
+    "Command": [
+        {
+            "Parameter": "-h",
+            "Description": "show this help message and exit"
+        },
+        {
+            "Parameter": "--help",
+            "Description": "show this help message and exit"
+        },
+        {
+            "Parameter": "--loc_in",
+            "Description": "specify the folder of the input MS2 peptide list files"
+        },
+        {
+            "Parameter": "--tsv_list",
+            "Description": "specify the mzid file as a list"
+        },
+        {
+            "Parameter": "--raw_list",
+            "Description": "specify the raw file as a list"
+        },
+        {
+            "Parameter": "--sample",
+            "Description": "specify witch replicated to use for mbr reg_exp are valid"
+        },
+        {
+            "Parameter": "--ext",
+            "Description": "specify the file extentention of the input like. Default value: txt"
+        },
+        {
+            "Parameter": "--log_label",
+            "Description": "a label name to use for the log file. Default value: moFF"
+        },
+        {
+            "Parameter": "--w_filt",
+            "Description": "width value of the filter k * mean(Dist_Malahobis). Default value: 2"
+        },
+        {
+            "Parameter": "--out_flag",
+            "Description": "if set, outliers for rt time allignment are filtered. Default value: True"
+        },
+        {
+            "Parameter": "--w_comb",
+            "Description": "if set, RT model combination is weighted using traing model errors: Default value: False"
+        },
+        {
+            "Parameter": "--tol",
+            "Description": "specify the tollerance parameter in ppm. Default value: 10"
+        },
+        {
+            "Parameter": "--xic_length",
+            "Description": "specify rt window for xic (minutes). Default value: 3"
+        },
+        {
+            "Parameter": "--rt_peak_win",
+            "Description": "specify the time windows for the peak (minutes). Default value: 1"
+        },
+        {
+            "Parameter": "--rt_peak_win_match",
+            "Description": "specify the time windows for the matched peptide peak (minutes). Default value: 1.2"
+        },
+        {
+            "Parameter": "--raw_repo",
+            "Description": "specify the raw file repository"
+        },
+        {
+            "Parameter": "--loc_out",
+            "Description": "specify the folder output"
+        },
+        {
+            "Parameter": "--rt_feat_file",
+            "Description": "specify the file that contains the features to use in the match-between-run RT prediction"
+        },
+        {
+            "Parameter": "--peptide_summary",
+            "Description": "if set, export a peptide intesity summary tab-delited file. Default value: False"
+        },
+        {
+            "Parameter": "--tag_pepsum",
+            "Description": "a tag text used for peptide summary file name (peptide_summary_intensity_ + tag + .tab ). Default value: moFF_run"
+        },
+        {
+            "Parameter": "--match_filter",
+            "Description": "If set, filtering on the matched peak is activated. Default value: False"
+        },
+        {
+            "Parameter": "--ptm_file",
+            "Description": "name of json ptm file. default file ptm_setting.json"
+        },
+        {
+            "Parameter": "--quantile_thr_filtering",
+            "Description": "quantile value used to compute the filtering threshold for the matched peak .Default value: 0.75"
+        },
+        {
+            "Parameter": "--sample_size",
+            "Description": "percentage of MS2 peptide used to estimated the threshold. Default value: 0.20"
+        },
+        {
+            "Parameter": "--mbr",
+            "Description": "select the moFF workflow: on to run mbr + apex , off to run only apex, only to run obnly mbr. Default value: on"
+        },
+        {
+            "Parameter": "--cpu",
+            "Description": "number of cpu. as default value it will detect automaticaly the CPU number in your machine."
+        }
+    ]
+}

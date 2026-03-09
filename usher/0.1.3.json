@@ -1,0 +1,72 @@
+{
+    "Command": [
+        {
+            "Parameter": "-v [ --vcf ] arg",
+            "Description": "Input VCF file (in uncompressed or gzip-compressed .gz format) [REQUIRED]"
+        },
+        {
+            "Parameter": "-t [ --tree ] arg",
+            "Description": "Input tree file"
+        },
+        {
+            "Parameter": "-d [ --outdir ] arg (=.)",
+            "Description": "Output directory to dump output and log files [DEFAULT uses current directory]"
+        },
+        {
+            "Parameter": "-i [ --load-mutation-annotated-tree ] arg",
+            "Description": "Load mutation-annotated tree object"
+        },
+        {
+            "Parameter": "-o [ --save-mutation-annotated-tree ] arg",
+            "Description": "Save output mutation-annotated tree object to the specified filename"
+        },
+        {
+            "Parameter": "-s [ --sort-before-placement-1 ]",
+            "Description": "Sort new samples based on computed parsimony score and then number of optimal placements before the actual placement [EXPERIMENTAL]."
+        },
+        {
+            "Parameter": "-S [ --sort-before-placement-2 ]",
+            "Description": "Sort new samples based on the number of optimal placements and then the parsimony score before the actual placement [EXPERIMENTAL]."
+        },
+        {
+            "Parameter": "-r [ --reverse-sort ]",
+            "Description": "Reverse the sorting order of sorting options (sort-before-placement-1 or sort-before-placement-2) [EXPERIMENTAL]"
+        },
+        {
+            "Parameter": "-c [ --collapse-tree ]",
+            "Description": "Collapse internal nodes of the input tree with no mutations and condense identical sequences in polytomies into a single node and the save the tree to file condensed-tree.nh in outdir"
+        },
+        {
+            "Parameter": "-e [ --max-uncertainty-per-sample ] arg (=1000000)",
+            "Description": "Maximum number of equally parsimonious placements allowed per sample beyond which the sample is ignored"
+        },
+        {
+            "Parameter": "-u [ --write-uncondensed-final-tree ]",
+            "Description": "Write the final tree in uncondensed format and save to file uncondensed-final-tree.nh in outdir"
+        },
+        {
+            "Parameter": "-k [ --write-subtrees-size ] arg (=0)",
+            "Description": "Write minimum set of subtrees covering the newly added samples of size equal to or larger than this value"
+        },
+        {
+            "Parameter": "-p [ --write-parsimony-scores-per-node ]",
+            "Description": "Write the parsimony scores for adding new samples at each existing node in the tree without modifying the tree in a file names parsimony-scores.tsv in outdir"
+        },
+        {
+            "Parameter": "-M [ --multiple-placements ] arg (=1)",
+            "Description": "Create a new tree up to this limit for each possibility of parsimony-optimal placement"
+        },
+        {
+            "Parameter": "-l [ --retain-input-branch-lengths ]",
+            "Description": "Retain the branch lengths from the input tree in out newick files instead of using number of mutations for the branch lengths."
+        },
+        {
+            "Parameter": "-T [ --threads ] arg (=160)",
+            "Description": "Number of threads to use when possible [DEFAULT uses all available cores, 160 detected on this machine]"
+        },
+        {
+            "Parameter": "-h [ --help ]",
+            "Description": "Print help messages"
+        }
+    ]
+}

@@ -1,0 +1,32 @@
+{
+    "Command": [
+        {
+            "Parameter": "input",
+            "Description": "alignment file and dir to write results"
+        },
+        {
+            "Parameter": "-h, --help",
+            "Description": "show this help message and exit"
+        },
+        {
+            "Parameter": "--verbose, --no-verbose",
+            "Description": "show varvamp console output"
+        },
+        {
+            "Parameter": "-v, --version",
+            "Description": "show program's version number and exit"
+        },
+        {
+            "Parameter": "single",
+            "Description": "design primers for single amplicons"
+        },
+        {
+            "Parameter": "tiled",
+            "Description": "design primers for whole genome sequencing"
+        },
+        {
+            "Parameter": "qpcr",
+            "Description": "design qPCR primers"
+        }
+    ]
+}

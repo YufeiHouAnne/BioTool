@@ -1,0 +1,200 @@
+{
+    "Command": [
+        {
+            "Parameter": "--kernel-config=FILE",
+            "Description": "Optionally give a path to a custom JSON kernel config path. Use this to override pattern if you do not want to use one of the preset patterns."
+        },
+        {
+            "Parameter": "--pattern=loops",
+            "Description": "Which pattern to detect. This will use preset configurations for the given pattern. Possible values are: loops, borders, hairpins and centromeres. [default: loops]"
+        },
+        {
+            "Parameter": "--pearson=auto",
+            "Description": "Pearson correlation threshold when detecting patterns in the contact map. Lower values leads to potentially more detections, but more false positives. [default: auto]"
+        },
+        {
+            "Parameter": "--win-size=auto",
+            "Description": "Window size (width), in pixels, to use for the kernel when computing correlations. The pattern kernel will be resized to match this size. Linear linear interpolation is used to fill between pixels. If not specified, the default kernel size will be used instead. [default: auto]"
+        },
+        {
+            "Parameter": "--iterations=auto",
+            "Description": "How many iterations to perform after the first template-based pass. [default: 1]"
+        },
+        {
+            "Parameter": "--win-fmt={json,npy}",
+            "Description": "File format used to store individual windows around each pattern. Window order matches patterns inside the associated text file. Possible formats are json and npy. [default: json]"
+        },
+        {
+            "Parameter": "--force-norm",
+            "Description": "Re-compute matrix normalization (balancing) and overwrite weights present in the cool files instead of reusing them."
+        },
+        {
+            "Parameter": "--subsample=no",
+            "Description": "If greater than 1, subsample INT contacts from the matrix. If between 0 and 1, subsample a proportion of contacts instead. Useful when comparing matrices with different coverages. [default: no]"
+        },
+        {
+            "Parameter": "--inter",
+            "Description": "Enable to consider interchromosomal contacts. Warning: Experimental feature with high memory consumption, only use with small matrices."
+        },
+        {
+            "Parameter": "--tsvd",
+            "Description": "Enable kernel factorisation via truncated svd. Accelerates detection, at the cost of slight inaccuracies. Singular matrices are truncated to retain 99.9% of the information in the kernel."
+        },
+        {
+            "Parameter": "--smooth-trend",
+            "Description": "Use isotonic regression when detrending to reduce noise at long ranges. Do not enable this for circular genomes."
+        },
+        {
+            "Parameter": "--n-mads=5",
+            "Description": "Maximum number of median absolute deviations below the median of the bin sums distribution allowed to consider detectable bins. [default: 5]"
+        },
+        {
+            "Parameter": "--min-dist=0",
+            "Description": "Minimum distance from the diagonal (in base pairs). at which detection should operate. [default: auto]"
+        },
+        {
+            "Parameter": "--max-dist=auto",
+            "Description": "Maximum distance from the diagonal (in base pairs) for detection. [default: auto]"
+        },
+        {
+            "Parameter": "--no-plotting",
+            "Description": "Disable generation of pileup plots."
+        },
+        {
+            "Parameter": "--min-separation=auto",
+            "Description": "Minimum distance required between patterns, in basepairs. If two patterns are closer than this distance in both axes, the one with the lowest score is discarded. [default: auto]"
+        },
+        {
+            "Parameter": "--dump=DIR",
+            "Description": "Directory where to save matrix dumps during processing and detection. Each dump is saved as a compressed npz of a sparse matrix and can be loaded using scipy.sparse.load_npz."
+        },
+        {
+            "Parameter": "--threads=1",
+            "Description": "Number of CPUs to use in parallel. [default: 1]"
+        },
+        {
+            "Parameter": "--perc-zero=auto",
+            "Description": "Maximum percentage of empty (0) pixels in windows allowed to report patterns. [default: auto]"
+        },
+        {
+            "Parameter": "--perc-undetected=auto",
+            "Description": "Maximum percentage of non-detectable pixels (nan) in windows allowed to report patterns. [default: auto]"
+        },
+        {
+            "Parameter": "contact_map",
+            "Description": "The Hi-C contact map to detect patterns on, in bedgraph2d or cool format."
+        },
+        {
+            "Parameter": "prefix",
+            "Description": "Common path prefix used to generate output files. Extensions will be added for each file."
+        },
+        {
+            "Parameter": "--preset loops",
+            "Description": "Generate a preset config for the given pattern. Preset configs available are \"loops\" and \"borders\". [default: loops]"
+        },
+        {
+            "Parameter": "--click contact_map",
+            "Description": "Show input contact map and uses double clicks from user to build the kernel. Warning: memory-heavy, reserve for small genomes or subsetted matrices."
+        },
+        {
+            "Parameter": "bed2d",
+            "Description": "Tab-separated text files with columns chrom1, start1 end1, chrom2, start2, end2. Each line correspond to a pair of positions (i.e. a position in the matrix)."
+        },
+        {
+            "Parameter": "-h, --help",
+            "Description": "Display this help message."
+        },
+        {
+            "Parameter": "--version",
+            "Description": "Display the program's current version."
+        },
+        {
+            "Parameter": "-F, --force-norm",
+            "Description": "Re-compute matrix normalization (balancing) and overwrite weights present in the cool files instead of reusing them."
+        },
+        {
+            "Parameter": "-I, --inter",
+            "Description": "Enable to consider interchromosomal contacts. Warning: Experimental feature with high memory consumption, only use with small matrices."
+        },
+        {
+            "Parameter": "-m, --min-dist=auto",
+            "Description": "Minimum distance from the diagonal (in base pairs). at which detection should operate. [default: auto]"
+        },
+        {
+            "Parameter": "-M, --max-dist=auto",
+            "Description": "Maximum distance from the diagonal (in base pairs) for detection. [default: auto]"
+        },
+        {
+            "Parameter": "-P, --pattern=loops",
+            "Description": "Which pattern to detect. This will use preset configurations for the given pattern. Possible values are: loops, borders, hairpins and centromeres. [default: loops]"
+        },
+        {
+            "Parameter": "-p, --pearson=auto",
+            "Description": "Pearson correlation threshold when detecting patterns in the contact map. Lower values leads to potentially more detections, but more false positives. [default: auto]"
+        },
+        {
+            "Parameter": "-s, --subsample=INT",
+            "Description": "If greater than 1, subsample INT contacts from the matrix. If between 0 and 1, subsample a proportion of contacts instead. Useful when comparing matrices with different coverages. [default: no]"
+        },
+        {
+            "Parameter": "-t, --threads=1",
+            "Description": "Number of CPUs to use in parallel. [default: 1]"
+        },
+        {
+            "Parameter": "-u, --perc-undetected=auto",
+            "Description": "Maximum percentage of non-detectable pixels (nan) in windows allowed to report patterns. [default: auto]"
+        },
+        {
+            "Parameter": "-z, --perc-zero=auto",
+            "Description": "Maximum percentage of empty (0) pixels in windows allowed to report patterns. [default: auto]"
+        },
+        {
+            "Parameter": "-d, --dump=DIR",
+            "Description": "Directory where to save matrix dumps during processing and detection. Each dump is saved as a compressed npz of a sparse matrix and can be loaded using scipy.sparse.load_npz."
+        },
+        {
+            "Parameter": "-i, --iterations=auto",
+            "Description": "How many iterations to perform after the first template-based pass. [default: 1]"
+        },
+        {
+            "Parameter": "-k, --kernel-config=FILE",
+            "Description": "Optionally give a path to a custom JSON kernel config path. Use this to override pattern if you do not want to use one of the preset patterns."
+        },
+        {
+            "Parameter": "-n, --no-plotting",
+            "Description": "Disable generation of pileup plots."
+        },
+        {
+            "Parameter": "-N, --n-mads=5",
+            "Description": "Maximum number of median absolute deviations below the median of the bin sums distribution allowed to consider detectable bins. [default: 5]"
+        },
+        {
+            "Parameter": "-S, --min-separation=auto",
+            "Description": "Minimum distance required between patterns, in basepairs. If two patterns are closer than this distance in both axes, the one with the lowest score is discarded. [default: auto]"
+        },
+        {
+            "Parameter": "-T, --smooth-trend",
+            "Description": "Use isotonic regression when detrending to reduce noise at long ranges. Do not enable this for circular genomes."
+        },
+        {
+            "Parameter": "-V, --tsvd",
+            "Description": "Enable kernel factorisation via truncated svd. Accelerates detection, at the cost of slight inaccuracies. Singular matrices are truncated to retain 99.9% of the information in the kernel."
+        },
+        {
+            "Parameter": "-w, --win-fmt={json,npy}",
+            "Description": "File format used to store individual windows around each pattern. Window order matches patterns inside the associated text file. Possible formats are json and npy. [default: json]"
+        },
+        {
+            "Parameter": "-W, --win-size=auto",
+            "Description": "Window size (width), in pixels, to use for the kernel when computing correlations. The pattern kernel will be resized to match this size. Linear linear interpolation is used to fill between pixels. If not specified, the default kernel size will be used instead. [default: auto]"
+        },
+        {
+            "Parameter": "-e, --preset=loops",
+            "Description": "Generate a preset config for the given pattern. Preset configs available are \"loops\" and \"borders\". [default: loops]"
+        },
+        {
+            "Parameter": "-c, --click contact_map",
+            "Description": "Show input contact map and uses double clicks from user to build the kernel. Warning: memory-heavy, reserve for small genomes or subsetted matrices."
+        }
+    ]
+}

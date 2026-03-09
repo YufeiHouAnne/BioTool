@@ -1,0 +1,88 @@
+{
+    "Command": [
+        {
+            "Parameter": "-h",
+            "Description": "Show this help message and exit"
+        },
+        {
+            "Parameter": "--help",
+            "Description": "Show this help message and exit"
+        },
+        {
+            "Parameter": "--help_all",
+            "Description": "Show a help message with all program options"
+        },
+        {
+            "Parameter": "--version",
+            "Description": "Show Unicycler's version number"
+        },
+        {
+            "Parameter": "-1 SHORT1",
+            "Description": "FASTQ file of first short reads in each pair"
+        },
+        {
+            "Parameter": "--short1 SHORT1",
+            "Description": "FASTQ file of first short reads in each pair"
+        },
+        {
+            "Parameter": "-2 SHORT2",
+            "Description": "FASTQ file of second short reads in each pair"
+        },
+        {
+            "Parameter": "--short2 SHORT2",
+            "Description": "FASTQ file of second short reads in each pair"
+        },
+        {
+            "Parameter": "-s UNPAIRED",
+            "Description": "FASTQ file of unpaired short reads"
+        },
+        {
+            "Parameter": "--unpaired UNPAIRED",
+            "Description": "FASTQ file of unpaired short reads"
+        },
+        {
+            "Parameter": "-l LONG",
+            "Description": "FASTQ or FASTA file of long reads"
+        },
+        {
+            "Parameter": "--long LONG",
+            "Description": "FASTQ or FASTA file of long reads"
+        },
+        {
+            "Parameter": "-o OUT",
+            "Description": "Output directory (required)"
+        },
+        {
+            "Parameter": "--out OUT",
+            "Description": "Output directory (required)"
+        },
+        {
+            "Parameter": "--verbosity VERBOSITY",
+            "Description": "Level of stdout and log file information (default: 1)\n  0 = no stdout, 1 = basic progress indicators,\n  2 = extra info, 3 = debugging info"
+        },
+        {
+            "Parameter": "--min_fasta_length MIN_FASTA_LENGTH",
+            "Description": "Exclude contigs from the FASTA file which are\nshorter than this length (default: 100)"
+        },
+        {
+            "Parameter": "--keep KEEP",
+            "Description": "Level of file retention (default: 1)\n  0 = only keep final files: assembly (FASTA,\n  GFA and log),\n  1 = also save graphs at main checkpoints,\n  2 = also keep SAM (enables fast rerun in different mode),\n  3 = keep all temp files and save all graphs (for debugging)"
+        },
+        {
+            "Parameter": "-t THREADS",
+            "Description": "Number of threads used (default: 8)"
+        },
+        {
+            "Parameter": "--threads THREADS",
+            "Description": "Number of threads used (default: 8)"
+        },
+        {
+            "Parameter": "--mode {conservative,normal,bold}",
+            "Description": "Bridging mode (default: normal)\n  conservative = smaller contigs, lowest misassembly\n                 rate\n  normal = moderate contig size and misassembly rate\n  bold = longest contigs, higher misassembly rate"
+        },
+        {
+            "Parameter": "--linear_seqs LINEAR_SEQS",
+            "Description": "The expected number of linear (i.e. non-circular)\nsequences in the underlying sequence (default: 0)"
+        }
+    ]
+}

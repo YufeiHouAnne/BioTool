@@ -1,0 +1,64 @@
+{
+    "Command": [
+        {
+            "Parameter": "<sequences>",
+            "Description": "input file in FASTA/FASTQ format (can be compressed with gzip) containing sequences used for correction"
+        },
+        {
+            "Parameter": "<overlaps>",
+            "Description": "input file in MHAP/PAF/SAM format (can be compressed with gzip) containing overlaps between sequences and target sequences"
+        },
+        {
+            "Parameter": "<target sequences>",
+            "Description": "input file in FASTA/FASTQ format (can be compressed with gzip) containing sequences which will be corrected"
+        },
+        {
+            "Parameter": "-u, --include-unpolished",
+            "Description": "output unpolished target sequences"
+        },
+        {
+            "Parameter": "-f, --fragment-correction",
+            "Description": "perform fragment correction instead of contig polishing (overlaps file should contain dual/self overlaps!)"
+        },
+        {
+            "Parameter": "-w, --window-length <int>",
+            "Description": "default: 500 size of window on which POA is performed"
+        },
+        {
+            "Parameter": "-q, --quality-threshold <float>",
+            "Description": "default: 10.0 threshold for average base quality of windows used in POA"
+        },
+        {
+            "Parameter": "-e, --error-threshold <float>",
+            "Description": "default: 0.3 maximum allowed error rate used for filtering overlaps"
+        },
+        {
+            "Parameter": "--no-trimming",
+            "Description": "disables consensus trimming at window ends"
+        },
+        {
+            "Parameter": "-m, --match <int>",
+            "Description": "default: 3 score for matching bases"
+        },
+        {
+            "Parameter": "-x, --mismatch <int>",
+            "Description": "default: -5 score for mismatching bases"
+        },
+        {
+            "Parameter": "-g, --gap <int>",
+            "Description": "default: -4 gap penalty (must be negative)"
+        },
+        {
+            "Parameter": "-t, --threads <int>",
+            "Description": "default: 1 number of threads"
+        },
+        {
+            "Parameter": "--version",
+            "Description": "prints the version number"
+        },
+        {
+            "Parameter": "-h, --help",
+            "Description": "prints the usage"
+        }
+    ]
+}

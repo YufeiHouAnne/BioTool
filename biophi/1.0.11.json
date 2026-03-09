@@ -1,0 +1,20 @@
+{
+    "Command": [
+        {
+            "Parameter": "--help",
+            "Description": "Show this message and exit."
+        },
+        {
+            "Parameter": "oasis",
+            "Description": "OASis: Antibody humanness evaluation using 9-mer peptide search."
+        },
+        {
+            "Parameter": "sapiens",
+            "Description": "Sapiens: Antibody humanization using deep learning."
+        },
+        {
+            "Parameter": "web",
+            "Description": "Run the BioPhi web interface in simplified mode (without a..."
+        }
+    ]
+}

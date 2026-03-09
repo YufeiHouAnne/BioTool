@@ -1,0 +1,28 @@
+{
+    "Command": [
+        {
+            "Parameter": "bloom",
+            "Description": "Creates a bloom filter from a sequence file or cortex graph. (fastq..."
+        },
+        {
+            "Parameter": "build",
+            "Description": ""
+        },
+        {
+            "Parameter": "delete",
+            "Description": ""
+        },
+        {
+            "Parameter": "insert",
+            "Description": "Inserts a bloom filter into the graph          e.g. bigsi insert E..."
+        },
+        {
+            "Parameter": "merge",
+            "Description": ""
+        },
+        {
+            "Parameter": "search",
+            "Description": ""
+        }
+    ]
+}

@@ -1,0 +1,24 @@
+{
+    "Command": [
+        {
+            "Parameter": "-c",
+            "Description": "To use MAX COMPRESION MODE. Default is FAST MODE."
+        },
+        {
+            "Parameter": "-k <length>",
+            "Description": "Base sequence context length. Default is 7 (max 13)."
+        },
+        {
+            "Parameter": "-l <lenght>",
+            "Description": "Length of the DNA sequence context. Default is 6."
+        },
+        {
+            "Parameter": "-t <num>",
+            "Description": "Maximum number of threads allowed to use by the compressor. Default is 8."
+        },
+        {
+            "Parameter": "-d",
+            "Description": "To decompress."
+        }
+    ]
+}

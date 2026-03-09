@@ -1,0 +1,160 @@
+{
+    "Command": [
+        {
+            "Parameter": "-t [ --tree ] arg",
+            "Description": "Guide tree (Newick format): required for [1]; optional for [3]."
+        },
+        {
+            "Parameter": "-i [ --sequences ] arg",
+            "Description": "Unaligned sequences file (FASTA format): required for [1] and [3]."
+        },
+        {
+            "Parameter": "-a [ --alignment ] arg",
+            "Description": "Backbone alignments (FASTA format): required for [3]."
+        },
+        {
+            "Parameter": "-f [ --files ] arg",
+            "Description": "Directory containing all MSA files. MSA files (FASTA format): required for [2]."
+        },
+        {
+            "Parameter": "-o [ --output ] arg",
+            "Description": "Output file name (required)."
+        },
+        {
+            "Parameter": "-d [ --temp-dir ] arg",
+            "Description": "Directory for storing temporary files."
+        },
+        {
+            "Parameter": "-k [ --keep-temp ]",
+            "Description": "Keep the temporary directory."
+        },
+        {
+            "Parameter": "-c [ --compress ]",
+            "Description": "Write output files in compressed (.gz) format"
+        },
+        {
+            "Parameter": "--overwrite",
+            "Description": "Force overwriting the output file."
+        },
+        {
+            "Parameter": "-C [ --cpu ] arg",
+            "Description": "Number of CPU cores. Default: all available cores."
+        },
+        {
+            "Parameter": "-G [ --gpu ] arg",
+            "Description": "Number of GPUs. Default: all available GPUs."
+        },
+        {
+            "Parameter": "--gpu-index arg",
+            "Description": "Specify the GPU to be used, separated by commas. Ex. 0,2,3"
+        },
+        {
+            "Parameter": "--cpu-only",
+            "Description": "Run the program only on CPU."
+        },
+        {
+            "Parameter": "--type arg",
+            "Description": "Data type. n: nucleotide, p: protein. Will be automatically inferred if not provided."
+        },
+        {
+            "Parameter": "-m [ --max-subtree ] arg",
+            "Description": "Maximum number of leaves in a subtree."
+        },
+        {
+            "Parameter": "-r [ --remove-gappy ] arg (=0.949999988)",
+            "Description": "Threshold for removing gappy columns. Set to 1 to disable this feature."
+        },
+        {
+            "Parameter": "-w [ --wildcard ]",
+            "Description": "Treat unknown or ambiguous bases as wildcards and align them to usual letters."
+        },
+        {
+            "Parameter": "--rooted",
+            "Description": "Keep the original tree root (disable automatic re-rooting for parallelism)"
+        },
+        {
+            "Parameter": "--prune",
+            "Description": "Prune the input guide tree based on the presence of unaligned sequences."
+        },
+        {
+            "Parameter": "--write-prune",
+            "Description": "Write the pruned tree to the output directory."
+        },
+        {
+            "Parameter": "--length-deviation arg",
+            "Description": "Sequences whose lengths deviate from the median by more than the specified fraction will be deferred or excluded."
+        },
+        {
+            "Parameter": "--max-ambig arg (=0.100000001)",
+            "Description": "Sequences with an ambiguous character proportion exceeding the specified threshold will be deferred or excluded."
+        },
+        {
+            "Parameter": "--max-len arg",
+            "Description": "Sequences longer than max-len will be deferred or excluded."
+        },
+        {
+            "Parameter": "--min-len arg",
+            "Description": "Sequences shorter than min-len will be deferred or excluded."
+        },
+        {
+            "Parameter": "--filter",
+            "Description": "Exclude sequences with high ambiguity or length deviation."
+        },
+        {
+            "Parameter": "--write-filtered",
+            "Description": "Write the filtered sequences in FASTA format to the output directory."
+        },
+        {
+            "Parameter": "--match arg (=18)",
+            "Description": "Match score."
+        },
+        {
+            "Parameter": "--mismatch arg (=-8)",
+            "Description": "Mismatch penalty for transversions."
+        },
+        {
+            "Parameter": "--transition arg (=-4)",
+            "Description": "Score for transitions."
+        },
+        {
+            "Parameter": "--gap-open arg (=-50)",
+            "Description": "Gap-Open penalty."
+        },
+        {
+            "Parameter": "--gap-extend arg (=-5)",
+            "Description": "Gap-Extend penalty."
+        },
+        {
+            "Parameter": "--gap-ends arg",
+            "Description": "Gap penalty at ends, default set to the same as the gap extension penalty."
+        },
+        {
+            "Parameter": "--xdrop arg (=600)",
+            "Description": "X-drop value (scale). The actual X-drop will be multiplied by the gap-extend penalty."
+        },
+        {
+            "Parameter": "-x [ --matrix ] arg",
+            "Description": "Use a user-defined substitution matrix (only for nucleotide)."
+        },
+        {
+            "Parameter": "-b [ --blosum ] arg (=62)",
+            "Description": "BLOSUM matrix to use for protein sequences: 45, 62, or 80."
+        },
+        {
+            "Parameter": "--check",
+            "Description": "Check the final alignment. Sequences with no legal alignment will be displayed."
+        },
+        {
+            "Parameter": "-v [ --verbose ]",
+            "Description": "Print out every detail process."
+        },
+        {
+            "Parameter": "-h [ --help ]",
+            "Description": "Print help messages."
+        },
+        {
+            "Parameter": "-V [ --version ]",
+            "Description": "Show program version."
+        }
+    ]
+}

@@ -1,0 +1,16 @@
+{
+    "Command": [
+        {
+            "Parameter": "tigmint",
+            "Description": "The main command to run Tigmint."
+        },
+        {
+            "Parameter": "draft",
+            "Description": "Path to the draft assembly file."
+        },
+        {
+            "Parameter": "reads",
+            "Description": "Path to the linked or long reads file."
+        }
+    ]
+}

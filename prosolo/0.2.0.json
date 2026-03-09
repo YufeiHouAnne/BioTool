@@ -1,0 +1,36 @@
+{
+    "Command": [
+        {
+            "Parameter": "-h, --help",
+            "Description": "Prints help information"
+        },
+        {
+            "Parameter": "-V, --version",
+            "Description": "Prints version information"
+        },
+        {
+            "Parameter": "-v",
+            "Description": "Provide verbose output."
+        },
+        {
+            "Parameter": "control-fdr",
+            "Description": "Print thresholds for controlling the FDR at different levels."
+        },
+        {
+            "Parameter": "estimate-fdr",
+            "Description": "Estimate the expected false discovery rate for mutation events. Prints an annotated BCF to STDOUT."
+        },
+        {
+            "Parameter": "estimate-mutation-rate",
+            "Description": "Estimate the effective mutation rate of a tumor sample from a VCF/BCF with candidate variants from STDIN."
+        },
+        {
+            "Parameter": "help",
+            "Description": "Prints this message or the help of the given subcommand(s)"
+        },
+        {
+            "Parameter": "single-cell-bulk",
+            "Description": "Call somatic and germline variants from a single cell-bulk sample pair and a VCF/BCF with candidate variants."
+        }
+    ]
+}

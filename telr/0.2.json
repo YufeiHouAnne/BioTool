@@ -1,0 +1,132 @@
+{
+    "Command": [
+        {
+            "Parameter": "-i READS",
+            "Description": "reads in fasta/fastq format or read alignments in bam format"
+        },
+        {
+            "Parameter": "--reads READS",
+            "Description": "reads in fasta/fastq format or read alignments in bam format"
+        },
+        {
+            "Parameter": "-r REFERENCE",
+            "Description": "reference genome in fasta format"
+        },
+        {
+            "Parameter": "--reference REFERENCE",
+            "Description": "reference genome in fasta format"
+        },
+        {
+            "Parameter": "-l LIBRARY",
+            "Description": "TE consensus sequences in fasta format"
+        },
+        {
+            "Parameter": "--library LIBRARY",
+            "Description": "TE consensus sequences in fasta format"
+        },
+        {
+            "Parameter": "-h",
+            "Description": "show this help message and exit"
+        },
+        {
+            "Parameter": "--help",
+            "Description": "show this help message and exit"
+        },
+        {
+            "Parameter": "--aligner ALIGNER",
+            "Description": "choose method for read alignment, please provide 'nglmr' or 'minimap2' (default = 'nglmr')"
+        },
+        {
+            "Parameter": "--assembler ASSEMBLER",
+            "Description": "Choose the method to be used for local contig assembly step, please provide 'wtdbg2' or 'flye' (default = 'wtdbg2')"
+        },
+        {
+            "Parameter": "--polisher POLISHER",
+            "Description": "Choose the method to be used for local contig polishing step, please provide 'wtdbg2' or 'flye' (default = 'wtdbg2')"
+        },
+        {
+            "Parameter": "-x PRESETS",
+            "Description": "parameter presets for different sequencing technologies, please provide 'pacbio' or 'ont' (default = 'pacbio')"
+        },
+        {
+            "Parameter": "--presets PRESETS",
+            "Description": "parameter presets for different sequencing technologies, please provide 'pacbio' or 'ont' (default = 'pacbio')"
+        },
+        {
+            "Parameter": "-p POLISH_ITERATIONS",
+            "Description": "iterations of contig polishing (default = 1)"
+        },
+        {
+            "Parameter": "--polish_iterations POLISH_ITERATIONS",
+            "Description": "iterations of contig polishing (default = 1)"
+        },
+        {
+            "Parameter": "-o OUT",
+            "Description": "directory to output data (default = '.')"
+        },
+        {
+            "Parameter": "--out OUT",
+            "Description": "directory to output data (default = '.')"
+        },
+        {
+            "Parameter": "-t THREAD",
+            "Description": "max cpu threads to use (default = '1')"
+        },
+        {
+            "Parameter": "--thread THREAD",
+            "Description": "max cpu threads to use (default = '1')"
+        },
+        {
+            "Parameter": "-g GAP",
+            "Description": "max gap size for flanking sequence alignment (default = '20')"
+        },
+        {
+            "Parameter": "--gap GAP",
+            "Description": "max gap size for flanking sequence alignment (default = '20')"
+        },
+        {
+            "Parameter": "-v OVERLAP",
+            "Description": "max overlap size for flanking sequence alignment (default = '20')"
+        },
+        {
+            "Parameter": "--overlap OVERLAP",
+            "Description": "max overlap size for flanking sequence alignment (default = '20')"
+        },
+        {
+            "Parameter": "--flank_len FLANK_LEN",
+            "Description": "flanking sequence length (default = '500')"
+        },
+        {
+            "Parameter": "--af_flank_interval AF_FLANK_INTERVAL",
+            "Description": "5' and 3'flanking sequence interval size used for allele frequency estimation (default = '100')"
+        },
+        {
+            "Parameter": "--af_flank_offset AF_FLANK_OFFSET",
+            "Description": "5' and 3' flanking sequence offset size used for allele frequency estimation (default = '200')"
+        },
+        {
+            "Parameter": "--af_te_interval AF_TE_INTERVAL",
+            "Description": "5' and 3' te sequence interval size used for allele frequency estimation (default: whole te locus)"
+        },
+        {
+            "Parameter": "--af_te_offset AF_TE_OFFSET",
+            "Description": "5' and 3' te sequence offset size used for allele frequency estimation (default: '0')"
+        },
+        {
+            "Parameter": "--different_contig_name",
+            "Description": "If provided then TELR does not require the contig name to match before and after annotation liftover (default: require contig name to be the same before and after liftover)"
+        },
+        {
+            "Parameter": "--minimap2_family",
+            "Description": "If provided then minimap2 will be used to annotate TE families in the assembled contigs (default: use repeatmasker for contig TE annotation)"
+        },
+        {
+            "Parameter": "-k",
+            "Description": "If provided then all intermediate files will be kept (default: remove intermediate files)"
+        },
+        {
+            "Parameter": "--keep_files",
+            "Description": "If provided then all intermediate files will be kept (default: remove intermediate files)"
+        }
+    ]
+}

@@ -1,0 +1,20 @@
+{
+    "Command": [
+        {
+            "Parameter": "-h(elp)",
+            "Description": "Detailed help"
+        },
+        {
+            "Parameter": "-name <database name>",
+            "Description": "The name of the database to create."
+        },
+        {
+            "Parameter": "-dir <directory>",
+            "Description": "The name of a directory containing fasta files to be processed. The files are recognized by their suffix. Only *.fa and *.fasta files are processed."
+        },
+        {
+            "Parameter": "-batch <file>",
+            "Description": "The name of a file which contains the names of fasta files to process. The files names are listed one per line and should be fully qualified."
+        }
+    ]
+}

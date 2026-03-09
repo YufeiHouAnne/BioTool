@@ -1,0 +1,36 @@
+{
+    "Command": [
+        {
+            "Parameter": "-i",
+            "Description": "reads file"
+        },
+        {
+            "Parameter": "-f",
+            "Description": "reads file, if paired end"
+        },
+        {
+            "Parameter": "-o",
+            "Description": "the output file"
+        },
+        {
+            "Parameter": "-d",
+            "Description": "number of allowed mismatch"
+        },
+        {
+            "Parameter": "-k",
+            "Description": "the file to store values of k"
+        },
+        {
+            "Parameter": "-r",
+            "Description": "remove duplicates on reverse-complement strand"
+        },
+        {
+            "Parameter": "-t",
+            "Description": "the number of threads"
+        },
+        {
+            "Parameter": "-h",
+            "Description": "print help message"
+        }
+    ]
+}

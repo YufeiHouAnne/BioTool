@@ -1,0 +1,92 @@
+{
+    "Command": [
+        {
+            "Parameter": "-v|--version",
+            "Description": "Current Version."
+        },
+        {
+            "Parameter": "-h",
+            "Description": "Show the help file."
+        },
+        {
+            "Parameter": "--index [file]",
+            "Description": "Generate an index from the specified fasta file."
+        },
+        {
+            "Parameter": "--index_folder [folder]",
+            "Description": "Set the folder that stores the genome indexes. If this option is not set, the indexes would be stores in the same folder of genome (input fasta file)."
+        },
+        {
+            "Parameter": "--search [file/folder]",
+            "Description": "Search in the specified genome. If the indexes of this genome are built without \"--index_folder\", please provide the path to the fasta file of genome (index files should be in the same folder). Otherwise please provide the path to the index folder (set by \"--index_folder\" during indexing)."
+        },
+        {
+            "Parameter": "--fast",
+            "Description": "Set bitmapperBS in fast mode (default). This option is only available in paired-end mode."
+        },
+        {
+            "Parameter": "--sensitive",
+            "Description": "Set bitmapperBS in sensitive mode. This option is only available in paired-end mode."
+        },
+        {
+            "Parameter": "--seq [file]",
+            "Description": "Input sequences in fastq/fastq.gz format [file]. This option is used for single-end reads."
+        },
+        {
+            "Parameter": "--seq1 [file]",
+            "Description": "Input sequences in fastq/fastq.gz format [file] (First file). Use this option to indicate the first file of paired-end reads."
+        },
+        {
+            "Parameter": "--seq2 [file]",
+            "Description": "Input sequences in fastq/fastq.gz format [file] (Second file). Use this option to indicate the second file of paired-end reads."
+        },
+        {
+            "Parameter": "-o [file]",
+            "Description": "Output of the mapped sequences in SAM or BAM format. The default is \"stdout\" (standard output) in SAM format."
+        },
+        {
+            "Parameter": "--sam",
+            "Description": "Output mapping results in SAM format (default)."
+        },
+        {
+            "Parameter": "--bam",
+            "Description": "Output mapping results in BAM format."
+        },
+        {
+            "Parameter": "--methy_out",
+            "Description": "Output the intermediate methylation result files, instead of SAM or BAM files."
+        },
+        {
+            "Parameter": "-e [float]",
+            "Description": "Set the edit distance rate of read length. This value is between 0 and 1 (default: 0.08 = 8% of read length)."
+        },
+        {
+            "Parameter": "--min [int]",
+            "Description": "Min observed template length between a pair of end sequences (default: 0)."
+        },
+        {
+            "Parameter": "--max [int]",
+            "Description": "Max observed template length between a pair of end sequences (default: 500)."
+        },
+        {
+            "Parameter": "--threads, -t [int]",
+            "Description": "Set the number of CPU threads (default: 1)."
+        },
+        {
+            "Parameter": "--pbat",
+            "Description": "Mapping the BS-seq from pbat protocol."
+        },
+        {
+            "Parameter": "--unmapped_out",
+            "Description": "Report unmapped reads."
+        },
+        {
+            "Parameter": "--ambiguous_out",
+            "Description": "Random report one of hit of each ambiguous mapped read."
+        },
+        {
+            "Parameter": "--mapstats",
+            "Description": "Output the statistical information of read alignment into file named \"OUTPUT_FILE.mapstats\", where \"OUTPUT_FILE\" is the name of output SAM or BAM file (defined by the option \"-o\")."
+        }
+    ]
+}

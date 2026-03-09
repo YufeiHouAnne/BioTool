@@ -1,0 +1,360 @@
+{
+    "Command": [
+        {
+            "Parameter": "-x",
+            "Description": "Index filename prefix (minus trailing .X.ht2)."
+        },
+        {
+            "Parameter": "-1",
+            "Description": "Files with #1 mates, paired with files in <m2>. Could be gzip'ed (extension: .gz) or bzip2'ed (extension: .bz2)."
+        },
+        {
+            "Parameter": "-2",
+            "Description": "Files with #2 mates, paired with files in <m1>. Could be gzip'ed (extension: .gz) or bzip2'ed (extension: .bz2)."
+        },
+        {
+            "Parameter": "-U",
+            "Description": "Files with unpaired reads. Could be gzip'ed (extension: .gz) or bzip2'ed (extension: .bz2)."
+        },
+        {
+            "Parameter": "--sra-acc",
+            "Description": "Comma-separated list of SRA accession numbers, e.g. --sra-acc SRR353653,SRR353654."
+        },
+        {
+            "Parameter": "-S",
+            "Description": "File for SAM output (default: stdout)"
+        },
+        {
+            "Parameter": "-q",
+            "Description": "query input files are FASTQ .fq/.fastq (default)"
+        },
+        {
+            "Parameter": "--qseq",
+            "Description": "query input files are in Illumina's qseq format"
+        },
+        {
+            "Parameter": "-f",
+            "Description": "query input files are (multi-)FASTA .fa/.mfa"
+        },
+        {
+            "Parameter": "-r",
+            "Description": "query input files are raw one-sequence-per-line"
+        },
+        {
+            "Parameter": "-c",
+            "Description": "<m1>, <m2>, <r> are sequences themselves, not files"
+        },
+        {
+            "Parameter": "-s/--skip",
+            "Description": "skip the first <int> reads/pairs in the input (none)"
+        },
+        {
+            "Parameter": "-u/--upto",
+            "Description": "stop after first <int> reads/pairs (no limit)"
+        },
+        {
+            "Parameter": "-5/--trim5",
+            "Description": "trim <int> bases from 5'/left end of reads (0)"
+        },
+        {
+            "Parameter": "-3/--trim3",
+            "Description": "trim <int> bases from 3'/right end of reads (0)"
+        },
+        {
+            "Parameter": "--phred33",
+            "Description": "qualities are Phred+33 (default)"
+        },
+        {
+            "Parameter": "--phred64",
+            "Description": "qualities are Phred+64"
+        },
+        {
+            "Parameter": "--int-quals",
+            "Description": "qualities encoded as space-delimited integers"
+        },
+        {
+            "Parameter": "--sra-acc",
+            "Description": "SRA accession ID"
+        },
+        {
+            "Parameter": "--very-fast",
+            "Description": "-D 5 -R 1 -N 0 -L 22 -i S,0,2.50"
+        },
+        {
+            "Parameter": "--fast",
+            "Description": "-D 10 -R 2 -N 0 -L 22 -i S,0,2.50"
+        },
+        {
+            "Parameter": "--sensitive",
+            "Description": "-D 15 -R 2 -N 0 -L 22 -i S,1,1.15 (default)"
+        },
+        {
+            "Parameter": "--very-sensitive",
+            "Description": "-D 20 -R 3 -N 0 -L 20 -i S,1,0.50"
+        },
+        {
+            "Parameter": "-N",
+            "Description": "max # mismatches in seed alignment; can be 0 or 1 (0)"
+        },
+        {
+            "Parameter": "-L",
+            "Description": "length of seed substrings; must be >3, <32 (22)"
+        },
+        {
+            "Parameter": "-i",
+            "Description": "interval between seed substrings w/r/t read len (S,1,1.15)"
+        },
+        {
+            "Parameter": "--n-ceil",
+            "Description": "func for max # non-A/C/G/Ts permitted in aln (L,0,0.15)"
+        },
+        {
+            "Parameter": "--dpad",
+            "Description": "include <int> extra ref chars on sides of DP table (15)"
+        },
+        {
+            "Parameter": "--gbar",
+            "Description": "disallow gaps within <int> nucs of read extremes (4)"
+        },
+        {
+            "Parameter": "--ignore-quals",
+            "Description": "treat all quality values as 30 on Phred scale (off)"
+        },
+        {
+            "Parameter": "--nofw",
+            "Description": "do not align forward (original) version of read (off)"
+        },
+        {
+            "Parameter": "--norc",
+            "Description": "do not align reverse-complement version of read (off)"
+        },
+        {
+            "Parameter": "--pen-cansplice",
+            "Description": "penalty for a canonical splice site (0)"
+        },
+        {
+            "Parameter": "--pen-noncansplice",
+            "Description": "penalty for a non-canonical splice site (12)"
+        },
+        {
+            "Parameter": "--pen-canintronlen",
+            "Description": "penalty for long introns (G,-8,1) with canonical splice sites"
+        },
+        {
+            "Parameter": "--pen-noncanintronlen",
+            "Description": "penalty for long introns (G,-8,1) with noncanonical splice sites"
+        },
+        {
+            "Parameter": "--min-intronlen",
+            "Description": "minimum intron length (20)"
+        },
+        {
+            "Parameter": "--max-intronlen",
+            "Description": "maximum intron length (500000)"
+        },
+        {
+            "Parameter": "--known-splicesite-infile",
+            "Description": "provide a list of known splice sites"
+        },
+        {
+            "Parameter": "--novel-splicesite-outfile",
+            "Description": "report a list of splice sites"
+        },
+        {
+            "Parameter": "--novel-splicesite-infile",
+            "Description": "provide a list of novel splice sites"
+        },
+        {
+            "Parameter": "--no-temp-splicesite",
+            "Description": "disable the use of splice sites found"
+        },
+        {
+            "Parameter": "--no-spliced-alignment",
+            "Description": "disable spliced alignment"
+        },
+        {
+            "Parameter": "--rna-strandness",
+            "Description": "Specify strand-specific information (unstranded)"
+        },
+        {
+            "Parameter": "--tmo",
+            "Description": "Reports only those alignments within known transcriptome"
+        },
+        {
+            "Parameter": "--dta",
+            "Description": "Reports alignments tailored for transcript assemblers"
+        },
+        {
+            "Parameter": "--dta-cufflinks",
+            "Description": "Reports alignments tailored specifically for cufflinks"
+        },
+        {
+            "Parameter": "--ma",
+            "Description": "match bonus (0 for --end-to-end, 2 for --local)"
+        },
+        {
+            "Parameter": "--mp",
+            "Description": "max and min penalties for mismatch; lower qual = lower penalty <2,6>"
+        },
+        {
+            "Parameter": "--sp",
+            "Description": "max and min penalties for soft-clipping; lower qual = lower penalty <1,2>"
+        },
+        {
+            "Parameter": "--np",
+            "Description": "penalty for non-A/C/G/Ts in read/ref (1)"
+        },
+        {
+            "Parameter": "--rdg",
+            "Description": "read gap open, extend penalties (5,3)"
+        },
+        {
+            "Parameter": "--rfg",
+            "Description": "reference gap open, extend penalties (5,3)"
+        },
+        {
+            "Parameter": "--score-min",
+            "Description": "min acceptable alignment score w/r/t read length (G,20,8 for local, L,-0.6,-0.6 for end-to-end)"
+        },
+        {
+            "Parameter": "-k",
+            "Description": "report up to <int> alns per read; MAPQ not meaningful"
+        },
+        {
+            "Parameter": "-a/--all",
+            "Description": "report all alignments; very slow, MAPQ not meaningful"
+        },
+        {
+            "Parameter": "-D",
+            "Description": "give up extending after <int> failed extends in a row (15)"
+        },
+        {
+            "Parameter": "-R",
+            "Description": "for reads w/ repetitive seeds, try <int> sets of seeds (2)"
+        },
+        {
+            "Parameter": "-I/--minins",
+            "Description": "minimum fragment length (0)"
+        },
+        {
+            "Parameter": "-X/--maxins",
+            "Description": "maximum fragment length (500)"
+        },
+        {
+            "Parameter": "--fr/--rf/--ff",
+            "Description": "-1, -2 mates align fw/rev, rev/fw, fw/fw (--fr)"
+        },
+        {
+            "Parameter": "--no-mixed",
+            "Description": "suppress unpaired alignments for paired reads"
+        },
+        {
+            "Parameter": "--no-discordant",
+            "Description": "suppress discordant alignments for paired reads"
+        },
+        {
+            "Parameter": "--no-dovetail",
+            "Description": "not concordant when mates extend past each other"
+        },
+        {
+            "Parameter": "--no-contain",
+            "Description": "not concordant when one mate alignment contains other"
+        },
+        {
+            "Parameter": "--no-overlap",
+            "Description": "not concordant when mates overlap at all"
+        },
+        {
+            "Parameter": "-t/--time",
+            "Description": "print wall-clock time taken by search phases"
+        },
+        {
+            "Parameter": "--un",
+            "Description": "write unpaired reads that didn't align to <path>"
+        },
+        {
+            "Parameter": "--al",
+            "Description": "write unpaired reads that aligned at least once to <path>"
+        },
+        {
+            "Parameter": "--un-conc",
+            "Description": "write pairs that didn't align concordantly to <path>"
+        },
+        {
+            "Parameter": "--al-conc",
+            "Description": "write pairs that aligned concordantly at least once to <path>"
+        },
+        {
+            "Parameter": "--quiet",
+            "Description": "print nothing to stderr except serious errors"
+        },
+        {
+            "Parameter": "--met-file",
+            "Description": "send metrics to file at <path> (off)"
+        },
+        {
+            "Parameter": "--met-stderr",
+            "Description": "send metrics to stderr (off)"
+        },
+        {
+            "Parameter": "--met",
+            "Description": "report internal counters & metrics every <int> secs (1)"
+        },
+        {
+            "Parameter": "--no-head",
+            "Description": "supppress header lines, i.e. lines starting with @"
+        },
+        {
+            "Parameter": "--no-sq",
+            "Description": "supppress @SQ header lines"
+        },
+        {
+            "Parameter": "--rg-id",
+            "Description": "set read group id, reflected in @RG line and RG:Z: opt field"
+        },
+        {
+            "Parameter": "--rg",
+            "Description": "add <text> (\"lab:value\") to @RG line of SAM header. Note: @RG line only printed when --rg-id is set."
+        },
+        {
+            "Parameter": "--omit-sec-seq",
+            "Description": "put '*' in SEQ and QUAL fields for secondary alignments."
+        },
+        {
+            "Parameter": "-o/--offrate",
+            "Description": "override offrate of index; must be >= index's offrate"
+        },
+        {
+            "Parameter": "-p/--threads",
+            "Description": "number of alignment threads to launch (1)"
+        },
+        {
+            "Parameter": "--reorder",
+            "Description": "force SAM output order to match order of input reads"
+        },
+        {
+            "Parameter": "--mm",
+            "Description": "use memory-mapped I/O for index; many 'bowtie's can share"
+        },
+        {
+            "Parameter": "--qc-filter",
+            "Description": "filter out reads that are bad according to QSEQ filter"
+        },
+        {
+            "Parameter": "--seed",
+            "Description": "seed for random number generator (0)"
+        },
+        {
+            "Parameter": "--non-deterministic",
+            "Description": "seed rand. gen. arbitrarily instead of using read attributes"
+        },
+        {
+            "Parameter": "--version",
+            "Description": "print version information and quit"
+        },
+        {
+            "Parameter": "-h/--help",
+            "Description": "print this usage message"
+        }
+    ]
+}

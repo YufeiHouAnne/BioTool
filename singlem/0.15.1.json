@@ -1,0 +1,72 @@
+{
+    "Command": [
+        {
+            "Parameter": "data",
+            "Description": "Download reference metapackage data"
+        },
+        {
+            "Parameter": "pipe",
+            "Description": "Generate a taxonomic profile or OTU table from raw sequences"
+        },
+        {
+            "Parameter": "appraise",
+            "Description": "How much of the metagenome do the genomes or assembly represent?"
+        },
+        {
+            "Parameter": "summarise",
+            "Description": "Summarise and transform taxonomic profiles and OTU tables."
+        },
+        {
+            "Parameter": "read_fraction",
+            "Description": "Estimate the fraction of reads from a metagenome that are assigned to Bacteria and Archaea compared to e.g. eukaryote or phage."
+        },
+        {
+            "Parameter": "renew",
+            "Description": "Reannotate an OTU table with an updated taxonomy"
+        },
+        {
+            "Parameter": "supplement",
+            "Description": "Create a new metapackage from a vanilla one plus new genomes"
+        },
+        {
+            "Parameter": "seqs",
+            "Description": "Find the best window position for a SingleM package"
+        },
+        {
+            "Parameter": "makedb",
+            "Description": "Create a searchable OTU sequence database from an OTU table"
+        },
+        {
+            "Parameter": "query",
+            "Description": "Find closely related sequences in a SingleM database."
+        },
+        {
+            "Parameter": "create",
+            "Description": "Create a SingleM package."
+        },
+        {
+            "Parameter": "get_tree",
+            "Description": "Extract path to Newick tree file in a SingleM package."
+        },
+        {
+            "Parameter": "regenerate",
+            "Description": "Update a SingleM package with new sequences and taxonomy (expert mode)."
+        },
+        {
+            "Parameter": "metapackage",
+            "Description": "Create or describe a metapackage (i.e. set of SingleM packages)"
+        },
+        {
+            "Parameter": "chainsaw",
+            "Description": "Remove tree information and trim unaligned sequences from a SingleM package (expert mode)"
+        },
+        {
+            "Parameter": "condense",
+            "Description": "Combine OTU tables across different markers into a single taxonomic profile."
+        },
+        {
+            "Parameter": "trim_package_hmms",
+            "Description": "Trim the width of HMMs to increase speed (expert mode)"
+        }
+    ]
+}

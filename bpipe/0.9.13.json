@@ -1,0 +1,80 @@
+{
+    "Command": [
+        {
+            "Parameter": "-a,--autoarchive <arg>",
+            "Description": "clean up all internal files after run into given archive"
+        },
+        {
+            "Parameter": "-b,--branch <arg>",
+            "Description": "Comma separated list of branches to limit execution to"
+        },
+        {
+            "Parameter": "-d,--dir <arg>",
+            "Description": "output directory"
+        },
+        {
+            "Parameter": "-delay,--delay <arg>",
+            "Description": "Delay in seconds before starting pipeline"
+        },
+        {
+            "Parameter": "-e,--env <arg>",
+            "Description": "Environment to select from alternate configurations in bpipe.config"
+        },
+        {
+            "Parameter": "-f,--filename <arg>",
+            "Description": "output file name of report"
+        },
+        {
+            "Parameter": "-h,--help",
+            "Description": "usage information"
+        },
+        {
+            "Parameter": "-l,--resource <resource=value>",
+            "Description": "place limit on named resource"
+        },
+        {
+            "Parameter": "-L,--interval <arg>",
+            "Description": "the default genomic interval to execute pipeline for (samtools format)"
+        },
+        {
+            "Parameter": "-m,--memory <arg>",
+            "Description": "maximum memory in MB, or specified as <n>GB or <n>MB"
+        },
+        {
+            "Parameter": "-n,--threads <arg>",
+            "Description": "maximum threads"
+        },
+        {
+            "Parameter": "-p,--param <param=value>",
+            "Description": "defines a pipeline parameter, or file of parameters via @<file>"
+        },
+        {
+            "Parameter": "-r,--report",
+            "Description": "generate an HTML report / documentation for pipeline"
+        },
+        {
+            "Parameter": "-R,--report <arg>",
+            "Description": "generate report using named template"
+        },
+        {
+            "Parameter": "-s,--source <arg>",
+            "Description": "Load the given pipeline file(s) before running / executing"
+        },
+        {
+            "Parameter": "-t,--test",
+            "Description": "test mode"
+        },
+        {
+            "Parameter": "-u,--until <arg>",
+            "Description": "run until stage given"
+        },
+        {
+            "Parameter": "-v,--verbose",
+            "Description": "print internal logging to standard error"
+        },
+        {
+            "Parameter": "-y,--yes",
+            "Description": "answer yes to any prompts or questions"
+        }
+    ]
+}

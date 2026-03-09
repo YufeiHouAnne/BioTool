@@ -1,0 +1,100 @@
+{
+    "Command": [
+        {
+            "Parameter": "-c, --conf",
+            "Description": "The configuration file of the input samples. (default:\n                        None)"
+        },
+        {
+            "Parameter": "-o, --outdir",
+            "Description": "The output directory. (default: None)"
+        },
+        {
+            "Parameter": "--bowtie2db",
+            "Description": "Path to metaphlan bowtie2db. (default: /home/houyufei/\n                        miniconda3/envs/tmp_pstrain_b502e3d8/bin/../mpa_vJun23\n                        _CHOCOPhlAnSGB_202403)"
+        },
+        {
+            "Parameter": "-x, --metaphlan_index",
+            "Description": "metaphlan bowtie2db index. (default:\n                        mpa_vJun23_CHOCOPhlAnSGB_202403)"
+        },
+        {
+            "Parameter": "-h, --help",
+            "Description": "show this help message and exit"
+        },
+        {
+            "Parameter": "--metaphlan_version",
+            "Description": "Metaphlan version [3 or 4]. Used to download the\n                        corresponding database. If you build the metaphlan\n                        database yourself, just ignore this. (default: 4)"
+        },
+        {
+            "Parameter": "--bowtie2",
+            "Description": "Path to bowtie2 binary. (default: bowtie2)"
+        },
+        {
+            "Parameter": "--bowtie2-build",
+            "Description": "Path to bowtie2 binary. (default: bowtie2-build)"
+        },
+        {
+            "Parameter": "--samtools",
+            "Description": "Path to samtools binary. (default: samtools)"
+        },
+        {
+            "Parameter": "--metaphlan",
+            "Description": "Path to metaphlan. (default: metaphlan)"
+        },
+        {
+            "Parameter": "--metaphlan_output_files",
+            "Description": "If you have run metaphlan already, give metaphlan\n                        result file in each line, the order should be the same\n                        with config file. In particular, '--tax_lev s' should\n                        be added while running metaphlan. (default: )"
+        },
+        {
+            "Parameter": "-p, --proc",
+            "Description": "The number of process to use for parallelizing the\n                        whole pipeline, run a sample in each process.\n                        (default: 1)"
+        },
+        {
+            "Parameter": "-n, --nproc",
+            "Description": "The number of CPUs to use for parallelizing the\n                        mapping with bowtie2. (default: 1)"
+        },
+        {
+            "Parameter": "-w, --weight",
+            "Description": "The weight of genotype frequencies while computing\n                        loss, then the weight of linked read type frequencies\n                        is 1-w. The value is between 0~1. (default: 0.3)"
+        },
+        {
+            "Parameter": "--lambda1",
+            "Description": "The weight of prior knowledge while rectifying\n                        genotype frequencies. The value is between 0~1.\n                        (default: 0.0)"
+        },
+        {
+            "Parameter": "--lambda2",
+            "Description": "The weight of prior estimation while rectifying second\n                        order genotype frequencies. The value is between 0~1.\n                        (default: 0.0)"
+        },
+        {
+            "Parameter": "--species_dp",
+            "Description": "The minimum depth of species to be considered in\n                        strain profiling step (default is 5). (default: 5)"
+        },
+        {
+            "Parameter": "--snp_ratio",
+            "Description": "The SNVs of which the depth are less than the specific\n                        ratio of the species's mean depth would be removed.\n                        (default: 0.45)"
+        },
+        {
+            "Parameter": "--qual",
+            "Description": "The minimum quality score of SNVs to be considered in\n                        strain profiling step. (default: 20)"
+        },
+        {
+            "Parameter": "--similarity",
+            "Description": "The similarity cutoff of hierachical clustering in\n                        merge step. (default: 0.95)"
+        },
+        {
+            "Parameter": "--elbow",
+            "Description": "The cutoff of elbow method while identifying strains\n                        number. If the loss reduction ratio is less than the\n                        cutoff, then the strains number is determined.\n                        (default: 0.24)"
+        },
+        {
+            "Parameter": "--gatk",
+            "Description": "Path to gatk binary. (default: /home/houyufei/minicond\n                        a3/envs/tmp_pstrain_b502e3d8/bin//GenomeAnalysisTK.jar\n                        )"
+        },
+        {
+            "Parameter": "--picard",
+            "Description": "Path to picard binary. (default: /home/houyufei/minico\n                        nda3/envs/tmp_pstrain_b502e3d8/bin//picard.jar)"
+        },
+        {
+            "Parameter": "--prior",
+            "Description": "The file of prior knowledge of genotype frequencies in\n                        the population. Not providing this is also ok.\n                        (default: None)"
+        }
+    ]
+}

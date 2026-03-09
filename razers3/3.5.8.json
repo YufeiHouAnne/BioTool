@@ -1,0 +1,196 @@
+{
+    "Command": [
+        {
+            "Parameter": "INPUT_FILE",
+            "Description": "A reference genome file. Valid filetypes are: .sam[.*], .raw[.*], .gbk[.*], .frn[.*], .fq[.*], .fna[.*], .ffn[.*], .fastq[.*], .fasta[.*], .faa[.*], .fa[.*], .embl[.*], and .bam, where * is any of the following extensions: gz, bz2, and bgzf for transparent (de)compression."
+        },
+        {
+            "Parameter": "READS",
+            "Description": "Either one (single-end) or two (paired-end) read files. Valid filetypes are: .sam[.*], .raw[.*], .gbk[.*], .frn[.*], .fq[.*], .fna[.*], .ffn[.*], .fastq[.*], .fasta[.*], .faa[.*], .fa[.*], .embl[.*], and .bam, where * is any of the following extensions: gz, bz2, and bgzf for transparent (de)compression."
+        },
+        {
+            "Parameter": "-h, --help",
+            "Description": "Display the help message."
+        },
+        {
+            "Parameter": "--version-check BOOL",
+            "Description": "Turn this option off to disable version update notifications of the application. One of 1, ON, TRUE, T, YES, 0, OFF, FALSE, F, and NO. Default: 1."
+        },
+        {
+            "Parameter": "--version",
+            "Description": "Display version information."
+        },
+        {
+            "Parameter": "-i, --percent-identity DOUBLE",
+            "Description": "Percent identity threshold. In range [50..100]. Default: 95."
+        },
+        {
+            "Parameter": "-rr, --recognition-rate DOUBLE",
+            "Description": "Percent recognition rate. In range [80..100]. Default: 100."
+        },
+        {
+            "Parameter": "-ng, --no-gaps",
+            "Description": "Allow only mismatches, no indels. Default: allow both."
+        },
+        {
+            "Parameter": "-f, --forward",
+            "Description": "Map reads only to forward strands."
+        },
+        {
+            "Parameter": "-r, --reverse",
+            "Description": "Map reads only to reverse strands."
+        },
+        {
+            "Parameter": "-m, --max-hits INTEGER",
+            "Description": "Output only <NUM> of the best hits. In range [1..inf]. Default: 100."
+        },
+        {
+            "Parameter": "--unique",
+            "Description": "Output only unique best matches (-m 1 -dr 0 -pa)."
+        },
+        {
+            "Parameter": "-tr, --trim-reads INTEGER",
+            "Description": "Trim reads to given length. Default: off. In range [14..inf]."
+        },
+        {
+            "Parameter": "-o, --output OUTPUT_FILE",
+            "Description": "Mapping result filename (use - to dump to stdout in razers format). Default: <READS FILE>.razers. Valid filetypes are: .sam, .razers, .gff, .fasta, .fa, .eland, .bam, and .afg."
+        },
+        {
+            "Parameter": "-v, --verbose",
+            "Description": "Verbose mode."
+        },
+        {
+            "Parameter": "-vv, --vverbose",
+            "Description": "Very verbose mode."
+        },
+        {
+            "Parameter": "-ll, --library-length INTEGER",
+            "Description": "Paired-end library length. In range [1..inf]. Default: 220."
+        },
+        {
+            "Parameter": "-le, --library-error INTEGER",
+            "Description": "Paired-end library length tolerance. In range [0..inf]. Default: 50."
+        },
+        {
+            "Parameter": "-a, --alignment",
+            "Description": "Dump the alignment for each match (only razer or fasta format)."
+        },
+        {
+            "Parameter": "-pa, --purge-ambiguous",
+            "Description": "Purge reads with more than <max-hits> best matches."
+        },
+        {
+            "Parameter": "-dr, --distance-range INTEGER",
+            "Description": "Only consider matches with at most NUM more errors compared to the best. Default: output all."
+        },
+        {
+            "Parameter": "-gn, --genome-naming INTEGER",
+            "Description": "Select how genomes are named (see Naming section below). In range [0..1]. Default: 0."
+        },
+        {
+            "Parameter": "-rn, --read-naming INTEGER",
+            "Description": "Select how reads are named (see Naming section below). In range [0..3]. Default: 0."
+        },
+        {
+            "Parameter": "--full-readid",
+            "Description": "Use the whole read id (don't clip after whitespace)."
+        },
+        {
+            "Parameter": "-so, --sort-order INTEGER",
+            "Description": "Select how matches are sorted (see Sorting section below). In range [0..1]. Default: 0."
+        },
+        {
+            "Parameter": "-pf, --position-format INTEGER",
+            "Description": "Select begin/end position numbering (see Coordinate section below). In range [0..1]. Default: 0."
+        },
+        {
+            "Parameter": "-ds, --dont-shrink-alignments",
+            "Description": "Disable alignment shrinking in SAM. This is required for generating a gold mapping for Rabema."
+        },
+        {
+            "Parameter": "-fl, --filter STRING",
+            "Description": "Select k-mer filter. One of pigeonhole and swift. Default: pigeonhole."
+        },
+        {
+            "Parameter": "-mr, --mutation-rate DOUBLE",
+            "Description": "Set the percent mutation rate (pigeonhole). In range [0..20]. Default: 5."
+        },
+        {
+            "Parameter": "-ol, --overlap-length INTEGER",
+            "Description": "Manually set the overlap length of adjacent k-mers (pigeonhole). In range [0..inf]."
+        },
+        {
+            "Parameter": "-pd, --param-dir STRING",
+            "Description": "Read user-computed parameter files in the directory <DIR> (swift)."
+        },
+        {
+            "Parameter": "-t, --threshold INTEGER",
+            "Description": "Manually set minimum k-mer count threshold (swift). In range [1..inf]."
+        },
+        {
+            "Parameter": "-tl, --taboo-length INTEGER",
+            "Description": "Set taboo length (swift). In range [1..inf]. Default: 1."
+        },
+        {
+            "Parameter": "-s, --shape STRING",
+            "Description": "Manually set k-mer shape."
+        },
+        {
+            "Parameter": "-oc, --overabundance-cut INTEGER",
+            "Description": "Set k-mer overabundance cut ratio. In range [0..1]. Default: 1."
+        },
+        {
+            "Parameter": "-rl, --repeat-length INTEGER",
+            "Description": "Skip simple-repeats of length <NUM>. In range [1..inf]. Default: 1000."
+        },
+        {
+            "Parameter": "-lf, --load-factor DOUBLE",
+            "Description": "Set the load factor for the open addressing k-mer index. In range [1..inf]. Default: 1.6."
+        },
+        {
+            "Parameter": "-mN, --match-N",
+            "Description": "N matches all other characters. Default: N matches nothing."
+        },
+        {
+            "Parameter": "-ed, --error-distr STRING",
+            "Description": "Write error distribution to FILE."
+        },
+        {
+            "Parameter": "-mf, --mismatch-file STRING",
+            "Description": "Write mismatch patterns to FILE."
+        },
+        {
+            "Parameter": "-cm, --compact-mult DOUBLE",
+            "Description": "Multiply compaction threshold by this value after reaching and compacting. In range [0..inf]. Default: 2.2."
+        },
+        {
+            "Parameter": "-ncf, --no-compact-frac DOUBLE",
+            "Description": "Don't compact if in this last fraction of genome. In range [0..1]. Default: 0.05."
+        },
+        {
+            "Parameter": "-tc, --thread-count INTEGER",
+            "Description": "Set the number of threads to use (0 to force sequential mode). In range [0..inf]. Default: 1."
+        },
+        {
+            "Parameter": "-pws, --parallel-window-size INTEGER",
+            "Description": "Collect candidates in windows of this length. In range [1..inf]. Default: 500000."
+        },
+        {
+            "Parameter": "-pvs, --parallel-verification-size INTEGER",
+            "Description": "Verify candidates in packages of this size. In range [1..inf]. Default: 100."
+        },
+        {
+            "Parameter": "-pvmpc, --parallel-verification-max-package-count INTEGER",
+            "Description": "Largest number of packages to create for verification per thread-1. In range [1..inf]. Default: 100."
+        },
+        {
+            "Parameter": "-amms, --available-matches-memory-size INTEGER",
+            "Description": "Bytes of main memory available for storing matches. In range [-1..inf]. Default: 0."
+        },
+        {
+            "Parameter": "-mhst, --match-histo-start-threshold INTEGER",
+            "Description": "When to start histogram. In range [1..inf]. Default: 5."
+        }
+    ]
+}

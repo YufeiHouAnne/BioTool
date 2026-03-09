@@ -1,0 +1,32 @@
+{
+    "Command": [
+        {
+            "Parameter": "--vcf-file",
+            "Description": "Input variant file in VCF format."
+        },
+        {
+            "Parameter": "--annovar-file",
+            "Description": "Input variant file in ANNOVAR format."
+        },
+        {
+            "Parameter": "--lib-update",
+            "Description": "Enable automatic library updates."
+        },
+        {
+            "Parameter": "--resource-update",
+            "Description": "Enable automatic resource updates."
+        },
+        {
+            "Parameter": "--no-web",
+            "Description": "Disable internet checking."
+        },
+        {
+            "Parameter": "--no-log",
+            "Description": "Disable the log function in a text file."
+        },
+        {
+            "Parameter": "--buildver",
+            "Description": "Set the reference genome version (e.g., hg19). Default is 'hg19'."
+        }
+    ]
+}

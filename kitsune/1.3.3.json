@@ -1,0 +1,24 @@
+{
+    "Command": [
+        {
+            "Parameter": "acf",
+            "Description": "Compute average number of common features between signatures"
+        },
+        {
+            "Parameter": "cre",
+            "Description": "Compute cumulative relative entropy"
+        },
+        {
+            "Parameter": "dmatrix",
+            "Description": "Compute distance matrix"
+        },
+        {
+            "Parameter": "kopt",
+            "Description": "Compute recommended choice (optimal) of kmer within a given kmer interval for a set of genomes using the cre, acf and ofc"
+        },
+        {
+            "Parameter": "ofc",
+            "Description": "Compute observed feature frequencies"
+        }
+    ]
+}

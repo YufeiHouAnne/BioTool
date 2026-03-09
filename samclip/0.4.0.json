@@ -1,0 +1,32 @@
+{
+    "Command": [
+        {
+            "Parameter": "--help",
+            "Description": "This help"
+        },
+        {
+            "Parameter": "--version",
+            "Description": "Print version and exit"
+        },
+        {
+            "Parameter": "--ref FASTA",
+            "Description": "Reference genome - needs FASTA.fai index"
+        },
+        {
+            "Parameter": "--max NUM",
+            "Description": "Maximum clip length to allow (default=5)"
+        },
+        {
+            "Parameter": "--invert",
+            "Description": "Output rejected SAM lines and ignore good ones"
+        },
+        {
+            "Parameter": "--debug",
+            "Description": "Print verbose debug info to stderr"
+        },
+        {
+            "Parameter": "--progress N",
+            "Description": "Print progress every NUM records (default=100000,none=0)"
+        }
+    ]
+}

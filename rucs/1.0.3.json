@@ -1,0 +1,104 @@
+{
+    "Command": [
+        {
+            "Parameter": "entry_point",
+            "Description": ""
+        },
+        {
+            "Parameter": "-h",
+            "Description": "show this help message and exit"
+        },
+        {
+            "Parameter": "--help",
+            "Description": "show this help message and exit"
+        },
+        {
+            "Parameter": "--positives",
+            "Description": "File paths for the positive dataset"
+        },
+        {
+            "Parameter": "--negatives",
+            "Description": "File paths for the nagetive dataset"
+        },
+        {
+            "Parameter": "--references",
+            "Description": "File paths for the references to be tested"
+        },
+        {
+            "Parameter": "--reference",
+            "Description": "The reference file to which the k-mers should be mapped."
+        },
+        {
+            "Parameter": "--template",
+            "Description": "File path for the template file"
+        },
+        {
+            "Parameter": "--pairs",
+            "Description": "File containing pcr primer pair sets (1 pair per line, tab-separated sequences, format: forward, reverse, probe*) *optional"
+        },
+        {
+            "Parameter": "--settings_file",
+            "Description": "File containing the default settings for this program"
+        },
+        {
+            "Parameter": "--kmer_size",
+            "Description": "This will overwrite the set value in the settings"
+        },
+        {
+            "Parameter": "--read_length",
+            "Description": "This option will modify min_seq_len_pos and min_seq_len_neg in the settings file"
+        },
+        {
+            "Parameter": "--tm_threshold",
+            "Description": "This will overwrite the set value in the settings"
+        },
+        {
+            "Parameter": "--primer_pair_max_diff_tm",
+            "Description": "This will overwrite the set value in the settings"
+        },
+        {
+            "Parameter": "--dna_conc",
+            "Description": "This will overwrite the set value in the settings"
+        },
+        {
+            "Parameter": "--dna_conc_probe",
+            "Description": "This will overwrite the set value in the settings"
+        },
+        {
+            "Parameter": "--salt_monovalent_conc",
+            "Description": "This will overwrite the set value in the settings"
+        },
+        {
+            "Parameter": "--salt_divalent_conc",
+            "Description": "This will overwrite the set value in the settings"
+        },
+        {
+            "Parameter": "--dntp_conc",
+            "Description": "This will overwrite the set value in the settings"
+        },
+        {
+            "Parameter": "--anneal_tm",
+            "Description": "This will modify the appropriate values in the settings"
+        },
+        {
+            "Parameter": "--max_3end_gc",
+            "Description": "This will overwrite the set value in the settings"
+        },
+        {
+            "Parameter": "--product_size_min",
+            "Description": "This will overwrite the set value in the settings"
+        },
+        {
+            "Parameter": "--product_size_max",
+            "Description": "This will overwrite the set value in the settings"
+        },
+        {
+            "Parameter": "--pick_probe",
+            "Description": "This will overwrite the set value in the settings"
+        },
+        {
+            "Parameter": "--annotation_evalue",
+            "Description": "This will overwrite the set value in the settings"
+        }
+    ]
+}

@@ -1,0 +1,92 @@
+{
+    "Command": [
+        {
+            "Parameter": "-lib",
+            "Description": "Library name to use for output file. The name must be one word comprising only letters, numbers and \"_\" or \"-\" (no whitespace or other punctuation)."
+        },
+        {
+            "Parameter": "-read1",
+            "Description": "File containing forward reads. Both FASTA and FASTQ formats are understood. The file may be compressed (.gz). If interleaved read data is provided, please use --interleaved flag for paired-end processing"
+        },
+        {
+            "Parameter": "-read2",
+            "Description": "File containing reverse reads. If this option is omitted, phyloFlash will run in experimental single-end mode."
+        },
+        {
+            "Parameter": "-check_env",
+            "Description": "Invokes checking of working environment and dependencies without data input. Use to test setup."
+        },
+        {
+            "Parameter": "-help",
+            "Description": "Print brief help."
+        },
+        {
+            "Parameter": "-man",
+            "Description": "Show manual."
+        },
+        {
+            "Parameter": "-dbhome",
+            "Description": "Directory containing phyloFlash reference databases. Use phyloFlash_makedb.pl to create an appropriate directory."
+        },
+        {
+            "Parameter": "-interleaved",
+            "Description": "Interleaved readfile with R1 and R2 in a single file at read1"
+        },
+        {
+            "Parameter": "-readlength",
+            "Description": "Sets the expected readlength. Always use this if your read length differs from 100 (the default). Must be within 50..500."
+        },
+        {
+            "Parameter": "-CPUs",
+            "Description": "Set the number of threads to use. Defaults to all available CPU cores."
+        },
+        {
+            "Parameter": "-readlimit",
+            "Description": "Limits processing to the first N reads in each input file. Use this for transcriptomes with a lot of rRNA reads (use values <1000000). Default: unlimited"
+        },
+        {
+            "Parameter": "-amplimit",
+            "Description": "Sets the limit of SSU read pairs to switch from emirge.py to emirge_amplicon.py. This feature is not reliable as emirge_amplicon.py has been problematic to run (use values >100000). Default: 500000"
+        },
+        {
+            "Parameter": "-id",
+            "Description": "Minimum allowed identity for read mapping process in %. Must be within 63..98. Set this to a lower value for very divergent taxa Default: 70"
+        },
+        {
+            "Parameter": "-clusterid",
+            "Description": "Identity threshold for clustering with vsearch in %. Must be within 50..100. Default: 97"
+        },
+        {
+            "Parameter": "-maxinsert",
+            "Description": "Maximum insert size allowed for paired end read mapping. Must be within 0..1200. Default: 1200"
+        },
+        {
+            "Parameter": "-html",
+            "Description": "Also generate output in HTML format."
+        },
+        {
+            "Parameter": "-treemap",
+            "Description": "Draw interactive treemap of taxonomic classification in html-formatted report. This uses Google Visualization API, which requires an internet connection, requires that you agree to their terms of service (see https://developers.google.com/chart/terms), and is not open source, although it is free to use."
+        },
+        {
+            "Parameter": "-crlf",
+            "Description": "Use CRLF as line terminator in CVS output (to become RFC4180 compliant)."
+        },
+        {
+            "Parameter": "-decimalcomma",
+            "Description": "Use decimal comma instead of decimal point to fix locale problems (default: off)"
+        },
+        {
+            "Parameter": "-skip_emirge",
+            "Description": "Turn off EMIRGE reconstruction of SSU sequences"
+        },
+        {
+            "Parameter": "-skip_spades",
+            "Description": "Turn off SPAdes assembly of SSU sequences"
+        },
+        {
+            "Parameter": "-sc",
+            "Description": "Turn on single cell MDA data mode for SPAdes assembly of SSU sequences"
+        }
+    ]
+}

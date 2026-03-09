@@ -1,0 +1,24 @@
+{
+    "Command": [
+        {
+            "Parameter": "-h, --help",
+            "Description": "Print help information"
+        },
+        {
+            "Parameter": "-V, --version",
+            "Description": "Print version information"
+        },
+        {
+            "Parameter": "profile",
+            "Description": "Species-level taxonomic profiling with abundances and ANIs"
+        },
+        {
+            "Parameter": "query",
+            "Description": "Coverage-adjusted ANI querying between databases and samples"
+        },
+        {
+            "Parameter": "sketch",
+            "Description": "Sketch sequences into samples (reads) and databases (genomes). Each sample.fq -> sample.sylsp. All *.fa -> *.syldb"
+        }
+    ]
+}

@@ -1,0 +1,16 @@
+{
+    "Command": [
+        {
+            "Parameter": "filter",
+            "Description": "filter a vcf with javascript expressions"
+        },
+        {
+            "Parameter": "expr",
+            "Description": "trio and group expressions and filtering"
+        },
+        {
+            "Parameter": "gnotate",
+            "Description": "rapidly annotate a VCF/BCF with gnomad"
+        }
+    ]
+}

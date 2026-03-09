@@ -1,0 +1,32 @@
+{
+    "Command": [
+        {
+            "Parameter": "(-t|--tool) <tool>",
+            "Description": "Select a tool (default: astalavista)"
+        },
+        {
+            "Parameter": "-h|--help",
+            "Description": "Show help"
+        },
+        {
+            "Parameter": "--list-tools",
+            "Description": "List available tools"
+        },
+        {
+            "Parameter": "--threads <threads>",
+            "Description": "Maximum number of threads to use. Default 2 (default: 2)"
+        },
+        {
+            "Parameter": "--log <level>",
+            "Description": "Log level (NONE|INFO|ERROR|DEBUG) (default: INFO)"
+        },
+        {
+            "Parameter": "--force",
+            "Description": "Disable interactivity. No questions will be asked"
+        },
+        {
+            "Parameter": "-v|--version",
+            "Description": "Show version information"
+        }
+    ]
+}

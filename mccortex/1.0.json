@@ -1,0 +1,12 @@
+{
+    "Command": [
+        {
+            "Parameter": "K",
+            "Description": "kmer size"
+        },
+        {
+            "Parameter": "<cmd>",
+            "Description": "mccortex command"
+        }
+    ]
+}

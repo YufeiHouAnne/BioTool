@@ -1,0 +1,40 @@
+{
+    "Command": [
+        {
+            "Parameter": "-o, --output-prefix STRING",
+            "Description": "Basename for the output file when deinterleaving. Will produce by default \"{prefix}_R1.fastq\" and \"{prefix}_R2.fastq\"."
+        },
+        {
+            "Parameter": "-1, --first-pair FILE",
+            "Description": "Filename for the first pair produced when deinterleaving. Alternative to \"-o\", if the specified output filename ends with '.gz' will print a compressed file."
+        },
+        {
+            "Parameter": "-2, --second-pair FILE",
+            "Description": "Filename for the second pair produced when deinterleaving. Alternative to \"-o\", if the specified output filename ends with '.gz' will print a compressed file."
+        },
+        {
+            "Parameter": "-s, --strip-comments",
+            "Description": "Will remove comments from the sequence headers (*i. e.* any string after the first space character in the read name line)."
+        },
+        {
+            "Parameter": "-r, --relaxed",
+            "Description": "Will not check for inconsistencies in read names and sequence/quality length. The read names should be equal until the first '/'."
+        },
+        {
+            "Parameter": "-i, --force-interleave",
+            "Description": "When supplying only the first pair-end file it will set interleave mode, looking for a second pair-end file (replacing _R1 with _R2)"
+        },
+        {
+            "Parameter": "--version",
+            "Description": "Display version number and exit."
+        },
+        {
+            "Parameter": "-v, --verbose",
+            "Description": "Display additional information (total printed sequences at the end, useful for truncated files)."
+        },
+        {
+            "Parameter": "-h, --help",
+            "Description": "Display this help message."
+        }
+    ]
+}

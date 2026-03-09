@@ -1,0 +1,20 @@
+{
+    "Command": [
+        {
+            "Parameter": "handle <- vcf_open(\"filename\")",
+            "Description": "Open a VCF file."
+        },
+        {
+            "Parameter": "vcf_setregion(handle,\"X\",200000, 300000 )",
+            "Description": "Set a region of interest (chromosome/contig ID,start position, end position)."
+        },
+        {
+            "Parameter": "vcf_selectsamples( handle, vcf_getSampleNames(handle)[1:10] )",
+            "Description": "Select samples of interest."
+        },
+        {
+            "Parameter": "resvec <- vcf_readLineVec(handle)",
+            "Description": "Read from the file."
+        }
+    ]
+}

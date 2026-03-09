@@ -1,0 +1,60 @@
+{
+    "Command": [
+        {
+            "Parameter": "-v",
+            "Description": "Print info"
+        },
+        {
+            "Parameter": "-version",
+            "Description": "Print version"
+        },
+        {
+            "Parameter": "-h",
+            "Description": "Display this usage information."
+        },
+        {
+            "Parameter": "-g",
+            "Description": "GTF file"
+        },
+        {
+            "Parameter": "-d",
+            "Description": "Directory with the BAM files"
+        },
+        {
+            "Parameter": "-b",
+            "Description": "BAM file"
+        },
+        {
+            "Parameter": "-k",
+            "Description": "Gene key to use from GTF file. Default: gene_id"
+        },
+        {
+            "Parameter": "-t",
+            "Description": "Transcript key to use from GTF file. Default: transcript_id"
+        },
+        {
+            "Parameter": "-c",
+            "Description": "Smaller size allowed for an intron created for genes. Default: 16. We recommend to use the reads length"
+        },
+        {
+            "Parameter": "-p",
+            "Description": "Use only properly paired reads. Default: No. Recommended for paired-end reads."
+        },
+        {
+            "Parameter": "-q",
+            "Description": "Minimum MAPQ value to filter out reads. Default: 0. This value depends on the aligner MAPQ value."
+        },
+        {
+            "Parameter": "-o",
+            "Description": "Minimum overlap between a reads and a feature. Default: 8."
+        },
+        {
+            "Parameter": "-e",
+            "Description": "Extended output. This will include transcript level TPM values. Default: No."
+        },
+        {
+            "Parameter": "-a",
+            "Description": "Print out all features with read counts equal to zero. Default: No."
+        }
+    ]
+}

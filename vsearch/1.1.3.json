@@ -1,0 +1,444 @@
+{
+    "Command": [
+        {
+            "Parameter": "--fasta_width",
+            "Description": "width of FASTA seq lines, 0 for no wrap (80)"
+        },
+        {
+            "Parameter": "--help",
+            "Description": "display help information"
+        },
+        {
+            "Parameter": "--log",
+            "Description": "write messages, timing and memory info to file"
+        },
+        {
+            "Parameter": "--maxseqlength",
+            "Description": "maximum sequence length (50000)"
+        },
+        {
+            "Parameter": "--minseqlength",
+            "Description": "min seq length (clust/derep/search: 32, other:1)"
+        },
+        {
+            "Parameter": "--notrunclabels",
+            "Description": "do not truncate labels at first space"
+        },
+        {
+            "Parameter": "--quiet",
+            "Description": "output just warnings and fatal errors to stderr"
+        },
+        {
+            "Parameter": "--threads",
+            "Description": "number of threads to use, zero for all cores (0)"
+        },
+        {
+            "Parameter": "--version",
+            "Description": "display version information"
+        },
+        {
+            "Parameter": "--allpairs_global",
+            "Description": "perform global alignment of all sequence pairs"
+        },
+        {
+            "Parameter": "--alnout",
+            "Description": "filename for human-readable alignment output"
+        },
+        {
+            "Parameter": "--acceptall",
+            "Description": "output all pairwise alignments"
+        },
+        {
+            "Parameter": "--abskew",
+            "Description": "min abundance ratio of parent vs chimera (2.0)"
+        },
+        {
+            "Parameter": "--alignwidth",
+            "Description": "width of alignment in uchimealn output (80)"
+        },
+        {
+            "Parameter": "--chimeras",
+            "Description": "output chimeric sequences to file"
+        },
+        {
+            "Parameter": "--db",
+            "Description": "reference database for --uchime_ref"
+        },
+        {
+            "Parameter": "--dn",
+            "Description": "'no' vote pseudo-count (1.4)"
+        },
+        {
+            "Parameter": "--mindiffs",
+            "Description": "minimum number of differences in segment (3)"
+        },
+        {
+            "Parameter": "--mindiv",
+            "Description": "minimum divergence from closest parent (0.8)"
+        },
+        {
+            "Parameter": "--minh",
+            "Description": "minimum score (0.28)"
+        },
+        {
+            "Parameter": "--nonchimeras",
+            "Description": "output non-chimeric sequences to file"
+        },
+        {
+            "Parameter": "--self",
+            "Description": "exclude identical labels for --uchime_ref"
+        },
+        {
+            "Parameter": "--selfid",
+            "Description": "exclude identical sequences for --uchime_ref"
+        },
+        {
+            "Parameter": "--uchime_denovo",
+            "Description": "detect chimeras de novo"
+        },
+        {
+            "Parameter": "--uchime_ref",
+            "Description": "detect chimeras using a reference database"
+        },
+        {
+            "Parameter": "--uchimealns",
+            "Description": "output chimera alignments to file"
+        },
+        {
+            "Parameter": "--uchimeout",
+            "Description": "output to chimera info to tab-separated file"
+        },
+        {
+            "Parameter": "--uchimeout5",
+            "Description": "make output compatible with uchime version 5"
+        },
+        {
+            "Parameter": "--xn",
+            "Description": "'no' vote weight (8.0)"
+        },
+        {
+            "Parameter": "--centroids",
+            "Description": "output centroid sequences to FASTA file"
+        },
+        {
+            "Parameter": "--cluster_fast",
+            "Description": "cluster sequences after sorting by length"
+        },
+        {
+            "Parameter": "--cluster_size",
+            "Description": "cluster sequences after sorting by abundance"
+        },
+        {
+            "Parameter": "--cluster_smallmem",
+            "Description": "cluster already sorted sequences (see -usersort)"
+        },
+        {
+            "Parameter": "--clusters",
+            "Description": "output each cluster to a separate FASTA file"
+        },
+        {
+            "Parameter": "--consout",
+            "Description": "output cluster consensus sequences to FASTA file"
+        },
+        {
+            "Parameter": "--cons_truncate",
+            "Description": "do not ignore terminal gaps in MSA for consensus"
+        },
+        {
+            "Parameter": "--id",
+            "Description": "reject if identity lower"
+        },
+        {
+            "Parameter": "--iddef",
+            "Description": "id definition, 0-4=CD-HIT,all,int,MBL,BLAST (2)"
+        },
+        {
+            "Parameter": "--msaout",
+            "Description": "output multiple seq. alignments to FASTA file"
+        },
+        {
+            "Parameter": "--qmask",
+            "Description": "mask seqs with dust, soft or no method (dust)"
+        },
+        {
+            "Parameter": "--sizein",
+            "Description": "propagate abundance annotation from input"
+        },
+        {
+            "Parameter": "--sizeout",
+            "Description": "write cluster abundances to centroid file"
+        },
+        {
+            "Parameter": "--strand",
+            "Description": "cluster using plus or both strands (plus)"
+        },
+        {
+            "Parameter": "--uc",
+            "Description": "filename for UCLUST-like output"
+        },
+        {
+            "Parameter": "--usersort",
+            "Description": "indicate sequences not presorted by length"
+        },
+        {
+            "Parameter": "--derep_fulllength",
+            "Description": "dereplicate sequences in the given FASTA file"
+        },
+        {
+            "Parameter": "--maxuniquesize",
+            "Description": "maximum abundance for output from dereplication"
+        },
+        {
+            "Parameter": "--minuniquesize",
+            "Description": "minimum abundance for output from dereplication"
+        },
+        {
+            "Parameter": "--output",
+            "Description": "output FASTA file"
+        },
+        {
+            "Parameter": "--topn",
+            "Description": "output just the n most abundant sequences"
+        },
+        {
+            "Parameter": "--hardmask",
+            "Description": "mask by replacing with N instead of lower case"
+        },
+        {
+            "Parameter": "--maskfasta",
+            "Description": "mask sequences in the given FASTA file"
+        },
+        {
+            "Parameter": "--samout",
+            "Description": "filename for SAM format output"
+        },
+        {
+            "Parameter": "--blast6out",
+            "Description": "filename for blast-like tab-separated output"
+        },
+        {
+            "Parameter": "--dbmask",
+            "Description": "mask db with dust, soft or no method (dust)"
+        },
+        {
+            "Parameter": "--dbmatched",
+            "Description": "FASTA file for matching database sequences"
+        },
+        {
+            "Parameter": "--dbnotmatched",
+            "Description": "FASTA file for non-matching database sequences"
+        },
+        {
+            "Parameter": "--fastapairs",
+            "Description": "FASTA file with pairs of query and target"
+        },
+        {
+            "Parameter": "--fulldp",
+            "Description": "full dynamic programming alignment (always on)"
+        },
+        {
+            "Parameter": "--gapext",
+            "Description": "penalties for gap extension (2I/1E)"
+        },
+        {
+            "Parameter": "--gapopen",
+            "Description": "penalties for gap opening (20I/2E)"
+        },
+        {
+            "Parameter": "--idprefix",
+            "Description": "reject if first n nucleotides do not match"
+        },
+        {
+            "Parameter": "--idsuffix",
+            "Description": "reject if last n nucleotides do not match"
+        },
+        {
+            "Parameter": "--leftjust",
+            "Description": "reject if terminal gaps at alignment left end"
+        },
+        {
+            "Parameter": "--match",
+            "Description": "score for match (2)"
+        },
+        {
+            "Parameter": "--matched",
+            "Description": "FASTA file for matching query sequences"
+        },
+        {
+            "Parameter": "--maxaccepts",
+            "Description": "number of hits to accept and show per strand (1)"
+        },
+        {
+            "Parameter": "--maxdiffs",
+            "Description": "reject if more substitutions or indels"
+        },
+        {
+            "Parameter": "--maxgaps",
+            "Description": "reject if more indels"
+        },
+        {
+            "Parameter": "--maxhits",
+            "Description": "maximum number of hits to show (unlimited)"
+        },
+        {
+            "Parameter": "--maxid",
+            "Description": "reject if identity higher"
+        },
+        {
+            "Parameter": "--maxqsize",
+            "Description": "reject if query abundance larger"
+        },
+        {
+            "Parameter": "--maxqt",
+            "Description": "reject if query/target length ratio higher"
+        },
+        {
+            "Parameter": "--maxrejects",
+            "Description": "number of non-matching hits to consider (32)"
+        },
+        {
+            "Parameter": "--maxsizeratio",
+            "Description": "reject if query/target abundance ratio higher"
+        },
+        {
+            "Parameter": "--maxsl",
+            "Description": "reject if shorter/longer length ratio higher"
+        },
+        {
+            "Parameter": "--maxsubs",
+            "Description": "reject if more substitutions"
+        },
+        {
+            "Parameter": "--mid",
+            "Description": "reject if percent identity lower, ignoring gaps"
+        },
+        {
+            "Parameter": "--mincols",
+            "Description": "reject if alignment length shorter"
+        },
+        {
+            "Parameter": "--minqt",
+            "Description": "reject if query/target length ratio lower"
+        },
+        {
+            "Parameter": "--minsizeratio",
+            "Description": "reject if query/target abundance ratio lower"
+        },
+        {
+            "Parameter": "--minsl",
+            "Description": "reject if shorter/longer length ratio lower"
+        },
+        {
+            "Parameter": "--mintsize",
+            "Description": "reject if target abundance lower"
+        },
+        {
+            "Parameter": "--mismatch",
+            "Description": "score for mismatch (-4)"
+        },
+        {
+            "Parameter": "--notmatched",
+            "Description": "FASTA file for non-matching query sequences"
+        },
+        {
+            "Parameter": "--output_no_hits",
+            "Description": "output non-matching queries to output files"
+        },
+        {
+            "Parameter": "--qmask",
+            "Description": "mask query with dust, soft or no method (dust)"
+        },
+        {
+            "Parameter": "--query_cov",
+            "Description": "reject if fraction of query seq. aligned lower"
+        },
+        {
+            "Parameter": "--rightjust",
+            "Description": "reject if terminal gaps at alignment right end"
+        },
+        {
+            "Parameter": "--rowlen",
+            "Description": "width of alignment lines in alnout output (64)"
+        },
+        {
+            "Parameter": "--self",
+            "Description": "reject if labels identical"
+        },
+        {
+            "Parameter": "--selfid",
+            "Description": "reject if sequences identical"
+        },
+        {
+            "Parameter": "--sizeout",
+            "Description": "write abundance annotation to dbmatched file"
+        },
+        {
+            "Parameter": "--strand",
+            "Description": "search plus or both strands (plus)"
+        },
+        {
+            "Parameter": "--target_cov",
+            "Description": "reject if fraction of target seq. aligned lower"
+        },
+        {
+            "Parameter": "--top_hits_only",
+            "Description": "output only hits with identity equal to the best"
+        },
+        {
+            "Parameter": "--uc_allhits",
+            "Description": "show all, not just top hit with uc output"
+        },
+        {
+            "Parameter": "--usearch_global",
+            "Description": "filename of queries for global alignment search"
+        },
+        {
+            "Parameter": "--userfields",
+            "Description": "fields to output in userout file"
+        },
+        {
+            "Parameter": "--userout",
+            "Description": "filename for user-defined tab-separated output"
+        },
+        {
+            "Parameter": "--weak_id",
+            "Description": "include aligned hits with >= id; continue search"
+        },
+        {
+            "Parameter": "--wordlength",
+            "Description": "length of words for database index 3-15 (8)"
+        },
+        {
+            "Parameter": "--seed",
+            "Description": "seed for PRNG, zero to use random data source (0)"
+        },
+        {
+            "Parameter": "--shuffle",
+            "Description": "shuffle order of sequences pseudo-randomly"
+        },
+        {
+            "Parameter": "--maxsize",
+            "Description": "maximum abundance for sortbysize"
+        },
+        {
+            "Parameter": "--minsize",
+            "Description": "minimum abundance for sortbysize"
+        },
+        {
+            "Parameter": "--relabel",
+            "Description": "relabel with this prefix string after sorting"
+        },
+        {
+            "Parameter": "--sortbylength",
+            "Description": "sort sequences by length in given FASTA file"
+        },
+        {
+            "Parameter": "--sortbysize",
+            "Description": "abundance sort sequences in given FASTA file"
+        },
+        {
+            "Parameter": "--topn",
+            "Description": "output just top n seqs after sorting"
+        }
+    ]
+}

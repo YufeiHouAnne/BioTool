@@ -1,0 +1,16 @@
+{
+    "Command": [
+        {
+            "Parameter": "map",
+            "Description": "produce read/contig-to-protein alignments with diamond (convenience wrapper)"
+        },
+        {
+            "Parameter": "fix",
+            "Description": "correct reads/contigs guided by diamond protein mappings"
+        },
+        {
+            "Parameter": "prf",
+            "Description": "profile error rates from reference alignments at nucleotide-level"
+        }
+    ]
+}

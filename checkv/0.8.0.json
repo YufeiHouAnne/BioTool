@@ -1,0 +1,40 @@
+{
+    "Command": [
+        {
+            "Parameter": "end_to_end",
+            "Description": "run full pipeline to estimate completeness, contamination, and identify closed genomes"
+        },
+        {
+            "Parameter": "contamination",
+            "Description": "identify and remove host contamination on integrated proviruses"
+        },
+        {
+            "Parameter": "completeness",
+            "Description": "estimate completeness for genome fragments"
+        },
+        {
+            "Parameter": "complete_genomes",
+            "Description": "identify complete genomes based on terminal repeats and flanking host regions"
+        },
+        {
+            "Parameter": "quality_summary",
+            "Description": "summarize results across modules"
+        },
+        {
+            "Parameter": "download_database",
+            "Description": "download the latest version of CheckV's database"
+        },
+        {
+            "Parameter": "update_database",
+            "Description": "update CheckV's database with your own complete genomes"
+        },
+        {
+            "Parameter": "-h",
+            "Description": "show this help message and exit"
+        },
+        {
+            "Parameter": "--help",
+            "Description": "show this help message and exit"
+        }
+    ]
+}

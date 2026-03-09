@@ -1,0 +1,56 @@
+{
+    "Command": [
+        {
+            "Parameter": "db",
+            "Description": "List and retrieve public MetaSBT databases;"
+        },
+        {
+            "Parameter": "index",
+            "Description": "Index a set of reference genomes and build the first baseline of a MetaSBT database;"
+        },
+        {
+            "Parameter": "kraken",
+            "Description": "Export a MetaSBT database into a custom kraken database;"
+        },
+        {
+            "Parameter": "pack",
+            "Description": "Build a compressed tarball with a MetaSBT database and report its sha256;"
+        },
+        {
+            "Parameter": "profile",
+            "Description": "Profile an input genome and report the closest cluster at all the seven taxonomic levels and the closest genome in a MetaSBT database;"
+        },
+        {
+            "Parameter": "sketch",
+            "Description": "Sketch the input genomes;"
+        },
+        {
+            "Parameter": "summarize",
+            "Description": "Summarize the content of a MetaSBT database and report some statistics;"
+        },
+        {
+            "Parameter": "test",
+            "Description": "Check for dependencies and run unit tests; This must be used by code maintainers only;"
+        },
+        {
+            "Parameter": "unpack",
+            "Description": "Unpack a local MetaSBT tarball database;"
+        },
+        {
+            "Parameter": "update",
+            "Description": "Update a MetaSBT database with new metagenome-assembled genomes."
+        },
+        {
+            "Parameter": "command",
+            "Description": "metasbt command"
+        },
+        {
+            "Parameter": "-h, --help",
+            "Description": "show this help message and exit"
+        },
+        {
+            "Parameter": "-v, --version",
+            "Description": "Show version and exit."
+        }
+    ]
+}

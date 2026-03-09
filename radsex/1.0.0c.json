@@ -1,0 +1,36 @@
+{
+    "Command": [
+        {
+            "Parameter": "--help, -h",
+            "Description": "Print this help message and exit"
+        },
+        {
+            "Parameter": "depth",
+            "Description": "Compute number of retained reads for each individual"
+        },
+        {
+            "Parameter": "distrib",
+            "Description": "Compute the distribution of markers between group1 and group2"
+        },
+        {
+            "Parameter": "freq",
+            "Description": "Compute marker frequencies in all individuals"
+        },
+        {
+            "Parameter": "map",
+            "Description": "Align markers to a genome and compute metrics for each aligned marker"
+        },
+        {
+            "Parameter": "process",
+            "Description": "Compute a table of marker depths from a set of demultiplexed reads files"
+        },
+        {
+            "Parameter": "signif",
+            "Description": "Extract markers significantly associated with phenotypic group from a marker depths table"
+        },
+        {
+            "Parameter": "subset",
+            "Description": "Extract a subset of a marker depths table"
+        }
+    ]
+}

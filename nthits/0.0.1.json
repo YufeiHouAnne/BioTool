@@ -1,0 +1,36 @@
+{
+    "Command": [
+        {
+            "Parameter": "-t, --threads=N",
+            "Description": "use N parallel threads [16]"
+        },
+        {
+            "Parameter": "-k, --kmer=N",
+            "Description": "the length of kmer [64]"
+        },
+        {
+            "Parameter": "-c, --cutoff=N",
+            "Description": "the maximum coverage of kmer in output"
+        },
+        {
+            "Parameter": "-p, --pref=STRING",
+            "Description": "the prefix for output file name [repeat]"
+        },
+        {
+            "Parameter": "--outbloom",
+            "Description": "output the most frequent k-mers in a Bloom filter"
+        },
+        {
+            "Parameter": "--solid",
+            "Description": "output the solid k-mers (non-errornous k-mers)"
+        },
+        {
+            "Parameter": "--help",
+            "Description": "display this help and exit"
+        },
+        {
+            "Parameter": "--version",
+            "Description": "output version information and exit"
+        }
+    ]
+}

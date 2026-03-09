@@ -1,0 +1,60 @@
+{
+    "Command": [
+        {
+            "Parameter": "-h",
+            "Description": "show this help message and exit"
+        },
+        {
+            "Parameter": "--help",
+            "Description": "show this help message and exit"
+        },
+        {
+            "Parameter": "-v",
+            "Description": "Installed version"
+        },
+        {
+            "Parameter": "--version",
+            "Description": "Installed version"
+        },
+        {
+            "Parameter": "search",
+            "Description": "Search for a ggd data package"
+        },
+        {
+            "Parameter": "predict-path",
+            "Description": "Predict the install file path of a data package that hasn't been installed yet. (Use for workflows, such as Snakemake)"
+        },
+        {
+            "Parameter": "install",
+            "Description": "Install a ggd data package"
+        },
+        {
+            "Parameter": "uninstall",
+            "Description": "Uninstall a ggd data data package"
+        },
+        {
+            "Parameter": "list",
+            "Description": "List the ggd data package(s) that are currently installed in a specific conda environment"
+        },
+        {
+            "Parameter": "get-files",
+            "Description": "Get the data files for a specific installed ggd data package"
+        },
+        {
+            "Parameter": "pkg-info",
+            "Description": "List data package info for a specific installed ggd data package"
+        },
+        {
+            "Parameter": "show-env",
+            "Description": "Show ggd data package environment variables available for the current conda environment"
+        },
+        {
+            "Parameter": "make-recipe",
+            "Description": "Make a new ggd data recipe with a user developed bash script"
+        },
+        {
+            "Parameter": "check-recipe",
+            "Description": "Build, install, check, and test a ggd data recipe"
+        }
+    ]
+}

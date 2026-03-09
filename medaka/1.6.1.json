@@ -1,0 +1,60 @@
+{
+    "Command": [
+        {
+            "Parameter": "-h",
+            "Description": "show this help message and exit"
+        },
+        {
+            "Parameter": "--help",
+            "Description": "show this help message and exit"
+        },
+        {
+            "Parameter": "--version",
+            "Description": "show program's version number and exit"
+        },
+        {
+            "Parameter": "compress_bam",
+            "Description": "Compress an alignment into RLE form."
+        },
+        {
+            "Parameter": "features",
+            "Description": "Create features for inference."
+        },
+        {
+            "Parameter": "train",
+            "Description": "Train a model from features."
+        },
+        {
+            "Parameter": "consensus",
+            "Description": "Run inference from a trained model and alignments."
+        },
+        {
+            "Parameter": "smolecule",
+            "Description": "Create consensus sequences from single-molecule reads."
+        },
+        {
+            "Parameter": "consensus_from_features",
+            "Description": "Run inference from a trained model on existing features."
+        },
+        {
+            "Parameter": "fastrle",
+            "Description": "Create run-length encoded fastq (lengths in quality track)."
+        },
+        {
+            "Parameter": "stitch",
+            "Description": "Stitch together output from medaka consensus into final output."
+        },
+        {
+            "Parameter": "variant",
+            "Description": "Decode probabilities to VCF."
+        },
+        {
+            "Parameter": "snp",
+            "Description": "Decode probabilities to SNPs."
+        },
+        {
+            "Parameter": "tools",
+            "Description": "tools subcommand."
+        }
+    ]
+}

@@ -1,0 +1,40 @@
+{
+    "Command": [
+        {
+            "Parameter": "-h",
+            "Description": "show this help message and exit"
+        },
+        {
+            "Parameter": "--help",
+            "Description": "show this help message and exit"
+        },
+        {
+            "Parameter": "init",
+            "Description": "Initializes a directory with a pre-filled parameters file"
+        },
+        {
+            "Parameter": "analyze",
+            "Description": "Run statistical analysis"
+        },
+        {
+            "Parameter": "binning",
+            "Description": "Metagenomics binning"
+        },
+        {
+            "Parameter": "readprep",
+            "Description": "Read fragment deduplication (FASTQ -> FASTA), quality control coming soon."
+        },
+        {
+            "Parameter": "summary",
+            "Description": "Find signature hits and summarize findings"
+        },
+        {
+            "Parameter": "extract",
+            "Description": "Get query sequences associated with a given taxid"
+        },
+        {
+            "Parameter": "pipeline",
+            "Description": "Run complete pipeline from readprep to summary"
+        }
+    ]
+}

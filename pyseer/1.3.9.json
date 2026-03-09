@@ -1,0 +1,180 @@
+{
+    "Command": [
+        {
+            "Parameter": "-h",
+            "Description": "show this help message and exit"
+        },
+        {
+            "Parameter": "--help",
+            "Description": "show this help message and exit"
+        },
+        {
+            "Parameter": "--phenotypes",
+            "Description": "Phenotypes file (whitespace separated)"
+        },
+        {
+            "Parameter": "--phenotype-column",
+            "Description": "Phenotype file column to use [Default: last column]"
+        },
+        {
+            "Parameter": "--kmers",
+            "Description": "Kmers file"
+        },
+        {
+            "Parameter": "--vcf",
+            "Description": "VCF file. Will filter any non 'PASS' sites"
+        },
+        {
+            "Parameter": "--pres",
+            "Description": "Presence/absence .Rtab matrix as produced by roary and piggy"
+        },
+        {
+            "Parameter": "--burden",
+            "Description": "VCF regions to group variants by for burden testing (requires --vcf). Requires vcf to be indexed"
+        },
+        {
+            "Parameter": "--distances",
+            "Description": "Strains distance square matrix (fixed or lineage effects)"
+        },
+        {
+            "Parameter": "--load-m",
+            "Description": "Load an existing matrix decomposition"
+        },
+        {
+            "Parameter": "--similarity",
+            "Description": "Strains similarity square matrix (for --lmm)"
+        },
+        {
+            "Parameter": "--load-lmm",
+            "Description": "Load an existing lmm cache"
+        },
+        {
+            "Parameter": "--save-m",
+            "Description": "Prefix for saving matrix decomposition"
+        },
+        {
+            "Parameter": "--save-lmm",
+            "Description": "Prefix for saving LMM cache"
+        },
+        {
+            "Parameter": "--mds",
+            "Description": "Type of multidimensional scaling [Default: classic]"
+        },
+        {
+            "Parameter": "--max-dimensions",
+            "Description": "Maximum number of dimensions to consider after MDS [Default: 10]"
+        },
+        {
+            "Parameter": "--no-distances",
+            "Description": "Allow run without a distance matrix"
+        },
+        {
+            "Parameter": "--continuous",
+            "Description": "Force continuous phenotype [Default: binary auto-detect]"
+        },
+        {
+            "Parameter": "--lmm",
+            "Description": "Use random instead of fixed effects to correct for population structure. Requires a similarity matrix"
+        },
+        {
+            "Parameter": "--wg",
+            "Description": "Use a whole genome model for association and prediction. Population structure correction is implicit."
+        },
+        {
+            "Parameter": "--lineage",
+            "Description": "Report lineage effects"
+        },
+        {
+            "Parameter": "--lineage-clusters",
+            "Description": "Custom clusters to use as lineages [Default: MDS components]"
+        },
+        {
+            "Parameter": "--lineage-file",
+            "Description": "File to write lineage association to [Default: lineage_effects.txt]"
+        },
+        {
+            "Parameter": "--sequence-reweighting",
+            "Description": "Use --lineage-clusters to downweight sequences."
+        },
+        {
+            "Parameter": "--save-vars",
+            "Description": "Prefix for saving variants"
+        },
+        {
+            "Parameter": "--load-vars",
+            "Description": "Prefix for loading variants"
+        },
+        {
+            "Parameter": "--save-model",
+            "Description": "Prefix for saving model"
+        },
+        {
+            "Parameter": "--alpha",
+            "Description": "Set the mixing between l1 and l2 penalties [Default: 0.0069]"
+        },
+        {
+            "Parameter": "--n-folds",
+            "Description": "Number of folds cross-validation to perform [Default: 10]"
+        },
+        {
+            "Parameter": "--min-af",
+            "Description": "Minimum AF [Default: 0.01]"
+        },
+        {
+            "Parameter": "--max-af",
+            "Description": "Maximum AF [Default: 0.99]"
+        },
+        {
+            "Parameter": "--max-missing",
+            "Description": "Maximum missing (vcf/Rtab) [Default: 0.05]"
+        },
+        {
+            "Parameter": "--filter-pvalue",
+            "Description": "Prefiltering t-test pvalue threshold [Default: 1]"
+        },
+        {
+            "Parameter": "--lrt-pvalue",
+            "Description": "Likelihood ratio test pvalue threshold [Default: 1]"
+        },
+        {
+            "Parameter": "--cor-filter",
+            "Description": "Correlation filter for elastic net (phenotype/variant correlation quantile at which to start keeping variants) [Default: 0.25]"
+        },
+        {
+            "Parameter": "--covariates",
+            "Description": "User-defined covariates file (tab-delimited, with header, first column contains sample names)"
+        },
+        {
+            "Parameter": "--use-covariates",
+            "Description": "Covariates to use. Format is \"2 3q 4\" (q for quantitative) [Default: load covariates but don't use them]"
+        },
+        {
+            "Parameter": "--print-samples",
+            "Description": "Print sample lists [Default: hide samples]"
+        },
+        {
+            "Parameter": "--print-filtered",
+            "Description": "Print filtered variants (i.e. fitting errors) (does not apply if --wg is used) [Default: hide them]"
+        },
+        {
+            "Parameter": "--output-patterns",
+            "Description": "File to print patterns to, useful for finding pvalue threshold"
+        },
+        {
+            "Parameter": "--uncompressed",
+            "Description": "Uncompressed kmers file [Default: gzipped]"
+        },
+        {
+            "Parameter": "--cpu",
+            "Description": "Processes [Default: 1]"
+        },
+        {
+            "Parameter": "--block_size",
+            "Description": "Number of variants per core [Default: 3000]"
+        },
+        {
+            "Parameter": "--version",
+            "Description": "show program's version number and exit"
+        }
+    ]
+}

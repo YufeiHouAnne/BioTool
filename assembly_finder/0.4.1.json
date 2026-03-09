@@ -1,0 +1,80 @@
+{
+    "Command": [
+        {
+            "Parameter": "-i, --input",
+            "Description": "path to assembly_finder input table or list of entries  [required]"
+        },
+        {
+            "Parameter": "-nb, --n_by_entry",
+            "Description": "number of assemblies per entry  [default: all]"
+        },
+        {
+            "Parameter": "-s, --suffixes",
+            "Description": "suffix of files to download from NCBI's ftp [default: assembly_report.txt,genomic.fna.gz]"
+        },
+        {
+            "Parameter": "-o, --outdir",
+            "Description": "output directory"
+        },
+        {
+            "Parameter": "-n, --dryrun_status",
+            "Description": "snakemake dryrun to see the scheduling plan"
+        },
+        {
+            "Parameter": "-t, --threads",
+            "Description": "number of threads to allow for the workflow [default: 2]"
+        },
+        {
+            "Parameter": "-nk, --ncbi_key",
+            "Description": "ncbi key for Entrez"
+        },
+        {
+            "Parameter": "-ne, --ncbi_email",
+            "Description": "ncbi email for Entrez"
+        },
+        {
+            "Parameter": "-db, --database",
+            "Description": "download from refseq or genbank  [default: refseq]"
+        },
+        {
+            "Parameter": "-id, --uid",
+            "Description": "are inputs UIDs or assembly names  [default: False]"
+        },
+        {
+            "Parameter": "-rc, --refseq_category",
+            "Description": "select reference, representative or all [default: all]"
+        },
+        {
+            "Parameter": "-al, --assembly_level",
+            "Description": "select complete, chromosome, scaffold, contig or all  [default: complete]"
+        },
+        {
+            "Parameter": "-an, --annotation",
+            "Description": "select assemblies with annotation  [default: False]"
+        },
+        {
+            "Parameter": "-ex, --exclude",
+            "Description": "filter to exclude assemblies (example: exclude from metagenomes)  [default: metagenome]"
+        },
+        {
+            "Parameter": "-r, --rank",
+            "Description": "taxonomic rank to filter by assemblies [default: none]"
+        },
+        {
+            "Parameter": "-nr, --n_by_rank",
+            "Description": "max number of genome by target rank (example: 1 per species)  [default: none]"
+        },
+        {
+            "Parameter": "-et, --ete_db",
+            "Description": "path where to save/find ete taxa.sqlite file [default: /home/houyufei/.etetoolkit]"
+        },
+        {
+            "Parameter": "-v, --version",
+            "Description": "Show the version and exit."
+        },
+        {
+            "Parameter": "-h, --help",
+            "Description": "Show this message and exit."
+        }
+    ]
+}

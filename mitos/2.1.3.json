@@ -1,0 +1,144 @@
+{
+    "Command": [
+        {
+            "Parameter": "-h, --help",
+            "Description": "show this help message and exit"
+        },
+        {
+            "Parameter": "-i FILE, --input FILE",
+            "Description": "the input file"
+        },
+        {
+            "Parameter": "--fasta FASTA",
+            "Description": "input fasta sequence"
+        },
+        {
+            "Parameter": "-c CODE, --code CODE",
+            "Description": "the genetic code"
+        },
+        {
+            "Parameter": "-o OUTDIR, --outdir OUTDIR",
+            "Description": "the directory where the output is written."
+        },
+        {
+            "Parameter": "--linear",
+            "Description": "treat sequence as linear"
+        },
+        {
+            "Parameter": "-r REFSEQVER, --refseqver REFSEQVER",
+            "Description": "directory containing the reference data (relative to --refdir)"
+        },
+        {
+            "Parameter": "-R REFDIR, --refdir REFDIR",
+            "Description": "base directory containing the reference data"
+        },
+        {
+            "Parameter": "--prot PROT",
+            "Description": "position of protein prediction in 1st round (0: skip)"
+        },
+        {
+            "Parameter": "--trna TRNA",
+            "Description": "position of tRNA prediction in 1st round (0: skip)"
+        },
+        {
+            "Parameter": "--rrna RRNA",
+            "Description": "position of rRNA prediction in 1st round (0: skip)"
+        },
+        {
+            "Parameter": "--intron INTRON",
+            "Description": "position of intron prediction in 1st round (0: skip)"
+        },
+        {
+            "Parameter": "--oril ORIL",
+            "Description": "position of OL prediction in 1st round (0: skip)"
+        },
+        {
+            "Parameter": "--orih ORIH",
+            "Description": "position of OH prediction in 1st round (0: skip)"
+        },
+        {
+            "Parameter": "--finovl NRNT",
+            "Description": "final overlap <= NRNT nucleotides"
+        },
+        {
+            "Parameter": "--circrot DEG",
+            "Description": "cir circular: rotate mitogenome by DEG and DEG+180"
+        },
+        {
+            "Parameter": "--best",
+            "Description": "annotate only the best copy of each feature"
+        },
+        {
+            "Parameter": "--fragfac FACTOR",
+            "Description": "allow fragments to differ in quality/evalue by at most a factor FACTOR. Ignored if <= 0."
+        },
+        {
+            "Parameter": "--fragovl FRACTION",
+            "Description": "allow query range overlaps up for FRACTION for fragments"
+        },
+        {
+            "Parameter": "--noplots",
+            "Description": "do not create the plots."
+        },
+        {
+            "Parameter": "--evalue EVL",
+            "Description": "discard BLAST hits with -1*log(e-value)<EVL (EVL < 1 has no effect)"
+        },
+        {
+            "Parameter": "--cutoff fraction",
+            "Description": "discard positions with quality <.5 of max"
+        },
+        {
+            "Parameter": "--clipfac FACTOR",
+            "Description": "overlapping features of the same name differing by at most a factor of FACTOR are clipped"
+        },
+        {
+            "Parameter": "--ncbicode",
+            "Description": "use start/stop codons as in NCBI (default: learned start/stop codons)"
+        },
+        {
+            "Parameter": "--alarab",
+            "Description": "Use the hmmer based method of Al Arab et al. 2016. This will consider the evalue, ncbicode, fragovl, fragfac"
+        },
+        {
+            "Parameter": "--oldstst",
+            "Description": "Use the old start/stop prediction method of MITOS1"
+        },
+        {
+            "Parameter": "--locandgloc",
+            "Description": "run mitfi in glocal and local mode (default: local only)"
+        },
+        {
+            "Parameter": "--ncev NCEV",
+            "Description": "evalue to use for inferal fast mode"
+        },
+        {
+            "Parameter": "--sensitive",
+            "Description": "use infernals sensitive mode only"
+        },
+        {
+            "Parameter": "--maxtrnaovl NT",
+            "Description": "allow tRNA overlap of up to X nt for mitfi"
+        },
+        {
+            "Parameter": "--maxrrnaovl NT",
+            "Description": "allow rRNA overlap of up to X nt for mitfi"
+        },
+        {
+            "Parameter": "--debug",
+            "Description": "print debug output"
+        },
+        {
+            "Parameter": "--zip",
+            "Description": "create zip"
+        },
+        {
+            "Parameter": "--json JSON",
+            "Description": "a JSON file with parameters. then outdir is the only other argument needed."
+        },
+        {
+            "Parameter": "--version",
+            "Description": "show program's version number and exit"
+        }
+    ]
+}

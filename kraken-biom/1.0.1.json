@@ -1,0 +1,44 @@
+{
+    "Command": [
+        {
+            "Parameter": "kraken_reports",
+            "Description": "Results files from the kraken-report tool."
+        },
+        {
+            "Parameter": "-h, --help",
+            "Description": "show this help message and exit"
+        },
+        {
+            "Parameter": "--max {D,P,C,O,F,G,S}",
+            "Description": "Assigned reads will be recorded only if they are at or below max rank. Default: O."
+        },
+        {
+            "Parameter": "--min {D,P,C,O,F,G,S}",
+            "Description": "Reads assigned at and below min rank will be recorded as being assigned to the min rank level. Default: S."
+        },
+        {
+            "Parameter": "-o OUTPUT_FP, --output_fp OUTPUT_FP",
+            "Description": "Path to the BIOM-format file. By default, the table will be in the HDF5 BIOM 2.x format. Users can output to a different format using the --fmt option. The output can also be gzipped using the --gzip option. Default path is: ./table.biom"
+        },
+        {
+            "Parameter": "--otu_fp OTU_FP",
+            "Description": "Create a file containing just the (NCBI) OTU IDs for use with a service such as phyloT (http://phylot.biobyte.de/) to generate a phylogenetic tree for use in downstream analysis such as UniFrac, iTol (itol.embl.de), or PhyloToAST (phylotoast.org)."
+        },
+        {
+            "Parameter": "--fmt {hdf5,json,tsv}",
+            "Description": "Set the output format of the BIOM table. Default is HDF5."
+        },
+        {
+            "Parameter": "--gzip",
+            "Description": "Compress the output BIOM table with gzip. HDF5 BIOM (v2.x) files are internally compressed by default, so this option is not needed when specifying --fmt hdf5."
+        },
+        {
+            "Parameter": "--version",
+            "Description": "show program's version number and exit"
+        },
+        {
+            "Parameter": "-v, --verbose",
+            "Description": "Prints status messages during program execution."
+        }
+    ]
+}

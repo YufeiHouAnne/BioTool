@@ -1,0 +1,72 @@
+{
+    "Command": [
+        {
+            "Parameter": "-prog",
+            "Description": "PROGRAM_NAME"
+        },
+        {
+            "Parameter": "-debug",
+            "Description": "debug mode"
+        },
+        {
+            "Parameter": "-help",
+            "Description": "display help message"
+        },
+        {
+            "Parameter": "alignSequences",
+            "Description": "aligns nucleotide (NT) coding sequences using their amino acid (AA) translations"
+        },
+        {
+            "Parameter": "alignTwoProfiles",
+            "Description": "aligns two previously computed nucleotide alignments (also called profiles) without questioning them"
+        },
+        {
+            "Parameter": "enrichAlignment",
+            "Description": "adds sequences to a pre-existing nucleotide alignment"
+        },
+        {
+            "Parameter": "exportAlignment",
+            "Description": "allows to export a MACSE alignment and to compute some statistics, it can..."
+        },
+        {
+            "Parameter": "mergeTwoMasks",
+            "Description": "indicates nucleotides kept after applying mask1 filtering then mask2 filtering (useful for traceability)."
+        },
+        {
+            "Parameter": "multiPrograms",
+            "Description": "sequentially executes multiple MACSE commands contained in a text file (one per line)."
+        },
+        {
+            "Parameter": "refineAlignment",
+            "Description": "improves the input nucleotide alignment"
+        },
+        {
+            "Parameter": "reportGapsAA2NT",
+            "Description": "uses a amino acid alignment to align nucleotide sequences."
+        },
+        {
+            "Parameter": "reportMaskAA2NT",
+            "Description": "uses a filtered amino acid alignment to filter a nucleotide alignment."
+        },
+        {
+            "Parameter": "splitAlignment",
+            "Description": "splits one alignment, to extract a subset of sequences and/or sites."
+        },
+        {
+            "Parameter": "translateNT2AA",
+            "Description": "translates nucleotides into amino acids"
+        },
+        {
+            "Parameter": "trimAlignment",
+            "Description": "trims the input alignment by removing gappy sites at the beginning/end of the alignment."
+        },
+        {
+            "Parameter": "trimNonHomologousFragments",
+            "Description": "identifies (and trims) sequence fragments that do not share homology with other sequences and remove those fragments."
+        },
+        {
+            "Parameter": "trimSequences",
+            "Description": "removes the 3' and 5' parts of the input sequence that are non homologous to an alignment."
+        }
+    ]
+}

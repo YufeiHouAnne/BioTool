@@ -1,0 +1,68 @@
+{
+    "Command": [
+        {
+            "Parameter": "-h, --help",
+            "Description": "show this help message and exit"
+        },
+        {
+            "Parameter": "--pacbio-raw",
+            "Description": "PacBio raw reads"
+        },
+        {
+            "Parameter": "--pacbio-corr",
+            "Description": "PacBio corrected reads"
+        },
+        {
+            "Parameter": "--nano-raw",
+            "Description": "ONT raw reads"
+        },
+        {
+            "Parameter": "--nano-corr",
+            "Description": "ONT corrected reads"
+        },
+        {
+            "Parameter": "--subassemblies",
+            "Description": "high-quality contigs input"
+        },
+        {
+            "Parameter": "-g, --genome-size",
+            "Description": "estimated genome size (for example, 5m or 2.6g)"
+        },
+        {
+            "Parameter": "-o, --out-dir",
+            "Description": "Output directory"
+        },
+        {
+            "Parameter": "-t, --threads",
+            "Description": "number of parallel threads [1]"
+        },
+        {
+            "Parameter": "-i, --iterations",
+            "Description": "number of polishing iterations [1]"
+        },
+        {
+            "Parameter": "-m, --min-overlap",
+            "Description": "minimum overlap between reads [auto]"
+        },
+        {
+            "Parameter": "--asm-coverage",
+            "Description": "reduced coverage for initial contig assembly [not set]"
+        },
+        {
+            "Parameter": "--resume",
+            "Description": "resume from the last completed stage"
+        },
+        {
+            "Parameter": "--resume-from",
+            "Description": "resume from a custom stage"
+        },
+        {
+            "Parameter": "--debug",
+            "Description": "enable debug output"
+        },
+        {
+            "Parameter": "-v, --version",
+            "Description": "show program's version number and exit"
+        }
+    ]
+}

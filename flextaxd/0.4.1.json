@@ -1,0 +1,172 @@
+{
+    "Command": [
+        {
+            "Parameter": "-h",
+            "Description": "show this help message and exit"
+        },
+        {
+            "Parameter": "--help",
+            "Description": "show this help message and exit"
+        },
+        {
+            "Parameter": "-db",
+            "Description": "FlexTaxD taxonomy sqlite3 database file (fullpath)"
+        },
+        {
+            "Parameter": "--database",
+            "Description": "FlexTaxD taxonomy sqlite3 database file (fullpath)"
+        },
+        {
+            "Parameter": "-db ",
+            "Description": "FlexTaxD taxonomy sqlite3 database file (fullpath)"
+        },
+        {
+            "Parameter": "-o",
+            "Description": "Output directory"
+        },
+        {
+            "Parameter": "--outdir",
+            "Description": "Output directory"
+        },
+        {
+            "Parameter": "--dump",
+            "Description": "Write database to names.dmp and nodes.dmp"
+        },
+        {
+            "Parameter": "--dump_mini",
+            "Description": "Dump minimal file with tab as separator"
+        },
+        {
+            "Parameter": "--force",
+            "Description": "use when script is implemented in pipeline to avoid security questions on overwrite!"
+        },
+        {
+            "Parameter": "--validate",
+            "Description": "Validate database format"
+        },
+        {
+            "Parameter": "--stats",
+            "Description": "Print some statistics from the database"
+        },
+        {
+            "Parameter": "-tf",
+            "Description": "Taxonomy source file"
+        },
+        {
+            "Parameter": "--taxonomy_file",
+            "Description": "Taxonomy source file"
+        },
+        {
+            "Parameter": "-tt",
+            "Description": "Source format of taxonomy input file (CanSNPer,SILVA,QIIME,NCBI)"
+        },
+        {
+            "Parameter": "--taxonomy_type",
+            "Description": "Source format of taxonomy input file (CanSNPer,SILVA,QIIME,NCBI)"
+        },
+        {
+            "Parameter": "--taxid_base",
+            "Description": "The base for internal taxonomy ID numbers, when using NCBI as base select base at minimum 3000000 (default = 1)"
+        },
+        {
+            "Parameter": "-mf",
+            "Description": "File contaning modifications parent,child,(taxonomy level)"
+        },
+        {
+            "Parameter": "--mod_file",
+            "Description": "File contaning modifications parent,child,(taxonomy level)"
+        },
+        {
+            "Parameter": "-md",
+            "Description": "Database file containing modifications"
+        },
+        {
+            "Parameter": "--mod_database",
+            "Description": "Database file containing modifications"
+        },
+        {
+            "Parameter": "-gt",
+            "Description": "File that lists which node a genome should be assigned to"
+        },
+        {
+            "Parameter": "--genomeid2taxid",
+            "Description": "File that lists which node a genome should be assigned to"
+        },
+        {
+            "Parameter": "-gp",
+            "Description": "Path to genome folder is required when using NCBI_taxonomy as source"
+        },
+        {
+            "Parameter": "--genomes_path",
+            "Description": "Path to genome folder is required when using NCBI_taxonomy as source"
+        },
+        {
+            "Parameter": "-p",
+            "Description": "Parent from which to add (replace see below) branch"
+        },
+        {
+            "Parameter": "--parent",
+            "Description": "Parent from which to add (replace see below) branch"
+        },
+        {
+            "Parameter": "--replace",
+            "Description": "Add if existing children of parents should be removed!"
+        },
+        {
+            "Parameter": "--clean_database",
+            "Description": "Clean up database from unannotated nodes"
+        },
+        {
+            "Parameter": "--skip_annotation",
+            "Description": "Do not automatically add annotation when creating GTDB database"
+        },
+        {
+            "Parameter": "--dbprogram",
+            "Description": "Adjust output file to certain output specifications [kraken2, krakenuniq, ganon, centrifuge, bracken]"
+        },
+        {
+            "Parameter": "--dump_prefix",
+            "Description": "change dump prefix reqires two names default(names,nodes)"
+        },
+        {
+            "Parameter": "--dump_sep",
+            "Description": "Set output separator default(NCBI) also adds extra trailing columns for kraken"
+        },
+        {
+            "Parameter": "--dump_descriptions",
+            "Description": "Dump description names instead of database integers"
+        },
+        {
+            "Parameter": "--visualise_node",
+            "Description": "Visualise tree from selected node"
+        },
+        {
+            "Parameter": "--vis_type",
+            "Description": "Choices [newick, newick_vis, tree]"
+        },
+        {
+            "Parameter": "--vis_depth",
+            "Description": "Maximum depth from node to visualise default 3, 0 = all levels"
+        },
+        {
+            "Parameter": "--logs",
+            "Description": "Specify log directory"
+        },
+        {
+            "Parameter": "--verbose",
+            "Description": "Verbose output"
+        },
+        {
+            "Parameter": "--debug",
+            "Description": "Debug output"
+        },
+        {
+            "Parameter": "--supress",
+            "Description": "Supress warnings"
+        },
+        {
+            "Parameter": "--quiet",
+            "Description": "Dont show logging messages in terminal!"
+        }
+    ]
+}

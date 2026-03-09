@@ -1,0 +1,40 @@
+{
+    "Command": [
+        {
+            "Parameter": "-w",
+            "Description": "weights_filename      //amino acid similarity matrix"
+        },
+        {
+            "Parameter": "-i",
+            "Description": "gap_initiation_cost   //must be smaller or equal to zero"
+        },
+        {
+            "Parameter": "-e",
+            "Description": "gap_extension_cost    //must be smaller or equal to zero"
+        },
+        {
+            "Parameter": "-j",
+            "Description": "jump_cost             //must be smaller or equal to zero"
+        },
+        {
+            "Parameter": "-f",
+            "Description": "format_ID             //0:ASCII (default) 1:HTML 2:double-spaced HTML"
+        },
+        {
+            "Parameter": "-p",
+            "Description": "//print alignment"
+        },
+        {
+            "Parameter": "-o",
+            "Description": "//run in verbose mode"
+        },
+        {
+            "Parameter": "-v",
+            "Description": "//print version"
+        },
+        {
+            "Parameter": "-h",
+            "Description": "//print this help message"
+        }
+    ]
+}

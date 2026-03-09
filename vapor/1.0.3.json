@@ -1,0 +1,72 @@
+{
+    "Command": [
+        {
+            "Parameter": "-h, --help",
+            "Description": "show this help message and exit"
+        },
+        {
+            "Parameter": "--return_seqs",
+            "Description": ""
+        },
+        {
+            "Parameter": "-o, --output_prefix [OUTPUT_PREFIX]",
+            "Description": "Prefix to write full output to, stout by default"
+        },
+        {
+            "Parameter": "-q, --quiet",
+            "Description": ""
+        },
+        {
+            "Parameter": "--return_best_n RETURN_BEST_N",
+            "Description": ""
+        },
+        {
+            "Parameter": "-m, --min_kmer_prop [MIN_KMER_PROP]",
+            "Description": "Minimum proportion of matched kmers allowed for queries [default=0.1]"
+        },
+        {
+            "Parameter": "-k [K]",
+            "Description": "Kmer Length [5 > int > 30, default=21]"
+        },
+        {
+            "Parameter": "-t, --threshold [THRESHOLD]",
+            "Description": "Read kmer filtering threshold [0 > float > 1, default=0.2]"
+        },
+        {
+            "Parameter": "-c, --min_kmer_cov [MIN_KMER_COV]",
+            "Description": "Minimum coverage kmer culling [default=5]"
+        },
+        {
+            "Parameter": "-fa FA",
+            "Description": "Fasta file"
+        },
+        {
+            "Parameter": "-fq FQ [FQ ...]",
+            "Description": "Fastq file/files"
+        },
+        {
+            "Parameter": "-s, --subsample [SUBSAMPLE]",
+            "Description": "Number of reads to subsample [default=all reads]"
+        },
+        {
+            "Parameter": "-dbg, --debug_query [DEBUG_QUERY]",
+            "Description": "Debug query [default=all reads]"
+        },
+        {
+            "Parameter": "-f, --top_seed_frac [TOP_SEED_FRAC]",
+            "Description": "Fraction of best seeds to extend [default=0.2]"
+        },
+        {
+            "Parameter": "--nocache",
+            "Description": ""
+        },
+        {
+            "Parameter": "-v, --version",
+            "Description": ""
+        },
+        {
+            "Parameter": "--low_mem",
+            "Description": ""
+        }
+    ]
+}

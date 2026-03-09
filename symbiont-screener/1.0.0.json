@@ -1,0 +1,52 @@
+{
+    "Command": [
+        {
+            "Parameter": "<action>",
+            "Description": "The action to perform, chosen from the available stages and modes (e.g., build_s40, density_k21)."
+        },
+        {
+            "Parameter": "[options]",
+            "Description": "Optional parameters specific to the chosen action. Use 'sysc <action> -h' for details."
+        },
+        {
+            "Parameter": "build_s40",
+            "Description": "Step 01: Build strobemer index (s40 mode)."
+        },
+        {
+            "Parameter": "build_k21",
+            "Description": "Step 01: Build kmer index (k21 mode)."
+        },
+        {
+            "Parameter": "density_s40",
+            "Description": "Step 02.1: Calculate density in strobemer mode (s40)."
+        },
+        {
+            "Parameter": "density_k21",
+            "Description": "Step 02.1: Calculate density in kmer mode (k21)."
+        },
+        {
+            "Parameter": "trio_result_s40",
+            "Description": "Step 02.2: Generate trio results in strobemer mode (s40)."
+        },
+        {
+            "Parameter": "trio_result_k21",
+            "Description": "Step 02.2: Generate trio results in kmer mode (k21)."
+        },
+        {
+            "Parameter": "cluster_s40",
+            "Description": "Step 03.1: Perform clustering in strobemer mode (s40)."
+        },
+        {
+            "Parameter": "cluster_k21",
+            "Description": "Step 03.1: Perform clustering in kmer mode (k21)."
+        },
+        {
+            "Parameter": "consensus_cluster_s40",
+            "Description": "Step 03.2: Generate consensus clusters in strobemer mode (s40)."
+        },
+        {
+            "Parameter": "consensus_cluster_k21",
+            "Description": "Step 03.2: Generate consensus clusters in kmer mode (k21)."
+        }
+    ]
+}

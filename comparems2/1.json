@@ -1,0 +1,20 @@
+{
+    "Command": [
+        {
+            "Parameter": "-1",
+            "Description": "<first dataset filename>"
+        },
+        {
+            "Parameter": "-2",
+            "Description": "<second dataset filename>"
+        },
+        {
+            "Parameter": "-o",
+            "Description": "<output filename>"
+        },
+        {
+            "Parameter": "-p",
+            "Description": "<maximum difference in precursor mass>"
+        }
+    ]
+}

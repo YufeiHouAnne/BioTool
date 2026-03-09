@@ -1,0 +1,36 @@
+{
+    "Command": [
+        {
+            "Parameter": "make_component",
+            "Description": "make a template component"
+        },
+        {
+            "Parameter": "make_config",
+            "Description": "make a template config file"
+        },
+        {
+            "Parameter": "update_config",
+            "Description": "update the fields of a config file based on the ones from another one"
+        },
+        {
+            "Parameter": "init",
+            "Description": "initialize a pipeline from a given config file"
+        },
+        {
+            "Parameter": "run",
+            "Description": "run kronos-made pipelines with optional initialization"
+        },
+        {
+            "Parameter": "-h, --help",
+            "Description": "show this help message and exit"
+        },
+        {
+            "Parameter": "-w WORKING_DIR, --working_dir WORKING_DIR",
+            "Description": "path to the working dir"
+        },
+        {
+            "Parameter": "-v, --version",
+            "Description": "show program's version number and exit"
+        }
+    ]
+}

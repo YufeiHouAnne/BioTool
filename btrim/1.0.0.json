@@ -1,0 +1,44 @@
+{
+    "Command": [
+        {
+            "Parameter": "-u",
+            "Description": "[Unitig file]"
+        },
+        {
+            "Parameter": "-k",
+            "Description": "[Kmer size]"
+        },
+        {
+            "Parameter": "-t",
+            "Description": "[Tipping length (none)]"
+        },
+        {
+            "Parameter": "-T",
+            "Description": "[Cleaning Step (1)]"
+        },
+        {
+            "Parameter": "-c",
+            "Description": "[Core used (1)]"
+        },
+        {
+            "Parameter": "-h",
+            "Description": "[Hash size, use 2^h files (8 for 256 files)]"
+        },
+        {
+            "Parameter": "-f",
+            "Description": "[Unitig min coverage (none, 0 for auto)]"
+        },
+        {
+            "Parameter": "-m",
+            "Description": "[Unitig max coverage (none)]"
+        },
+        {
+            "Parameter": "-a",
+            "Description": "[Edge filtering ratio (none)]"
+        },
+        {
+            "Parameter": "-o",
+            "Description": "[Output file (out_tipped)]"
+        }
+    ]
+}

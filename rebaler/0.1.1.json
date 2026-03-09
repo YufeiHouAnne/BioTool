@@ -1,0 +1,24 @@
+{
+    "Command": [
+        {
+            "Parameter": "reference",
+            "Description": "FASTA file of reference assembly"
+        },
+        {
+            "Parameter": "reads",
+            "Description": "FASTA/FASTQ file of long reads"
+        },
+        {
+            "Parameter": "-h, --help",
+            "Description": "show this help message and exit"
+        },
+        {
+            "Parameter": "-t THREADS, --threads THREADS",
+            "Description": "Number of threads to use for alignment and polishing (default: 16)"
+        },
+        {
+            "Parameter": "--keep",
+            "Description": "Do not delete temp directory of intermediate files (default: delete temp directory)"
+        }
+    ]
+}

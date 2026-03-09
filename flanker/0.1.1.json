@@ -1,0 +1,80 @@
+{
+    "Command": [
+        {
+            "Parameter": "-h, --help",
+            "Description": "show this help message and exit"
+        },
+        {
+            "Parameter": "-g GENE [GENE ...], --gene GENE [GENE ...]",
+            "Description": "Gene(s) of interest (escape any special characters). Use space seperation for multipe genes (default: None)"
+        },
+        {
+            "Parameter": "-log LIST_OF_GENES, --list_of_genes LIST_OF_GENES",
+            "Description": "Line separated file containing genes of interest (default: False)"
+        },
+        {
+            "Parameter": "-f FLANK, --flank FLANK",
+            "Description": "Choose which side(s) of the gene to extract (upstream/downstream/both) (default: both)"
+        },
+        {
+            "Parameter": "-m MODE, --mode MODE",
+            "Description": "One of \"default\" - normal mode, \"mm\" - multi-allelic cluster, or \"sm\" - salami-mode (default: default)"
+        },
+        {
+            "Parameter": "-circ, --circ",
+            "Description": "Is sequence circularised (default: False)"
+        },
+        {
+            "Parameter": "-inc, --include_gene",
+            "Description": "Include the gene of interest (default: False)"
+        },
+        {
+            "Parameter": "-db DATABASE, --database DATABASE",
+            "Description": "Choose Abricate database e.g. NCBI, resfinder (default: ncbi)"
+        },
+        {
+            "Parameter": "-v [VERBOSE], --verbose [VERBOSE]",
+            "Description": "Increase verbosity: 0 = only warnings, 1 = info, 2 = debug. No number means info. Default is no verbosity. (default: 0)"
+        },
+        {
+            "Parameter": "-i FASTA_FILE, --fasta_file FASTA_FILE",
+            "Description": "Input fasta file (default: None)"
+        },
+        {
+            "Parameter": "-w WINDOW, --window WINDOW",
+            "Description": "Length of flanking sequence/first window length (default: 1000)"
+        },
+        {
+            "Parameter": "-wstop WINDOW_STOP, --window_stop WINDOW_STOP",
+            "Description": "Final window length (default: None)"
+        },
+        {
+            "Parameter": "-wstep WINDOW_STEP, --window_step WINDOW_STEP",
+            "Description": "Step in window sequence (default: None)"
+        },
+        {
+            "Parameter": "-cl, --cluster",
+            "Description": "Turn on clustering mode? (default: False)"
+        },
+        {
+            "Parameter": "-o OUTFILE, --outfile OUTFILE",
+            "Description": "Prefix for the clustering file (default: out)"
+        },
+        {
+            "Parameter": "-tr THRESHOLD, --threshold THRESHOLD",
+            "Description": "mash distance threshold for clustering (default: 0.001)"
+        },
+        {
+            "Parameter": "-p THREADS, --threads THREADS",
+            "Description": "threads for mash to use (default: 1)"
+        },
+        {
+            "Parameter": "-k KMER_LENGTH, --kmer_length KMER_LENGTH",
+            "Description": "kmer length for Mash (default: 21)"
+        },
+        {
+            "Parameter": "-s SKETCH_SIZE, --sketch_size SKETCH_SIZE",
+            "Description": "sketch size for mash (default: 1000)"
+        }
+    ]
+}

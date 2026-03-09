@@ -1,0 +1,36 @@
+{
+    "Command": [
+        {
+            "Parameter": "-h, --help",
+            "Description": "print this help message"
+        },
+        {
+            "Parameter": "-t, --threads",
+            "Description": "threads for (de)compression of folders/tar files [default=1]"
+        },
+        {
+            "Parameter": "-a, --alt",
+            "Description": "use alternative atom order [default=false]"
+        },
+        {
+            "Parameter": "-b, --break",
+            "Description": "interval size to save absolute atom coordinates [default=25]"
+        },
+        {
+            "Parameter": "-z, --tar",
+            "Description": "save as tar file [default=false]"
+        },
+        {
+            "Parameter": "--plddt",
+            "Description": "extract pLDDT score (only for extraction mode)"
+        },
+        {
+            "Parameter": "--fasta",
+            "Description": "extract amino acid sequence (only for extraction mode)"
+        },
+        {
+            "Parameter": "--no-merge",
+            "Description": "do not merge output files (only for extraction mode)"
+        }
+    ]
+}

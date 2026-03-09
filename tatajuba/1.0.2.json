@@ -1,0 +1,56 @@
+{
+    "Command": [
+        {
+            "Parameter": "-h, --help",
+            "Description": "print a longer help and exit"
+        },
+        {
+            "Parameter": "-v, --version",
+            "Description": "print version and exit"
+        },
+        {
+            "Parameter": "-p, --paired",
+            "Description": "paired end (pairs of) files"
+        },
+        {
+            "Parameter": "-k, --kmer={2,...,32}",
+            "Description": "kmer size flanking each side of homopolymer (default=25)"
+        },
+        {
+            "Parameter": "-m, --minsize={1,...,32}",
+            "Description": "minimum homopolymer tract length to be compared (default=4)"
+        },
+        {
+            "Parameter": "-i, --minreads=<int>",
+            "Description": "minimum number of reads for tract+context to be considered (default=5)"
+        },
+        {
+            "Parameter": "-d, --maxdist=<int>",
+            "Description": "maximum distance between kmers of a flanking region to merge them into one context (default=1)"
+        },
+        {
+            "Parameter": "-l, --leven=<int>",
+            "Description": "levenshtein distance between flanking regions to merge them into one context (after ref genome mapping)"
+        },
+        {
+            "Parameter": "-t, --nthreads=<int>",
+            "Description": "suggested number of threads (default is to let system decide; I may not honour your suggestion btw)"
+        },
+        {
+            "Parameter": "-g, --gff=<genome.gff3|genome.gff3.gz>",
+            "Description": "reference genome file in GFF3, preferencially with sequence"
+        },
+        {
+            "Parameter": "--fasta=<genome.fna|genome.fna.gz>",
+            "Description": "reference genome file in fasta format, if absent from GFF3"
+        },
+        {
+            "Parameter": "<fastq files>",
+            "Description": "fastq file with reads (weirdly, fasta also possible as long as contains all reads and not only contigs)"
+        },
+        {
+            "Parameter": "-o, --outdir=<file>",
+            "Description": "output directory, or 'random' for generating random dir name (default=current dir '.')"
+        }
+    ]
+}

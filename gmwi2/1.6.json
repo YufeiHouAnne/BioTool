@@ -1,0 +1,52 @@
+{
+    "Command": [
+        {
+            "Parameter": "-h",
+            "Description": "show this help message and exit"
+        },
+        {
+            "Parameter": "--help",
+            "Description": "show this help message and exit"
+        },
+        {
+            "Parameter": "-v",
+            "Description": "show program's version number and exit"
+        },
+        {
+            "Parameter": "--version",
+            "Description": "show program's version number and exit"
+        },
+        {
+            "Parameter": "-n NUM_THREADS",
+            "Description": "number of threads"
+        },
+        {
+            "Parameter": "--num_threads NUM_THREADS",
+            "Description": "number of threads"
+        },
+        {
+            "Parameter": "-f FORWARD",
+            "Description": "forward-read of metagenome (.fastq/.fastq.gz)"
+        },
+        {
+            "Parameter": "--forward FORWARD",
+            "Description": "forward-read of metagenome (.fastq/.fastq.gz)"
+        },
+        {
+            "Parameter": "-r REVERSE",
+            "Description": "reverse-read of metagenome (.fastq/.fastq.gz)"
+        },
+        {
+            "Parameter": "--reverse REVERSE",
+            "Description": "reverse-read of metagenome (.fastq/.fastq.gz)"
+        },
+        {
+            "Parameter": "-o OUTPUT_PREFIX",
+            "Description": "prefix to designate output file names"
+        },
+        {
+            "Parameter": "--output_prefix OUTPUT_PREFIX",
+            "Description": "prefix to designate output file names"
+        }
+    ]
+}

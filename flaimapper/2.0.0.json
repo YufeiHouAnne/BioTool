@@ -1,0 +1,48 @@
+{
+    "Command": [
+        {
+            "Parameter": "alignment_file",
+            "Description": "indexed SAM or BAM file"
+        },
+        {
+            "Parameter": "-h, --help",
+            "Description": "show this help message and exit"
+        },
+        {
+            "Parameter": "-V, --version",
+            "Description": "show program's version number and exit"
+        },
+        {
+            "Parameter": "-v, --verbose",
+            "Description": ""
+        },
+        {
+            "Parameter": "-q, --quiet",
+            "Description": ""
+        },
+        {
+            "Parameter": "-p PARAMETERS, --parameters PARAMETERS",
+            "Description": "File containing the filtering parameters, using default if none is provided"
+        },
+        {
+            "Parameter": "-o OUTPUT, --output OUTPUT",
+            "Description": "output filename; '-' for stdout"
+        },
+        {
+            "Parameter": "-f {1,2}, --format {1,2}",
+            "Description": "file format of the output: [1: table; per fragment], [2: GTF (default)]"
+        },
+        {
+            "Parameter": "-r FASTA, --fasta FASTA",
+            "Description": "Single reference FASTA file (+faid index) containing all genomic reference sequences"
+        },
+        {
+            "Parameter": "--offset5p OFFSET5P",
+            "Description": "Offset in bp added to the exon-type annotations in the GTF file. This offset is used in tools estimating the expression levels (default=4)"
+        },
+        {
+            "Parameter": "--offset3p OFFSET3P",
+            "Description": "Offset in bp added to the exon-type annotations in the GTF file. This offset is used in tools estimating the expression levels (default=4)"
+        }
+    ]
+}

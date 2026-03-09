@@ -1,0 +1,76 @@
+{
+    "Command": [
+        {
+            "Parameter": "input_file_name",
+            "Description": "input file in FASTA format or STDIN when reading from standard input"
+        },
+        {
+            "Parameter": "output_file_name",
+            "Description": "output file in FASTA format or STDOUT when writing to standard output"
+        },
+        {
+            "Parameter": "-go <value>",
+            "Description": "gap open cost (default: 14.85)"
+        },
+        {
+            "Parameter": "-ge <value>",
+            "Description": "gap extension cost (default: 1.25)"
+        },
+        {
+            "Parameter": "-tgo <value>",
+            "Description": "terminal gap open cost (default: 0.66)"
+        },
+        {
+            "Parameter": "-tge <value>",
+            "Description": "terminal gap extenstion cost (default: 0.66)"
+        },
+        {
+            "Parameter": "-gsd <value>",
+            "Description": "gap cost scaller div-term (default: 7)"
+        },
+        {
+            "Parameter": "-gsl <value>",
+            "Description": "gap cost scaller log-term (default: 45)"
+        },
+        {
+            "Parameter": "-dgr",
+            "Description": "disable gap cost rescaling (default: enabled)"
+        },
+        {
+            "Parameter": "-dgo",
+            "Description": "disable gap optimization (default: enabled)"
+        },
+        {
+            "Parameter": "-dsp",
+            "Description": "disable sum of pairs optimization during refinement (default: enabled)"
+        },
+        {
+            "Parameter": "-r <value>",
+            "Description": "no. of refinement iterations (default: 100)"
+        },
+        {
+            "Parameter": "-fr",
+            "Description": "disable auto refinement turning off (for sets larger than 1000 seq.)"
+        },
+        {
+            "Parameter": "-t <value>",
+            "Description": "no. of threads, 0 means all available (default: 0)"
+        },
+        {
+            "Parameter": "-v",
+            "Description": "verbose mode, show timing information (default: disabled)"
+        },
+        {
+            "Parameter": "-gt <sl, upgma>",
+            "Description": "guide tree method (single linkage, UPGMA) (default: sl)"
+        },
+        {
+            "Parameter": "-gt_import <file_name>",
+            "Description": "import guide tree in Newick format"
+        },
+        {
+            "Parameter": "-gt_export <file_name>",
+            "Description": "export guide tree to Newick format"
+        }
+    ]
+}

@@ -1,0 +1,8 @@
+{
+    "Command": [
+        {
+            "Parameter": "--exec_dir=PATH",
+            "Description": "The directory PATH will be created, i.e. must be absent on execution, e.g. --exec_dir=/tmp/exec_dir where /tmp exists and /tmp/exec_dir not. Reasons: MPA can only be executed in a copy of the installation. The reason is that it calls xtandem and writes the input files to the path where xtandem is located, i.e. into the conda environment (which is at least a bad idea and in containers impossible)"
+        }
+    ]
+}

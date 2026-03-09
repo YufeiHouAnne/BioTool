@@ -1,0 +1,8 @@
+{
+    "Command": [
+        {
+            "Parameter": "--set_private_path",
+            "Description": "Modify the path for 'PATH_kindex_private'."
+        }
+    ]
+}

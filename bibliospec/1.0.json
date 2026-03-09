@@ -1,0 +1,56 @@
+{
+    "Command": [
+        {
+            "Parameter": "-c [ --clear-precursor ]",
+            "Description": "Remove the peaks in a X m/z window around the precursor from the query and library spectrum."
+        },
+        {
+            "Parameter": "--topPeaksForSearch",
+            "Description": "Use ARG of the highest intensity peaks."
+        },
+        {
+            "Parameter": "-w [ --mz-window ]",
+            "Description": "Compare query to library spectra with precursor m/z +/- ARG."
+        },
+        {
+            "Parameter": "-n [ --min-peaks ]",
+            "Description": "Search only spectra with charge no less than ARG."
+        },
+        {
+            "Parameter": "-L [ --low-charge ]",
+            "Description": "Search only spectra with charge no less than ARG."
+        },
+        {
+            "Parameter": "-H [ --high-charge ]",
+            "Description": "Search only spectra with charge no higher than ARG."
+        },
+        {
+            "Parameter": "-m [ --report-matches ]",
+            "Description": "Return ARG of the best matches for each query. Use -1 to report all."
+        },
+        {
+            "Parameter": "--psm-result-file",
+            "Description": "Return results in a .psm file named ARG."
+        },
+        {
+            "Parameter": "-R [ --report-file ]",
+            "Description": "Return results in report file named ARG. Default is <spectrum file name>.report."
+        },
+        {
+            "Parameter": "--preserve-order",
+            "Description": "Search spectra in the order they appear in the file. Default to search as sorted by precursor m/z."
+        },
+        {
+            "Parameter": "-p [ --parameter-file ]",
+            "Description": "File containing search parameters. Command line values override file values."
+        },
+        {
+            "Parameter": "-v [ --verbosity ]",
+            "Description": "Control the level of output to stderr. (silent, error, status, warn, debug, detail, all) Default status."
+        },
+        {
+            "Parameter": "-h [ --help ]",
+            "Description": "Print help message."
+        }
+    ]
+}

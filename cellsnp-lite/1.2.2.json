@@ -1,0 +1,112 @@
+{
+    "Command": [
+        {
+            "Parameter": "-s, --samFile",
+            "Description": "Indexed sam/bam file(s), comma separated multiple samples.\n                       Mode 1a & 2a: one sam/bam file with single cell.\n                       Mode 1b & 2b: one or multiple bulk sam/bam files,\n                       no barcodes needed, but sample ids and regionsVCF."
+        },
+        {
+            "Parameter": "-S, --samFileList",
+            "Description": "A list file containing bam files, each per line, for Mode 1b & 2b."
+        },
+        {
+            "Parameter": "-O, --outDir",
+            "Description": "Output directory for VCF and sparse matrices."
+        },
+        {
+            "Parameter": "-R, --regionsVCF",
+            "Description": "A vcf file listing all candidate SNPs, for fetch each variants.\n                           If None, pileup the genome. Needed for bulk samples."
+        },
+        {
+            "Parameter": "-T, --targetsVCF",
+            "Description": "Similar as -R, but the next position is accessed by streaming rather\n                           than indexing/jumping (like -T in samtools/bcftools mpileup)."
+        },
+        {
+            "Parameter": "-b, --barcodeFile",
+            "Description": "A plain file listing all effective cell barcode."
+        },
+        {
+            "Parameter": "-i, --sampleList",
+            "Description": "A list file containing sample IDs, each per line."
+        },
+        {
+            "Parameter": "-I, --sampleIDs",
+            "Description": "Comma separated sample ids."
+        },
+        {
+            "Parameter": "-V, --version",
+            "Description": "Print software version and exit."
+        },
+        {
+            "Parameter": "-h, --help",
+            "Description": "Show this help message and exit."
+        },
+        {
+            "Parameter": "--genotype",
+            "Description": "If use, do genotyping in addition to counting."
+        },
+        {
+            "Parameter": "--gzip",
+            "Description": "If use, the output files will be zipped into BGZF format."
+        },
+        {
+            "Parameter": "--printSkipSNPs",
+            "Description": "If use, the SNPs skipped when loading VCF will be printed."
+        },
+        {
+            "Parameter": "-p, --nproc",
+            "Description": "Number of subprocesses [1]"
+        },
+        {
+            "Parameter": "-f, --refseq",
+            "Description": "Faidx indexed reference sequence file. If set, the real (genomic)\n                       ref extracted from this file would be used for Mode 2 or for the\n                       missing REFs in the input VCF for Mode 1."
+        },
+        {
+            "Parameter": "--chrom",
+            "Description": "The chromosomes to use, comma separated [1 to 22]"
+        },
+        {
+            "Parameter": "--cellTAG",
+            "Description": "Tag for cell barcodes, turn off with None [CB]"
+        },
+        {
+            "Parameter": "--UMItag",
+            "Description": "Tag for UMI: UR, Auto, None. For Auto mode, use UR if barcodes is inputted,\n                       otherwise use None. None mode means no UMI but read counts [Auto]"
+        },
+        {
+            "Parameter": "--minCOUNT",
+            "Description": "Minimum aggragated count [20]"
+        },
+        {
+            "Parameter": "--minMAF",
+            "Description": "Minimum minor allele frequency [0.00]"
+        },
+        {
+            "Parameter": "--doubletGL",
+            "Description": "If use, keep doublet GT likelihood, i.e., GT=0.5 and GT=1.5."
+        },
+        {
+            "Parameter": "--inclFLAG",
+            "Description": "Required flags: skip reads with all mask bits unset []"
+        },
+        {
+            "Parameter": "--exclFLAG",
+            "Description": "Filter flags: skip reads with any mask bits set [UNMAP,SECONDARY,QCFAIL\n                       (when use UMI) or UNMAP,SECONDARY,QCFAIL,DUP (otherwise)]"
+        },
+        {
+            "Parameter": "--minLEN",
+            "Description": "Minimum mapped length for read filtering [30]"
+        },
+        {
+            "Parameter": "--minMAPQ",
+            "Description": "Minimum MAPQ for read filtering [20]"
+        },
+        {
+            "Parameter": "--maxDEPTH",
+            "Description": "Maximum depth for one site of one file; 0 means highest possible value [0]"
+        },
+        {
+            "Parameter": "--countORPHAN",
+            "Description": "If use, do not skip anomalous read pairs."
+        }
+    ]
+}

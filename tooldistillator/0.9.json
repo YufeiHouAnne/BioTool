@@ -1,0 +1,120 @@
+{
+    "Command": [
+        {
+            "Parameter": "-h, --help",
+            "Description": "show this help message and exit"
+        },
+        {
+            "Parameter": "-v, --version",
+            "Description": "show program's version number and exit"
+        },
+        {
+            "Parameter": "--logfile LOGFILE",
+            "Description": "Log file location"
+        },
+        {
+            "Parameter": "abricate",
+            "Description": "Extract information from abricate's output report i.e., OUTPUT.tsv"
+        },
+        {
+            "Parameter": "amrfinderplus",
+            "Description": "Extract information from amrfinderplus's output report i.e., report.tsv"
+        },
+        {
+            "Parameter": "bakta",
+            "Description": "Extract information from bakta's output report i.e., OUTPUT.json"
+        },
+        {
+            "Parameter": "bandage",
+            "Description": "Extract information from bandage's output report i.e., OUTPUT.txt"
+        },
+        {
+            "Parameter": "bracken",
+            "Description": "Extract information from bracken's output report i.e., report.tsv"
+        },
+        {
+            "Parameter": "bwa",
+            "Description": "Extract information from bwa's output report i.e., input.bam"
+        },
+        {
+            "Parameter": "checkm2",
+            "Description": "Extract information from checkm2's output report i.e., quality_report.tsv"
+        },
+        {
+            "Parameter": "coreprofiler",
+            "Description": "Extract information from coreprofiler's output report i.e., results.tsv"
+        },
+        {
+            "Parameter": "fastp",
+            "Description": "Extract information from fastp's output report i.e., report.json"
+        },
+        {
+            "Parameter": "fastqc",
+            "Description": "Extract information from fastqc's output report i.e., report.txt"
+        },
+        {
+            "Parameter": "filtlong",
+            "Description": "Extract information from filtlong's output report i.e., input.fastq"
+        },
+        {
+            "Parameter": "flye",
+            "Description": "Extract information from flye's output report i.e., contig.fasta"
+        },
+        {
+            "Parameter": "integronfinder2",
+            "Description": "Extract information from integronfinder2's output report i.e., OUTPUT.integrons, OUTPUT.summary"
+        },
+        {
+            "Parameter": "isescan",
+            "Description": "Extract information from isescan's output report i.e., OUTPUT.tsv"
+        },
+        {
+            "Parameter": "kraken2",
+            "Description": "Extract information from kraken2's output report i.e., report.tsv"
+        },
+        {
+            "Parameter": "multiqc",
+            "Description": "Extract information from multiqc's output report i.e., output.html"
+        },
+        {
+            "Parameter": "plasmidfinder",
+            "Description": "Extract information from plasmidfinder's output report i.e., plasmidfinder.tsv"
+        },
+        {
+            "Parameter": "polypolish",
+            "Description": "Extract information from polypolish's output report i.e., contig.fasta"
+        },
+        {
+            "Parameter": "quast",
+            "Description": "Extract information from quast's output report i.e., report.tsv"
+        },
+        {
+            "Parameter": "recentrifuge",
+            "Description": "Extract information from recentrifuge's output report i.e., data.tsv"
+        },
+        {
+            "Parameter": "refseqmasher",
+            "Description": "Extract information from refseqmasher's output report i.e., OUTPUT.tsv"
+        },
+        {
+            "Parameter": "shovill",
+            "Description": "Extract information from shovill's output report i.e., contig.fasta"
+        },
+        {
+            "Parameter": "staramr",
+            "Description": "Extract information from staramr's output report i.e., resfinder.tsv"
+        },
+        {
+            "Parameter": "tabular_file",
+            "Description": "Extract information from tabular_file's output report i.e., report.tsv"
+        },
+        {
+            "Parameter": "tooltest",
+            "Description": "Extract information from tooltest's output report i.e., unitest"
+        },
+        {
+            "Parameter": "summarize",
+            "Description": "Aggregate several JSON reports generated from a tool output"
+        }
+    ]
+}

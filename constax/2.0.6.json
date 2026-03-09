@@ -1,0 +1,128 @@
+{
+    "Command": [
+        {
+            "Parameter": "-c, --conf",
+            "Description": "Classification confidence threshold"
+        },
+        {
+            "Parameter": "-n, --num_threads",
+            "Description": "Number of threads to use"
+        },
+        {
+            "Parameter": "-m, --max_hits",
+            "Description": "Maximum number of BLAST hits to use, for use with -b option"
+        },
+        {
+            "Parameter": "-e, --evalue",
+            "Description": "Maximum expect value of BLAST hits to use, for use with -b option"
+        },
+        {
+            "Parameter": "-p, --p_iden",
+            "Description": "Minimum proportion identity of BLAST hits to use, for use with -b option"
+        },
+        {
+            "Parameter": "-d, --db",
+            "Description": "Database to train classifiers"
+        },
+        {
+            "Parameter": "-f, --trainfile",
+            "Description": "Path to which training files will be written"
+        },
+        {
+            "Parameter": "-i, --input",
+            "Description": "Input file in FASTA format containing sequence records to classify"
+        },
+        {
+            "Parameter": "-o, --output",
+            "Description": "Output directory for classifications"
+        },
+        {
+            "Parameter": "-x, --tax",
+            "Description": "Directory for taxonomy assignments"
+        },
+        {
+            "Parameter": "-t, --train",
+            "Description": "Complete training if specified"
+        },
+        {
+            "Parameter": "-b, --blast",
+            "Description": "Use BLAST instead of UTAX if specified"
+        },
+        {
+            "Parameter": "--select_by_keyword",
+            "Description": "Takes a keyword argument and --input FASTA file to produce a filtered database with headers containing the keyword with name --output"
+        },
+        {
+            "Parameter": "--msu_hpcc",
+            "Description": "If specified, use executable paths on Michigan State University HPCC. Overrides other path arguments"
+        },
+        {
+            "Parameter": "--conservative",
+            "Description": "If specified, use conservative consensus rule (2 null = null winner)"
+        },
+        {
+            "Parameter": "--make_plot",
+            "Description": "If specified, run R script to make plot of classified taxa"
+        },
+        {
+            "Parameter": "--check",
+            "Description": "If specified, runs checks but stops before training or classifying"
+        },
+        {
+            "Parameter": "--mem",
+            "Description": "Memory available to use for RDP, in MB. 32000MB recommended for UNITE, 128000MB for SILVA"
+        },
+        {
+            "Parameter": "--sintax_path",
+            "Description": "Path to USEARCH/VSEARCH executable for SINTAX classification"
+        },
+        {
+            "Parameter": "--utax_path",
+            "Description": "Path to USEARCH executable for UTAX classification"
+        },
+        {
+            "Parameter": "--rdp_path",
+            "Description": "Path to RDP classifier.jar file"
+        },
+        {
+            "Parameter": "--constax_path",
+            "Description": "Path to CONSTAX scripts"
+        },
+        {
+            "Parameter": "--pathfile",
+            "Description": "File with paths to SINTAX, UTAX, RDP, and CONSTAX executables"
+        },
+        {
+            "Parameter": "--isolates",
+            "Description": "FASTA formatted file of isolates to use BLAST against"
+        },
+        {
+            "Parameter": "--isolates_query_coverage",
+            "Description": "Threshold of sequence query coverage to report isolate matches"
+        },
+        {
+            "Parameter": "--isolates_percent_identity",
+            "Description": "Threshold of aligned sequence percent identity to report isolate matches"
+        },
+        {
+            "Parameter": "--high_level_db",
+            "Description": "FASTA database file of representative sequences for assignment of high level taxonomy"
+        },
+        {
+            "Parameter": "--high_level_query_coverage",
+            "Description": "Threshold of sequence query coverage to report high-level taxonomy matches"
+        },
+        {
+            "Parameter": "--high_level_percent_identity",
+            "Description": "Threshold of aligned sequence percent identity to report high-level taxonomy matches"
+        },
+        {
+            "Parameter": "-h, --help",
+            "Description": "Display this help and exit"
+        },
+        {
+            "Parameter": "-v, --version",
+            "Description": "Display version and exit"
+        }
+    ]
+}

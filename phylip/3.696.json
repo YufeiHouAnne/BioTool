@@ -1,0 +1,8 @@
+{
+    "Command": [
+        {
+            "Parameter": "<program>",
+            "Description": "The name of the PHYLIP program to run."
+        }
+    ]
+}

@@ -1,0 +1,104 @@
+{
+    "Command": [
+        {
+            "Parameter": "-h",
+            "Description": "show this help message and exit"
+        },
+        {
+            "Parameter": "--help",
+            "Description": "show this help message and exit"
+        },
+        {
+            "Parameter": "-s",
+            "Description": "Input Sequences (FASTA format, or SAM if already mapped)"
+        },
+        {
+            "Parameter": "--sequences",
+            "Description": "Input Sequences (FASTA format, or SAM if already mapped)"
+        },
+        {
+            "Parameter": "-r",
+            "Description": "Reference"
+        },
+        {
+            "Parameter": "--reference",
+            "Description": "Reference"
+        },
+        {
+            "Parameter": "-e",
+            "Description": "Email Address (for Entrez)"
+        },
+        {
+            "Parameter": "--email",
+            "Description": "Email Address (for Entrez)"
+        },
+        {
+            "Parameter": "-o",
+            "Description": "Output Directory"
+        },
+        {
+            "Parameter": "--output",
+            "Description": "Output Directory"
+        },
+        {
+            "Parameter": "-a",
+            "Description": "Aligner (options: bowtie2, dragmap, hisat2, lra, minimap2, mm2-fast, ngmlr, star, unimap, wfmash, winnowmap) (default: minimap2)"
+        },
+        {
+            "Parameter": "--aligner",
+            "Description": "Aligner (options: bowtie2, dragmap, hisat2, lra, minimap2, mm2-fast, ngmlr, star, unimap, wfmash, winnowmap) (default: minimap2)"
+        },
+        {
+            "Parameter": "-t",
+            "Description": "Number of Threads (default: 160)"
+        },
+        {
+            "Parameter": "--threads",
+            "Description": "Number of Threads (default: 160)"
+        },
+        {
+            "Parameter": "-b",
+            "Description": "File Stream Buffer Size (bytes) (default: 1048576)"
+        },
+        {
+            "Parameter": "--buffer_size",
+            "Description": "File Stream Buffer Size (bytes) (default: 1048576)"
+        },
+        {
+            "Parameter": "-l",
+            "Description": "List all reference sequences (default: False)"
+        },
+        {
+            "Parameter": "--list_references",
+            "Description": "List all reference sequences (default: False)"
+        },
+        {
+            "Parameter": "--omit_ref",
+            "Description": "Omit reference sequence from output alignment (default: False)"
+        },
+        {
+            "Parameter": "--stdout",
+            "Description": "Write MSA to standard output instead of to file (default: False)"
+        },
+        {
+            "Parameter": "-q",
+            "Description": "Suppress log output (default: False)"
+        },
+        {
+            "Parameter": "--quiet",
+            "Description": "Suppress log output (default: False)"
+        },
+        {
+            "Parameter": "--viralmsa_dir",
+            "Description": "ViralMSA Cache Directory (default: /home/houyufei/.viralmsa)"
+        },
+        {
+            "Parameter": "-u",
+            "Description": "Update ViralMSA (current version: 1.1.38) (default: False)"
+        },
+        {
+            "Parameter": "--update",
+            "Description": "Update ViralMSA (current version: 1.1.38) (default: False)"
+        }
+    ]
+}

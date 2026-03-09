@@ -1,0 +1,52 @@
+{
+    "Command": [
+        {
+            "Parameter": "-h, --help",
+            "Description": "show this help message and exit"
+        },
+        {
+            "Parameter": "-i I",
+            "Description": "input fasta file"
+        },
+        {
+            "Parameter": "-o O",
+            "Description": "output file name"
+        },
+        {
+            "Parameter": "-ff",
+            "Description": "Force overwrite of existing output files"
+        },
+        {
+            "Parameter": "--min MIN",
+            "Description": "Minimum sequence length cutoff for sequences to be included in prediction. Default is 3kb"
+        },
+        {
+            "Parameter": "--model MODEL",
+            "Description": "Path to an alternate trained linear SVM model. Default is lin_svm_160_3.0.pickle"
+        },
+        {
+            "Parameter": "-k KMER_LEN, --kmer_len KMER_LEN",
+            "Description": "Kmer length to use for making predictions. Lengths between 3-7bp are available by default. If using a custom trained model, specify kmer length here."
+        },
+        {
+            "Parameter": "--prokarya PROKARYA",
+            "Description": "Name of file to output predicted prokaryotic sequences to. Default is to not output prokaryotic sequences."
+        },
+        {
+            "Parameter": "--seq_names",
+            "Description": "Only output fasta headers of identified sequences. Default is full fasta entry"
+        },
+        {
+            "Parameter": "-m {strict,balanced,lenient}",
+            "Description": "Not compatable with --model.\nHow stringent the algorithm is in identifying eukaryotic scaffolds. Strict has a lower false positive rate and true positive rate; vice verso for leneient. Default is balanced."
+        },
+        {
+            "Parameter": "--version",
+            "Description": "show program's version number and exit"
+        },
+        {
+            "Parameter": "--tie TIE",
+            "Description": "Specify how to handle cases where an equal number of a sequences chunks are predicted to be of eukaryotic and prokaryotic origin (Generally occurs infrequently).\neuk = classify as euk\nprok = classify as prok\nrand = assign randomly\nskip = do not classify\nDefault is to classify as eukaryotic."
+        }
+    ]
+}

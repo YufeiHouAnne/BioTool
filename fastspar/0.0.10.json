@@ -1,0 +1,48 @@
+{
+    "Command": [
+        {
+            "Parameter": "-c <path>, --otu_table <path>",
+            "Description": "OTU input OTU count table"
+        },
+        {
+            "Parameter": "-r <path>, -correlation <path>",
+            "Description": "Correlation output table"
+        },
+        {
+            "Parameter": "-a <path>, --covariance <path>",
+            "Description": "Covariance output table"
+        },
+        {
+            "Parameter": "-i <int>, --iterations <int>",
+            "Description": "Number of interations to perform (default: 50)"
+        },
+        {
+            "Parameter": "-x <int>, --exclusion_iterations <int>",
+            "Description": "Number of exclusion interations to perform (default: 10)"
+        },
+        {
+            "Parameter": "-e <float>, --threshold <float>",
+            "Description": "Correlation strength exclusion threshold (default: 0.1)"
+        },
+        {
+            "Parameter": "-t <int>, --threads <int>",
+            "Description": "Number of threads (default: 1)"
+        },
+        {
+            "Parameter": "-s <int>, --seed <int>",
+            "Description": "Random number generator seed (default: 1)"
+        },
+        {
+            "Parameter": "-y, --yes",
+            "Description": "Assume yes for prompts (default: unset)"
+        },
+        {
+            "Parameter": "-h --help",
+            "Description": "Display this help and exit"
+        },
+        {
+            "Parameter": "-v --version",
+            "Description": "Display version information and exit"
+        }
+    ]
+}

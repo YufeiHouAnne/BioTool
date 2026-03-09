@@ -1,0 +1,160 @@
+{
+    "Command": [
+        {
+            "Parameter": "-h, --help",
+            "Description": "show this help message and exit"
+        },
+        {
+            "Parameter": "-a ALN, --aln ALN",
+            "Description": "the single reference FASTA alignment file"
+        },
+        {
+            "Parameter": "-d ALN_DIR, --aln_dir ALN_DIR",
+            "Description": "the directory containing all the reference FASTA alignment files"
+        },
+        {
+            "Parameter": "-x ALN_SUFFIX, --aln_suffix ALN_SUFFIX",
+            "Description": "the suffix of the reference FASTA alignment files when using \"-d\"(default:.fa)"
+        },
+        {
+            "Parameter": "-s SPECIES, --species SPECIES",
+            "Description": "the studied species ID for the provided FASTA/FASTQ files(-i)"
+        },
+        {
+            "Parameter": "-i INPUT [INPUT ...], --input INPUT [INPUT ...]",
+            "Description": "the input FASTA/FASTQ file(s) of the single species(-s), compressed files ending with \".gz\" are allowed"
+        },
+        {
+            "Parameter": "-c CONFIG, --config CONFIG",
+            "Description": "the TSV file with the format of 'species sequence_file(s)(absolute path, files separated by commas)' per line for multiple species"
+        },
+        {
+            "Parameter": "-f {guess,fastq,fasta,large_fasta}, --file_format {guess,fastq,fasta,large_fasta}",
+            "Description": "the file format of the provided FASTA/FASTQ files, 'large_fasta' is recommended for speeding up reading the FASTA files with long sequences(e.g. genome sequences) and cannot be guessed(default:guess)"
+        },
+        {
+            "Parameter": "-o OUTPUT, --output OUTPUT",
+            "Description": "the output directory containing the results(default:PhyloAln_out)"
+        },
+        {
+            "Parameter": "-p CPU, --cpu CPU",
+            "Description": "maximum threads to be totally used in parallel tasks(default:8)"
+        },
+        {
+            "Parameter": "--parallel PARALLEL",
+            "Description": "number of parallel tasks for each alignments, number of CPUs used for single alignment will be automatically calculated by '--cpu / --parallel'(default:the smaller value between number of alignments and the maximum threads to be used)"
+        },
+        {
+            "Parameter": "-e {dna2reads,prot2reads,codon2reads,fast_dna2reads,fast_prot2reads,fast_codon2reads,dna2trans,prot2trans,codon2trans,dna2genome,prot2genome,codon2genome,rna2rna,prot2prot,codon2codon,gene_dna2dna,gene_rna2rna,gene_codon2codon,gene_codon2dna,gene_prot2prot}, --mode {dna2reads,prot2reads,codon2reads,fast_dna2reads,fast_prot2reads,fast_codon2reads,dna2trans,prot2trans,codon2trans,dna2genome,prot2genome,codon2genome,rna2rna,prot2prot,codon2codon,gene_dna2dna,gene_rna2rna,gene_codon2codon,gene_codon2dna,gene_prot2prot}",
+            "Description": "the common mode to automatically set the parameters for easy use(**NOTICE: if you manually set those parameters, the parameters you set will be ignored and covered! See https://github.com/huangyh45/PhyloAln/blo b/main/README.md#example-commands-for-different-data- and-common-mode-for-easy-use for detailed parameters)"
+        },
+        {
+            "Parameter": "-m {dna,prot,codon,dna_codon}, --mol_type {dna,prot,codon,dna_codon}",
+            "Description": "the molecular type of the reference alignments(default:dna, 'dna' suitable for nucleotide- to-nucleotide or protein-to-protein alignment, 'prot' suitable for protein-to-nucleotide alignment, 'codon' and 'dna_codon' suitable for codon-to-nucleotide alignment based on protein and nucleotide alignments respectively)"
+        },
+        {
+            "Parameter": "-g GENCODE, --gencode GENCODE",
+            "Description": "the genetic code used in translation(default:1 = the standard code, see https://www.ncbi.nlm.nih.gov/Taxono my/Utils/wprintgc.cgi)"
+        },
+        {
+            "Parameter": "--ref_split_len REF_SPLIT_LEN",
+            "Description": "If provided, split the reference alignments longer than this length into short alignments with this length, ~1000 may be recommended for concatenated alignments, and codon alignments should be devided by 3"
+        },
+        {
+            "Parameter": "-l SPLIT_LEN, --split_len SPLIT_LEN",
+            "Description": "If provided, split the sequences longer than this length into short sequences with this length, 200 may be recommended for long genomic reads or sequences"
+        },
+        {
+            "Parameter": "--split_slide SPLIT_SLIDE",
+            "Description": "the slide to split the sequences using sliding window method(default:half of '--split_len')"
+        },
+        {
+            "Parameter": "-n, --no_reverse",
+            "Description": "not to prepare and search the reverse strand of the sequences, recommended for searching protein or CDS sequences"
+        },
+        {
+            "Parameter": "--low_mem",
+            "Description": "use a low-memory but slower mode to prepare the reads, 'large_fasta' format is not supported and gz compressed files may still spend some memory"
+        },
+        {
+            "Parameter": "--hmmbuild_parameters HMMBUILD_PARAMETERS [HMMBUILD_PARAMETERS ...]",
+            "Description": "the parameters when using HMMER hmmbuild for reference preparation, with the format of ' --xxx' of each parameter, in which space is required(default:[])"
+        },
+        {
+            "Parameter": "--hmmsearch_parameters HMMSEARCH_PARAMETERS [HMMSEARCH_PARAMETERS ...]",
+            "Description": "the parameters when using HMMER hmmsearch for mapping the sequences, with the format of ' --xxx' of each parameter, in which space is required((default:[])"
+        },
+        {
+            "Parameter": "-b, --no_assemble",
+            "Description": "not to assemble the raw sequences based on overlap regions"
+        },
+        {
+            "Parameter": "--overlap_len OVERLAP_LEN",
+            "Description": "minimum overlap length when assembling the raw sequences(default:30)"
+        },
+        {
+            "Parameter": "--overlap_pident OVERLAP_PIDENT",
+            "Description": "minimum overlap percent identity when assembling the raw sequences(default:98.00)"
+        },
+        {
+            "Parameter": "-t, --no_out_filter",
+            "Description": "not to filter the foreign or no-signal sequences based on conservative score"
+        },
+        {
+            "Parameter": "-u OUTGROUP [OUTGROUP ...], --outgroup OUTGROUP [OUTGROUP ...]",
+            "Description": "the outgroup species for foreign or no-signal sequences detection(default:all the sequences in the alignments with all sequences as ingroups)"
+        },
+        {
+            "Parameter": "--ingroup INGROUP [INGROUP ...]",
+            "Description": "the ingroup species for score calculation in foreign or no-signal sequences detection(default:all the sequences when all sequences are set as outgroups; all other sequences except the outgroups)"
+        },
+        {
+            "Parameter": "-q SEP, --sep SEP",
+            "Description": "the separate symbol between species name and gene identifier in the sequence headers of the alignments(default:.)"
+        },
+        {
+            "Parameter": "--outgroup_weight OUTGROUP_WEIGHT",
+            "Description": "the weight coefficient to adjust strictness of the foreign or no-signal sequence filter, small number or decimal means ralaxed criterion (default:0.90, 1 = not adjust)"
+        },
+        {
+            "Parameter": "-r, --no_cross_species",
+            "Description": "not to remove the cross contamination for multiple species"
+        },
+        {
+            "Parameter": "--cross_overlap_len CROSS_OVERLAP_LEN",
+            "Description": "minimum overlap length when cross contamination detection(default:30)"
+        },
+        {
+            "Parameter": "--cross_overlap_pident CROSS_OVERLAP_PIDENT",
+            "Description": "minimum overlap percent identity when cross contamination detection(default:98.00)"
+        },
+        {
+            "Parameter": "--min_exp MIN_EXP",
+            "Description": "minimum expression value when cross contamination detection(default:0.20)"
+        },
+        {
+            "Parameter": "--min_exp_fold MIN_EXP_FOLD",
+            "Description": "minimum expression fold when cross contamination detection(default:5.00)"
+        },
+        {
+            "Parameter": "-w UNKNOW_SYMBOL, --unknow_symbol UNKNOW_SYMBOL",
+            "Description": "the symbol representing unknown bases for missing regions(default:unknow = 'N' in nucleotide alignments and 'X' in protein alignments)"
+        },
+        {
+            "Parameter": "-z {consensus,consensus_strict,all,expression,length}, --final_seq {consensus,consensus_strict,all,expression,length}",
+            "Description": "the mode to output the sequences(default:consensus, 'consensus' means selecting most common bases from all sequences, 'consensus_strict' means only selecting the common bases and remaining the different bases unknow, 'all' means remaining all sequences, 'expression' means the sequence with highest read counts after assembly, 'length' means sequence with longest length"
+        },
+        {
+            "Parameter": "-y, --no_ref",
+            "Description": "not to output the reference sequences"
+        },
+        {
+            "Parameter": "-k, --keep_seqid",
+            "Description": "keep original sequence IDs in the output alignments instead of renaming them based on the species ID, not recommended when the output mode is 'consensus'/'consensus_strict' or the assembly step is on"
+        },
+        {
+            "Parameter": "-v, --version",
+            "Description": "show program's version number and exit"
+        }
+    ]
+}

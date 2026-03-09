@@ -1,0 +1,28 @@
+{
+    "Command": [
+        {
+            "Parameter": "-h, --help",
+            "Description": "Show this message and exit."
+        },
+        {
+            "Parameter": "-v, --version",
+            "Description": "Show the version and exit."
+        },
+        {
+            "Parameter": "--model-info",
+            "Description": "Show information about models and exit"
+        },
+        {
+            "Parameter": "-o, --output-file FILENAME",
+            "Description": "Output TSV"
+        },
+        {
+            "Parameter": "--loglevel [dbg|inf|wrn|err]",
+            "Description": "Verbosity of the logging messages  [default: wrn]"
+        },
+        {
+            "Parameter": "--min-seq-cov FLOAT RANGE",
+            "Description": "The minimum accepted sequence coverage for each gene segment  [default: 0.7; 0<=x<=1]"
+        }
+    ]
+}

@@ -1,0 +1,296 @@
+{
+    "Command": [
+        {
+            "Parameter": "-l",
+            "Description": "reads data file"
+        },
+        {
+            "Parameter": "-a",
+            "Description": "short-read data file 1"
+        },
+        {
+            "Parameter": "-b",
+            "Description": "short-read data file 2"
+        },
+        {
+            "Parameter": "-o",
+            "Description": "output folder"
+        },
+        {
+            "Parameter": "-m",
+            "Description": "minimum read length [default: 3000]"
+        },
+        {
+            "Parameter": "-t",
+            "Description": "the number of CPU cores [default: 160]"
+        },
+        {
+            "Parameter": "-c",
+            "Description": "the coverage option [default: 50]"
+        },
+        {
+            "Parameter": "-g <arg>",
+            "Description": "computed by find-genome-size polap command or given by users"
+        },
+        {
+            "Parameter": "--no-reduction-reads",
+            "Description": "no data reduction in a whole-genome assembly"
+        },
+        {
+            "Parameter": "--flye-asm-coverage INT",
+            "Description": "Flye option --asm-coverage [default: 50]"
+        },
+        {
+            "Parameter": "--random-seed INT",
+            "Description": "a 5-digit number"
+        },
+        {
+            "Parameter": "--redo",
+            "Description": "do not use previously generated intermediate results"
+        },
+        {
+            "Parameter": "--stopafter {data,flye1}",
+            "Description": "stop after data or flye1 step"
+        },
+        {
+            "Parameter": "-o, --outdir",
+            "Description": "The option '-o' or '--outdir' specifies the output folder name, with a default value of 'o'. The output folder typically contains input files that are long-read and short-read data files. Input data files can be specified using the options provided by -l, -a, and -b."
+        },
+        {
+            "Parameter": "-l, --long-reads",
+            "Description": "The option '-l' or '--long-reads' specifies the location of a long-reads data file in fastq format, with a default filename of 'l.fq'."
+        },
+        {
+            "Parameter": "-a, --short-read1",
+            "Description": "The option '-a' or '--short-read1' specifies the first short-read fastq file to be used, with a default value of \"s1.fq\"."
+        },
+        {
+            "Parameter": "-b, --short-read2",
+            "Description": "The option '-b' or '--short-read2' specifies a short-read fastq file 2, with a default value of 's2.fq'. The second short-read data file, if provided, is considered optional. (Note: not tested yet; -a & -b are required.)"
+        },
+        {
+            "Parameter": "-i, --inum",
+            "Description": "The option '-i' or '--inum' specifies the previous output number of an organelle-genome assembly, with a default value of '0'. The zero for this option specifies the whole-genome assembly."
+        },
+        {
+            "Parameter": "-j, --jnum",
+            "Description": "The option '-j' or '--jnum' allows users to specify the current output number for an organelle-genome assembly, with a default value of '1'."
+        },
+        {
+            "Parameter": "-m, --min-read-length",
+            "Description": "The option '-m' or '--min-read-length' specifies the minimum length of long reads, with a default value of 3000."
+        },
+        {
+            "Parameter": "-t, --threads",
+            "Description": "The option '-t' or '--threads' specifies the number of CPU threads to utilize, with a default value equal to the maximum number of available cores in the computer you execute 'polap'."
+        },
+        {
+            "Parameter": "-c, --coverage",
+            "Description": "The option '-c' or '--coverage' specifies the coverage percentage for the organelle-genome assembly for controlling the data size."
+        },
+        {
+            "Parameter": "-w, --single-min",
+            "Description": "This parameter ensures that the alignment level between a long-read and a seed contig is properly controlled. For plant mitochondrial DNAs, a DNA fragment size of approximately 3 kilobases appears to be more effective than the smaller 1-kilobase fragment. In the case of plastid DNAs, a fragment size of 1 kilobase (kb) might be more suitable, requiring an adjustment to the -m option accordingly."
+        },
+        {
+            "Parameter": "-g, --genomesize",
+            "Description": "Users can assemble an organelle genome when they have a genome size estimate. But, we require a short-read dataset to determine the genome size for the whole-genome assembly process. Polishing a long-read assembly necessitates the use of a short-read dataset."
+        },
+        {
+            "Parameter": "-p, --unpolished-fasta",
+            "Description": "The option enables the polishing of sequences in a FASTA format, with the default output file being named 'mt.0.fasta'."
+        },
+        {
+            "Parameter": "-f, --final-assembly",
+            "Description": "The final assembly in FASTA format, with a default file name of 'mt.1.fa'."
+        },
+        {
+            "Parameter": "--no-reduction-reads",
+            "Description": "In the process of whole-genome assembly, we utilize a reduced amount of long-read data. By default, we reduce the size of a long-read dataset prior to performing a whole-genome assembly. Note: The size of coverage is set by --coverage (default: 50)"
+        },
+        {
+            "Parameter": "--no-coverage-check",
+            "Description": "By default, in the process of assembling organelle genomes, we reduce the size of selected seed reads. Note: The size of coverage is set by --coverage (default: 50)"
+        },
+        {
+            "Parameter": "--yes",
+            "Description": "always yes for a question or deletes output completely (off by default)"
+        },
+        {
+            "Parameter": "--redo",
+            "Description": "The command specifies that any previously generated intermediate results should be disregarded and new calculations performed from scratch."
+        },
+        {
+            "Parameter": "-s, --select-read-range",
+            "Description": "It specifies the values for ptGAUL read-selection minimum number of bases or ratios. For the start and end values of a ratio, real numbers must fall within the range of 0 to 1. Note: refer to the menu \"test-reads\" for help."
+        },
+        {
+            "Parameter": "--start-index",
+            "Description": "used by test-reads"
+        },
+        {
+            "Parameter": "--end-index",
+            "Description": "used by test-reads"
+        },
+        {
+            "Parameter": "--random-seed",
+            "Description": "To ensure reproducibility, you can supply a random number seed to facilitate sampling of reads. 0 or negative for automatically assigned seqkit sample random seed; 11 used in seqkit sample."
+        },
+        {
+            "Parameter": "--flye-asm-coverage",
+            "Description": "Flye --asm-coverage is a parameter used with the assembly coverage of Flye."
+        },
+        {
+            "Parameter": "--no-flye-asm-coverage",
+            "Description": "The flag '--no-flye-asm-coverage' indicates that we use Flye option neither --asm-coverage nor --genome-size in flye execution. This option is the same as --flye-asm-coverage set to 0. Note: not tested yet!"
+        },
+        {
+            "Parameter": "--polap-reads",
+            "Description": "The default read selection is ptGAUL's approach. This option allows long reads that are mapped within a seed contig and between two contigs."
+        },
+        {
+            "Parameter": "--directional",
+            "Description": "Use only forward strands of seed contigs and reads mapped on the seeds. Seed contigs need to be specific to direction; edge_1+ not just edge_1. Each line of mt.contig.name file could have multiple edge name with plus or minus sign separated by a comma. Example: edge_1+, edge_2-, edge_7+, edge_2+"
+        },
+        {
+            "Parameter": "--blast",
+            "Description": "(default: off)"
+        },
+        {
+            "Parameter": "--bridge-same-strand",
+            "Description": "When linking two inverted repeats, enabling this feature ensures that the strands are equal for the two mapped IR contigs. Note: currently only plus strand is used."
+        },
+        {
+            "Parameter": "--log",
+            "Description": "The log file option allows users to specify a custom log file location, with a default setting of '<output>/polap.log'."
+        },
+        {
+            "Parameter": "--clock",
+            "Description": "The clock option allows users to display both the start and end times."
+        },
+        {
+            "Parameter": "--markdown",
+            "Description": "display the table in markdown format (default: off)"
+        },
+        {
+            "Parameter": "--downsample",
+            "Description": "The coverage for downsampling before assembling the plastid genome. The genome size for the coverage is computed using short-read data. Use option -i for a new downsampled set of data. The default is a recommended downsample depth relative to a genome size estimate."
+        },
+        {
+            "Parameter": "--disassemble-p",
+            "Description": "The maximum percentage for the long-read data subsampling. Use this or option --disassemble-b for the maximum subsample size for a range of the subsampling. The default is a recommended value given the downsample value."
+        },
+        {
+            "Parameter": "--disassemble-n",
+            "Description": "The number of iterations in the first stage of the subsampling-based assembly. The default is a recommended number of iterations."
+        },
+        {
+            "Parameter": "--disassemble-r",
+            "Description": "The number of iterations in the second and third stages. The default is a recommended number of iterations."
+        },
+        {
+            "Parameter": "--disassemble-q",
+            "Description": "The maximum percentage for the short-read data subsampling. If not specified, we use the option value of --disassemble-p as the value for --disassemble-q."
+        },
+        {
+            "Parameter": "--disassemble-i",
+            "Description": "Use the same downsampled data to assemble ptDNA with a different set of options. Use option -i to have different downsampled data."
+        },
+        {
+            "Parameter": "--disassemble-a",
+            "Description": "The smallest subsample size: default is 10 Mb. This number must be greater than the largest one using option --disassemble-b. The option --disassemble-p should be chosen so that the largest subsample size should be greater than the value of option --disassemble-a."
+        },
+        {
+            "Parameter": "--disassemble-b",
+            "Description": "The largest subsample size in base pairs."
+        },
+        {
+            "Parameter": "--disassemble-m",
+            "Description": "The upper bound for an initital preassembly size. The default for plastid genome assembly is 500 kb. We keep the Flye's preassembly size under this value by adjusting the read-coverage threshold."
+        },
+        {
+            "Parameter": "--disassemble-memory",
+            "Description": "The memory maximum requirement for the plastid genome assembly. Note that this value does not guarantee the overrun of memory. You can choose to allocate a smaller amount of memory than your computer's total capacity if you are constrained by limited resources. You should adjust this based on the specifics of your plastid genome assembly outcome."
+        },
+        {
+            "Parameter": "--disassemble-alpha",
+            "Description": "This option should remain unchanged initially. Use it if you really have a long-run analysis that you want to be shortened."
+        },
+        {
+            "Parameter": "--disassemble-delta",
+            "Description": "Leave this option as it is, without any changes."
+        },
+        {
+            "Parameter": "--disassemble-s",
+            "Description": "If you are sure of the subsample size and the read-coverage threshold, set this option to bypass Stage 1."
+        },
+        {
+            "Parameter": "--disassemble-beta",
+            "Description": "Use either this option or --disassemble-s to set the subsample size. Setting both of them does not make sense. If you are sure of the subsample size and the read-coverage threshold, set this option to bypass Stage 1."
+        },
+        {
+            "Parameter": "--disassemble-align-reference",
+            "Description": "Use this and --disassemble-c so that you can compare a known ptDNA and the subsampling-based assembly."
+        },
+        {
+            "Parameter": "--disassemble-c",
+            "Description": "If you want to compare a ptDNA sequence with a subsampling-based assembly, set this option to a FASTA file with a single sequence. It will be compared with the assembled ptDNA."
+        },
+        {
+            "Parameter": "--jellyfish-s",
+            "Description": "For disassemble subcommand, it is set to 2G if not set here. The -s 2G of JellyFish option claims memory of about 6 GB. If it is slow in assembly size estimate, increase this value to e.g., 5g or 10g. It would requires more memory."
+        },
+        {
+            "Parameter": "--nano-raw",
+            "Description": "The Flye program requires a specific input data type. If one switch is activated, the other switches are automatically deactivated. Note: not tested yet!"
+        },
+        {
+            "Parameter": "--nano-corr",
+            "Description": "The Flye program requires a specific input data type. If one switch is activated, the other switches are automatically deactivated. Note: not tested yet!"
+        },
+        {
+            "Parameter": "--nano-hq",
+            "Description": "The Flye program requires a specific input data type. If one switch is activated, the other switches are automatically deactivated. Note: not tested yet!"
+        },
+        {
+            "Parameter": "--pacbio-raw",
+            "Description": "The Flye program requires a specific input data type. If one switch is activated, the other switches are automatically deactivated. Note: not tested yet!"
+        },
+        {
+            "Parameter": "--pacbio-corr",
+            "Description": "The Flye program requires a specific input data type. If one switch is activated, the other switches are automatically deactivated. Note: not tested yet!"
+        },
+        {
+            "Parameter": "--pacbio-hifi",
+            "Description": "The Flye program requires a specific input data type. If one switch is activated, the other switches are automatically deactivated. Note: not tested yet!"
+        },
+        {
+            "Parameter": "--timing",
+            "Description": "turn on timing and memory usage"
+        },
+        {
+            "Parameter": "--species",
+            "Description": "Species scientific name (no default)"
+        },
+        {
+            "Parameter": "--sra",
+            "Description": "SRA data (no default)"
+        },
+        {
+            "Parameter": "-v, --verbose",
+            "Description": "use multiple times to increase the verbose level"
+        },
+        {
+            "Parameter": "--version",
+            "Description": "Prints version"
+        },
+        {
+            "Parameter": "-h",
+            "Description": "Prints polap global help"
+        },
+        {
+            "Parameter": "--help",
+            "Description": "Prints menu help"
+        }
+    ]
+}

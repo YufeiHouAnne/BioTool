@@ -1,0 +1,36 @@
+{
+    "Command": [
+        {
+            "Parameter": "virus_dir",
+            "Description": "Input directory with virus FASTA files (gzipped or not)"
+        },
+        {
+            "Parameter": "host_dir",
+            "Description": "Input directory with host FASTA files (gzipped or not)"
+        },
+        {
+            "Parameter": "out_table",
+            "Description": "Output CSV file with common k-mers table"
+        },
+        {
+            "Parameter": "out_predictions",
+            "Description": "Output CSV file with hosts predictions"
+        },
+        {
+            "Parameter": "-h, --help",
+            "Description": "show this help message and exit"
+        },
+        {
+            "Parameter": "-k K, --k K",
+            "Description": "k-mer length [default = 25]"
+        },
+        {
+            "Parameter": "-t NUM_THREADS, --t NUM_THREADS",
+            "Description": "Number of threads [default = 160]"
+        },
+        {
+            "Parameter": "--version",
+            "Description": "Show tool's version number and exit"
+        }
+    ]
+}

@@ -1,0 +1,76 @@
+{
+    "Command": [
+        {
+            "Parameter": "--out",
+            "Description": "Output directory name; must not be already existing [Required]  [required]"
+        },
+        {
+            "Parameter": "--min-dist",
+            "Description": "Minimum distance ; default = 5000"
+        },
+        {
+            "Parameter": "--max-dist",
+            "Description": "Peak padding width (applied on both left and right); default = 2000000"
+        },
+        {
+            "Parameter": "--macs2-string",
+            "Description": "String of arguments to pass to MACS2; only is called when peaks are set to be called; default = \"-q 0.01 --extsize 147 --nomodel\""
+        },
+        {
+            "Parameter": "--macs2-genome",
+            "Description": "Argument to pass to the -g variable in MACS2 (mm for mouse genome; hs for human genome); default = \"hs\""
+        },
+        {
+            "Parameter": "--peak-pad",
+            "Description": "Peak padding width (applied on both left and right); default = 500"
+        },
+        {
+            "Parameter": "--merge-gap",
+            "Description": "Merge nearby peaks (after all padding is complete; default = 500"
+        },
+        {
+            "Parameter": "--keep-temp-files",
+            "Description": "Keep temporary files?"
+        },
+        {
+            "Parameter": "--skip-background-correction",
+            "Description": "Skip restriction fragment aware background correction?"
+        },
+        {
+            "Parameter": "--skip-resfrag-pad",
+            "Description": "Skip restriction fragment aware padding"
+        },
+        {
+            "Parameter": "--skip-qc",
+            "Description": "Skip QC report generation?"
+        },
+        {
+            "Parameter": "--skip-diffloop",
+            "Description": "Skip analyses in diffloop (e.g. Mango loop calling; .rds generation)"
+        },
+        {
+            "Parameter": "--make-ucsc",
+            "Description": "Make additional output files that can support viewing in UCSC genome browser; requires tabix and htslib tools."
+        },
+        {
+            "Parameter": "--keep-samples",
+            "Description": "Comma separated list of sample names to keep; ALL (special string) by default"
+        },
+        {
+            "Parameter": "--ignore-samples",
+            "Description": "Comma separated list of sample names to ignore; NONE (special string) by default"
+        },
+        {
+            "Parameter": "--read-length",
+            "Description": "Length of reads from sequencing runs; default = 75"
+        },
+        {
+            "Parameter": "--version",
+            "Description": "Show the version and exit."
+        },
+        {
+            "Parameter": "--help",
+            "Description": "Show this message and exit."
+        }
+    ]
+}

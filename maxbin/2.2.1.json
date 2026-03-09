@@ -1,0 +1,96 @@
+{
+    "Command": [
+        {
+            "Parameter": "-contig",
+            "Description": "contig file"
+        },
+        {
+            "Parameter": "-out",
+            "Description": "output file"
+        },
+        {
+            "Parameter": "-reads",
+            "Description": "reads file"
+        },
+        {
+            "Parameter": "-reads2",
+            "Description": "readsfile"
+        },
+        {
+            "Parameter": "-reads3",
+            "Description": "readsfile"
+        },
+        {
+            "Parameter": "-reads4",
+            "Description": "readsfile"
+        },
+        {
+            "Parameter": "-abund",
+            "Description": "abundance file"
+        },
+        {
+            "Parameter": "-abund2",
+            "Description": "abundfile"
+        },
+        {
+            "Parameter": "-abund3",
+            "Description": "abundfile"
+        },
+        {
+            "Parameter": "-abund4",
+            "Description": "abundfile"
+        },
+        {
+            "Parameter": "-reads_list",
+            "Description": "list of reads files"
+        },
+        {
+            "Parameter": "-abund_list",
+            "Description": "list of abundance files"
+        },
+        {
+            "Parameter": "-min_contig_length",
+            "Description": "minimum contig length. Default 1000"
+        },
+        {
+            "Parameter": "-max_iteration",
+            "Description": "maximum Expectation-Maximization algorithm iteration number. Default 50"
+        },
+        {
+            "Parameter": "-thread",
+            "Description": "thread num; default 1"
+        },
+        {
+            "Parameter": "-prob_threshold",
+            "Description": "probability threshold for EM final classification. Default 0.9"
+        },
+        {
+            "Parameter": "-plotmarker",
+            "Description": "Plot marker gene information."
+        },
+        {
+            "Parameter": "-reassembly",
+            "Description": "Reassemble contigs."
+        },
+        {
+            "Parameter": "-markerset",
+            "Description": "marker gene sets, 107 (default) or 40. See README for more information."
+        },
+        {
+            "Parameter": "-version",
+            "Description": "print version number"
+        },
+        {
+            "Parameter": "-v",
+            "Description": "print version number"
+        },
+        {
+            "Parameter": "-verbose",
+            "Description": "Enable verbose output."
+        },
+        {
+            "Parameter": "-preserve_intermediate",
+            "Description": "Preserve intermediate files."
+        }
+    ]
+}

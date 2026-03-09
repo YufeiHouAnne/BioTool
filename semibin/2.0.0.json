@@ -1,0 +1,68 @@
+{
+    "Command": [
+        {
+            "Parameter": "-h, --help",
+            "Description": "show this help message and exit"
+        },
+        {
+            "Parameter": "-v, -V, --version",
+            "Description": "Print the version number"
+        },
+        {
+            "Parameter": "--verbose",
+            "Description": "Verbose output (default: False)"
+        },
+        {
+            "Parameter": "--quiet, -q",
+            "Description": "Quiet output (default: False)"
+        },
+        {
+            "Parameter": "single_easy_bin",
+            "Description": "Bin contigs (single or co-assembly) using one command."
+        },
+        {
+            "Parameter": "multi_easy_bin",
+            "Description": "Bin contigs (multi-sample mode) using one command."
+        },
+        {
+            "Parameter": "generate_sequence_features_single",
+            "Description": "Generate sequence features (kmer and abundance) as training data for (semi/self)-supervised deep learning model training (single or co-assembly mode). This will produce the data.csv and data_split.csv files."
+        },
+        {
+            "Parameter": "generate_sequence_features_multi",
+            "Description": "Generate sequence features (kmer and abundance) as training data for (semi/self)-supervised deep learning model training (multi-sample mode). This will produce the data.csv and data_split.csv files."
+        },
+        {
+            "Parameter": "check_install",
+            "Description": "Check whether required dependencies are present."
+        },
+        {
+            "Parameter": "concatenate_fasta",
+            "Description": "concatenate fasta files for multi-sample binning"
+        },
+        {
+            "Parameter": "train_self",
+            "Description": "Train the model with self-supervised learning"
+        },
+        {
+            "Parameter": "bin",
+            "Description": "Group the contigs into bins."
+        },
+        {
+            "Parameter": "bin_long",
+            "Description": "Group the contigs from long reads into bins."
+        },
+        {
+            "Parameter": "train_semi",
+            "Description": "[deprecated] Train the model."
+        },
+        {
+            "Parameter": "generate_cannot_links",
+            "Description": "[deprecated] Run the contig annotation using mmseqs with GTDB reference genome and generate cannot-link file used in the semi-supervised deep learning model training. This will download the GTDB database if not downloaded before."
+        },
+        {
+            "Parameter": "download_GTDB",
+            "Description": "[deprecated] Download GTDB reference genomes."
+        }
+    ]
+}

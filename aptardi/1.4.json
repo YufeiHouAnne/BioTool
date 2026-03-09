@@ -1,0 +1,156 @@
+{
+    "Command": [
+        {
+            "Parameter": "-h",
+            "Description": "show this help message and exit"
+        },
+        {
+            "Parameter": "--help",
+            "Description": "show this help message and exit"
+        },
+        {
+            "Parameter": "--version",
+            "Description": "show program's version number and exit"
+        },
+        {
+            "Parameter": "-v",
+            "Description": "show program's version number and exit"
+        },
+        {
+            "Parameter": "--o",
+            "Description": "output directory"
+        },
+        {
+            "Parameter": "--r",
+            "Description": "transcriptome reconstruction"
+        },
+        {
+            "Parameter": "--f",
+            "Description": "fasta where headers are chromosomes"
+        },
+        {
+            "Parameter": "--b",
+            "Description": "sorted bam file of aligned RNA-Seq reads"
+        },
+        {
+            "Parameter": "--a",
+            "Description": "upstream/downstream mate orientations for paired-end alignment against the forward reference strand"
+        },
+        {
+            "Parameter": "-a",
+            "Description": "upstream/downstream mate orientations for paired-end alignment against the forward reference strand"
+        },
+        {
+            "Parameter": "--g",
+            "Description": "output gtf file"
+        },
+        {
+            "Parameter": "-g",
+            "Description": "output gtf file"
+        },
+        {
+            "Parameter": "--d",
+            "Description": "turn debugging mode on"
+        },
+        {
+            "Parameter": "-d",
+            "Description": "turn debugging mode on"
+        },
+        {
+            "Parameter": "--verbose",
+            "Description": "turn verbose mode on"
+        },
+        {
+            "Parameter": "-vb",
+            "Description": "turn verbose mode on"
+        },
+        {
+            "Parameter": "--m",
+            "Description": "turn machine learning mode on"
+        },
+        {
+            "Parameter": "-m",
+            "Description": "turn machine learning mode on"
+        },
+        {
+            "Parameter": "--s",
+            "Description": "tab separated polyA sites file (if building model)"
+        },
+        {
+            "Parameter": "-s",
+            "Description": "tab separated polyA sites file (if building model)"
+        },
+        {
+            "Parameter": "--e",
+            "Description": "name to save model (if building model)"
+        },
+        {
+            "Parameter": "-e",
+            "Description": "name to save model (if building model)"
+        },
+        {
+            "Parameter": "--k",
+            "Description": "name to save scale (if building model)"
+        },
+        {
+            "Parameter": "-k",
+            "Description": "name to save scale (if building model)"
+        },
+        {
+            "Parameter": "--l",
+            "Description": "0-based coordinates of chromosome, strand, and polyA site columns in polyA sites file (if building model)"
+        },
+        {
+            "Parameter": "-l",
+            "Description": "0-based coordinates of chromosome, strand, and polyA site columns in polyA sites file (if building model)"
+        },
+        {
+            "Parameter": "--p",
+            "Description": "probability threshold, predictions >= value will be classified as polyA sites (otherwise default used)"
+        },
+        {
+            "Parameter": "-p",
+            "Description": "probability threshold, predictions >= value will be classified as polyA sites (otherwise default used)"
+        },
+        {
+            "Parameter": "--c",
+            "Description": "seed state to set for train test split if building model (default no seed)"
+        },
+        {
+            "Parameter": "-c",
+            "Description": "seed state to set for train test split if building model (default no seed)"
+        },
+        {
+            "Parameter": "--n",
+            "Description": "pre-built model (if not building model)"
+        },
+        {
+            "Parameter": "-n",
+            "Description": "pre-built model (if not building model)"
+        },
+        {
+            "Parameter": "--t",
+            "Description": "scale from pre-built model (if not building model)"
+        },
+        {
+            "Parameter": "-t",
+            "Description": "scale from pre-built model (if not building model)"
+        },
+        {
+            "Parameter": "--i",
+            "Description": "maximum number of bins analyzed per transcript (if building model)"
+        },
+        {
+            "Parameter": "-i",
+            "Description": "maximum number of bins analyzed per transcript (if building model)"
+        },
+        {
+            "Parameter": "--w",
+            "Description": "size of bins for making predictions"
+        },
+        {
+            "Parameter": "-w",
+            "Description": "size of bins for making predictions"
+        }
+    ]
+}

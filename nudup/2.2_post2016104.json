@@ -1,0 +1,36 @@
+{
+    "Command": [
+        {
+            "Parameter": "IN.sam|IN.bam",
+            "Description": "input sorted/unsorted SAM/BAM containing only unique alignments (sorted required for case 2 detailed above)"
+        },
+        {
+            "Parameter": "-2, --paired-end",
+            "Description": "use paired end deduping with template. SAM/BAM alignment must contain paired end reads. Degenerate read pairs (alignments for one read of pair) will be discarded."
+        },
+        {
+            "Parameter": "-f INDEX.fq|READ.fq",
+            "Description": "FASTQ file containing the molecular tag sequence for each read name in the corresponding SAM/BAM file (required only for CASE 1 detailed above)"
+        },
+        {
+            "Parameter": "-o OUT_PREFIX, --out OUT_PREFIX",
+            "Description": "prefix of output file paths for sorted BAMs (default will create prefix.sorted.markdup.bam, prefix.sorted.dedup.bam, prefix_dup_log.txt)"
+        },
+        {
+            "Parameter": "-s START, --start START",
+            "Description": "position in index read where molecular tag sequence begins. This should be a 1-based value that counts in from the 3' END of the read. (default = 6)"
+        },
+        {
+            "Parameter": "-l LENGTH, --length LENGTH",
+            "Description": "length of molecular tag sequence (default = 6)"
+        },
+        {
+            "Parameter": "-v, --version",
+            "Description": "show program's version number and exit"
+        },
+        {
+            "Parameter": "-h, --help",
+            "Description": "show this help message and exit"
+        }
+    ]
+}

@@ -1,0 +1,60 @@
+{
+    "Command": [
+        {
+            "Parameter": "-h, --help",
+            "Description": "show this help message and exit"
+        },
+        {
+            "Parameter": "-g FASTA FILE, --genome FASTA FILE, -in FASTA FILE",
+            "Description": "Input file in fasta format. Can be a genome, proteome or transcriptome. Default analysis is run on the genome mode, for other files please specify the mode with (-m [MODE])"
+        },
+        {
+            "Parameter": "-c N, --cpu N",
+            "Description": "Number of threads/cores to use."
+        },
+        {
+            "Parameter": "-a output, --abrev output, -o output",
+            "Description": "How to name output and temporary files."
+        },
+        {
+            "Parameter": "--ev N, -e N, -ev N",
+            "Description": "E-value cutoff for BLAST searches. (Default: 0.01)"
+        },
+        {
+            "Parameter": "-m mode, --mode mode",
+            "Description": "which module to run the analysis to run, valid modes are 'all'(genome assembly), 'OGS' (gene set / proteome) and 'Trans' (transcriptome). Defaults to 'all'"
+        },
+        {
+            "Parameter": "-l lineage, --clade lineage, --lineage lineage",
+            "Description": "Which BUSCO lineage to be used."
+        },
+        {
+            "Parameter": "-f",
+            "Description": "Force rewrting of existing files. Must be used when output files with the provided name already exist."
+        },
+        {
+            "Parameter": "-sp species, --species species",
+            "Description": "Name of existing Augustus species gene finding metaparameters. (Default: generic)"
+        },
+        {
+            "Parameter": "-flank flanks, --flank flanks, -F flanks",
+            "Description": "Flanking sequence size for candidate regions. If not provided, flank size is calculated based on genome size with a range from 5 to 20 Kbp."
+        },
+        {
+            "Parameter": "-Z dbsize, --size dbsize",
+            "Description": "HMM library total size (Z). Important if using external datasets"
+        },
+        {
+            "Parameter": "-t temp, --tmp temp",
+            "Description": "Where to store temporary files (Default: Current directory)."
+        },
+        {
+            "Parameter": "--limit region_limit, --lim region_limit",
+            "Description": "How many candidate regions to consider (default: 3)"
+        },
+        {
+            "Parameter": "--long",
+            "Description": "Optimization mode Augustus self-training (Default: Off) adds ~20h extra run time, but can improve results for some non-model organisms"
+        }
+    ]
+}

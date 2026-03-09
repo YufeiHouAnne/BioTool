@@ -1,0 +1,28 @@
+{
+    "Command": [
+        {
+            "Parameter": "-h, --help",
+            "Description": "Show this message and exit."
+        },
+        {
+            "Parameter": "--version",
+            "Description": "Show the software version and exit."
+        },
+        {
+            "Parameter": "--upgrade-check / --no-upgrade-check",
+            "Description": "Check for release upgrades on start. [default: upgrade-check]"
+        },
+        {
+            "Parameter": "annotate",
+            "Description": "Add predicted annotations to an H5AD file."
+        },
+        {
+            "Parameter": "launch",
+            "Description": "Launch the cellxgene data viewer. Run `cellxgene launch --help` for more information."
+        },
+        {
+            "Parameter": "prepare",
+            "Description": "Preprocess data for use with cellxgene. Run `cellxgene prepare --help` for more information."
+        }
+    ]
+}

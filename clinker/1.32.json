@@ -1,0 +1,16 @@
+{
+    "Command": [
+        {
+            "Parameter": "-h",
+            "Description": "Show help message and exit."
+        },
+        {
+            "Parameter": "-w",
+            "Description": "Invoke the Clinker bpipe pipeline with simple options."
+        },
+        {
+            "Parameter": "-p option1=\"values\"",
+            "Description": "Pass parameters to the bpipe pipeline. Can be used multiple times for different options."
+        }
+    ]
+}

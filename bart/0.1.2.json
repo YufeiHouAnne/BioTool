@@ -1,0 +1,56 @@
+{
+    "Command": [
+        {
+            "Parameter": "-r",
+            "Description": "read-type (paired/single/nanopore/interleaved)"
+        },
+        {
+            "Parameter": "-s",
+            "Description": "force scheme, see bart-update -s"
+        },
+        {
+            "Parameter": "-p",
+            "Description": "template percent identity cutoff"
+        },
+        {
+            "Parameter": "-o",
+            "Description": "export alleles to fasta"
+        },
+        {
+            "Parameter": "-k, --keep",
+            "Description": "keep temporary files"
+        },
+        {
+            "Parameter": "-a, --alt",
+            "Description": "consider alternative hits when assigning ST"
+        },
+        {
+            "Parameter": "-amr",
+            "Description": "screen for AMR genes, add percid"
+        },
+        {
+            "Parameter": "-l",
+            "Description": "create logfile"
+        },
+        {
+            "Parameter": "-t",
+            "Description": "number of threads"
+        },
+        {
+            "Parameter": "-v, --verbose",
+            "Description": "print allele and alt-hits if different from profile"
+        },
+        {
+            "Parameter": "-vv, --verboser",
+            "Description": "verbose with percid, coverage and depth"
+        },
+        {
+            "Parameter": "-q, --quiet",
+            "Description": "silence messages"
+        },
+        {
+            "Parameter": "-h, --help",
+            "Description": "show this help message and exit"
+        }
+    ]
+}

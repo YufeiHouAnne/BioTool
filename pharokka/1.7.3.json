@@ -1,0 +1,232 @@
+{
+    "Command": [
+        {
+            "Parameter": "-h",
+            "Description": "show this help message and exit"
+        },
+        {
+            "Parameter": "--help",
+            "Description": "show this help message and exit"
+        },
+        {
+            "Parameter": "-i",
+            "Description": "Input genome file in fasta format."
+        },
+        {
+            "Parameter": "INFILE",
+            "Description": "Input genome file in fasta format."
+        },
+        {
+            "Parameter": "--infile",
+            "Description": "Input genome file in fasta format."
+        },
+        {
+            "Parameter": "-o",
+            "Description": "Directory to write the output to."
+        },
+        {
+            "Parameter": "OUTDIR",
+            "Description": "Directory to write the output to."
+        },
+        {
+            "Parameter": "--outdir",
+            "Description": "Directory to write the output to."
+        },
+        {
+            "Parameter": "-d",
+            "Description": "Database directory. If the databases have been installed in the default directory, this is not required. Otherwise specify the path."
+        },
+        {
+            "Parameter": "DATABASE",
+            "Description": "Database directory. If the databases have been installed in the default directory, this is not required. Otherwise specify the path."
+        },
+        {
+            "Parameter": "--database",
+            "Description": "Database directory. If the databases have been installed in the default directory, this is not required. Otherwise specify the path."
+        },
+        {
+            "Parameter": "-t",
+            "Description": "Number of threads. Defaults to 1."
+        },
+        {
+            "Parameter": "THREADS",
+            "Description": "Number of threads. Defaults to 1."
+        },
+        {
+            "Parameter": "--threads",
+            "Description": "Number of threads. Defaults to 1."
+        },
+        {
+            "Parameter": "-f",
+            "Description": "Overwrites the output directory."
+        },
+        {
+            "Parameter": "--force",
+            "Description": "Overwrites the output directory."
+        },
+        {
+            "Parameter": "-p",
+            "Description": "Prefix for output files. This is not required."
+        },
+        {
+            "Parameter": "PREFIX",
+            "Description": "Prefix for output files. This is not required."
+        },
+        {
+            "Parameter": "--prefix",
+            "Description": "Prefix for output files. This is not required."
+        },
+        {
+            "Parameter": "-l",
+            "Description": "User specified locus tag for the gff/gbk files. This is not required. A random locus tag will be generated instead."
+        },
+        {
+            "Parameter": "LOCUSTAG",
+            "Description": "User specified locus tag for the gff/gbk files. This is not required. A random locus tag will be generated instead."
+        },
+        {
+            "Parameter": "--locustag",
+            "Description": "User specified locus tag for the gff/gbk files. This is not required. A random locus tag will be generated instead."
+        },
+        {
+            "Parameter": "-g",
+            "Description": "User specified gene predictor. Use \"-g phanotate\" or \"-g prodigal\" or \"-g prodigal-gv\" or \"-g genbank\". Defaults to phanotate usually and prodigal-gv in meta mode."
+        },
+        {
+            "Parameter": "GENE_PREDICTOR",
+            "Description": "User specified gene predictor. Use \"-g phanotate\" or \"-g prodigal\" or \"-g prodigal-gv\" or \"-g genbank\". Defaults to phanotate usually and prodigal-gv in meta mode."
+        },
+        {
+            "Parameter": "--gene_predictor",
+            "Description": "User specified gene predictor. Use \"-g phanotate\" or \"-g prodigal\" or \"-g prodigal-gv\" or \"-g genbank\". Defaults to phanotate usually and prodigal-gv in meta mode."
+        },
+        {
+            "Parameter": "-m",
+            "Description": "meta mode for metavirome input samples"
+        },
+        {
+            "Parameter": "--meta",
+            "Description": "meta mode for metavirome input samples"
+        },
+        {
+            "Parameter": "-s",
+            "Description": "split mode for metavirome samples. -m must also be specified. Will output separate split FASTA, gff and genbank files for each input contig."
+        },
+        {
+            "Parameter": "--split",
+            "Description": "split mode for metavirome samples. -m must also be specified. Will output separate split FASTA, gff and genbank files for each input contig."
+        },
+        {
+            "Parameter": "-c",
+            "Description": "translation table for prodigal. Defaults to 11."
+        },
+        {
+            "Parameter": "CODING_TABLE",
+            "Description": "translation table for prodigal. Defaults to 11."
+        },
+        {
+            "Parameter": "--coding_table",
+            "Description": "translation table for prodigal. Defaults to 11."
+        },
+        {
+            "Parameter": "-e",
+            "Description": "E-value threshold for MMseqs2 database PHROGs, VFDB and CARD and PyHMMER PHROGs database search. Defaults to 1E-05."
+        },
+        {
+            "Parameter": "EVALUE",
+            "Description": "E-value threshold for MMseqs2 database PHROGs, VFDB and CARD and PyHMMER PHROGs database search. Defaults to 1E-05."
+        },
+        {
+            "Parameter": "--evalue",
+            "Description": "E-value threshold for MMseqs2 database PHROGs, VFDB and CARD and PyHMMER PHROGs database search. Defaults to 1E-05."
+        },
+        {
+            "Parameter": "--fast",
+            "Description": "Runs PyHMMER (HMMs) with PHROGs only, not MMseqs2 with PHROGs, CARD or VFDB. Designed for phage isolates, will not likely be faster for large metagenomes."
+        },
+        {
+            "Parameter": "--hmm_only",
+            "Description": "Runs PyHMMER (HMMs) with PHROGs only, not MMseqs2 with PHROGs, CARD or VFDB. Designed for phage isolates, will not likely be faster for large metagenomes."
+        },
+        {
+            "Parameter": "--mmseqs2_only",
+            "Description": "Runs MMseqs2 with PHROGs, CARD and VFDB only (same as Pharokka v1.3.2 and prior). Default in meta mode."
+        },
+        {
+            "Parameter": "--meta_hmm",
+            "Description": "Overrides --mmseqs2_only in meta mode. Will run both MMseqs2 and PyHMMER."
+        },
+        {
+            "Parameter": "--dnaapler",
+            "Description": "Runs dnaapler to automatically re-orient all contigs to begin with terminase large subunit if found. Recommended over using '--terminase'."
+        },
+        {
+            "Parameter": "--custom_hmm",
+            "Description": "Run pharokka with a custom HMM profile database suffixed .h3m. Please use create this with the create_custom_hmm.py script."
+        },
+        {
+            "Parameter": "CUSTOM_HMM",
+            "Description": "Run pharokka with a custom HMM profile database suffixed .h3m. Please use create this with the create_custom_hmm.py script."
+        },
+        {
+            "Parameter": "--genbank",
+            "Description": "Flag denoting that -i/--input is a genbank file instead of the usual FASTA file. The CDS calls in this file will be preserved and re-annotated."
+        },
+        {
+            "Parameter": "--terminase",
+            "Description": "Runs terminase large subunit re-orientation mode. Single genome input only and requires --terminase_strand and --terminase_start to be specified."
+        },
+        {
+            "Parameter": "--terminase_strand",
+            "Description": "Strand of terminase large subunit. Must be \"pos\" or \"neg\"."
+        },
+        {
+            "Parameter": "TERMINASE_STRAND",
+            "Description": "Strand of terminase large subunit. Must be \"pos\" or \"neg\"."
+        },
+        {
+            "Parameter": "--terminase_start",
+            "Description": "Start coordinate of the terminase large subunit."
+        },
+        {
+            "Parameter": "TERMINASE_START",
+            "Description": "Start coordinate of the terminase large subunit."
+        },
+        {
+            "Parameter": "--skip_extra_annotations",
+            "Description": "Skips tRNAscan-SE 2, MinCED and Aragorn."
+        },
+        {
+            "Parameter": "--skip_mash",
+            "Description": "Skips running mash to find the closest match for each contig in INPHARED."
+        },
+        {
+            "Parameter": "--minced_args",
+            "Description": "extra commands to pass to MINced (please omit the leading hyphen for the first argument). You will need to use quotation marks e.g. --minced_args \"minNR 2 -minRL 21\""
+        },
+        {
+            "Parameter": "MINCED_ARGS",
+            "Description": "extra commands to pass to MINced (please omit the leading hyphen for the first argument). You will need to use quotation marks e.g. --minced_args \"minNR 2 -minRL 21\""
+        },
+        {
+            "Parameter": "--mash_distance",
+            "Description": "mash distance for the search against INPHARED. Defaults to 0.2."
+        },
+        {
+            "Parameter": "MASH_DISTANCE",
+            "Description": "mash distance for the search against INPHARED. Defaults to 0.2."
+        },
+        {
+            "Parameter": "-V",
+            "Description": "Print pharokka Version"
+        },
+        {
+            "Parameter": "--version",
+            "Description": "Print pharokka Version"
+        },
+        {
+            "Parameter": "--citation",
+            "Description": "Print pharokka Citation"
+        }
+    ]
+}

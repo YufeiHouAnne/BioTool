@@ -1,0 +1,120 @@
+{
+    "Command": [
+        {
+            "Parameter": "addid",
+            "Description": "Adds a string to each sequence identifier of the input alignment"
+        },
+        {
+            "Parameter": "build",
+            "Description": "Command to build output files : bootstrap for example"
+        },
+        {
+            "Parameter": "clean",
+            "Description": "Removes gap sites or sequences"
+        },
+        {
+            "Parameter": "compute",
+            "Description": "Different computations (distances, entropy, etc.)"
+        },
+        {
+            "Parameter": "concat",
+            "Description": "Concatenates a set of alignments"
+        },
+        {
+            "Parameter": "divide",
+            "Description": "Divide an input alignment in several output files"
+        },
+        {
+            "Parameter": "draw",
+            "Description": "Draw alignments"
+        },
+        {
+            "Parameter": "help",
+            "Description": "Help about any command"
+        },
+        {
+            "Parameter": "mutate",
+            "Description": "Adds substitutions (~sequencing errors), or gaps, uniformly in an input alignment"
+        },
+        {
+            "Parameter": "random",
+            "Description": "Generate random sequences"
+        },
+        {
+            "Parameter": "reformat",
+            "Description": "Reformats input alignment into phylip of fasta format"
+        },
+        {
+            "Parameter": "rename",
+            "Description": "Rename sequences of the input alignment, given a map file"
+        },
+        {
+            "Parameter": "sample",
+            "Description": "Samples sequences or sites from an input alignment"
+        },
+        {
+            "Parameter": "shuffle",
+            "Description": "A set of commands to shuffle an alignment"
+        },
+        {
+            "Parameter": "sort",
+            "Description": "sorts input alignment by sequence name"
+        },
+        {
+            "Parameter": "stats",
+            "Description": "Prints different characteristics of the alignment"
+        },
+        {
+            "Parameter": "subseq",
+            "Description": "Take a sub-alignment from the input alignment"
+        },
+        {
+            "Parameter": "subset",
+            "Description": "Take a subset of sequences from the input alignment"
+        },
+        {
+            "Parameter": "trim",
+            "Description": "This command trims names of sequences or sequences themselves"
+        },
+        {
+            "Parameter": "unalign",
+            "Description": "Unaligns input alignment"
+        },
+        {
+            "Parameter": "version",
+            "Description": "Prints the current version of goalign"
+        },
+        {
+            "Parameter": "-i, --align",
+            "Description": "Alignment input file (default \"stdin\")"
+        },
+        {
+            "Parameter": "--auto-detect",
+            "Description": "Auto detects input format (overrides -p and -x)"
+        },
+        {
+            "Parameter": "-h, --help",
+            "Description": "help for goalign"
+        },
+        {
+            "Parameter": "--input-strict",
+            "Description": "Strict phylip input format (only used with -p)"
+        },
+        {
+            "Parameter": "-x, --nexus",
+            "Description": "Alignment is in nexus? default fasta"
+        },
+        {
+            "Parameter": "--output-strict",
+            "Description": "Strict phylip output format (only used with -p)"
+        },
+        {
+            "Parameter": "-p, --phylip",
+            "Description": "Alignment is in phylip? default fasta"
+        },
+        {
+            "Parameter": "-t, --threads",
+            "Description": "Number of threads (default 1)"
+        }
+    ]
+}

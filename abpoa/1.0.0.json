@@ -1,0 +1,68 @@
+{
+    "Command": [
+        {
+            "Parameter": "-m --aln-mode",
+            "Description": "alignment mode [0]\n                              0: global, 1: local, 2: extension"
+        },
+        {
+            "Parameter": "-M --match",
+            "Description": "match score [2]"
+        },
+        {
+            "Parameter": "-X --mismatch",
+            "Description": "mismatch penalty [4]"
+        },
+        {
+            "Parameter": "-O --gap-open",
+            "Description": "gap opening penalty (O1,O2) [4,24]"
+        },
+        {
+            "Parameter": "-E --gap-ext",
+            "Description": "gap extension penalty (E1,E2) [2,1]\n                            abpoa provides 3 gap penalty modes, penalty of a g-long gap:\n                            - convex (default): min{O1+g*E1, O2+g*E2}\n                            - affine (set O2 as 0): O1+g*E1\n                            - linear (set O1 as 0): g*E1"
+        },
+        {
+            "Parameter": "-b --extra-b",
+            "Description": "first part of extra band [10]\n                            set b as < 0 to disable adaptive banded DP"
+        },
+        {
+            "Parameter": "-f --extra-f",
+            "Description": "second part of extra band: f * L, L is the length of input sequence [0.01]\n                            width of extra bind is b + f * L"
+        },
+        {
+            "Parameter": "-l --in-list",
+            "Description": "input file is a list of sequence file [False]\n                            each line is one sequence file"
+        },
+        {
+            "Parameter": "-o --output",
+            "Description": "ouput to FILE [stdout]"
+        },
+        {
+            "Parameter": "-r --result",
+            "Description": "output result mode [0]\n                            - 0: consensus (FASTA format)\n                            - 1: MSA (PIR format)\n                            - 2: both 0 & 1"
+        },
+        {
+            "Parameter": "-g --out-pog",
+            "Description": "dump partial order graph to FILE (.pdf/.png) [Null]"
+        },
+        {
+            "Parameter": "-a --cons-alg",
+            "Description": "algorithm for consensus calling [0]\n                            - 0: heaviest bundling\n                            - 1: heaviest in column"
+        },
+        {
+            "Parameter": "-d --diploid",
+            "Description": "input is diploid [False]\n                            -a/--cons-alg is forced to be 1 when input is diploid"
+        },
+        {
+            "Parameter": "-q --min-freq",
+            "Description": "min frequency of each consensus for diploid input [0.30]"
+        },
+        {
+            "Parameter": "-h --help",
+            "Description": "print this help usage information"
+        },
+        {
+            "Parameter": "-v --version",
+            "Description": "show version number"
+        }
+    ]
+}

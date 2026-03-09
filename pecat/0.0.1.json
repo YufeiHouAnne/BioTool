@@ -1,0 +1,24 @@
+{
+    "Command": [
+        {
+            "Parameter": "correct",
+            "Description": "correct rawreads"
+        },
+        {
+            "Parameter": "assemble",
+            "Description": "generate contigs"
+        },
+        {
+            "Parameter": "unzip",
+            "Description": ""
+        },
+        {
+            "Parameter": "gcpp",
+            "Description": "polish assembly with gcpp"
+        },
+        {
+            "Parameter": "config",
+            "Description": "generate default config file"
+        }
+    ]
+}

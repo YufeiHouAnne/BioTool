@@ -1,0 +1,40 @@
+{
+    "Command": [
+        {
+            "Parameter": "--version",
+            "Description": "Print only the current tool version and exit."
+        },
+        {
+            "Parameter": "--log-level",
+            "Description": "Set the desired log level. [default: INFO]"
+        },
+        {
+            "Parameter": "-l",
+            "Description": "Set the desired log level. [default: INFO]"
+        },
+        {
+            "Parameter": "--install-completion",
+            "Description": "Install completion for the current shell."
+        },
+        {
+            "Parameter": "--show-completion",
+            "Description": "Show completion for the current shell, to copy it or customize the installation."
+        },
+        {
+            "Parameter": "--help",
+            "Description": "Show this message and exit."
+        },
+        {
+            "Parameter": "-h",
+            "Description": "Show this message and exit."
+        },
+        {
+            "Parameter": "standardise",
+            "Description": "Standardise a taxonomic profile (alias: 'standardize')."
+        },
+        {
+            "Parameter": "merge",
+            "Description": "Standardise and merge two or more taxonomic profiles."
+        }
+    ]
+}

@@ -1,0 +1,44 @@
+{
+    "Command": [
+        {
+            "Parameter": "phase",
+            "Description": "Phase variants in a VCF with the WhatsHap algorithm"
+        },
+        {
+            "Parameter": "stats",
+            "Description": "Print phasing statistics of a single VCF file"
+        },
+        {
+            "Parameter": "compare",
+            "Description": "Compare two or more phasings"
+        },
+        {
+            "Parameter": "hapcut2vcf",
+            "Description": "Convert hapCUT output format to VCF"
+        },
+        {
+            "Parameter": "unphase",
+            "Description": "Remove phasing information from a VCF file"
+        },
+        {
+            "Parameter": "haplotag",
+            "Description": "Tag reads by haplotype"
+        },
+        {
+            "Parameter": "genotype",
+            "Description": "Genotype variants"
+        },
+        {
+            "Parameter": "-h, --help",
+            "Description": "show this help message and exit"
+        },
+        {
+            "Parameter": "--version",
+            "Description": "show program's version number and exit"
+        },
+        {
+            "Parameter": "--debug",
+            "Description": "Print debug messages"
+        }
+    ]
+}

@@ -1,0 +1,12 @@
+{
+    "Command": [
+        {
+            "Parameter": "<mode>",
+            "Description": "The mode of operation for kmer-db. Available modes are: build, all2all, all2all-sp, all2all-parts, new2all, one2all, distance, minhash."
+        },
+        {
+            "Parameter": "-t <threads>",
+            "Description": "Number of threads (default: number of available cores)"
+        }
+    ]
+}

@@ -1,0 +1,52 @@
+{
+    "Command": [
+        {
+            "Parameter": "-h, --help",
+            "Description": "display this help message"
+        },
+        {
+            "Parameter": "-v, --version",
+            "Description": "Show version information and exit"
+        },
+        {
+            "Parameter": "match-proteoforms",
+            "Description": "Match a list of proteoforms to reactions and pathways"
+        },
+        {
+            "Parameter": "match-genes",
+            "Description": "Match a list of gene names"
+        },
+        {
+            "Parameter": "match-uniprot",
+            "Description": "Match a list of UniProt protein accessions"
+        },
+        {
+            "Parameter": "match-ensembl",
+            "Description": "Match a list of Ensembl protein identifiers"
+        },
+        {
+            "Parameter": "match-vcf",
+            "Description": "Match a list of genetic variants in VCF format"
+        },
+        {
+            "Parameter": "match-chrbp",
+            "Description": "Match a list of genetic variants as chromosome and base pairs"
+        },
+        {
+            "Parameter": "match-rsids",
+            "Description": "Match a list of genetic variants as RsIds"
+        },
+        {
+            "Parameter": "match-peptides",
+            "Description": "Match a list of peptides"
+        },
+        {
+            "Parameter": "match-modified-peptides",
+            "Description": "Match a list of peptides with post translational modifications"
+        },
+        {
+            "Parameter": "help",
+            "Description": "Displays help information about the specified command"
+        }
+    ]
+}

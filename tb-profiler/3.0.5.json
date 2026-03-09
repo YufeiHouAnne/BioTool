@@ -1,0 +1,56 @@
+{
+    "Command": [
+        {
+            "Parameter": "-h",
+            "Description": "show this help message and exit"
+        },
+        {
+            "Parameter": "--version",
+            "Description": "show program's version number and exit"
+        },
+        {
+            "Parameter": "profile",
+            "Description": "Run whole profiling pipeline"
+        },
+        {
+            "Parameter": "vcf_profile",
+            "Description": "Run profiling pipeline on VCF file. Warning: this assumes that you have good coverage across the genome"
+        },
+        {
+            "Parameter": "fasta_profile",
+            "Description": "(BETA) Run profiling pipeline on Fasta file. Warning: this assumes that this is a good quality assembly which coveres all drug resistance loci"
+        },
+        {
+            "Parameter": "lineage",
+            "Description": "Profile only lineage"
+        },
+        {
+            "Parameter": "collate",
+            "Description": "Collate results form multiple samples together"
+        },
+        {
+            "Parameter": "reprofile",
+            "Description": "Reprofile previous results using a new library. The new library must have same targets and the old one."
+        },
+        {
+            "Parameter": "reformat",
+            "Description": "Reformat json results into text or csv"
+        },
+        {
+            "Parameter": "create_db",
+            "Description": "Generate the files required to run TBProfiler"
+        },
+        {
+            "Parameter": "load_library",
+            "Description": "Load new library"
+        },
+        {
+            "Parameter": "update_tbdb",
+            "Description": "Pull the latest tbdb library and load"
+        },
+        {
+            "Parameter": "version",
+            "Description": "Output program version and exit"
+        }
+    ]
+}

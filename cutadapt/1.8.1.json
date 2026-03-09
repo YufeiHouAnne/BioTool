@@ -1,0 +1,196 @@
+{
+    "Command": [
+        {
+            "Parameter": "--version",
+            "Description": "show program's version number and exit"
+        },
+        {
+            "Parameter": "-h, --help",
+            "Description": "show this help message and exit"
+        },
+        {
+            "Parameter": "-f FORMAT, --format=FORMAT",
+            "Description": "Input file format; can be either 'fasta', 'fastq' or 'sra-fastq'. Ignored when reading csfasta/qual files (default: auto-detect from file name extension)."
+        },
+        {
+            "Parameter": "-a ADAPTER, --adapter=ADAPTER",
+            "Description": "Sequence of an adapter that was ligated to the 3' end. The adapter itself and anything that follows is trimmed. If the adapter sequence ends with the '$' character, the adapter is anchored to the end of the read and only found if it is a suffix of the read."
+        },
+        {
+            "Parameter": "-g ADAPTER, --front=ADAPTER",
+            "Description": "Sequence of an adapter that was ligated to the 5' end. If the adapter sequence starts with the character '^', the adapter is 'anchored'. An anchored adapter must appear in its entirety at the 5' end of the read (it is a prefix of the read). A non-anchored adapter may appear partially at the 5' end, or it may occur within the read. If it is found within a read, the sequence preceding the adapter is also trimmed. In all cases, the adapter itself is trimmed."
+        },
+        {
+            "Parameter": "-b ADAPTER, --anywhere=ADAPTER",
+            "Description": "Sequence of an adapter that was ligated to the 5' or 3' end. If the adapter is found within the read or overlapping the 3' end of the read, the behavior is the same as for the -a option. If the adapter overlaps the 5' end (beginning of the read), the initial portion of the read matching the adapter is trimmed, but anything that follows is kept."
+        },
+        {
+            "Parameter": "-e ERROR_RATE, --error-rate=ERROR_RATE",
+            "Description": "Maximum allowed error rate (no. of errors divided by the length of the matching region) (default: 0.1)"
+        },
+        {
+            "Parameter": "--no-indels",
+            "Description": "Do not allow indels in the alignments (allow only mismatches). Currently only supported for anchored adapters. (default: allow both mismatches and indels)"
+        },
+        {
+            "Parameter": "-n COUNT, --times=COUNT",
+            "Description": "Try to remove adapters at most COUNT times. Useful when an adapter gets appended multiple times (default: 1)."
+        },
+        {
+            "Parameter": "-O LENGTH, --overlap=LENGTH",
+            "Description": "Minimum overlap length. If the overlap between the read and the adapter is shorter than LENGTH, the read is not modified. This reduces the no. of bases trimmed purely due to short random adapter matches (default: 3)."
+        },
+        {
+            "Parameter": "--match-read-wildcards",
+            "Description": "Allow IUPAC wildcards in reads (default: False)."
+        },
+        {
+            "Parameter": "-N, --no-match-adapter-wildcards",
+            "Description": "Do not interpret IUPAC wildcards in adapters."
+        },
+        {
+            "Parameter": "--discard-trimmed, --discard",
+            "Description": "Discard reads that contain the adapter instead of trimming them. Also use -O in order to avoid throwing away too many randomly matching reads!"
+        },
+        {
+            "Parameter": "--discard-untrimmed, --trimmed-only",
+            "Description": "Discard reads that do not contain the adapter."
+        },
+        {
+            "Parameter": "-m LENGTH, --minimum-length=LENGTH",
+            "Description": "Discard trimmed reads that are shorter than LENGTH. Reads that are too short even before adapter removal are also discarded. In colorspace, an initial primer is not counted (default: 0)."
+        },
+        {
+            "Parameter": "-M LENGTH, --maximum-length=LENGTH",
+            "Description": "Discard trimmed reads that are longer than LENGTH. Reads that are too long even before adapter removal are also discarded. In colorspace, an initial primer is not counted (default: no limit)."
+        },
+        {
+            "Parameter": "--no-trim",
+            "Description": "Match and redirect reads to output/untrimmed-output as usual, but do not remove adapters."
+        },
+        {
+            "Parameter": "--trim-n",
+            "Description": "Trim N's on ends of reads."
+        },
+        {
+            "Parameter": "--max-n=LENGTH",
+            "Description": "The max proportion of N's allowed in a read. A number < 1 will be treated as a proportion while a number > 1 will be treated as the maximum number of N's contained."
+        },
+        {
+            "Parameter": "--mask-adapter",
+            "Description": "Mask adapters with 'N' characters instead of trimming them."
+        },
+        {
+            "Parameter": "--quiet",
+            "Description": "Do not print a report at the end."
+        },
+        {
+            "Parameter": "-o FILE, --output=FILE",
+            "Description": "Write modified reads to FILE. FASTQ or FASTA format is chosen depending on input. The summary report is sent to standard output. Use '{name}' in FILE to demultiplex reads into multiple files. (default: trimmed reads are written to standard output)"
+        },
+        {
+            "Parameter": "--info-file=FILE",
+            "Description": "Write information about each read and its adapter matches into FILE. See the documentation for the file format."
+        },
+        {
+            "Parameter": "-r FILE, --rest-file=FILE",
+            "Description": "When the adapter matches in the middle of a read, write the rest (after the adapter) into FILE."
+        },
+        {
+            "Parameter": "--wildcard-file=FILE",
+            "Description": "When the adapter has wildcard bases ('N's), write adapter bases matching wildcard positions to FILE. When there are indels in the alignment, this will often not be accurate."
+        },
+        {
+            "Parameter": "--too-short-output=FILE",
+            "Description": "Write reads that are too short (according to length specified by -m) to FILE. (default: discard reads)"
+        },
+        {
+            "Parameter": "--too-long-output=FILE",
+            "Description": "Write reads that are too long (according to length specified by -M) to FILE. (default: discard reads)"
+        },
+        {
+            "Parameter": "--untrimmed-output=FILE",
+            "Description": "Write reads that do not contain the adapter to FILE. (default: output to same file as trimmed reads)"
+        },
+        {
+            "Parameter": "-u LENGTH, --cut=LENGTH",
+            "Description": "Remove LENGTH bases from the beginning or end of each read. If LENGTH is positive, the bases are removed from the beginning of each read. If LENGTH is negative, the bases are removed from the end of each read. This option can be specified twice if the LENGTHs have different signs."
+        },
+        {
+            "Parameter": "-q [5'CUTOFF,]3'CUTOFF, --quality-cutoff=[5'CUTOFF,]3'CUTOFF",
+            "Description": "Trim low-quality bases from 5' and/or 3' ends of reads before adapter removal. If one value is given, only the 3' end is trimmed. If two comma-separated cutoffs are given, the 5' end is trimmed with the first cutoff, the 3' end with the second. The algorithm is the same as the one used by BWA (see documentation). (default: no trimming)"
+        },
+        {
+            "Parameter": "--quality-base=QUALITY_BASE",
+            "Description": "Assume that quality values are encoded as ascii(quality + QUALITY_BASE). The default (33) is usually correct, except for reads produced by some versions of the Illumina pipeline, where this should be set to 64. (Default: 33)"
+        },
+        {
+            "Parameter": "-x PREFIX, --prefix=PREFIX",
+            "Description": "Add this prefix to read names"
+        },
+        {
+            "Parameter": "-y SUFFIX, --suffix=SUFFIX",
+            "Description": "Add this suffix to read names"
+        },
+        {
+            "Parameter": "--strip-suffix=STRIP_SUFFIX",
+            "Description": "Remove this suffix from read names if present. Can be given multiple times."
+        },
+        {
+            "Parameter": "-c, --colorspace",
+            "Description": "Colorspace mode: Also trim the color that is adjacent to the found adapter."
+        },
+        {
+            "Parameter": "-d, --double-encode",
+            "Description": "When in colorspace, double-encode colors (map 0,1,2,3,4 to A,C,G,T,N)."
+        },
+        {
+            "Parameter": "-t, --trim-primer",
+            "Description": "When in colorspace, trim primer base and the first color (which is the transition to the first nucleotide)"
+        },
+        {
+            "Parameter": "--strip-f3",
+            "Description": "For colorspace: Strip the _F3 suffix of read names"
+        },
+        {
+            "Parameter": "--maq, --bwa",
+            "Description": "MAQ- and BWA-compatible colorspace output. This enables -c, -d, -t, --strip-f3 and -y '/1'."
+        },
+        {
+            "Parameter": "--length-tag=TAG",
+            "Description": "Search for TAG followed by a decimal number in the name of the read (description/comment field of the FASTA or FASTQ file). Replace the decimal number with the correct length of the trimmed read. For example, use --length-tag 'length=' to correct fields like 'length=123'."
+        },
+        {
+            "Parameter": "--no-zero-cap",
+            "Description": "Do not change negative quality values to zero. Colorspace quality values of -1 would appear as spaces in the output FASTQ file. Since many tools have problems with that, negative qualities are converted to zero when trimming colorspace data. Use this option to keep negative qualities."
+        },
+        {
+            "Parameter": "-z, --zero-cap",
+            "Description": "Change negative quality values to zero. This is enabled by default when -c/--colorspace is also enabled. Use the above option to disable it."
+        },
+        {
+            "Parameter": "-A ADAPTER",
+            "Description": "3' adapter to be removed from the second read in a pair."
+        },
+        {
+            "Parameter": "-G ADAPTER",
+            "Description": "5' adapter to be removed from the second read in a pair."
+        },
+        {
+            "Parameter": "-B ADAPTER",
+            "Description": "5'/3 adapter to be removed from the second read in a pair."
+        },
+        {
+            "Parameter": "-U LENGTH",
+            "Description": "Remove LENGTH bases from the beginning or end of each read (see --cut)."
+        },
+        {
+            "Parameter": "-p FILE, --paired-output=FILE",
+            "Description": "Write second read in a pair to FILE."
+        },
+        {
+            "Parameter": "--untrimmed-paired-output=FILE",
+            "Description": "Write the second read in a pair to this FILE when no adapter was found in the first read. Use this option together with --untrimmed-output when trimming paired- end reads. (Default: output to same file as trimmed reads.)"
+        }
+    ]
+}

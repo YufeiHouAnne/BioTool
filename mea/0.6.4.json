@@ -1,0 +1,52 @@
+{
+    "Command": [
+        {
+            "Parameter": "-h, --help",
+            "Description": "Print help and exit"
+        },
+        {
+            "Parameter": "-V, --version",
+            "Description": "Print version and exit"
+        },
+        {
+            "Parameter": "-a, --alpha=DOUBLE",
+            "Description": "slope of base pair distance penalty (default=`0.012')"
+        },
+        {
+            "Parameter": "-b, --beta=DOUBLE",
+            "Description": "turning point of base pair distance penalty (default=`315')"
+        },
+        {
+            "Parameter": "-g, --gamma=DOUBLE",
+            "Description": "base pair weight factor (default=`0.5')"
+        },
+        {
+            "Parameter": "-d, --delta=DOUBLE",
+            "Description": "minimum penalty factor for base pairs (default=`0.003')"
+        },
+        {
+            "Parameter": "-p, --plot-penalty=INT",
+            "Description": "print penalty values between 4 and given value; don't fold"
+        },
+        {
+            "Parameter": "-r, --reference=STRING",
+            "Description": "Reference structure (dot-bracket)"
+        },
+        {
+            "Parameter": "-s, --structure=STRING",
+            "Description": "Structure (dot-bracket); if given, compare to reference only"
+        },
+        {
+            "Parameter": "-S, --no-slide-rule",
+            "Description": "Use slide rule [default: use slide rule]"
+        },
+        {
+            "Parameter": "-C, --no-conflict-rule",
+            "Description": "Use conflict rule [default: use conflict rule]"
+        },
+        {
+            "Parameter": "-v, --verbose",
+            "Description": "Turn on verbose output"
+        }
+    ]
+}

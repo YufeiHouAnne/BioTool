@@ -1,0 +1,68 @@
+{
+    "Command": [
+        {
+            "Parameter": "sequence",
+            "Description": "input TE sequences in fasta format [required]"
+        },
+        {
+            "Parameter": "-h, --help",
+            "Description": "show this help message and exit"
+        },
+        {
+            "Parameter": "--version",
+            "Description": "show program's version number and exit"
+        },
+        {
+            "Parameter": "-db, --hmm-database",
+            "Description": "the database used [default=rexdb]"
+        },
+        {
+            "Parameter": "-st, --seq-type",
+            "Description": "'nucl' for DNA or 'prot' for protein [default=nucl]"
+        },
+        {
+            "Parameter": "-pre, --prefix",
+            "Description": "output prefix [default='{-s}.{-db}']"
+        },
+        {
+            "Parameter": "-fw, --force-write-hmmscan",
+            "Description": "if False, will use the existed hmmscan outfile and skip hmmscan [default=False]"
+        },
+        {
+            "Parameter": "-p, --processors",
+            "Description": "processors to use [default=4]"
+        },
+        {
+            "Parameter": "-tmp, --tmp-dir",
+            "Description": "directory for temporary files [default=./tmp]"
+        },
+        {
+            "Parameter": "-cov, --min-coverage",
+            "Description": "mininum coverage for protein domains in HMMScan output [default=20]"
+        },
+        {
+            "Parameter": "-eval, --max-evalue",
+            "Description": "maxinum E-value for protein domains in HMMScan output [default=0.001]"
+        },
+        {
+            "Parameter": "-dp2, --disable-pass2",
+            "Description": "do not further classify the unclassified sequences [default=False for `nucl`, True for `prot`]"
+        },
+        {
+            "Parameter": "-rule, --pass2-rule",
+            "Description": "classifying rule [identity-coverage-length] in pass-2 based on similarity [default=80-80-80]"
+        },
+        {
+            "Parameter": "-nolib, --no-library",
+            "Description": "do not generate a library file for RepeatMasker [default=False]"
+        },
+        {
+            "Parameter": "-norc, --no-reverse",
+            "Description": "do not reverse complement sequences if they are detected in minus strand [default=False]"
+        },
+        {
+            "Parameter": "-nocln, --no-cleanup",
+            "Description": "do not clean up the temporary directory [default=False]"
+        }
+    ]
+}

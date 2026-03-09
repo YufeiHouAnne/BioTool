@@ -1,0 +1,80 @@
+{
+    "Command": [
+        {
+            "Parameter": "<genome>",
+            "Description": "draft genome in fasta format"
+        },
+        {
+            "Parameter": "--db",
+            "Description": "database path (default = <platon_path>/db)"
+        },
+        {
+            "Parameter": "-d",
+            "Description": "database path (default = <platon_path>/db)"
+        },
+        {
+            "Parameter": "--prefix",
+            "Description": "Prefix for output files"
+        },
+        {
+            "Parameter": "-p",
+            "Description": "Prefix for output files"
+        },
+        {
+            "Parameter": "--output",
+            "Description": "Output directory (default = current working directory)"
+        },
+        {
+            "Parameter": "-o",
+            "Description": "Output directory (default = current working directory)"
+        },
+        {
+            "Parameter": "--mode",
+            "Description": "applied filter mode: sensitivity: RDS only (>= 95% sensitivity); specificity: RDS only (>=99.9% specificity); accuracy: RDS & characterization heuristics (highest accuracy) (default = accuracy)"
+        },
+        {
+            "Parameter": "-m",
+            "Description": "applied filter mode: sensitivity: RDS only (>= 95% sensitivity); specificity: RDS only (>=99.9% specificity); accuracy: RDS & characterization heuristics (highest accuracy) (default = accuracy)"
+        },
+        {
+            "Parameter": "--characterize",
+            "Description": "deactivate filters; characterize all contigs"
+        },
+        {
+            "Parameter": "-c",
+            "Description": "deactivate filters; characterize all contigs"
+        },
+        {
+            "Parameter": "--meta",
+            "Description": "use metagenome gene prediction mode"
+        },
+        {
+            "Parameter": "--help",
+            "Description": "Show this help message and exit"
+        },
+        {
+            "Parameter": "-h",
+            "Description": "Show this help message and exit"
+        },
+        {
+            "Parameter": "--verbose",
+            "Description": "Print verbose information"
+        },
+        {
+            "Parameter": "-v",
+            "Description": "Print verbose information"
+        },
+        {
+            "Parameter": "--threads",
+            "Description": "Number of threads to use (default = number of available CPUs)"
+        },
+        {
+            "Parameter": "-t",
+            "Description": "Number of threads to use (default = number of available CPUs)"
+        },
+        {
+            "Parameter": "--version",
+            "Description": "show program's version number and exit"
+        }
+    ]
+}

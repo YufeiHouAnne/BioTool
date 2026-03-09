@@ -1,0 +1,176 @@
+{
+    "Command": [
+        {
+            "Parameter": "-m|-map",
+            "Description": "Mapping file"
+        },
+        {
+            "Parameter": "-i",
+            "Description": "In case that fastqFile or fnaFile and qualFile were specified in the mapping file, this has to be the directory with input files"
+        },
+        {
+            "Parameter": "-o",
+            "Description": "Warning: The output directory will be completely removed at the beginning of the LotuS2 run. Please ensure this is a new directory or contains only disposable data!"
+        },
+        {
+            "Parameter": "-c",
+            "Description": "LotuS.cfg, config file with program paths"
+        },
+        {
+            "Parameter": "-tmp|-tmpDir",
+            "Description": "temporary directory used to save intermediate results"
+        },
+        {
+            "Parameter": "-barcode|-MID",
+            "Description": "Filepath to fastq formated file with barcodes (this is a processed mi/hiSeq format). The complementary option in a mapping file would be the column \"MIDfqFile\""
+        },
+        {
+            "Parameter": "-q",
+            "Description": "input qual file (not defined in case of fastq or input directory)"
+        },
+        {
+            "Parameter": "-s",
+            "Description": "SDM option file, defaults to \"sdm_options.txt\" in current dir"
+        },
+        {
+            "Parameter": "-p",
+            "Description": "sequencing platform: PacBio, 454, miSeq or hiSeq"
+        },
+        {
+            "Parameter": "-t|-threads",
+            "Description": "number of threads to be used"
+        },
+        {
+            "Parameter": "-verbosity",
+            "Description": "Level of verbosity from printing all program calls and program output (3) to not even printing errors (0). Default: 1"
+        },
+        {
+            "Parameter": "-keepUnclassfied",
+            "Description": "(1) Includes unclassified OTUs (i.e. no match in RDP/Blast database) in OTU and taxa abundance matrix calculations. (0) does not take these OTUs into account. (Default: 0)"
+        },
+        {
+            "Parameter": "-saveDemultiplex",
+            "Description": "(1) Saves all demultiplexed reads (unfiltered) in the [outputdir]/demultiplexed folder, for easier data upload. (2) Only saves quality filtered demultiplexed reads and continues LotuS2 run subsequently. (3) Saves demultiplexed file into a single fq, saving sample ID in fastq/a header. (0) No demultiplexed reads are saved. (Default: 0)"
+        },
+        {
+            "Parameter": "-keepOfftargets",
+            "Description": "(0)??: keep offtarget hits against offtargetDB in output fasta and otu matrix, default 0"
+        },
+        {
+            "Parameter": "-redoTaxOnly",
+            "Description": "(1) Only redo the taxonomic assignments (useful for replacing a DB used on a finished lotus run). (0) Normal lotus run. (Default: 0)"
+        },
+        {
+            "Parameter": "-keepTmpFiles",
+            "Description": "(1) save extra tmp files like chimeric OTUs or the raw blast output in extra dir. (0) do not save these. (Default: 0)"
+        },
+        {
+            "Parameter": "-tolerateCorruptFq",
+            "Description": "(1) Continue reading fastq files, even if single entries are incomplete (e.g. half of qual values missing). (0) Abort lotus run, if fastq file is corrupt. (Default: 0)"
+        },
+        {
+            "Parameter": "-taxOnly",
+            "Description": "Skip most of the lotus pipeline and only run a taxonomic classification on a fasta file. E.g. ./lotus2.pl -taxOnly <some16S.fna> -refDB SLV"
+        },
+        {
+            "Parameter": "-tax4refDB",
+            "Description": "In conjunction with a custom fasta file provided to argument -refDB, this file contains for each fasta entry in the reference DB a taxonomic annotation string, with the same number of taxonomic levels for each, tab separated."
+        },
+        {
+            "Parameter": "-utax_thr",
+            "Description": "Confidence thresshold for UTAX. (Default: 0.8)"
+        },
+        {
+            "Parameter": "-LCA_cover",
+            "Description": "Min horizontal coverage of an OTU sequence against ref DB. (Default: 0.5)"
+        },
+        {
+            "Parameter": "-tax_group",
+            "Description": "(bacteria) bacterial 16S rDNA annnotation, (fungi) fungal 18S/23S/ITS annotation. (Default: bacteria)"
+        },
+        {
+            "Parameter": "-itsx_partial",
+            "Description": "Parameters for ITSx to extract partial (%) ITS regions as well. (0) deactivate. (Default: 0)"
+        },
+        {
+            "Parameter": "-useBestBlastHitOnly",
+            "Description": "(1) do not use LCA (lowest common ancestor) to determine most likely taxnomic level (not recommended), instead just use the best blast hit. (0) LCA algorithm. (Default: 0)"
+        },
+        {
+            "Parameter": "-buildPhylo",
+            "Description": "(0) do not build OTU phylogeny; (1) use fasttree2; (2) use iqtree2. (Default: 1)"
+        },
+        {
+            "Parameter": "-rdp_thr",
+            "Description": "Confidence thresshold for RDP.(Default: 0.8)"
+        },
+        {
+            "Parameter": "-LCA_frac",
+            "Description": "Min fraction of reads with identical taxonomy. (Default: 0.9)"
+        },
+        {
+            "Parameter": "-lulu",
+            "Description": "(1) use LULU (https://github.com/tobiasgf/lulu) to merge OTUs based on their occurence. (Default: 1)"
+        },
+        {
+            "Parameter": "-taxAligner",
+            "Description": "Previously doBlast. (0) deavtivated (just use RDP); (1) or (blast) use Blast; (2) or (lambda) use LAMBDA to search against a 16S reference database for taxonomic profiling of OTUs; (3) or (utax): use UTAX with custom databases; (4) or (vsearch) use VSEARCH to align OTUs to custom databases; (5) or (usearch) use USEARCH to align OTUs to custom databases. (Default: 0)"
+        },
+        {
+            "Parameter": "-greengenesSpecies",
+            "Description": "(1) Create greengenes output labels instead of OTU (to be used with greengenes specific programs such as BugBase). (Default: 0)"
+        },
+        {
+            "Parameter": "-refDB",
+            "Description": "(SLV) Silva LSU (23/28S) or SSU (16/18S), (GG greengenes (only SSU available), (HITdb) (SSU, human gut specific), (PR2) LSU spezialized on Ocean environmentas, (UNITE) ITS fungi specific, (beetax) bee gut specific database and tax names. \nDecide which reference DB will be used for a similarity based taxonomy annotation. Databases can be combined, with the first having the highest prioirty. E.g. \"PR2,SLV\" would first use PR2 to assign OTUs and all unaasigned OTUs would be searched for with SILVA, given that \"-amplicon_type LSU\" was set. Can also be a custom fasta formatted database: in this case provide the path to the fasta file as well as the path to the taxonomy for the sequences using -tax4refDB. See also online help on how to create a custom DB. (Default: GG)"
+        },
+        {
+            "Parameter": "-amplicon_type",
+            "Description": "(LSU) large subunit (23S/28S) or (SSU) small subunit (16S/18S). (Default: SSU)"
+        },
+        {
+            "Parameter": "-ITSx",
+            "Description": "(1) use ITSx to only retain OTUs fitting to ITS1/ITS2 hmm models; (0) deactivate. (Default: 1)"
+        },
+        {
+            "Parameter": "-count_chimeras",
+            "Description": "Minimum size of dereplicated clustered, one form of noise removal. Can be complex terms like \"10:1,3:3\" -> meaning at least 10x in 1 sample or 3x in 3 different samples. (Default: 2)"
+        },
+        {
+            "Parameter": "-id",
+            "Description": "Clustering threshold for OTUs. (Default: 0.97)"
+        },
+        {
+            "Parameter": "-flash_param",
+            "Description": "custom flash parameters, since this contains spaces the command needs to be in parentheses: e.g. -flash_param \"-r 150 -s 20\". Note that this option completely replaces the default -m and -M flash options (i.e. need to be reinserted, if wanted)]"
+        },
+        {
+            "Parameter": "-chim_skew",
+            "Description": "Skew in chimeric fragment abundance (uchime option). (Default: 2)"
+        },
+        {
+            "Parameter": "-CL|-clustering",
+            "Description": "Sequence clustering algorithm: (1) UPARSE, (2) swarm, (3) cd-hit, (6) unoise3, (7) dada2. Short keyword or number can be used to indicate clustering (Default: uparse)"
+        },
+        {
+            "Parameter": "-swarm_distance",
+            "Description": "Clustering threshold for OTUs when using swarm clustering. (Default: 1)"
+        },
+        {
+            "Parameter": "-endRem",
+            "Description": "DNA sequence, usually reverse primer or reverse adaptor; all sequence beyond this point will be removed from OTUs. This is redundant with the \"ReversePrimer\" option from the mapping file, but gives more control (e.g. there is a problem with adaptors in the OTU output). (Default: \"\")"
+        },
+        {
+            "Parameter": "-xtalk",
+            "Description": "(1) check for crosstalk. Note that this requires in most cases 64bit usearch. (Default: 0)"
+        },
+        {
+            "Parameter": "-readOverlap",
+            "Description": "The maximum number of basepairs that two reads are overlapping. (Default: 300)"
+        },
+        {
+            "Parameter": "-deactivateChimeraCheck",
+            "Description": "(0) do OTU chimera checks. (1) no chimera check at all. (2) Deactivate deNovo chimera check. (3) Deactivate ref based chimera check. (Default: 0)"
+        }
+    ]
+}

@@ -1,0 +1,60 @@
+{
+    "Command": [
+        {
+            "Parameter": "-h, --help",
+            "Description": "show this help message and exit"
+        },
+        {
+            "Parameter": "--version",
+            "Description": "show program's version number and exit"
+        },
+        {
+            "Parameter": "-v, --verbose",
+            "Description": "Increase verbosity level, number of levels: 0, 1, 2"
+        },
+        {
+            "Parameter": "kmerize",
+            "Description": "K-merize a given reference sequence or a sample read dataset."
+        },
+        {
+            "Parameter": "kmersim",
+            "Description": "Compare k-mer sets with each other. Both all-vs-all and one-vs-all is supported."
+        },
+        {
+            "Parameter": "cluster",
+            "Description": "Group k-mer sets that are very similar to each other together."
+        },
+        {
+            "Parameter": "createdb",
+            "Description": "Create pan-genome database in HDF5 format from a list of k-merized strains."
+        },
+        {
+            "Parameter": "search",
+            "Description": "StrainGST: strain genome search tool. Identify close reference genomes to strains present in a sample."
+        },
+        {
+            "Parameter": "call",
+            "Description": "StrainGR: strain-aware variant caller for metagenomic samples"
+        },
+        {
+            "Parameter": "view",
+            "Description": "View call statistics stored in a HDF5 file and output results to different file formats"
+        },
+        {
+            "Parameter": "compare",
+            "Description": "Compare strains and variant calls in two different samples. Reads of both samples must be aligned to the same reference."
+        },
+        {
+            "Parameter": "tree",
+            "Description": "Build an approximate phylogenetic tree based on a given distance matrix, using neighbour joining."
+        },
+        {
+            "Parameter": "stats",
+            "Description": "Obtain statistics about a given k-mer set."
+        },
+        {
+            "Parameter": "plot",
+            "Description": "Generate plots for a given k-mer set."
+        }
+    ]
+}

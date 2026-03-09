@@ -1,0 +1,44 @@
+{
+    "Command": [
+        {
+            "Parameter": "classify_wf",
+            "Description": "Classify genomes by placement in GTDB reference tree (identify -> align -> classify)"
+        },
+        {
+            "Parameter": "de_novo_wf",
+            "Description": "Infer de novo tree and decorate with GTDB taxonomy (identify -> align -> infer -> root -> decorate) [In Development]"
+        },
+        {
+            "Parameter": "identify",
+            "Description": "Identify marker genes in genome"
+        },
+        {
+            "Parameter": "align",
+            "Description": "Create multiple sequence alignment"
+        },
+        {
+            "Parameter": "infer",
+            "Description": "Infer tree from multiple sequence alignment [In Development]"
+        },
+        {
+            "Parameter": "classify",
+            "Description": "Determine taxonomic classification of genomes"
+        },
+        {
+            "Parameter": "root",
+            "Description": "Root tree using an outgroup [In Development]"
+        },
+        {
+            "Parameter": "decorate",
+            "Description": "Decorate tree with GTDB taxonomy"
+        },
+        {
+            "Parameter": "trim_msa",
+            "Description": "Trim an untrimmed MSA file based on a mask."
+        },
+        {
+            "Parameter": "check_install",
+            "Description": "Verify is all gtdb data files are present."
+        }
+    ]
+}

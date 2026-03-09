@@ -1,0 +1,28 @@
+{
+    "Command": [
+        {
+            "Parameter": "-h, --help",
+            "Description": "show this help message and exit"
+        },
+        {
+            "Parameter": "-v, --version",
+            "Description": "show program's version number and exit"
+        },
+        {
+            "Parameter": "config",
+            "Description": "Configure data paths for MotifScan."
+        },
+        {
+            "Parameter": "genome",
+            "Description": "Genome assembly commands."
+        },
+        {
+            "Parameter": "motif",
+            "Description": "Motif set (PFMs/PWMs) commands."
+        },
+        {
+            "Parameter": "scan",
+            "Description": "Scan input regions to detect motif occurrences."
+        }
+    ]
+}

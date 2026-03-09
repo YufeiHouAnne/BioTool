@@ -1,0 +1,48 @@
+{
+    "Command": [
+        {
+            "Parameter": "-m=",
+            "Description": "precedes a comma separated list of method names\n     EXAMPLE: -m=KABAT,JORES,GERSTEIN\n     Optional, if no method is specified request for all is assumed."
+        },
+        {
+            "Parameter": "-i=",
+            "Description": "precedes a full path to the input FASTA file, required"
+        },
+        {
+            "Parameter": "-o=",
+            "Description": "precedes a full path to the output file, optional, if no output file is \n     provided the program will output to the standard out."
+        },
+        {
+            "Parameter": "-t=",
+            "Description": "precedes the number of CPUs (CPU cores more precisely) to use. Optional, \n\t defaults to all processors available on the machine."
+        },
+        {
+            "Parameter": "-f=",
+            "Description": "precedes the format  of the results in the output file\n     two different formats are possible:\n      RESULT_WITH_ALIGNMENT\n      RESULT_NO_ALIGNMENT\n     Optional, if not specified RESULT_NO_ALIGNMENT is assumed"
+        },
+        {
+            "Parameter": "-d=",
+            "Description": "precedes a full path to a file where program execution details are to be \n     listed. Optional, if not provided, no execution statistics is produced."
+        },
+        {
+            "Parameter": "-g=",
+            "Description": "precedes comma separated list of gap characters provided by the user, if \n     you're using an unusual gap character (not a -,., ,*,X) you have to \n     provide it. If you you provide this list you have to list all the gaps \n     accepted. Including those that were previously treated as a default. \n     Optional."
+        },
+        {
+            "Parameter": "-n",
+            "Description": "using this key causes the results to be normalized. \n\t Normalized results have values between 0 and 1. Please note however, that \n\t some results cannot be normalized. In such a case, the system returns not \n\t normalized value, and log the issue to the standard error stream. \n\t The following formula is used for normalization \n\t\t\tn = (d - dmin)/(dmax - dmin)\n\t Negative results first converted to positive by adding an absolute value of\n\t the most negative result. Optional."
+        },
+        {
+            "Parameter": "-smerfsGT=",
+            "Description": "precedes SMERFS Gap Treshold - a gap percentage cutoff - \n\t\t\ta float greater than 0 and smaller or equal 1. Optional defaults \n\t\t\tto 0.1"
+        },
+        {
+            "Parameter": "-smerfsCS=",
+            "Description": "precedes SMERFS Column Score algorithm defines the window scores to \n\t\t\tcolumns\tallocation , two methods are possible:\n\t        MID_SCORE - gives the window score to the middle column\n\t        MAX_SCORE - gives the column the highest score of all the windows it \n\t        belongs to. Optional defaults to MID_SCORE."
+        },
+        {
+            "Parameter": "-smerfsWW=",
+            "Description": "precedes Window Width parameter - an integer and an odd number.\n            Optional, defaults to 7"
+        }
+    ]
+}

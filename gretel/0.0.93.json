@@ -1,0 +1,80 @@
+{
+    "Command": [
+        {
+            "Parameter": "bam",
+            "Description": "bam"
+        },
+        {
+            "Parameter": "vcf",
+            "Description": "vcf"
+        },
+        {
+            "Parameter": "contig",
+            "Description": "contig"
+        },
+        {
+            "Parameter": "-h, --help",
+            "Description": "show this help message and exit"
+        },
+        {
+            "Parameter": "-s START, --start START",
+            "Description": "1-indexed start base position [default: 1]"
+        },
+        {
+            "Parameter": "-e END, --end END",
+            "Description": "1-indexed end base position [default: reference length]"
+        },
+        {
+            "Parameter": "-p PATHS, --paths PATHS",
+            "Description": "Maximum number of paths to generate [default:100]"
+        },
+        {
+            "Parameter": "--master MASTER",
+            "Description": "Master sequence (will be used to fill in homogeneous gaps in haplotypes, otherwise --gapchar)"
+        },
+        {
+            "Parameter": "--gapchar GAPCHAR",
+            "Description": "Character to fill homogeneous gaps in haplotypes if no --master [default N]"
+        },
+        {
+            "Parameter": "--delchar DELCHAR",
+            "Description": "Character to output in haplotype for deletion (eg. -) [default is blank]"
+        },
+        {
+            "Parameter": "--quiet",
+            "Description": "Don't output anything other than a single summary line."
+        },
+        {
+            "Parameter": "-o OUT, --out OUT",
+            "Description": "Output directory [default .]"
+        },
+        {
+            "Parameter": "-@ THREADS, --threads THREADS",
+            "Description": "Number of BAM iterators [default 1]"
+        },
+        {
+            "Parameter": "--debugreads DEBUGREADS",
+            "Description": "A newline delimited list of read names to output debug data when parsing the BAM"
+        },
+        {
+            "Parameter": "--debugpos DEBUGPOS",
+            "Description": "A newline delimited list of 1-indexed genomic positions to output debug data when parsing the BAM"
+        },
+        {
+            "Parameter": "--debughpos DEBUGHPOS",
+            "Description": "A comma delimited list of 1-indexed SNP positions to output debug data when predicting haplotypes"
+        },
+        {
+            "Parameter": "--dumpmatrix DUMPMATRIX",
+            "Description": "Location to dump the Hansel matrix to disk"
+        },
+        {
+            "Parameter": "--dumpsnps DUMPSNPS",
+            "Description": "Location to dump the SNP positions to disk"
+        },
+        {
+            "Parameter": "--version",
+            "Description": "show program's version number and exit"
+        }
+    ]
+}

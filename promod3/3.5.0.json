@@ -1,0 +1,8 @@
+{
+    "Command": [
+        {
+            "Parameter": "pm help",
+            "Description": "Get started with pm."
+        }
+    ]
+}

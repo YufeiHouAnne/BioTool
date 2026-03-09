@@ -1,0 +1,44 @@
+{
+    "Command": [
+        {
+            "Parameter": "-h",
+            "Description": "show this help message and exit"
+        },
+        {
+            "Parameter": "--help",
+            "Description": "show this help message and exit"
+        },
+        {
+            "Parameter": "--spectrum_file",
+            "Description": "[.mzML] file or folder with [.mzML] file(s)."
+        },
+        {
+            "Parameter": "--peptide_file",
+            "Description": "Search-engine-generated [.mzID] or [.target-peptide-spectrum-match] file or folder with these files."
+        },
+        {
+            "Parameter": "--output_file",
+            "Description": "The name of the folder the output gets written to. Default: calisp-output"
+        },
+        {
+            "Parameter": "--mass_accuracy",
+            "Description": "The maximum mass difference between theoretical mass and experimental mass of a peptide"
+        },
+        {
+            "Parameter": "--bin_delimiter",
+            "Description": "For metagenomic data, the delimiter that separates the bin ID from the protein ID [default \"_\"]. Use \"-\" to ignore bins ID entirely."
+        },
+        {
+            "Parameter": "--threads",
+            "Description": "The number of (virtual) processors that calisp will use"
+        },
+        {
+            "Parameter": "--isotope",
+            "Description": "The target isotope. Default: 13C"
+        },
+        {
+            "Parameter": "--compute_clumps",
+            "Description": "To compute clumpiness of carbon assimilation. Only use when samples are labeled tosaturation. Estimation of clumpiness takes much additional time."
+        }
+    ]
+}

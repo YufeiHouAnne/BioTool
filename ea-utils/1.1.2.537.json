@@ -1,0 +1,36 @@
+{
+    "Command": [
+        {
+            "Parameter": "-c",
+            "Description": "cyclemax: max cycles for which following quality stats are produced [35]"
+        },
+        {
+            "Parameter": "-w INT",
+            "Description": "window: max window size for generating duplicate read statistics [2000000]"
+        },
+        {
+            "Parameter": "-d",
+            "Description": "debug: prints out debug statements"
+        },
+        {
+            "Parameter": "-D",
+            "Description": "don't do duplicate read statistics"
+        },
+        {
+            "Parameter": "-s INT",
+            "Description": "number of top duplicate reads to display"
+        },
+        {
+            "Parameter": "-x FIL",
+            "Description": "output fastx statistics (requires an output filename)"
+        },
+        {
+            "Parameter": "-b FIL",
+            "Description": "output base breakdown by per phred quality at every cycle. It sets cylemax to longest read length"
+        },
+        {
+            "Parameter": "-L FIL",
+            "Description": "Output length counts"
+        }
+    ]
+}

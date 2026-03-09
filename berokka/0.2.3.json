@@ -1,0 +1,52 @@
+{
+    "Command": [
+        {
+            "Parameter": "--help",
+            "Description": "This help."
+        },
+        {
+            "Parameter": "--debug",
+            "Description": "Debug info."
+        },
+        {
+            "Parameter": "--version",
+            "Description": "Print version and exit."
+        },
+        {
+            "Parameter": "--check",
+            "Description": "Check dependencies and exit."
+        },
+        {
+            "Parameter": "--test",
+            "Description": "Run a small test and exit."
+        },
+        {
+            "Parameter": "--force",
+            "Description": "Force overwite of existing."
+        },
+        {
+            "Parameter": "--outdir [X]",
+            "Description": "Output folder []."
+        },
+        {
+            "Parameter": "--readlen [N]",
+            "Description": "Approximate max read length [60000]."
+        },
+        {
+            "Parameter": "--fuzz [N]",
+            "Description": "Accept local alignment within --fuzz bp of global [5]."
+        },
+        {
+            "Parameter": "--keepfiles",
+            "Description": "Keep intermediate files."
+        },
+        {
+            "Parameter": "--noanno",
+            "Description": "Don't annotate FASTA with circular=true."
+        },
+        {
+            "Parameter": "--filter [X]",
+            "Description": "Contaminants to remove [/home/houyufei/miniconda3/envs/tmp_berokka_5e6e9b39/db/controls.fna]."
+        }
+    ]
+}

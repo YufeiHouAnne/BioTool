@@ -1,0 +1,44 @@
+{
+    "Command": [
+        {
+            "Parameter": "-h, --help",
+            "Description": "Prints help information"
+        },
+        {
+            "Parameter": "-V, --version",
+            "Description": "Prints version information"
+        },
+        {
+            "Parameter": "-i, --input <input>",
+            "Description": "Mapping input file in PAF or MHAP format (with .paf or .mhap extension), use - for read standard input (no compression allowed, paf format by default) [default: -]"
+        },
+        {
+            "Parameter": "-o, --output <output>",
+            "Description": "Path where yacrd report are writen, use - for write in standard output same compression as input or use --compression-out [default: -]"
+        },
+        {
+            "Parameter": "-f, --filter <filter>...",
+            "Description": "File containing reads that will be filtered (fasta|fastq|mhap|paf), new file are create like {original_path}_fileterd.{original_extension}"
+        },
+        {
+            "Parameter": "-F, --format <format>",
+            "Description": "Force the format used [possible values: paf, mhap]"
+        },
+        {
+            "Parameter": "-c, --chimeric-threshold <chimeric-threshold>",
+            "Description": "Overlap depth threshold below which a gap should be created [default: 0]"
+        },
+        {
+            "Parameter": "-n, --not-covered-threshold <not-covered-threshold>",
+            "Description": "Coverage depth threshold above which a read are marked as not covered [default: 0.80]"
+        },
+        {
+            "Parameter": "--filtered-suffix <filtered-suffix>",
+            "Description": "Change the suffix of file generate by filter option [default: _filtered]"
+        },
+        {
+            "Parameter": "-C, --compression-out <compression-out>",
+            "Description": "Overlap depth threshold below which a gap should be created [possible values: gzip, bzip2, lzma, no]"
+        }
+    ]
+}

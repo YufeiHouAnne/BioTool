@@ -1,0 +1,156 @@
+{
+    "Command": [
+        {
+            "Parameter": "-help",
+            "Description": "Display the help page"
+        },
+        {
+            "Parameter": "-gfile",
+            "Description": "Genotyping Data File (always required)"
+        },
+        {
+            "Parameter": "-efile",
+            "Description": "Covariate file: activate Covariate Mode (def=\"\")"
+        },
+        {
+            "Parameter": "-scalecov",
+            "Description": "Scale covariates (def=\"\")"
+        },
+        {
+            "Parameter": "-contrastfile",
+            "Description": "Contrast to be computed (def=\"\")"
+        },
+        {
+            "Parameter": "-poolsizefile",
+            "Description": "Name of the Pool Size file => activate PoolSeq mode (def=\"\")"
+        },
+        {
+            "Parameter": "-outprefix",
+            "Description": "Prefix used for the output files (def=\"\")"
+        },
+        {
+            "Parameter": "-rootgfile",
+            "Description": "Genotyping Data File for the root population (def=\"\")"
+        },
+        {
+            "Parameter": "-rootpoolsize",
+            "Description": "PoolSize for the root population (def=-1)"
+        },
+        {
+            "Parameter": "-omegafile",
+            "Description": "Omega matrix file => inactivate estim. of omega (def=\"\")"
+        },
+        {
+            "Parameter": "-rho",
+            "Description": "Rho parameter of the Wishart prior on omega (def=1)"
+        },
+        {
+            "Parameter": "-nicholsonprior",
+            "Description": "A nicholson prior is assumed for Omega (i.e., Omega is diagonal)"
+        },
+        {
+            "Parameter": "-setpibetapar",
+            "Description": "Inactivate estimation of the Pi beta priors parameters"
+        },
+        {
+            "Parameter": "-betapiprior",
+            "Description": "Pi Beta prior parameters (if -setpibetapar) (def=1.0 1.0)"
+        },
+        {
+            "Parameter": "-minbeta",
+            "Description": "Lower beta coef. for the grid (def=-0.3)"
+        },
+        {
+            "Parameter": "-maxbeta",
+            "Description": "Upper beta coef. for the grid (def= 0.3)"
+        },
+        {
+            "Parameter": "-nbetagrid",
+            "Description": "Number of grid points (IS covariate mode) (def=201)"
+        },
+        {
+            "Parameter": "-covmcmc",
+            "Description": "Activate mcmc covariate mode (desactivate estim. of omega)"
+        },
+        {
+            "Parameter": "-auxmodel",
+            "Description": "Activate Auxiliary variable mode to estimate BF"
+        },
+        {
+            "Parameter": "-isingbeta",
+            "Description": "Beta (so-called inverse temperature) of the Ising model (def=0.0)"
+        },
+        {
+            "Parameter": "-auxPbetaprior",
+            "Description": "auxiliary P Beta prior parameters (def=0.02 1.98)"
+        },
+        {
+            "Parameter": "-nthreads",
+            "Description": "Number of threads (def=1)"
+        },
+        {
+            "Parameter": "-nval",
+            "Description": "Number of post-burnin and thinned samples to generate (def=1000)"
+        },
+        {
+            "Parameter": "-thin",
+            "Description": "Size of the thinning (record one every thin post-burnin sample) (def=20)"
+        },
+        {
+            "Parameter": "-burnin",
+            "Description": "Burn-in length (def=5000)"
+        },
+        {
+            "Parameter": "-npilot",
+            "Description": "Number of pilot runs (to adjust proposal distributions) (def=20)"
+        },
+        {
+            "Parameter": "-pilotlength",
+            "Description": "Pilot run length (def=500)"
+        },
+        {
+            "Parameter": "-accinf",
+            "Description": "Lower target acceptance rate bound (def=0.25)"
+        },
+        {
+            "Parameter": "-accsup",
+            "Description": "Upper target acceptance rate bound (def=0.40)"
+        },
+        {
+            "Parameter": "-adjrate",
+            "Description": "Adjustement factor (def=1.25)"
+        },
+        {
+            "Parameter": "-d0pi",
+            "Description": "Initial delta for the pi all. freq. proposal (def=0.5)"
+        },
+        {
+            "Parameter": "-upalphaalt",
+            "Description": "Alternative update of the pij"
+        },
+        {
+            "Parameter": "-uppibetaparslc",
+            "Description": "Activate slice-sampling algo. to sample the Pi beta parameters"
+        },
+        {
+            "Parameter": "-d0pij",
+            "Description": "Initial delta for the pij all. freq. proposal (alt. update) (def=0.05)"
+        },
+        {
+            "Parameter": "-d0yij",
+            "Description": "Initial delta for the yij all. count (PoolSeq mode) (def=1)"
+        },
+        {
+            "Parameter": "-d0cj",
+            "Description": "If nicholsonprior is set for Omega, initial delta for the cj (def=0.05)"
+        },
+        {
+            "Parameter": "-seed",
+            "Description": "Random Number Generator seed (def=5001)"
+        },
+        {
+            "Parameter": "-print_omega_samples",
+            "Description": "Print post-burnin and thinned samples of Omega in a file"
+        }
+    ]
+}

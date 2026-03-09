@@ -1,0 +1,84 @@
+{
+    "Command": [
+        {
+            "Parameter": "build",
+            "Description": "building a database from genomes, k-mers, or minhashed k-mers"
+        },
+        {
+            "Parameter": "all2all",
+            "Description": "counting common k-mers - all samples in the database"
+        },
+        {
+            "Parameter": "new2all",
+            "Description": "counting common k-mers - set of new samples versus database"
+        },
+        {
+            "Parameter": "one2all",
+            "Description": "counting common k-mers - single sample versus database"
+        },
+        {
+            "Parameter": "distance",
+            "Description": "calculating similarities/distances."
+        },
+        {
+            "Parameter": "minhash",
+            "Description": "storing minhashed k-mers"
+        },
+        {
+            "Parameter": "-t",
+            "Description": "number of threads (default: number of available cores)"
+        },
+        {
+            "Parameter": "-k <kmer-length>",
+            "Description": "length of k-mers (default: 18)"
+        },
+        {
+            "Parameter": "-f <fraction>",
+            "Description": "fraction of all k-mers to be accepted by the minhash filter (default: 1)"
+        },
+        {
+            "Parameter": "-multisample-fasta",
+            "Description": "each sequence in a genome FASTA file is treated as a separate sample."
+        },
+        {
+            "Parameter": "-from-kmers",
+            "Description": "file containing list of samples in KMC k-mers format"
+        },
+        {
+            "Parameter": "-from-minhash",
+            "Description": "file containing list of samples in minhashed k-mers format"
+        },
+        {
+            "Parameter": "sample_list",
+            "Description": "file containing list of samples in one of the following formats: fasta genomes or reads (default), KMC k-mers (-from-kmers), or minhashed k-mers (-from-minhash)"
+        },
+        {
+            "Parameter": "database",
+            "Description": "file with generated k-mer database"
+        },
+        {
+            "Parameter": "-buffer <size_mb>",
+            "Description": "size of cache buffer in megabytes, applies to all2all mode (use L3 size for Intel CPUs and L2 for AMD to maximize performance; default: 8)."
+        },
+        {
+            "Parameter": "common_table",
+            "Description": "comma-separated table with number of common k-mers."
+        },
+        {
+            "Parameter": "sample",
+            "Description": "query sample in one of the supported formats (see build mode)."
+        },
+        {
+            "Parameter": "-phylip-out",
+            "Description": "store output distance matrix in a Phylip format"
+        },
+        {
+            "Parameter": "measures",
+            "Description": "names of the similarity/distance measures to be calculated, one or more of the following jaccard (default), min, max, cosine, mash."
+        },
+        {
+            "Parameter": "fraction",
+            "Description": "fraction of all k-mers to be accepted by the minhash filter."
+        }
+    ]
+}

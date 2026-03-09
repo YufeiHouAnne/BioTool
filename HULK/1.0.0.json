@@ -1,0 +1,44 @@
+{
+    "Command": [
+        {
+            "Parameter": "help",
+            "Description": "Help about any command"
+        },
+        {
+            "Parameter": "sketch",
+            "Description": "Create a sketch from a set of reads"
+        },
+        {
+            "Parameter": "smash",
+            "Description": "Smash a bunch of sketches and return a distance matrix"
+        },
+        {
+            "Parameter": "version",
+            "Description": "Prints the current version and exits"
+        },
+        {
+            "Parameter": "-h, --help",
+            "Description": "help for hulk"
+        },
+        {
+            "Parameter": "-k, --kmerSize",
+            "Description": "minimizer k-mer length (default 21)"
+        },
+        {
+            "Parameter": "--log",
+            "Description": "filename for log file, if omitted then STDOUT used by default"
+        },
+        {
+            "Parameter": "-o, --outFile",
+            "Description": "directory and basename for saving the outfile(s) (default \"./hulk-20260220150458\")"
+        },
+        {
+            "Parameter": "-p, --processors",
+            "Description": "number of processors to use (default 1)"
+        },
+        {
+            "Parameter": "--profiling",
+            "Description": "create the files needed to profile HULK using the go tool pprof"
+        }
+    ]
+}

@@ -1,0 +1,72 @@
+{
+    "Command": [
+        {
+            "Parameter": "install",
+            "Description": "Download and install the databases (only have to do once)"
+        },
+        {
+            "Parameter": "run",
+            "Description": "Run the Hecatomb pipeline"
+        },
+        {
+            "Parameter": "config",
+            "Description": "Copy the default configfile to the current directory (for use with --configfile)"
+        },
+        {
+            "Parameter": "listHosts",
+            "Description": "List the available host genomes for contaminant removal"
+        },
+        {
+            "Parameter": "addHost",
+            "Description": "Process and add a new host genome for contaminant removal"
+        },
+        {
+            "Parameter": "-h, --help",
+            "Description": "show this help message and exit"
+        },
+        {
+            "Parameter": "--reads READS",
+            "Description": "Either directory containing seq data, or TSV specifying samples and seq files. See https://hecatomb.readthedocs.io/en/latest/usage/ for more info."
+        },
+        {
+            "Parameter": "--configfile CONFIGFILE",
+            "Description": "Specify your own config file. First copy the template with \"hecatomb config\"."
+        },
+        {
+            "Parameter": "--test",
+            "Description": "Use the test dataset (ignores --reads)"
+        },
+        {
+            "Parameter": "--skipAssembly",
+            "Description": "Don't perform an assembly"
+        },
+        {
+            "Parameter": "--results RESULTS",
+            "Description": "Directory to write the output files"
+        },
+        {
+            "Parameter": "--host HOST",
+            "Description": "Host name for contaminant removal"
+        },
+        {
+            "Parameter": "--hostfa HOSTFA",
+            "Description": "Host reference (for addHost command only)"
+        },
+        {
+            "Parameter": "--profile PROFILE",
+            "Description": "Snakemake profile for use on cluster"
+        },
+        {
+            "Parameter": "--threads THREADS",
+            "Description": "Number of threads to use (ignored if using --profile)"
+        },
+        {
+            "Parameter": "--fast",
+            "Description": "Use faster but less sensitive settings for MMSeqs searches"
+        },
+        {
+            "Parameter": "--snake SNAKE",
+            "Description": "Pass one or more commands to Snakemake e.g. --snake=--dry-run"
+        }
+    ]
+}

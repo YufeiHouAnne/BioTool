@@ -1,0 +1,16 @@
+{
+    "Command": [
+        {
+            "Parameter": "build",
+            "Description": "Builds a compacted de Bruijn graph."
+        },
+        {
+            "Parameter": "help",
+            "Description": "Prints this help message."
+        },
+        {
+            "Parameter": "version",
+            "Description": "Prints the version information."
+        }
+    ]
+}

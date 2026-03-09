@@ -1,0 +1,96 @@
+{
+    "Command": [
+        {
+            "Parameter": "-A",
+            "Description": "Specifies a label font size."
+        },
+        {
+            "Parameter": "-c",
+            "Description": "Specifies the base to center on when zooming."
+        },
+        {
+            "Parameter": "-D",
+            "Description": "Specifies a legend font size."
+        },
+        {
+            "Parameter": "-d",
+            "Description": "Specifies tick density, between 0 and 1.0. Default is 1.0."
+        },
+        {
+            "Parameter": "-E",
+            "Description": "Whether or not to embed vector-based text in SVG output."
+        },
+        {
+            "Parameter": "-e",
+            "Description": "Whether or not to exclude SVG output from image series."
+        },
+        {
+            "Parameter": "-f",
+            "Description": "The format of the output: PNG, JPG, SVG, or SVGZ."
+        },
+        {
+            "Parameter": "-h",
+            "Description": "HTML file to create."
+        },
+        {
+            "Parameter": "-H",
+            "Description": "The height of the map."
+        },
+        {
+            "Parameter": "-i",
+            "Description": "The input file to parse."
+        },
+        {
+            "Parameter": "-I",
+            "Description": "Whether or not to draw labels on the inside of the backbone circle."
+        },
+        {
+            "Parameter": "-L",
+            "Description": "The width of an external legend."
+        },
+        {
+            "Parameter": "-o",
+            "Description": "The image file to create."
+        },
+        {
+            "Parameter": "-p",
+            "Description": "The path to the image file in the HTML file created using the -h option."
+        },
+        {
+            "Parameter": "-r",
+            "Description": "Whether or not to remove legends."
+        },
+        {
+            "Parameter": "-R",
+            "Description": "Whether or not to remove labels."
+        },
+        {
+            "Parameter": "-s",
+            "Description": "Directory to receive an image series."
+        },
+        {
+            "Parameter": "-S",
+            "Description": "Whether or not to reference external stylesheet in HTML output."
+        },
+        {
+            "Parameter": "-u",
+            "Description": "Whether or not to reference overlib.js in HTML output."
+        },
+        {
+            "Parameter": "-U",
+            "Description": "Specifies a sequence ruler font size."
+        },
+        {
+            "Parameter": "-W",
+            "Description": "The width of the map."
+        },
+        {
+            "Parameter": "-x",
+            "Description": "Comma separated zoom values for image series."
+        },
+        {
+            "Parameter": "-z",
+            "Description": "The factor to zoom in by."
+        }
+    ]
+}

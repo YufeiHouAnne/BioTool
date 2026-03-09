@@ -1,0 +1,20 @@
+{
+    "Command": [
+        {
+            "Parameter": "-h, --help",
+            "Description": "show this help message and exit"
+        },
+        {
+            "Parameter": "-v, --version",
+            "Description": "flag: print version"
+        },
+        {
+            "Parameter": "map",
+            "Description": "map reads to a reference genome and output mapped/unmapped reads"
+        },
+        {
+            "Parameter": "index",
+            "Description": "build index/-es for supported tools"
+        }
+    ]
+}

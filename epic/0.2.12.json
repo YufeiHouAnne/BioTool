@@ -1,0 +1,180 @@
+{
+    "Command": [
+        {
+            "Parameter": "-h",
+            "Description": "show this help message and exit"
+        },
+        {
+            "Parameter": "--help",
+            "Description": "show this help message and exit"
+        },
+        {
+            "Parameter": "--treatment",
+            "Description": "Treatment (pull-down) file(s) in (b/gzipped) bed/bedpe format."
+        },
+        {
+            "Parameter": "-t",
+            "Description": "Treatment (pull-down) file(s) in (b/gzipped) bed/bedpe format."
+        },
+        {
+            "Parameter": "--control",
+            "Description": "Control (input) file(s) in (b/gzipped) bed/bedpe format."
+        },
+        {
+            "Parameter": "-c",
+            "Description": "Control (input) file(s) in (b/gzipped) bed/bedpe format."
+        },
+        {
+            "Parameter": "--number-cores",
+            "Description": "Number of cpus to use. Can use at most one per chromosome. Default: 1."
+        },
+        {
+            "Parameter": "-cpu",
+            "Description": "Number of cpus to use. Can use at most one per chromosome. Default: 1."
+        },
+        {
+            "Parameter": "--genome",
+            "Description": "Which genome to analyze. Default: hg19. If --chromsizes flag is given, --genome is not required."
+        },
+        {
+            "Parameter": "-gn",
+            "Description": "Which genome to analyze. Default: hg19. If --chromsizes flag is given, --genome is not required."
+        },
+        {
+            "Parameter": "--keep-duplicates",
+            "Description": "Keep reads mapping to the same position on the same strand within a library. Default is to remove all but the first duplicate."
+        },
+        {
+            "Parameter": "-k",
+            "Description": "Keep reads mapping to the same position on the same strand within a library. Default is to remove all but the first duplicate."
+        },
+        {
+            "Parameter": "--window-size",
+            "Description": "Size of the windows to scan the genome. WINDOW_SIZE is the smallest possible island. Default 200."
+        },
+        {
+            "Parameter": "-w",
+            "Description": "Size of the windows to scan the genome. WINDOW_SIZE is the smallest possible island. Default 200."
+        },
+        {
+            "Parameter": "--gaps-allowed",
+            "Description": "This number is multiplied by the window size to determine the gap size. Must be an integer. Default: 3."
+        },
+        {
+            "Parameter": "-g",
+            "Description": "This number is multiplied by the window size to determine the gap size. Must be an integer. Default: 3."
+        },
+        {
+            "Parameter": "--fragment-size",
+            "Description": "(Single end reads only) Size of the sequenced fragment. The center of the the fragment will be taken as half the fragment size. Default 150."
+        },
+        {
+            "Parameter": "-fs",
+            "Description": "(Single end reads only) Size of the sequenced fragment. The center of the the fragment will be taken as half the fragment size. Default 150."
+        },
+        {
+            "Parameter": "--false-discovery-rate-cutoff",
+            "Description": "Remove all islands with an FDR below cutoff. Default 0.05."
+        },
+        {
+            "Parameter": "-fdr",
+            "Description": "Remove all islands with an FDR below cutoff. Default 0.05."
+        },
+        {
+            "Parameter": "--effective-genome-fraction",
+            "Description": "Use a different effective genome fraction than the one included in epic. The default value depends on the genome and readlength, but is a number between 0 and 1."
+        },
+        {
+            "Parameter": "-egf",
+            "Description": "Use a different effective genome fraction than the one included in epic. The default value depends on the genome and readlength, but is a number between 0 and 1."
+        },
+        {
+            "Parameter": "--chromsizes",
+            "Description": "Set the chromosome lengths yourself in a file with two columns: chromosome names and sizes. Useful to analyze custom genomes, assemblies or simulated data. Only chromosomes included in the file will be analyzed."
+        },
+        {
+            "Parameter": "-cs",
+            "Description": "Set the chromosome lengths yourself in a file with two columns: chromosome names and sizes. Useful to analyze custom genomes, assemblies or simulated data. Only chromosomes included in the file will be analyzed."
+        },
+        {
+            "Parameter": "--store-matrix",
+            "Description": "Store the matrix of counts per bin for ChIP and input to gzipped file <STORE_MATRIX>."
+        },
+        {
+            "Parameter": "-sm",
+            "Description": "Store the matrix of counts per bin for ChIP and input to gzipped file <STORE_MATRIX>."
+        },
+        {
+            "Parameter": "--bigwig",
+            "Description": "For each file, store a bigwig of both enriched and non-enriched regions to folder <BIGWIG>. Requires different basenames for each file."
+        },
+        {
+            "Parameter": "-bw",
+            "Description": "For each file, store a bigwig of both enriched and non-enriched regions to folder <BIGWIG>. Requires different basenames for each file."
+        },
+        {
+            "Parameter": "--individual-log2fc-bigwigs",
+            "Description": "For each file, store a bigwig of the log2fc of ChIP/(Sum Input) to folder <INDIVIDUAL-LOG2FC- BIGWIGS>. Requires different basenames for each file."
+        },
+        {
+            "Parameter": "-i2bw",
+            "Description": "For each file, store a bigwig of the log2fc of ChIP/(Sum Input) to folder <INDIVIDUAL-LOG2FC- BIGWIGS>. Requires different basenames for each file."
+        },
+        {
+            "Parameter": "--chip-bigwig",
+            "Description": "Store an RPKM-normalized summed bigwig for all ChIP files in file <CHIP-BIGWIG>."
+        },
+        {
+            "Parameter": "-cbw",
+            "Description": "Store an RPKM-normalized summed bigwig for all ChIP files in file <CHIP-BIGWIG>."
+        },
+        {
+            "Parameter": "--input-bigwig",
+            "Description": "Store an RPKM-normalized summed bigwig for all Input files in file <INPUT-BIGWIG>."
+        },
+        {
+            "Parameter": "-ibw",
+            "Description": "Store an RPKM-normalized summed bigwig for all Input files in file <INPUT-BIGWIG>."
+        },
+        {
+            "Parameter": "--log2fc-bigwig",
+            "Description": "Store an log2(ChIP/Input) bigwig in file <LOG2FC- BIGWIG>. (Both ChIP and Input are RPKM-normalized before dividing.)"
+        },
+        {
+            "Parameter": "-2bw",
+            "Description": "Store an log2(ChIP/Input) bigwig in file <LOG2FC- BIGWIG>. (Both ChIP and Input are RPKM-normalized before dividing.)"
+        },
+        {
+            "Parameter": "--bed",
+            "Description": "A summary bed file of all regions for display in the UCSC genome browser or downstream analyses with e.g. bedtools. The score field is log2(#ChIP/#Input) * 100 capped at a 1000."
+        },
+        {
+            "Parameter": "-b",
+            "Description": "A summary bed file of all regions for display in the UCSC genome browser or downstream analyses with e.g. bedtools. The score field is log2(#ChIP/#Input) * 100 capped at a 1000."
+        },
+        {
+            "Parameter": "--log",
+            "Description": "File to write log messages to."
+        },
+        {
+            "Parameter": "-l",
+            "Description": "File to write log messages to."
+        },
+        {
+            "Parameter": "--outfile",
+            "Description": "File to write results to. By default sent to stdout."
+        },
+        {
+            "Parameter": "-o",
+            "Description": "File to write results to. By default sent to stdout."
+        },
+        {
+            "Parameter": "--version",
+            "Description": "show program's version number and exit"
+        },
+        {
+            "Parameter": "-v",
+            "Description": "show program's version number and exit"
+        }
+    ]
+}

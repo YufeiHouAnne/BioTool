@@ -1,0 +1,32 @@
+{
+    "Command": [
+        {
+            "Parameter": "--version",
+            "Description": "Show the version and exit."
+        },
+        {
+            "Parameter": "-h, --help",
+            "Description": "Show this message and exit."
+        },
+        {
+            "Parameter": "overlap",
+            "Description": "Overlap analysis"
+        },
+        {
+            "Parameter": "domino",
+            "Description": "Active Module Identification analysis"
+        },
+        {
+            "Parameter": "multixrank",
+            "Description": "Random Walk with Restart analysis"
+        },
+        {
+            "Parameter": "networkCreation",
+            "Description": "Network and its bipartite creation"
+        },
+        {
+            "Parameter": "networkDownloading",
+            "Description": "Download networks from NDEx"
+        }
+    ]
+}

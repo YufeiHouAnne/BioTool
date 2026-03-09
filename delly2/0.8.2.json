@@ -1,0 +1,16 @@
+{
+    "Command": [
+        {
+            "Parameter": "call",
+            "Description": "discover and genotype structural variants"
+        },
+        {
+            "Parameter": "merge",
+            "Description": "merge structural variants across VCF/BCF files and within a single VCF/BCF file"
+        },
+        {
+            "Parameter": "filter",
+            "Description": "filter somatic or germline structural variants"
+        }
+    ]
+}

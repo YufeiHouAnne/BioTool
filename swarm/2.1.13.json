@@ -1,0 +1,92 @@
+{
+    "Command": [
+        {
+            "Parameter": "-h, --help",
+            "Description": "display this help and exit"
+        },
+        {
+            "Parameter": "-t, --threads",
+            "Description": "number of threads to use (1)"
+        },
+        {
+            "Parameter": "-v, --version",
+            "Description": "display version information and exit"
+        },
+        {
+            "Parameter": "-b, --boundary",
+            "Description": "min mass of large OTU for fastidious (3)"
+        },
+        {
+            "Parameter": "-c, --ceiling",
+            "Description": "max memory in MB used for fastidious"
+        },
+        {
+            "Parameter": "-d, --differences",
+            "Description": "resolution (1)"
+        },
+        {
+            "Parameter": "-f, --fastidious",
+            "Description": "link nearby low-abundance swarms"
+        },
+        {
+            "Parameter": "-n, --no-otu-breaking",
+            "Description": "never break OTUs"
+        },
+        {
+            "Parameter": "-y, --bloom-bits",
+            "Description": "bits used per Bloom filter entry (16)"
+        },
+        {
+            "Parameter": "-a, --append-abundance",
+            "Description": "value to use when abundance is missing"
+        },
+        {
+            "Parameter": "-i, --internal-structure",
+            "Description": "write internal swarm structure to file"
+        },
+        {
+            "Parameter": "-l, --log",
+            "Description": "log to file, not to stderr"
+        },
+        {
+            "Parameter": "-o, --output-file",
+            "Description": "output result filename (stdout)"
+        },
+        {
+            "Parameter": "-r, --mothur",
+            "Description": "output in mothur list file format"
+        },
+        {
+            "Parameter": "-s, --statistics-file",
+            "Description": "dump OTU statistics to file"
+        },
+        {
+            "Parameter": "-u, --uclust-file",
+            "Description": "output in UCLUST-like format to file"
+        },
+        {
+            "Parameter": "-w, --seeds",
+            "Description": "write seed seqs with abundances to FASTA"
+        },
+        {
+            "Parameter": "-z, --usearch-abundance",
+            "Description": "abundance annotation in usearch style"
+        },
+        {
+            "Parameter": "-m, --match-reward",
+            "Description": "reward for nucleotide match (5)"
+        },
+        {
+            "Parameter": "-p, --mismatch-penalty",
+            "Description": "penalty for nucleotide mismatch (4)"
+        },
+        {
+            "Parameter": "-g, --gap-opening-penalty",
+            "Description": "gap open penalty (12)"
+        },
+        {
+            "Parameter": "-e, --gap-extension-penalty",
+            "Description": "gap extension penalty (4)"
+        }
+    ]
+}

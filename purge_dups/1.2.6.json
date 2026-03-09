@@ -1,0 +1,52 @@
+{
+    "Command": [
+        {
+            "Parameter": "-c",
+            "Description": "base-level coverage file [NULL]"
+        },
+        {
+            "Parameter": "-T",
+            "Description": "cutoffs file [NULL]"
+        },
+        {
+            "Parameter": "-f",
+            "Description": "minimum fraction of haploid/diploid/bad/repetitive bases in a sequence [.8]"
+        },
+        {
+            "Parameter": "-a",
+            "Description": "minimum alignment score [70]"
+        },
+        {
+            "Parameter": "-b",
+            "Description": "minimum max match score [200]"
+        },
+        {
+            "Parameter": "-2",
+            "Description": "2 rounds chaining [FALSE]"
+        },
+        {
+            "Parameter": "-m",
+            "Description": "minimum matching bases for chaining [500]"
+        },
+        {
+            "Parameter": "-M",
+            "Description": "maximum gap size for chaining [20K]"
+        },
+        {
+            "Parameter": "-G",
+            "Description": "maximum gap size for 2nd round chaining [50K]"
+        },
+        {
+            "Parameter": "-l",
+            "Description": "minimum chaining score for a match [10K]"
+        },
+        {
+            "Parameter": "-E",
+            "Description": "maximum extension for contig ends [15K]"
+        },
+        {
+            "Parameter": "-h",
+            "Description": "help"
+        }
+    ]
+}

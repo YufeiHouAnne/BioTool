@@ -1,0 +1,84 @@
+{
+    "Command": [
+        {
+            "Parameter": "-a",
+            "Description": "annotation file in GTF format"
+        },
+        {
+            "Parameter": "-r",
+            "Description": "reads in BAM/SAM format"
+        },
+        {
+            "Parameter": "-o",
+            "Description": "output file (default: stdout)"
+        },
+        {
+            "Parameter": "-n",
+            "Description": "short name for each of the reads files"
+        },
+        {
+            "Parameter": "-s",
+            "Description": "strand: string (U, F, R, FR, RF, FF, defaut: U) (use several strand types if the library strategies differ)"
+        },
+        {
+            "Parameter": "-e",
+            "Description": "sorted: string (Y if reads are position-sorted, N otherwise, defaut: Y) (use several times if reads are not consistently (un)sorted)"
+        },
+        {
+            "Parameter": "-f",
+            "Description": "format (SAM or BAM): format of the read files (default: guess from file extension)"
+        },
+        {
+            "Parameter": "-l",
+            "Description": "overlap type (<0: read is included, <1: % overlap, otherwise: # nt, default: -1)"
+        },
+        {
+            "Parameter": "-c",
+            "Description": "count threshold (default: 0)"
+        },
+        {
+            "Parameter": "-m",
+            "Description": "merge threshold (default: 0)"
+        },
+        {
+            "Parameter": "-d",
+            "Description": "number of overlapping bp between the best matches and the other matches (default: 30)"
+        },
+        {
+            "Parameter": "-D",
+            "Description": "ratio of overlapping bp between the best matches and the other matches (default: 2)"
+        },
+        {
+            "Parameter": "-g",
+            "Description": "print gene name instead of gene ID in the output file"
+        },
+        {
+            "Parameter": "-O",
+            "Description": "print statistics to a file instead of stderr"
+        },
+        {
+            "Parameter": "-F",
+            "Description": "use featureCounts output style"
+        },
+        {
+            "Parameter": "-G",
+            "Description": "provide the first column name in the output file (default: Gene)"
+        },
+        {
+            "Parameter": "-p",
+            "Description": "print progress"
+        },
+        {
+            "Parameter": "-t",
+            "Description": "# threads (default: 1)"
+        },
+        {
+            "Parameter": "-v",
+            "Description": "version"
+        },
+        {
+            "Parameter": "-h",
+            "Description": "this help"
+        }
+    ]
+}

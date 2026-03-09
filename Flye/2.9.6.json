@@ -1,0 +1,124 @@
+{
+    "Command": [
+        {
+            "Parameter": "-h, --help",
+            "Description": "show this help message and exit"
+        },
+        {
+            "Parameter": "--pacbio-raw",
+            "Description": "PacBio regular CLR reads (<20% error)"
+        },
+        {
+            "Parameter": "--pacbio-corr",
+            "Description": "PacBio reads that were corrected with other methods (<3% error)"
+        },
+        {
+            "Parameter": "--pacbio-hifi",
+            "Description": "PacBio HiFi reads (<1% error)"
+        },
+        {
+            "Parameter": "--nano-raw",
+            "Description": "ONT reads with odler chemistries, pre R9 Guppy5 (10-20% error)"
+        },
+        {
+            "Parameter": "--nano-corr",
+            "Description": "ONT reads that were corrected with other methods (<3% error)"
+        },
+        {
+            "Parameter": "--nano-hq",
+            "Description": "ONT R10 reads, aka Q20 (<3% error). For R9 Guppy5+, increase --read-error slightly"
+        },
+        {
+            "Parameter": "--subassemblies",
+            "Description": "[deprecated] high-quality contigs input"
+        },
+        {
+            "Parameter": "-g, --genome-size",
+            "Description": "estimated genome size (for example, 5m or 2.6g)"
+        },
+        {
+            "Parameter": "-o, --out-dir",
+            "Description": "Output directory"
+        },
+        {
+            "Parameter": "-t, --threads",
+            "Description": "number of parallel threads [1]"
+        },
+        {
+            "Parameter": "-i, --iterations",
+            "Description": "number of polishing iterations [1]"
+        },
+        {
+            "Parameter": "-m, --min-overlap",
+            "Description": "minimum overlap between reads [auto]"
+        },
+        {
+            "Parameter": "--asm-coverage",
+            "Description": "reduced coverage for initial disjointig assembly [not set]"
+        },
+        {
+            "Parameter": "--hifi-error",
+            "Description": "[deprecated] same as --read-error"
+        },
+        {
+            "Parameter": "--read-error",
+            "Description": "adjust parameters for given read error rate (as fraction e.g. 0.03)"
+        },
+        {
+            "Parameter": "--extra-params",
+            "Description": "extra configuration parameters list (comma-separated)"
+        },
+        {
+            "Parameter": "--plasmids",
+            "Description": "unused (retained for backward compatibility)"
+        },
+        {
+            "Parameter": "--meta",
+            "Description": "metagenome / uneven coverage mode"
+        },
+        {
+            "Parameter": "--keep-haplotypes",
+            "Description": "do not collapse alternative haplotypes"
+        },
+        {
+            "Parameter": "--no-alt-contigs",
+            "Description": "do not output contigs representing alternative haplotypes"
+        },
+        {
+            "Parameter": "--scaffold",
+            "Description": "enable scaffolding using graph [disabled by default]"
+        },
+        {
+            "Parameter": "--trestle",
+            "Description": "[deprecated] enable Trestle [disabled by default]"
+        },
+        {
+            "Parameter": "--polish-target",
+            "Description": "run polisher on the target sequence"
+        },
+        {
+            "Parameter": "--resume",
+            "Description": "resume from the last completed stage"
+        },
+        {
+            "Parameter": "--resume-from",
+            "Description": "resume from a custom stage"
+        },
+        {
+            "Parameter": "--stop-after",
+            "Description": "stop after the specified stage completed"
+        },
+        {
+            "Parameter": "--debug",
+            "Description": "enable debug output"
+        },
+        {
+            "Parameter": "-v, --version",
+            "Description": "show program's version number and exit"
+        },
+        {
+            "Parameter": "--deterministic",
+            "Description": "perform disjointig assembly single-threaded"
+        }
+    ]
+}

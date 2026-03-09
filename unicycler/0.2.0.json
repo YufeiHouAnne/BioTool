@@ -1,0 +1,84 @@
+{
+    "Command": [
+        {
+            "Parameter": "-h",
+            "Description": "Show this help message and exit"
+        },
+        {
+            "Parameter": "--help_all",
+            "Description": "Show a help message with all program options"
+        },
+        {
+            "Parameter": "--version",
+            "Description": "Show Unicycler's version number"
+        },
+        {
+            "Parameter": "-1 SHORT1",
+            "Description": "FASTQ file of short reads (first reads in each pair)"
+        },
+        {
+            "Parameter": "--short1 SHORT1",
+            "Description": "FASTQ file of short reads (first reads in each pair)"
+        },
+        {
+            "Parameter": "-2 SHORT2",
+            "Description": "FASTQ file of short reads (second reads in each pair)"
+        },
+        {
+            "Parameter": "--short2 SHORT2",
+            "Description": "FASTQ file of short reads (second reads in each pair)"
+        },
+        {
+            "Parameter": "-s SHORT_UNPAIRED",
+            "Description": "FASTQ file of unpaired short reads"
+        },
+        {
+            "Parameter": "--short_unpaired SHORT_UNPAIRED",
+            "Description": "FASTQ file of unpaired short reads"
+        },
+        {
+            "Parameter": "-l LONG",
+            "Description": "FASTQ or FASTA file of long reads, if all reads are available at start."
+        },
+        {
+            "Parameter": "--long LONG",
+            "Description": "FASTQ or FASTA file of long reads, if all reads are available at start."
+        },
+        {
+            "Parameter": "--no_long",
+            "Description": "Do not use any long reads (assemble with short reads only)"
+        },
+        {
+            "Parameter": "-o OUT",
+            "Description": "Output directory"
+        },
+        {
+            "Parameter": "--out OUT",
+            "Description": "Output directory"
+        },
+        {
+            "Parameter": "--verbosity VERBOSITY",
+            "Description": "Level of stdout information (0 to 3, default: 1) 0 = no stdout, 1 = basic progress indicators, 2 = extra info, 3 = debugging info"
+        },
+        {
+            "Parameter": "--keep_temp KEEP_TEMP",
+            "Description": "Level of file retention (0 to 2, default: 0) 0 = only keep files at main checkpoints, 1 = keep some temp files including SAM, 2 = keep all temp files"
+        },
+        {
+            "Parameter": "-t THREADS",
+            "Description": "Number of threads used (default: number of CPUs, up to 8)"
+        },
+        {
+            "Parameter": "--threads THREADS",
+            "Description": "Number of threads used (default: number of CPUs, up to 8)"
+        },
+        {
+            "Parameter": "--mode {conservative,normal,bold}",
+            "Description": "Bridging mode (default: normal) conservative = smaller contigs, lowest misassembly rate normal = moderate contig size and misassembly rate bold = longest contigs, higher misassembly rate"
+        },
+        {
+            "Parameter": "--expected_linear_seqs EXPECTED_LINEAR_SEQS",
+            "Description": "The expected number of linear (i.e. non-circular) sequences in the underlying sequence"
+        }
+    ]
+}

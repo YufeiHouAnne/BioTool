@@ -1,0 +1,140 @@
+{
+    "Command": [
+        {
+            "Parameter": "-h, --help",
+            "Description": "show this help message and exit"
+        },
+        {
+            "Parameter": "-p, --printUsageExamples",
+            "Description": "Print usage examples for make_hub.py"
+        },
+        {
+            "Parameter": "-e, --email EMAIL",
+            "Description": "Contact e-mail adress for assembly hub"
+        },
+        {
+            "Parameter": "-g, --genome GENOME",
+            "Description": "Genome fasta file (possibly softmasked)"
+        },
+        {
+            "Parameter": "-L, --long_label LONG_LABEL",
+            "Description": "Long label for hub, e.g. species name in english and latin, pass in single quotation marks, e.g. --long_label 'Dorosphila melanogster (fruit fly)'"
+        },
+        {
+            "Parameter": "-l, --short_label SHORT_LABEL",
+            "Description": "Short label for hub, will also be used as directory name for hub, should not contain spaces or special characters, e.g. --short_label fly"
+        },
+        {
+            "Parameter": "-b, --bam BAM [BAM ...]",
+            "Description": "BAM file(s) - space separated - with RNA-Seq information, by default will be displayed as bigWig"
+        },
+        {
+            "Parameter": "-c, --cores CORES",
+            "Description": "Number of cores for samtools sort processes"
+        },
+        {
+            "Parameter": "-d, --display_bam_as_bam",
+            "Description": "Display BAM file(s) as bam tracks"
+        },
+        {
+            "Parameter": "-E, --gemoma_filtered_predictions GEMOMA_FILTERED_PREDICTIONS",
+            "Description": "GFF3 output file of Gemoma"
+        },
+        {
+            "Parameter": "-X, --braker_out_dir BRAKER_OUT_DIR",
+            "Description": "BRAKER output directory with GTF files"
+        },
+        {
+            "Parameter": "-M, --maker_gff MAKER_GFF",
+            "Description": "MAKER2 output file in GFF3 format"
+        },
+        {
+            "Parameter": "-I, --glimmer_gff GLIMMER_GFF",
+            "Description": "GFF3 output file of GlimmerHMM"
+        },
+        {
+            "Parameter": "-S, --snap_gff SNAP_GFF",
+            "Description": "SNAP output file in GFF3 format"
+        },
+        {
+            "Parameter": "-a, --annot ANNOT",
+            "Description": "GTF file with reference annotation"
+        },
+        {
+            "Parameter": "-G, --gene_track GENE_TRACK [GENE_TRACK ...]",
+            "Description": "Gene track with user specified label, argument must be formatted as follows: --gene_track file.gtf tracklabel"
+        },
+        {
+            "Parameter": "-A, --add_track",
+            "Description": "Add track(s) to existing hub"
+        },
+        {
+            "Parameter": "-o, --outdir OUTDIR",
+            "Description": "output directory to write hub to"
+        },
+        {
+            "Parameter": "-n, --no_repeats",
+            "Description": "Disable repeat track generation from softmasked genome sequence (saves time)"
+        },
+        {
+            "Parameter": "-s, --SAMTOOLS_PATH SAMTOOLS_PATH",
+            "Description": "Path to samtools executable"
+        },
+        {
+            "Parameter": "-B, --BAM2WIG_PATH BAM2WIG_PATH",
+            "Description": "Path to bam2wig executable"
+        },
+        {
+            "Parameter": "-i, --hints HINTS",
+            "Description": "GFF file with AUGUSTUS hints"
+        },
+        {
+            "Parameter": "-t, --traingenes TRAINGENES",
+            "Description": "GTF file with training genes"
+        },
+        {
+            "Parameter": "-m, --genemark GENEMARK",
+            "Description": "GTF file with GeneMark predictions"
+        },
+        {
+            "Parameter": "-w, --aug_ab_initio AUG_AB_INITIO",
+            "Description": "GTF file with ab initio AUGUSTUS predictions"
+        },
+        {
+            "Parameter": "-x, --aug_hints AUG_HINTS",
+            "Description": "GTF file with AUGUSTUS predictions with hints"
+        },
+        {
+            "Parameter": "-y, --aug_ab_initio_utr AUG_AB_INITIO_UTR",
+            "Description": "GTF file with ab initio AUGUSTUS predictions with UTRs"
+        },
+        {
+            "Parameter": "-z, --aug_hints_utr AUG_HINTS_UTR",
+            "Description": "GTF file with AUGUSTUS predictions with hints with UTRs"
+        },
+        {
+            "Parameter": "-N, --latin_name LATIN_NAME",
+            "Description": "Latin species name, e.g. \"Drosophila melanogaster\". This argument must be provided if the hub is supposed to be added to the public UCSC list."
+        },
+        {
+            "Parameter": "-V, --assembly_version ASSEMBLY_VERSION",
+            "Description": "Assembly version, e.g. \"BDGP R4/dm3\". This argument must be provided if the hub is supposed to be added to the public UCSC list."
+        },
+        {
+            "Parameter": "-r, --no_tmp_rm",
+            "Description": "Do not delete temporary files"
+        },
+        {
+            "Parameter": "-P, --no_genePredToBigGenePred",
+            "Description": "Option for the special case in which the precompiled UCSC binaries are not working on your system, and you installed kentutils from the older ENCODE github repository; if activated, gene prediction tracks will be output to bigBed instead of bigGenePred format and amino acid display will not be possible in gene tracks."
+        },
+        {
+            "Parameter": "-u, --verbosity VERBOSITY",
+            "Description": "If INT>0 verbose output log is produced"
+        },
+        {
+            "Parameter": "-v, --version",
+            "Description": "show program's version number and exit"
+        }
+    ]
+}

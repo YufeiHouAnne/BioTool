@@ -1,0 +1,28 @@
+{
+    "Command": [
+        {
+            "Parameter": "-l FILE",
+            "Description": "log file (default: pidXXX.log.info)"
+        },
+        {
+            "Parameter": "--log FILE",
+            "Description": "log file (default: pidXXX.log.info)"
+        },
+        {
+            "Parameter": "-v",
+            "Description": "show program's version number and exit"
+        },
+        {
+            "Parameter": "--version",
+            "Description": "show program's version number and exit"
+        },
+        {
+            "Parameter": "-h",
+            "Description": "please use the config file to pass parameters"
+        },
+        {
+            "Parameter": "--help",
+            "Description": "please use the config file to pass parameters"
+        }
+    ]
+}

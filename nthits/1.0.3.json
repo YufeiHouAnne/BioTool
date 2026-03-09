@@ -1,0 +1,60 @@
+{
+    "Command": [
+        {
+            "Parameter": "out_type",
+            "Description": "Output format: Bloom filter 'bf', counting Bloom filter ('cbf'), or table ('table') [required]"
+        },
+        {
+            "Parameter": "files",
+            "Description": "Input files [nargs: 0 or more] [required]"
+        },
+        {
+            "Parameter": "-f, --frequencies",
+            "Description": "Frequency histogram file (e.g. from ntCard) [required]"
+        },
+        {
+            "Parameter": "-o, --out-file",
+            "Description": "Output file's name [required]"
+        },
+        {
+            "Parameter": "-cmin, --min-count",
+            "Description": "Minimum k-mer count (>=1), ignored if using --solid [default: 1]"
+        },
+        {
+            "Parameter": "-cmax, --max-count",
+            "Description": "Maximum k-mer count (<=254) [default: 254]"
+        },
+        {
+            "Parameter": "-k, --kmer-length",
+            "Description": "k-mer length, ignored if using spaced seeds (-s) [default: 64]"
+        },
+        {
+            "Parameter": "-s, --seeds",
+            "Description": "If specified, use spaced seeds (separate with commas, e.g. 10101,11011)"
+        },
+        {
+            "Parameter": "-h, --num-hashes",
+            "Description": "Number of hashes to generate per k-mer/spaced seed [default: 3]"
+        },
+        {
+            "Parameter": "-p, --error-rate",
+            "Description": "Target Bloom filter error rate [default: 0.0001]"
+        },
+        {
+            "Parameter": "-t, --threads",
+            "Description": "Number of parallel threads [default: 4]"
+        },
+        {
+            "Parameter": "--solid",
+            "Description": "Automatically tune 'cmin' to filter out erroneous k-mers"
+        },
+        {
+            "Parameter": "--long-mode",
+            "Description": "Optimize data reader for long sequences (>5kbp)"
+        },
+        {
+            "Parameter": "-v",
+            "Description": "Level of details printed to stdout (-v: normal, -vv detailed)"
+        }
+    ]
+}

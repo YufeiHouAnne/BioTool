@@ -1,0 +1,24 @@
+{
+    "Command": [
+        {
+            "Parameter": "-o, --output-prefix STRING",
+            "Description": "Basename for the output file when deinterleaving. Will produce by\n        default \"{prefix}_R1.fastq\" and \"{prefix}_R2.fastq\"."
+        },
+        {
+            "Parameter": "-1, --first-pair FILE",
+            "Description": "Filename for the first pair produced when deinterleaving. Alternative\n        to \"-o\"."
+        },
+        {
+            "Parameter": "-2, --second-pair FILE",
+            "Description": "Filename for the second pair produced when deinterleaving. Alternative\n        to \"-o\"."
+        },
+        {
+            "Parameter": "-s, --strip-comments",
+            "Description": "Will remove comments from the sequence headers (i. e. any string after\n        the first space character in the read name line)."
+        },
+        {
+            "Parameter": "-r, --relaxed",
+            "Description": "Will not check for inconsistencies in read names and sequence/quality\n        length. The read names should be equal until the first '/'."
+        }
+    ]
+}

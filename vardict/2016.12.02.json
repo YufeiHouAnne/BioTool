@@ -1,0 +1,176 @@
+{
+    "Command": [
+        {
+            "Parameter": "-H",
+            "Description": "Print this help page"
+        },
+        {
+            "Parameter": "-h",
+            "Description": "Print a header row decribing columns"
+        },
+        {
+            "Parameter": "-v",
+            "Description": "VCF format output"
+        },
+        {
+            "Parameter": "-i",
+            "Description": "Output splicing read counts"
+        },
+        {
+            "Parameter": "-p",
+            "Description": "Do pileup regarless the frequency"
+        },
+        {
+            "Parameter": "-C",
+            "Description": "Indicate the chromosome names are just numbers, such as 1, 2, not chr1, chr2"
+        },
+        {
+            "Parameter": "-D",
+            "Description": "Debug mode. Will print some error messages and append full genotype at the end."
+        },
+        {
+            "Parameter": "-M",
+            "Description": "Similar to -D, but will append individual quality and position data instead of mean"
+        },
+        {
+            "Parameter": "-t",
+            "Description": "Indicate to remove duplicated reads. Only one pair with same start positions will be kept"
+        },
+        {
+            "Parameter": "-3",
+            "Description": "Indicate to move indels to 3-prime if alternative alignment can be achieved."
+        },
+        {
+            "Parameter": "-F",
+            "Description": "The hexical to filter reads using samtools. Default: 0x500 (filter 2nd alignments and duplicates). Use -F 0 to turn it off."
+        },
+        {
+            "Parameter": "-z",
+            "Description": "Indicate wehther is zero-based cooridates, as IGV does. Default: 1 for BED file or amplicon BED file. Use 0 to turn it off. When use -R option, it's set to 0"
+        },
+        {
+            "Parameter": "-a",
+            "Description": "Indicate it's amplicon based calling. Reads don't map to the amplicon will be skipped. A read pair is considered belonging the amplicon if the edges are less than int bp to the amplicon, and overlap fraction is at least float. Default: 10:0.95"
+        },
+        {
+            "Parameter": "-k",
+            "Description": "Indicate whether to perform local realignment. Default: 1 or yes. Set to 0 to disable it. For Ion or PacBio, 0 is recommended."
+        },
+        {
+            "Parameter": "-G",
+            "Description": "The the reference fasta. Should be indexed (.fai). Default to: /ngs/reference_data/genomes/Hsapiens/hg19/seq/hg19.fa"
+        },
+        {
+            "Parameter": "-R",
+            "Description": "The region of interest. In the format of chr:start-end. If end is omitted, then a single position. No BED is needed."
+        },
+        {
+            "Parameter": "-d",
+            "Description": "The delimiter for split region_info, default to tab \"\t\""
+        },
+        {
+            "Parameter": "-n",
+            "Description": "The regular expression to extract sample name from bam filenames. Default to: /([^/._]+?)_[^/]*.bam/"
+        },
+        {
+            "Parameter": "-N",
+            "Description": "The sample name to be used directly. Will overwrite -n option"
+        },
+        {
+            "Parameter": "-b",
+            "Description": "The indexed BAM file"
+        },
+        {
+            "Parameter": "-c",
+            "Description": "The column for chromosome"
+        },
+        {
+            "Parameter": "-S",
+            "Description": "The column for region start, e.g. gene start"
+        },
+        {
+            "Parameter": "-E",
+            "Description": "The column for region end, e.g. gene end"
+        },
+        {
+            "Parameter": "-s",
+            "Description": "The column for segment starts in the region, e.g. exon starts"
+        },
+        {
+            "Parameter": "-e",
+            "Description": "The column for segment ends in the region, e.g. exon ends"
+        },
+        {
+            "Parameter": "-g",
+            "Description": "The column for gene name, or segment annotation"
+        },
+        {
+            "Parameter": "-x",
+            "Description": "The number of nucleotide to extend for each segment, default: 0"
+        },
+        {
+            "Parameter": "-f",
+            "Description": "The threshold for allele frequency, default: 0.05 or 5%"
+        },
+        {
+            "Parameter": "-r",
+            "Description": "The minimum # of variance reads, default 2"
+        },
+        {
+            "Parameter": "-B",
+            "Description": "The minimum # of reads to determine strand bias, default 2"
+        },
+        {
+            "Parameter": "-Q",
+            "Description": "If set, reads with mapping quality less than INT will be filtered and ignored"
+        },
+        {
+            "Parameter": "-q",
+            "Description": "The phred score for a base to be considered a good call. Default: 25 (for Illumina) For PGM, set it to ~15, as PGM tends to under estimate base quality."
+        },
+        {
+            "Parameter": "-m",
+            "Description": "If set, reads with mismatches more than INT will be filtered and ignored. Gaps are not counted as mismatches. Valid only for bowtie2/TopHat or BWA aln followed by sampe. BWA mem is calculated as NM - Indels. Default: 8, or reads with more than 8 mismatches will not be used."
+        },
+        {
+            "Parameter": "-T",
+            "Description": "Trim bases after [INT] bases in the reads"
+        },
+        {
+            "Parameter": "-X",
+            "Description": "Extension of bp to look for mismatches after insersion or deletion. Default to 3 bp, or only calls when they're within 3 bp."
+        },
+        {
+            "Parameter": "-P",
+            "Description": "The read position filter. If the mean variants position is less that specified, it's considered false positive. Default: 5"
+        },
+        {
+            "Parameter": "-Z",
+            "Description": "For downsampling fraction. e.g. 0.7 means roughly 70% downsampling. Default: No downsampling. Use with caution. The downsampling will be random and non-reproducible."
+        },
+        {
+            "Parameter": "-o",
+            "Description": "The Qratio of (good_quality_reads)/(bad_quality_reads+0.5). The quality is defined by -q option. Default: 1.5"
+        },
+        {
+            "Parameter": "-O",
+            "Description": "The reads should have at least mean MapQ to be considered a valid variant. Default: no filtering"
+        },
+        {
+            "Parameter": "-V",
+            "Description": "The lowest frequency in normal sample allowed for a putative somatic mutations. Default to 0.05"
+        },
+        {
+            "Parameter": "-I",
+            "Description": "The indel size. Default: 120bp"
+        },
+        {
+            "Parameter": "-M",
+            "Description": "The minimum matches for a read to be considered. If, after soft-clipping, the matched bp is less than INT, then the read is discarded. It's meant for PCR based targeted sequencing where there's no insert and the matching is only the primers. Default: 0, or no filtering"
+        },
+        {
+            "Parameter": "-J",
+            "Description": "The genomic position that CRISPR/Cas9 suppose to cut, typically 3bp from the PAM NGG site and within the guide. For CRISPR mode only. It will adjust the variants (mostly In-Del) start and end sites to as close to this location as possible, if there are alternatives. The option should only be used for CRISPR mode."
+        }
+    ]
+}

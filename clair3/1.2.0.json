@@ -1,0 +1,212 @@
+{
+    "Command": [
+        {
+            "Parameter": "-b, --bam_fn=FILE",
+            "Description": "BAM file input. The input file must be samtools indexed."
+        },
+        {
+            "Parameter": "-f, --ref_fn=FILE",
+            "Description": "FASTA reference file input. The input file must be samtools indexed."
+        },
+        {
+            "Parameter": "-m, --model_path=STR",
+            "Description": "The folder path containing a Clair3 model (requiring six files in the folder, including pileup.data-00000-of-00002, pileup.data-00001-of-00002 pileup.index, full_alignment.data-00000-of-00002, full_alignment.data-00001-of-00002 and full_alignment.index)."
+        },
+        {
+            "Parameter": "-t, --threads=INT",
+            "Description": "Max #threads to be used. The full genome will be divided into small chunks for parallel processing. Each chunk will use 4 threads. The #chunks being processed simultaneously is ceil(#threads/4)*3. 3 is the overloading factor."
+        },
+        {
+            "Parameter": "-p, --platform=STR",
+            "Description": "Select the sequencing platform of the input. Possible options: {ont,hifi,ilmn}."
+        },
+        {
+            "Parameter": "-o, --output=PATH",
+            "Description": "VCF/GVCF output directory."
+        },
+        {
+            "Parameter": "--bed_fn=FILE",
+            "Description": "Call variants only in the provided bed regions."
+        },
+        {
+            "Parameter": "--vcf_fn=FILE",
+            "Description": "Candidate sites VCF file input, variants will only be called at the sites in the VCF file if provided."
+        },
+        {
+            "Parameter": "--ctg_name=STR",
+            "Description": "The name of the sequence to be processed."
+        },
+        {
+            "Parameter": "--sample_name=STR",
+            "Description": "Define the sample name to be shown in the VCF file."
+        },
+        {
+            "Parameter": "--qual=INT",
+            "Description": "If set, variants with >$qual will be marked PASS, or LowQual otherwise."
+        },
+        {
+            "Parameter": "--samtools=STR",
+            "Description": "Path of samtools, samtools version >= 1.10 is required."
+        },
+        {
+            "Parameter": "--python=STR",
+            "Description": "Path of python, python3 >= 3.6 is required."
+        },
+        {
+            "Parameter": "--pypy=STR",
+            "Description": "Path of pypy3, pypy3 >= 3.6 is required."
+        },
+        {
+            "Parameter": "--parallel=STR",
+            "Description": "Path of parallel, parallel >= 20191122 is required."
+        },
+        {
+            "Parameter": "--whatshap=STR",
+            "Description": "Path of whatshap, whatshap >= 1.0 is required."
+        },
+        {
+            "Parameter": "--longphase=STR",
+            "Description": "Path of longphase, longphase >= 1.0 is required."
+        },
+        {
+            "Parameter": "--chunk_size=INT",
+            "Description": "The size of each chuck for parallel processing, default: 5000000."
+        },
+        {
+            "Parameter": "--pileup_only",
+            "Description": "Use the pileup model only when calling, default: disable."
+        },
+        {
+            "Parameter": "--print_ref_calls",
+            "Description": "Show reference calls (0/0) in VCF file, default: disable."
+        },
+        {
+            "Parameter": "--include_all_ctgs",
+            "Description": "Call variants on all contigs, otherwise call in chr{1..22,X,Y} and {1..22,X,Y}, default: disable."
+        },
+        {
+            "Parameter": "--gvcf",
+            "Description": "Enable GVCF output, default: disable."
+        },
+        {
+            "Parameter": "--use_whatshap_for_intermediate_phasing",
+            "Description": "Phase high-quality heterozygous variants using whatshap for full-alignment model calling, default: enable."
+        },
+        {
+            "Parameter": "--use_longphase_for_intermediate_phasing",
+            "Description": "Phase high-quality heterozygous variants using longphase for full-alignment model calling, default: disable."
+        },
+        {
+            "Parameter": "--use_whatshap_for_final_output_phasing",
+            "Description": "Phase the output variants using whatshap, default: disable."
+        },
+        {
+            "Parameter": "--use_longphase_for_final_output_phasing",
+            "Description": "Phase the output variants using longphase, default: disable."
+        },
+        {
+            "Parameter": "--use_whatshap_for_final_output_haplotagging",
+            "Description": "Haplotag input BAM using output phased variants using whatshap, default: disable."
+        },
+        {
+            "Parameter": "--enable_phasing",
+            "Description": "It means `--use_whatshap_for_final_output_phasing`. The option is retained for backward compatibility."
+        },
+        {
+            "Parameter": "--longphase_for_phasing",
+            "Description": "It means `--use_longphase_for_intermediate_phasing`. The option is retained for backward compatibility."
+        },
+        {
+            "Parameter": "--disable_c_impl",
+            "Description": "Disable C implement with cffi for pileup and full-alignment create tensor, default: enable."
+        },
+        {
+            "Parameter": "--remove_intermediate_dir",
+            "Description": "Remove intermediate directory, including intermediate phased BAM, pileup and full-alignment results. default: disable."
+        },
+        {
+            "Parameter": "--snp_min_af=FLOAT",
+            "Description": "Minimum SNP AF required for a candidate variant. Lowering the value might increase a bit of sensitivity in trade of speed and accuracy, default: ont:0.08,hifi:0.08,ilmn:0.08."
+        },
+        {
+            "Parameter": "--indel_min_af=FLOAT",
+            "Description": "Minimum Indel AF required for a candidate variant. Lowering the value might increase a bit of sensitivity in trade of speed and accuracy, default: ont:0.15,hifi:0.08,ilmn:0.08."
+        },
+        {
+            "Parameter": "--var_pct_full=FLOAT",
+            "Description": "EXPERIMENTAL: Specify an expected percentage of low quality 0/1 and 1/1 variants called in the pileup mode for full-alignment mode calling, default: 0.3."
+        },
+        {
+            "Parameter": "--ref_pct_full=FLOAT",
+            "Description": "EXPERIMENTAL: Specify an expected percentage of low quality 0/0 variants called in the pileup mode for full-alignment mode calling, default: 0.3 for ilmn and hifi, 0.1 for ont."
+        },
+        {
+            "Parameter": "--var_pct_phasing=FLOAT",
+            "Description": "EXPERIMENTAL: Specify an expected percentage of high quality 0/1 variants used in WhatsHap phasing, default: 0.8 for ont guppy5 and 0.7 for other platforms."
+        },
+        {
+            "Parameter": "--pileup_model_prefix=STR",
+            "Description": "EXPERIMENTAL: Model prefix in pileup calling, including $prefix.data-00000-of-00002, $prefix.data-00001-of-00002 $prefix.index. default: pileup."
+        },
+        {
+            "Parameter": "--fa_model_prefix=STR",
+            "Description": "EXPERIMENTAL: Model prefix in full-alignment calling, including $prefix.data-00000-of-00002, $prefix.data-00001-of-00002 $prefix.index, default: full_alignment."
+        },
+        {
+            "Parameter": "--min_mq=INT",
+            "Description": "EXPERIMENTAL: If set, reads with mapping quality with <$min_mq are filtered, default: 5."
+        },
+        {
+            "Parameter": "--min_coverage=INT",
+            "Description": "EXPERIMENTAL: Minimum coverage required to call a variant, default: 2."
+        },
+        {
+            "Parameter": "--min_contig_size=INT",
+            "Description": "EXPERIMENTAL: If set, contigs with contig size<$min_contig_size are filtered, default: 0."
+        },
+        {
+            "Parameter": "--fast_mode",
+            "Description": "EXPERIMENTAL: Skip variant candidates with AF <= 0.15, default: disable."
+        },
+        {
+            "Parameter": "--haploid_precise",
+            "Description": "EXPERIMENTAL: Enable haploid calling mode. Only 1/1 is considered as a variant, default: disable."
+        },
+        {
+            "Parameter": "--haploid_sensitive",
+            "Description": "EXPERIMENTAL: Enable haploid calling mode. 0/1 and 1/1 are considered as a variant, default: disable."
+        },
+        {
+            "Parameter": "--no_phasing_for_fa",
+            "Description": "EXPERIMENTAL: Call variants without whatshap phasing in full alignment calling, default: disable."
+        },
+        {
+            "Parameter": "--call_snp_only",
+            "Description": "EXPERIMENTAL: Call candidates pass SNP minimum AF only, ignore Indel candidates, default: disable."
+        },
+        {
+            "Parameter": "--enable_variant_calling_at_sequence_head_and_tail",
+            "Description": "EXPERIMENTAL: Enable variant calling in sequence head and tail start or end regions that flanking 16bp windows having no read support. Default: disable."
+        },
+        {
+            "Parameter": "--output_all_contigs_in_gvcf_header",
+            "Description": "EXPERIMENTAL: Enable output all contigs in gvcf header. Default: disable."
+        },
+        {
+            "Parameter": "--enable_long_indel",
+            "Description": "EXPERIMENTAL: Call long Indel variants(>50 bp), default: disable."
+        },
+        {
+            "Parameter": "--keep_iupac_bases",
+            "Description": "EXPERIMENTAL: Keep IUPAC reference and alternate bases, default: convert all IUPAC bases to N."
+        },
+        {
+            "Parameter": "--base_err=FLOAT",
+            "Description": "EXPERIMENTAL: Estimated base error rate when enabling gvcf option, default: 0.001."
+        },
+        {
+            "Parameter": "--gq_bin_size=INT",
+            "Description": "EXPERIMENTAL: Default gq bin size for merge non-variant block when enabling gvcf option, default: 5."
+        }
+    ]
+}

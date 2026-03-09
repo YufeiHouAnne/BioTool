@@ -1,0 +1,84 @@
+{
+    "Command": [
+        {
+            "Parameter": "input_file_name",
+            "Description": "single file in FASTQ format (gziped or not)"
+        },
+        {
+            "Parameter": "@input_file_names",
+            "Description": "file name with list of input files in FASTQ format (gziped or not)"
+        },
+        {
+            "Parameter": "-v",
+            "Description": "verbose mode (shows all parameter settings); default: false"
+        },
+        {
+            "Parameter": "-k<len>",
+            "Description": "k-mer length (k from 1 to 256; default: 25)"
+        },
+        {
+            "Parameter": "-m<size>",
+            "Description": "max amount of RAM in GB (from 1 to 1024); default: 12"
+        },
+        {
+            "Parameter": "-sm",
+            "Description": "use strict memory mode (memory limit from -m<n> switch will not be exceeded)"
+        },
+        {
+            "Parameter": "-p<par>",
+            "Description": "signature length (5, 6, 7, 8); default: 7"
+        },
+        {
+            "Parameter": "-f<a/q/m>",
+            "Description": "input in FASTA format (-fa), FASTQ format (-fq) or mulit FASTA (-fm); default: FASTQ"
+        },
+        {
+            "Parameter": "-q[value]",
+            "Description": "use Quake's compatible counting with [value] representing lowest quality (default: 33)"
+        },
+        {
+            "Parameter": "-ci<value>",
+            "Description": "exclude k-mers occurring less than <value> times (default: 2)"
+        },
+        {
+            "Parameter": "-cs<value>",
+            "Description": "maximal value of a counter (default: 255)"
+        },
+        {
+            "Parameter": "-cx<value>",
+            "Description": "exclude k-mers occurring more of than <value> times (default: 1e9)"
+        },
+        {
+            "Parameter": "-b",
+            "Description": "turn off transformation of k-mers into canonical form"
+        },
+        {
+            "Parameter": "-r",
+            "Description": "turn on RAM-only mode"
+        },
+        {
+            "Parameter": "-n<value>",
+            "Description": "number of bins"
+        },
+        {
+            "Parameter": "-t<value>",
+            "Description": "total number of threads (default: no. of CPU cores)"
+        },
+        {
+            "Parameter": "-sf<value>",
+            "Description": "number of FASTQ reading threads"
+        },
+        {
+            "Parameter": "-sp<value>",
+            "Description": "number of splitting threads"
+        },
+        {
+            "Parameter": "-sr<value>",
+            "Description": "number of sorter threads"
+        },
+        {
+            "Parameter": "-so<value>",
+            "Description": "number of threads per single sorter"
+        }
+    ]
+}

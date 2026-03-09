@@ -1,0 +1,80 @@
+{
+    "Command": [
+        {
+            "Parameter": "ATACorrect",
+            "Description": "Correct reads with regards to Tn5 sequence bias"
+        },
+        {
+            "Parameter": "ScoreBigwig",
+            "Description": "Calculate scores such as footprints from cutsites"
+        },
+        {
+            "Parameter": "BINDetect",
+            "Description": "Detect TF binding from footprints and motifs"
+        },
+        {
+            "Parameter": "TFBScan",
+            "Description": "Identify positions of TFBS given sequence and motifs"
+        },
+        {
+            "Parameter": "FormatMotifs",
+            "Description": "Utility to deal with motif files"
+        },
+        {
+            "Parameter": "ClusterMotifs",
+            "Description": "Cluster motifs by similarity"
+        },
+        {
+            "Parameter": "ScoreBed",
+            "Description": "Score .bed-file with signal from .bigwig-file(s)"
+        },
+        {
+            "Parameter": "PlotAggregate",
+            "Description": "Aggregate of .bigwig-signal across TF binding sites"
+        },
+        {
+            "Parameter": "PlotHeatmap",
+            "Description": "Heatmap of .bigwig-signal across TF binding sites"
+        },
+        {
+            "Parameter": "PlotChanges",
+            "Description": "Plot changes in TF binding across multiple conditions (from BINDetect output)"
+        },
+        {
+            "Parameter": "PlotTracks",
+            "Description": "Plot genomic tracks using the svist4get package"
+        },
+        {
+            "Parameter": "DownloadData",
+            "Description": "Download test data for the TOBIAS tools"
+        },
+        {
+            "Parameter": "MergePDF",
+            "Description": "Merge pdf files to one"
+        },
+        {
+            "Parameter": "MaxPos",
+            "Description": "Get .bed-positions of highest bigwig signal within .bed-regions"
+        },
+        {
+            "Parameter": "SubsampleBam",
+            "Description": "Subsample a .bam-file using samtools"
+        },
+        {
+            "Parameter": "CreateNetwork",
+            "Description": "Create TF-gene network from annotated TFBS"
+        },
+        {
+            "Parameter": "Log2Table",
+            "Description": "Convert logs from PlotAggregate to tab-delimitered tables of footprint stats"
+        },
+        {
+            "Parameter": "FilterFragments",
+            "Description": "Tool for filtering fragments from a .bam-file based on the overlap of reads with .bed-regions"
+        },
+        {
+            "Parameter": "--version",
+            "Description": "Show version number"
+        }
+    ]
+}

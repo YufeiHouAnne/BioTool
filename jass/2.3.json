@@ -1,0 +1,52 @@
+{
+    "Command": [
+        {
+            "Parameter": "serve",
+            "Description": "run JASS web server"
+        },
+        {
+            "Parameter": "list-phenotypes",
+            "Description": "list phenotypes available in a data file"
+        },
+        {
+            "Parameter": "create-project-data",
+            "Description": "compute joint statistics and generate plots for a given set of phenotypes"
+        },
+        {
+            "Parameter": "clean-project-data",
+            "Description": "Remove old projects data that haven't been accessed recently"
+        },
+        {
+            "Parameter": "create-inittable",
+            "Description": "import data into an initial data file"
+        },
+        {
+            "Parameter": "create-worktable",
+            "Description": "compute joint statistics for a given set of phenotypes"
+        },
+        {
+            "Parameter": "plot-manhattan",
+            "Description": "generate genome-wide manhattan plot for a given set of phenotypes"
+        },
+        {
+            "Parameter": "qq-plot",
+            "Description": "generate genome-wide qqplot of p value. Warning : require a lot of memory"
+        },
+        {
+            "Parameter": "plot-quadrant",
+            "Description": "generate a quadrant plot for a given set of phenotypes"
+        },
+        {
+            "Parameter": "add-gene-annotation",
+            "Description": "add information about genes ansd exons to the inittable"
+        },
+        {
+            "Parameter": "extract-tsv",
+            "Description": "Extract a table from a hdf5 repository to the tsv format. Will work for the worktables and the inittable. WARNING: can strongly increase storage space needed"
+        },
+        {
+            "Parameter": "-h, --help",
+            "Description": "show this help message and exit"
+        }
+    ]
+}

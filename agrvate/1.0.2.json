@@ -1,0 +1,32 @@
+{
+    "Command": [
+        {
+            "Parameter": "-i | --input",
+            "Description": "Input S. aureus genome in FASTA format"
+        },
+        {
+            "Parameter": "-t | --typing-only",
+            "Description": "Does agr typing only (skips agr operon extraction and frameshift detection)"
+        },
+        {
+            "Parameter": "-m | --mummer",
+            "Description": "Uses mummer instead of usearch (May not perform frameshift detection)"
+        },
+        {
+            "Parameter": "-f | --force",
+            "Description": "Force overwrite existing results directory"
+        },
+        {
+            "Parameter": "-d | --databases",
+            "Description": "Path to agrvate_databases (Not required if installed using Conda)"
+        },
+        {
+            "Parameter": "-h | --help",
+            "Description": "Print this help message and exit"
+        },
+        {
+            "Parameter": "-v | --version",
+            "Description": "Print version and exit"
+        }
+    ]
+}

@@ -1,0 +1,120 @@
+{
+    "Command": [
+        {
+            "Parameter": "-l, --long-reads",
+            "Description": "long-reads data file in fastq format (default: 'l.fq')"
+        },
+        {
+            "Parameter": "-o, --outdir",
+            "Description": "output folder name (default: o)"
+        },
+        {
+            "Parameter": "-a, --short-read1",
+            "Description": "short-read fastq file 1 (default: 's1.fq')"
+        },
+        {
+            "Parameter": "-b, --short-read2",
+            "Description": "short-read fastq file 2 (default: 's2.fq')"
+        },
+        {
+            "Parameter": "--sra",
+            "Description": "SRA data (no default)"
+        },
+        {
+            "Parameter": "-p, --unpolished-fasta",
+            "Description": "polishing sequence in fasta format (default: 'mt.0.fasta')"
+        },
+        {
+            "Parameter": "-f, --final-assembly",
+            "Description": "final assembly in fasta format (default: 'mt.1.fa')"
+        },
+        {
+            "Parameter": "-m, --min-read-length",
+            "Description": "minimum length of long reads (default: '3000')"
+        },
+        {
+            "Parameter": "-t, --threads",
+            "Description": "number of CPUs (default: '160')"
+        },
+        {
+            "Parameter": "-c, --coverage",
+            "Description": "coverage for the 2nd assembly (default: '30')"
+        },
+        {
+            "Parameter": "-r, --pair-min",
+            "Description": "minimum mapped bases or PAF 11th column (default: '3000')"
+        },
+        {
+            "Parameter": "-x, --bridge-min",
+            "Description": "minimum bridging read length or PAF 7th column (default: '3000')"
+        },
+        {
+            "Parameter": "-w, --single-min",
+            "Description": "minimum mapped bases or PAF 11th column (default: '3000')"
+        },
+        {
+            "Parameter": "-i, --inum",
+            "Description": "previous output number of organelle-genome assembly (default: '0')"
+        },
+        {
+            "Parameter": "-j, --jnum",
+            "Description": "current output number of organelle-genome assembly (default: '1')"
+        },
+        {
+            "Parameter": "-g, --genomesize",
+            "Description": "expected genome size (no default)"
+        },
+        {
+            "Parameter": "--bioproject",
+            "Description": "No description provided"
+        },
+        {
+            "Parameter": "--species",
+            "Description": "Species scientific name (no default)"
+        },
+        {
+            "Parameter": "--accession",
+            "Description": "No description provided"
+        },
+        {
+            "Parameter": "--query",
+            "Description": "No description provided"
+        },
+        {
+            "Parameter": "--subject",
+            "Description": "No description provided"
+        },
+        {
+            "Parameter": "-M, --minimum",
+            "Description": "No description provided"
+        },
+        {
+            "Parameter": "--reduction-reads, --no-reduction-reads",
+            "Description": "reduction of long-read data before assemble1 (on by default)"
+        },
+        {
+            "Parameter": "--coverage-check, --no-coverage-check",
+            "Description": "coverage check before assemble2 step (on by default)"
+        },
+        {
+            "Parameter": "-u, --circularize, --no-circularize",
+            "Description": "circularize a contig (off by default)"
+        },
+        {
+            "Parameter": "--test, --no-test",
+            "Description": "No description provided"
+        },
+        {
+            "Parameter": "-v, --version",
+            "Description": "Prints version"
+        },
+        {
+            "Parameter": "-h, --help",
+            "Description": "Prints help"
+        },
+        {
+            "Parameter": "--yes, --no-yes",
+            "Description": "alway yes for a question or deletes output completely (off by default)"
+        }
+    ]
+}

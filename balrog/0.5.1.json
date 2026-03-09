@@ -1,0 +1,56 @@
+{
+    "Command": [
+        {
+            "Parameter": "-i, --in",
+            "Description": "Path to input fasta or gzipped fasta"
+        },
+        {
+            "Parameter": "-o, --out",
+            "Description": "Path to output annotation"
+        },
+        {
+            "Parameter": "--temp",
+            "Description": "Directory to store temp files (default: /tmp)"
+        },
+        {
+            "Parameter": "--max-overlap",
+            "Description": "Maximum allowable overlap between genes in nucleotides (default: 60)"
+        },
+        {
+            "Parameter": "--min-length",
+            "Description": "Minimum allowable gene length in nucleotides (default: 90)"
+        },
+        {
+            "Parameter": "--table",
+            "Description": "Nucleotide to amino acid translation table. 11 for most bacteria/archaea, 4 for Mycoplasma/Spiroplasma. (default: 11)"
+        },
+        {
+            "Parameter": "--max-connections",
+            "Description": "Maximum number of forward connections in the directed acyclic graph used to find a set of coherent genes in each genome. (default: 50)"
+        },
+        {
+            "Parameter": "--gene-batch-size",
+            "Description": "Batch size for the temporal convolutional network used to score genes. (default: 128)"
+        },
+        {
+            "Parameter": "--TIS-batch-size",
+            "Description": "Batch size for the temporal convolutional network used to score TIS. (default: 1024)"
+        },
+        {
+            "Parameter": "--verbose",
+            "Description": "Verbose output, set --verbose=false to suppress output text (default: true)"
+        },
+        {
+            "Parameter": "--mmseqs",
+            "Description": "Use MMseqs2 to reduce false positive rate, set --mmseqs=false to run without mmseqs (default: true)"
+        },
+        {
+            "Parameter": "--clear-cache",
+            "Description": "Force MMseqs2 to remake index, set --clear-cache=true to remake mmseqs reference database and index files"
+        },
+        {
+            "Parameter": "-h, --help",
+            "Description": "Print Balrog usage"
+        }
+    ]
+}

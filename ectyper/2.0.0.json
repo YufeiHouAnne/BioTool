@@ -1,0 +1,80 @@
+{
+    "Command": [
+        {
+            "Parameter": "-h, --help",
+            "Description": "show this help message and exit"
+        },
+        {
+            "Parameter": "-V, --version",
+            "Description": "show program's version number and exit"
+        },
+        {
+            "Parameter": "-i, --input INPUT [INPUT ...]",
+            "Description": "Location of E. coli genome file(s). Can be a single file, a comma-separated list of files, or a directory"
+        },
+        {
+            "Parameter": "--longreads",
+            "Description": "Enable for raw long reads FASTQ inputs (ONT, PacBio, other sequencing platforms). [default False]"
+        },
+        {
+            "Parameter": "--maxdirdepth MAXDIRDEPTH",
+            "Description": "Maximum number of directories to descend when searching an input directory of files [default 0 levels]. Only works on path inputs not containing '*' wildcard"
+        },
+        {
+            "Parameter": "-c, --cores CORES",
+            "Description": "The number of cores to run ectyper with"
+        },
+        {
+            "Parameter": "-opid, --percentIdentityOtype PERCENTIDENTITYOTYPE",
+            "Description": "Percent identity required for an O antigen allele match [default 95]"
+        },
+        {
+            "Parameter": "-hpid, --percentIdentityHtype PERCENTIDENTITYHTYPE",
+            "Description": "Percent identity required for an H antigen allele match [default 95]"
+        },
+        {
+            "Parameter": "-opcov, --percentCoverageOtype PERCENTCOVERAGEOTYPE",
+            "Description": "Minimum percent coverage required for an O antigen allele match [default 90]"
+        },
+        {
+            "Parameter": "-hpcov, --percentCoverageHtype PERCENTCOVERAGEHTYPE",
+            "Description": "Minimum percent coverage required for an H antigen allele match [default 50]"
+        },
+        {
+            "Parameter": "--verify",
+            "Description": "Enable E. coli species verification and additional QC checks [default False]"
+        },
+        {
+            "Parameter": "-o, --output OUTPUT",
+            "Description": "Directory location of output files"
+        },
+        {
+            "Parameter": "-r, --reference REFERENCE",
+            "Description": "Location of pre-computed MASH sketch for species identification. If provided, genomes identified as non-E. coli will have their species identified using MASH dist"
+        },
+        {
+            "Parameter": "-s, --sequence",
+            "Description": "Prints the allele sequences if enabled as the final columns of the output"
+        },
+        {
+            "Parameter": "--debug",
+            "Description": "Print more detailed log including debug messages"
+        },
+        {
+            "Parameter": "--dbpath DBPATH",
+            "Description": "Path to a custom database of O and H antigen alleles in JSON format."
+        },
+        {
+            "Parameter": "--pathotype",
+            "Description": "Predict E.coli pathotype and Shiga toxin subtype(s) if present"
+        },
+        {
+            "Parameter": "-pathpid, --percentIdentityPathotype PERCENTIDENTITYPATHOTYPE",
+            "Description": "Minimum percent identity required for a pathotype reference allele match [default: 90]"
+        },
+        {
+            "Parameter": "-pathpcov, --percentCoveragePathotype PERCENTCOVERAGEPATHOTYPE",
+            "Description": "Minimum percent coverage required for a pathotype reference allele match [default: 50]"
+        }
+    ]
+}

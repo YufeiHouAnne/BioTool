@@ -1,0 +1,92 @@
+{
+    "Command": [
+        {
+            "Parameter": "-h [ --help ]",
+            "Description": "produce help message"
+        },
+        {
+            "Parameter": "-i [ --inFile ] arg",
+            "Description": "Contigs in (gzipped) fasta file format [Mandatory]"
+        },
+        {
+            "Parameter": "-o [ --outFile ] arg",
+            "Description": "Base file name and path for each bin. The default output is fasta format. Use -l option to output only contig names [Mandatory]."
+        },
+        {
+            "Parameter": "-a [ --abdFile ] arg",
+            "Description": "A file having mean and variance of base coverage depth (tab delimited; the first column should be contig names, and the first row will be considered as the header and be skipped) [Optional]."
+        },
+        {
+            "Parameter": "-m [ --minContig ] arg (=2500)",
+            "Description": "Minimum size of a contig for binning (should be >=1500)."
+        },
+        {
+            "Parameter": "--maxP arg (=95)",
+            "Description": "Percentage of 'good' contigs considered for binning decided by connection among contigs. The greater, the more sensitive."
+        },
+        {
+            "Parameter": "--minS arg (=60)",
+            "Description": "Minimum score of a edge for binning (should be between 1 and 99). The greater, the more specific."
+        },
+        {
+            "Parameter": "--maxEdges arg (=200)",
+            "Description": "Maximum number of edges per node. The greater, the more sensitive."
+        },
+        {
+            "Parameter": "--pTNF arg (=0)",
+            "Description": "TNF probability cutoff for building TNF graph. Use it to skip the preparation step. (0: auto)."
+        },
+        {
+            "Parameter": "--noAdd",
+            "Description": "Turning off additional binning for lost or small contigs."
+        },
+        {
+            "Parameter": "--cvExt",
+            "Description": "When a coverage file without variance (from third party tools) is used instead of abdFile from jgi_summarize_bam_contig_depths."
+        },
+        {
+            "Parameter": "-x [ --minCV ] arg (=1)",
+            "Description": "Minimum mean coverage of a contig in each library for binning."
+        },
+        {
+            "Parameter": "--minCVSum arg (=1)",
+            "Description": "Minimum total effective mean coverage of a contig (sum of depth over minCV) for binning."
+        },
+        {
+            "Parameter": "-s [ --minClsSize ] arg (=200000)",
+            "Description": "Minimum size of a bin as the output."
+        },
+        {
+            "Parameter": "-t [ --numThreads ] arg (=0)",
+            "Description": "Number of threads to use (0: use all cores)."
+        },
+        {
+            "Parameter": "-l [ --onlyLabel ]",
+            "Description": "Output only sequence labels as a list in a column without sequences."
+        },
+        {
+            "Parameter": "--saveCls",
+            "Description": "Save cluster memberships as a matrix format"
+        },
+        {
+            "Parameter": "--unbinned",
+            "Description": "Generate [outFile].unbinned.fa file for unbinned contigs"
+        },
+        {
+            "Parameter": "--noBinOut",
+            "Description": "No bin output. Usually combined with --saveCls to check only contig memberships"
+        },
+        {
+            "Parameter": "--seed arg (=0)",
+            "Description": "For exact reproducibility. (0: use random seed)"
+        },
+        {
+            "Parameter": "-d [ --debug ]",
+            "Description": "Debug output"
+        },
+        {
+            "Parameter": "-v [ --verbose ]",
+            "Description": "Verbose output"
+        }
+    ]
+}

@@ -1,0 +1,12 @@
+{
+    "Command": [
+        {
+            "Parameter": "--help",
+            "Description": "Show this message and exit."
+        },
+        {
+            "Parameter": "convert",
+            "Description": "Convert PSM file from one format into another."
+        }
+    ]
+}

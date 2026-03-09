@@ -1,0 +1,64 @@
+{
+    "Command": [
+        {
+            "Parameter": "input",
+            "Description": "list of directories or fast5 files to shrink"
+        },
+        {
+            "Parameter": "-h, --help",
+            "Description": "show this help message and exit"
+        },
+        {
+            "Parameter": "-v, --version",
+            "Description": "show version number and exit"
+        },
+        {
+            "Parameter": "--mode",
+            "Description": "choose compression mode"
+        },
+        {
+            "Parameter": "--revert",
+            "Description": "reverts files to original size (lossless modes only)"
+        },
+        {
+            "Parameter": "--realtime",
+            "Description": "monitor a directory for new reads and compress them in real time"
+        },
+        {
+            "Parameter": "--test",
+            "Description": "compress to a temporary file and check that all datasets and attributes are equal (lossless modes only)"
+        },
+        {
+            "Parameter": "--fastq, --no-fastq",
+            "Description": "retain FASTQ data (raw mode only) (Default: --fastq)"
+        },
+        {
+            "Parameter": "--summary, --no-summary",
+            "Description": "retain summary data (raw mode only) (Default: --no-summary)"
+        },
+        {
+            "Parameter": "--manual MANUAL",
+            "Description": "manually remove only groups whose paths contain MANUAL (raw mode only, regular expressions permitted, overrides defaults)"
+        },
+        {
+            "Parameter": "--prefix PREFIX",
+            "Description": "add prefix to output files to prevent overwrite"
+        },
+        {
+            "Parameter": "-y",
+            "Description": "skip confirm step"
+        },
+        {
+            "Parameter": "-t THREADS, --threads THREADS",
+            "Description": "number of threads (Default: 1)"
+        },
+        {
+            "Parameter": "--skip-root, --no-skip-root",
+            "Description": "ignore files in root input directories for albacore realtime compression (Default: --no-skip-root)"
+        },
+        {
+            "Parameter": "--print-every PRINT_EVERY",
+            "Description": "print a dot every approximately PRINT_EVERY files, or -1 to silence (Default: 100)"
+        }
+    ]
+}

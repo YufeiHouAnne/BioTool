@@ -1,0 +1,96 @@
+{
+    "Command": [
+        {
+            "Parameter": "-t",
+            "Description": "number of threads [default=4]"
+        },
+        {
+            "Parameter": "-f",
+            "Description": "draft genome assembly (FASTA, Multi-FASTA, and/or gzipped compatible), REQUIRED"
+        },
+        {
+            "Parameter": "-r",
+            "Description": "Bloom filter (BF) or counting BF (CBF) file (generated from ntStat v1.0.0+), REQUIRED"
+        },
+        {
+            "Parameter": "-e",
+            "Description": "secondary BF with k-mers to reject (generated from ntStat v1.0.0+), OPTIONAL - NOT NEEDED with CBF"
+        },
+        {
+            "Parameter": "-b",
+            "Description": "output file prefix, OPTIONAL"
+        },
+        {
+            "Parameter": "-z",
+            "Description": "minimum contig length [default=100]"
+        },
+        {
+            "Parameter": "-i",
+            "Description": "maximum number of insertion bases to try, range 0-5, [default=5]"
+        },
+        {
+            "Parameter": "-d",
+            "Description": "maximum number of deletions bases to try, range 0-10, [default=5]"
+        },
+        {
+            "Parameter": "-x",
+            "Description": "k/x ratio for the number of k-mers that should be missing, [default=5.000]"
+        },
+        {
+            "Parameter": "-y",
+            "Description": "k/y ratio for the number of edited k-mers that should be present, [default=9.000]"
+        },
+        {
+            "Parameter": "-X",
+            "Description": "ratio of number of k-mers in the k subset that should be missing in order to attempt fix (higher=stringent), [default=0.5]"
+        },
+        {
+            "Parameter": "-Y",
+            "Description": "ratio of number of k-mers in the k subset that should be present to accept an edit (higher=stringent), [default=0.5]"
+        },
+        {
+            "Parameter": "-c",
+            "Description": "cap for the number of base insertions that can be made at one position, [default=k*1.5]"
+        },
+        {
+            "Parameter": "-j",
+            "Description": "controls size of k-mer subset. When checking subset of k-mers, check every jth k-mer, [default=3]"
+        },
+        {
+            "Parameter": "-m",
+            "Description": "mode of editing, range 0-2, [default=0]\n\t\t\t0: best substitution, or first good indel\n\t\t\t1: best substitution, or best indel\n\t\t\t2: best edit overall (suggestion that you reduce i and d for performance)"
+        },
+        {
+            "Parameter": "-s",
+            "Description": "SNV mode. Overrides draft k-mer checks, forcing reassessment at each position (-s 1 = yes, default = 0, no)"
+        },
+        {
+            "Parameter": "-l",
+            "Description": "input VCF file with annotated variants (e.g., clinvar.vcf), OPTIONAL"
+        },
+        {
+            "Parameter": "-a",
+            "Description": "soft masks missing k-mer positions having no fix (-v 1 = yes, default = 0, no)"
+        },
+        {
+            "Parameter": "-v",
+            "Description": "verbose mode (-v 1 = yes, default = 0, no)"
+        },
+        {
+            "Parameter": "-p",
+            "Description": "minimum k-mer coverage threshold (CBF only) [default=minimum of counting Bloom filter\ncounts, cannot be larger than 255]"
+        },
+        {
+            "Parameter": "-q",
+            "Description": "maximum k-mer coverage threshold (CBF only) [default=255, largest possible value]"
+        },
+        {
+            "Parameter": "--help",
+            "Description": "display this message and exit"
+        },
+        {
+            "Parameter": "--version",
+            "Description": "output version information and exit"
+        }
+    ]
+}

@@ -1,0 +1,12 @@
+{
+    "Command": [
+        {
+            "Parameter": "index",
+            "Description": "Generate index"
+        },
+        {
+            "Parameter": "geno",
+            "Description": "Perform genotyping"
+        }
+    ]
+}

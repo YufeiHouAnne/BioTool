@@ -1,0 +1,52 @@
+{
+    "Command": [
+        {
+            "Parameter": "-h, --help",
+            "Description": "show this help message and exit"
+        },
+        {
+            "Parameter": "--sequence, -i INPUTSEQUENCE",
+            "Description": "A sequence or an input fasta file"
+        },
+        {
+            "Parameter": "--outfile, -o OUTFILE",
+            "Description": "The output file to use. Default is stdout"
+        },
+        {
+            "Parameter": "--scheme, -s {m,c,k,imgt,kabat,chothia,martin,i,a,aho,wolfguy,w}",
+            "Description": "Which numbering scheme should be used. i, k, c, m, w and a are shorthand for IMGT, Kabat, Chothia, Martin (Extended Chothia), Wolfguy and Aho respectively. Default IMGT"
+        },
+        {
+            "Parameter": "--restrict, -r {ig,tr,heavy,light,H,K,L,A,B} [{ig,tr,heavy,light,H,K,L,A,B} ...]",
+            "Description": "Restrict ANARCI to only recognise certain types of receptor chains."
+        },
+        {
+            "Parameter": "--csv",
+            "Description": "Write the output in csv format. Outfile must be specified. A csv file is written for each chain type <outfile>_<chain_type>.csv. Kappa and lambda are considered together."
+        },
+        {
+            "Parameter": "--outfile_hits, -ht HITFILE",
+            "Description": "Output file for domain hit tables for each sequence. Otherwise not output."
+        },
+        {
+            "Parameter": "--hmmerpath, -hp HMMERPATH",
+            "Description": "The path to the directory containing hmmer programs. (including hmmscan)"
+        },
+        {
+            "Parameter": "--ncpu, -p NCPU",
+            "Description": "Number of parallel processes to use. Default is 1."
+        },
+        {
+            "Parameter": "--assign_germline",
+            "Description": "Assign the v and j germlines to the sequence. The most sequence identical germline is assigned."
+        },
+        {
+            "Parameter": "--use_species {human,mouse,rat,rabbit,rhesus,pig,alpaca,cow}",
+            "Description": "Use a specific species in the germline assignment."
+        },
+        {
+            "Parameter": "--bit_score_threshold BIT_SCORE_THRESHOLD",
+            "Description": "Change the bit score threshold used to confirm an alignment should be used."
+        }
+    ]
+}

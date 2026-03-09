@@ -1,0 +1,72 @@
+{
+    "Command": [
+        {
+            "Parameter": "{process-scans,replicate-filter,align-samples,blank-filter,sample-filter,remove-samples,mv-sample-filter,merge-peaklists,get-peaklists,get-average-peaklist,hdf5-pm-to-txt,hdf5-pls-to-txt,create-sample-list,unzip,licenses}",
+            "Description": "positional arguments"
+        },
+        {
+            "Parameter": "process-scans",
+            "Description": "Process scans and/or stitch SIM windows."
+        },
+        {
+            "Parameter": "replicate-filter",
+            "Description": "Filter irreproducible peaks from technical replicate peaklists."
+        },
+        {
+            "Parameter": "align-samples",
+            "Description": "Align peaklists across samples."
+        },
+        {
+            "Parameter": "blank-filter",
+            "Description": "Filter peaks across samples that are present in the blank samples."
+        },
+        {
+            "Parameter": "sample-filter",
+            "Description": "Filter peaks based on certain reproducibility and sample class criteria."
+        },
+        {
+            "Parameter": "remove-samples",
+            "Description": "Remove sample(s) from a peak matrix object or list of peaklist objects."
+        },
+        {
+            "Parameter": "mv-sample-filter",
+            "Description": "Filter samples based on the percentage of missing values."
+        },
+        {
+            "Parameter": "merge-peaklists",
+            "Description": "Merge peaklists from multiple lists of peaklist or peak matrix objects."
+        },
+        {
+            "Parameter": "get-peaklists",
+            "Description": "Get peaklists from a peak matrix object."
+        },
+        {
+            "Parameter": "get-average-peaklist",
+            "Description": "Get an average peaklist from a peak matrix object."
+        },
+        {
+            "Parameter": "hdf5-pm-to-txt",
+            "Description": "Write HDF5 output (peak matrix) to text format."
+        },
+        {
+            "Parameter": "hdf5-pls-to-txt",
+            "Description": "Write HDF5 output (peak lists) to text format."
+        },
+        {
+            "Parameter": "create-sample-list",
+            "Description": "Create a sample list from a peak matrix object or list of peaklist objects."
+        },
+        {
+            "Parameter": "unzip",
+            "Description": "Extract files from zip file"
+        },
+        {
+            "Parameter": "licenses",
+            "Description": "Show licenses DIMSpy and RawFileReader"
+        },
+        {
+            "Parameter": "-h, --help",
+            "Description": "show this help message and exit"
+        }
+    ]
+}

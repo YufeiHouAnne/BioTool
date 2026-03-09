@@ -1,0 +1,24 @@
+{
+    "Command": [
+        {
+            "Parameter": "-h",
+            "Description": "show this help message and exit"
+        },
+        {
+            "Parameter": "--version",
+            "Description": "show program's version number and exit"
+        },
+        {
+            "Parameter": "-v",
+            "Description": "show program's version number and exit"
+        },
+        {
+            "Parameter": "haploid",
+            "Description": "Detect SVs from the alignment of an haploid query assembly to a reference assembly"
+        },
+        {
+            "Parameter": "diploid",
+            "Description": "Detect SVs from the alignment of a diploid query assembly to a reference assembly"
+        }
+    ]
+}

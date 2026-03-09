@@ -1,0 +1,16 @@
+{
+    "Command": [
+        {
+            "Parameter": "predict",
+            "Description": "Predict the completeness and contamination of genome bins in a folder."
+        },
+        {
+            "Parameter": "testrun",
+            "Description": "Runs Checkm2 on internal test genomes to ensure it runs without errors."
+        },
+        {
+            "Parameter": "database",
+            "Description": "Download and set up required CheckM2 DIAMOND database for annotation"
+        }
+    ]
+}

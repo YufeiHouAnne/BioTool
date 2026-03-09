@@ -1,0 +1,48 @@
+{
+    "Command": [
+        {
+            "Parameter": "-h, --help",
+            "Description": "show this help message and exit"
+        },
+        {
+            "Parameter": "-i INFILE [INFILE ...], --infile INFILE [INFILE ...]",
+            "Description": "FASTA or FASTQ input files."
+        },
+        {
+            "Parameter": "-o OUTDIR, --outputPath OUTDIR",
+            "Description": "Path to blast output"
+        },
+        {
+            "Parameter": "-tmp TMP_DIR, --tmp_dir TMP_DIR",
+            "Description": "Temporary directory for storage of the results from the external software."
+        },
+        {
+            "Parameter": "-mp METHOD_PATH, --methodPath METHOD_PATH",
+            "Description": "Path to method to use (kma or blastn)"
+        },
+        {
+            "Parameter": "-p DB_PATH, --databasePath DB_PATH",
+            "Description": "Path to the databases"
+        },
+        {
+            "Parameter": "-d DATABASES, --databases DATABASES",
+            "Description": "Databases chosen to search in - if non is specified all is used"
+        },
+        {
+            "Parameter": "-l MIN_COV, --mincov MIN_COV",
+            "Description": "Minimum coverage"
+        },
+        {
+            "Parameter": "-t THRESHOLD, --threshold THRESHOLD",
+            "Description": "Minimum threshold for identity"
+        },
+        {
+            "Parameter": "-x, --extented_output",
+            "Description": "Give extented output with allignment files, template and query hits in fasta and a tab seperated file with gene profile results"
+        },
+        {
+            "Parameter": "-q, --quiet",
+            "Description": ""
+        }
+    ]
+}

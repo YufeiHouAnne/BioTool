@@ -1,0 +1,92 @@
+{
+    "Command": [
+        {
+            "Parameter": "--input",
+            "Description": "Comma seperated queries or input file [required] (TEXT)"
+        },
+        {
+            "Parameter": "--output",
+            "Description": "Output directory (PATH)"
+        },
+        {
+            "Parameter": "--threads",
+            "Description": "Number of threads to use [default: 1] (INTEGER)"
+        },
+        {
+            "Parameter": "--taxon,--tax/--accession,--acc",
+            "Description": "Whether queries are taxa (taxids or names), or assembly accessions [default: taxon]"
+        },
+        {
+            "Parameter": "--reference",
+            "Description": "Limit to reference genomes if available"
+        },
+        {
+            "Parameter": "--level",
+            "Description": "Comma seperated list of assembly levels to search for [default: complete,chromosome,scaffold,contig] (TEXT)"
+        },
+        {
+            "Parameter": "--best/--all",
+            "Description": "Iterate over assembly levels until genomes are found (at best level), or search all levels at once"
+        },
+        {
+            "Parameter": "--summary",
+            "Description": "Download only summary tables or all files"
+        },
+        {
+            "Parameter": "--rank",
+            "Description": "Select genomes at taxonomic rank (superkingdom|phylum|class|order|family|genus|species)"
+        },
+        {
+            "Parameter": "--nrank",
+            "Description": "Number of genomes per taxonomic rank (INTEGER)"
+        },
+        {
+            "Parameter": "--taxonkit",
+            "Description": "Define path to taxonkit data-dir (PATH)"
+        },
+        {
+            "Parameter": "--print-versions",
+            "Description": "Print all tool versions at workflow end"
+        },
+        {
+            "Parameter": "--api-key",
+            "Description": "NCBI api-key (TEXT)"
+        },
+        {
+            "Parameter": "--limit",
+            "Description": "Limit number of genomes per query (TEXT)"
+        },
+        {
+            "Parameter": "--compressed",
+            "Description": "Download compressed files [default: True]"
+        },
+        {
+            "Parameter": "--source",
+            "Description": "Download from refseq or genbank, or both [default: all] (refseq|genbank|all)"
+        },
+        {
+            "Parameter": "--include",
+            "Description": "Comma seperated files to download : genome,rna,protein,cds,gff3,gtf,gbff,seq-report [default: genome] (TEXT)"
+        },
+        {
+            "Parameter": "--annotated",
+            "Description": "Limit to annotated genomes only"
+        },
+        {
+            "Parameter": "--atypical",
+            "Description": "Include atypical genomes"
+        },
+        {
+            "Parameter": "--mag",
+            "Description": "Exclude, include or limit to metagenome assembled genomes [default: all] (exclude|all|only)"
+        },
+        {
+            "Parameter": "--help",
+            "Description": "Show this message and exit."
+        },
+        {
+            "Parameter": "--version",
+            "Description": "Show the version and exit."
+        }
+    ]
+}

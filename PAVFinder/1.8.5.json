@@ -1,0 +1,28 @@
+{
+    "Command": [
+        {
+            "Parameter": "<type>",
+            "Description": "Type of analysis to perform. Can be 'genome', 'fusion', or 'splice'."
+        },
+        {
+            "Parameter": "genome",
+            "Description": "Find structural variants from genome assembly."
+        },
+        {
+            "Parameter": "fusion",
+            "Description": "Find gene fusions, indels, PTDs, ITDs from transcriptome assembly."
+        },
+        {
+            "Parameter": "splice",
+            "Description": "Find novel splice variants and report transcript/exon mappings from transcriptome assembly."
+        },
+        {
+            "Parameter": "-h",
+            "Description": "Show help message."
+        },
+        {
+            "Parameter": "--help",
+            "Description": "Show help message."
+        }
+    ]
+}

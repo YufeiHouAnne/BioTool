@@ -1,0 +1,28 @@
+{
+    "Command": [
+        {
+            "Parameter": "detect",
+            "Description": "Detect nucleotide modifications from nanopore signal data"
+        },
+        {
+            "Parameter": "simulate",
+            "Description": "Simulate with different percentage of modifications"
+        },
+        {
+            "Parameter": "simulat2",
+            "Description": "Simulate with different percentage of modifications"
+        },
+        {
+            "Parameter": "DownSampling",
+            "Description": "Simulate with DownSampling from a folder"
+        },
+        {
+            "Parameter": "Annotate",
+            "Description": "Annotate a known sequence using each fast5"
+        },
+        {
+            "Parameter": "-h, --help",
+            "Description": "show this help message and exit"
+        }
+    ]
+}

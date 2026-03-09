@@ -1,0 +1,32 @@
+{
+    "Command": [
+        {
+            "Parameter": "-h [[true|false]], --help[[=true|false]]",
+            "Description": "Display the help message. [Default: false]."
+        },
+        {
+            "Parameter": "--async-io[[=true|false]]",
+            "Description": "Use asynchronous I/O where possible, e.g. for SAM and BAM files. [Default: false]."
+        },
+        {
+            "Parameter": "--version[[=true|false]]",
+            "Description": "Display the version number for this tool. [Default: false]."
+        },
+        {
+            "Parameter": "--compression=Int",
+            "Description": "Default GZIP compression level, BAM compression level. [Default: 5]."
+        },
+        {
+            "Parameter": "--tmp-dir=DirPath",
+            "Description": "Directory to use for temporary files. [Default: /tmp]."
+        },
+        {
+            "Parameter": "--log-level=LogLevel",
+            "Description": "Minimum severity log-level to emit. [Default: Info]. Options: Debug, Info, Warning, Error, Fatal."
+        },
+        {
+            "Parameter": "--sam-validation-stringency=ValidationStringency",
+            "Description": "Validation stringency for SAM/BAM reading. [Default: SILENT]. Options: STRICT, LENIENT, SILENT."
+        }
+    ]
+}

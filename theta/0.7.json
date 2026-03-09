@@ -1,0 +1,144 @@
+{
+    "Command": [
+        {
+            "Parameter": "QUERY_FILE",
+            "Description": "Interval file"
+        },
+        {
+            "Parameter": "-h",
+            "Description": "show this help message and exit"
+        },
+        {
+            "Parameter": "--help",
+            "Description": "show this help message and exit"
+        },
+        {
+            "Parameter": "--TUMOR_FILE",
+            "Description": "File containing allelic counts for tumor sample SNPs."
+        },
+        {
+            "Parameter": "--NORMAL_FILE",
+            "Description": "File containing allelic counts for normal samlpe SNPs."
+        },
+        {
+            "Parameter": "-n",
+            "Description": "Number of subpopulations"
+        },
+        {
+            "Parameter": "--N",
+            "Description": "Number of subpopulations"
+        },
+        {
+            "Parameter": "-k",
+            "Description": "The maximum value allowed for entries in C"
+        },
+        {
+            "Parameter": "--MAX_K",
+            "Description": "The maximum value allowed for entries in C"
+        },
+        {
+            "Parameter": "-t",
+            "Description": "Expected number of copies in normal genome"
+        },
+        {
+            "Parameter": "--TAU",
+            "Description": "Expected number of copies in normal genome"
+        },
+        {
+            "Parameter": "-d",
+            "Description": "Directory where result file is written to"
+        },
+        {
+            "Parameter": "--DIR",
+            "Description": "Directory where result file is written to"
+        },
+        {
+            "Parameter": "-p",
+            "Description": "Prefix for output files created. By default, it will be the beginning of the input file name (i.e.if input filename were example.input, output filed would be example.output and example.withbounds)"
+        },
+        {
+            "Parameter": "--OUTPUT_PREFIX",
+            "Description": "Prefix for output files created. By default, it will be the beginning of the input file name (i.e.if input filename were example.input, output filed would be example.output and example.withbounds)"
+        },
+        {
+            "Parameter": "-m",
+            "Description": "The maximum fraction to consider for normal. Only enforced for n=2"
+        },
+        {
+            "Parameter": "--MAX_NORMAL",
+            "Description": "The maximum fraction to consider for normal. Only enforced for n=2"
+        },
+        {
+            "Parameter": "--NUM_PROCESSES",
+            "Description": "The number of processes to be used"
+        },
+        {
+            "Parameter": "--NUM_INTERVALS",
+            "Description": "The maximum number of intervals used by automatic interval selection."
+        },
+        {
+            "Parameter": "--BOUND_HEURISTIC",
+            "Description": ""
+        },
+        {
+            "Parameter": "--NORMAL_BOUND_HEURISTIC",
+            "Description": ""
+        },
+        {
+            "Parameter": "--HEURISTIC_LB",
+            "Description": ""
+        },
+        {
+            "Parameter": "--HEURISTIC_UB",
+            "Description": ""
+        },
+        {
+            "Parameter": "--BOUNDS_ONLY",
+            "Description": ""
+        },
+        {
+            "Parameter": "--NO_MULTI_EVENT",
+            "Description": ""
+        },
+        {
+            "Parameter": "--RESULTS",
+            "Description": ""
+        },
+        {
+            "Parameter": "--FORCE",
+            "Description": ""
+        },
+        {
+            "Parameter": "--GET_VALUES",
+            "Description": ""
+        },
+        {
+            "Parameter": "--NO_INTERVAL_SELECTION",
+            "Description": ""
+        },
+        {
+            "Parameter": "--READ_DEPTH_FILE",
+            "Description": ""
+        },
+        {
+            "Parameter": "--GRAPH_FORMAT",
+            "Description": "Options are .pdf, .jpg, .png, .eps"
+        },
+        {
+            "Parameter": "--BAF",
+            "Description": "Option to run the BAF model."
+        },
+        {
+            "Parameter": "--RATIO_DEV",
+            "Description": "The deviation away from 1.0 that a ratio must be to be considered a potential copy number aberration."
+        },
+        {
+            "Parameter": "--MIN_FRAC",
+            "Description": "The minimum fraction of the genome that must have a potential copy number aberration to be a valid sample for THetA analysis."
+        },
+        {
+            "Parameter": "--NO_CLUSTERING",
+            "Description": "Option to run THetA without clustering."
+        }
+    ]
+}

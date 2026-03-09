@@ -1,0 +1,76 @@
+{
+    "Command": [
+        {
+            "Parameter": "--fasta",
+            "Description": "FASTA file (required)"
+        },
+        {
+            "Parameter": "--dir",
+            "Description": "Target directory TGTDIR (required)"
+        },
+        {
+            "Parameter": "--cpu",
+            "Description": "Number of CPUs available on your machine. Calls to locarna and RNAfold will be distributed equally on those CPUs. (default: 1) (optional)"
+        },
+        {
+            "Parameter": "--dponly",
+            "Description": "Stop after dotplots are created. This option is useful if calculation of pairwise alignments will be distributed among different machines. (optional)"
+        },
+        {
+            "Parameter": "--dpdir",
+            "Description": "Directory of dotplots. Use this option in case you distribute the calculation of pairwise alignments among different machines using --start and --end options. (optional)"
+        },
+        {
+            "Parameter": "--start",
+            "Description": "Start with pairwise alignment i. (optional)"
+        },
+        {
+            "Parameter": "--end",
+            "Description": "Stop with pairwise alignment j. (optional, except --start is specified)"
+        },
+        {
+            "Parameter": "--tree",
+            "Description": "Use this option after all pairwise alignments have been computed on different machines (options --start, --end) in order to generate the hierarchical cluster-tree. The pairwise alignments must be moved to one 'paligs' directory beforehand. (optional)"
+        },
+        {
+            "Parameter": "--malig",
+            "Description": "Final cluster-tree is traversed and multiple alignment for each internal node is computed progressively, default: no (optional)"
+        },
+        {
+            "Parameter": "--rnasoup",
+            "Description": "Starts RNAsoup immediatly after computing the pairwise alignments and the hierarchical tree. Results are written to the subfold 'rnasoup'. Activates the --malig option. (optional)"
+        },
+        {
+            "Parameter": "--rnasoup-only",
+            "Description": "Starts just RNAsoup on an existing RNAclust directory. Activates --malig if there are no multiple alignments available. Writes RNAsoup output to a subfolder called 'rnasoup'. (optional)"
+        },
+        {
+            "Parameter": "--addSequence",
+            "Description": "Appends the sequences in the fasta file to an existing cluster tree. The folder containing the existing tree is defined by --dir. A subfolder, named 'additionalSeqs', containing the new tree and additional files will be created there. This function is still experimental, not all combinations of parameter will work. (optional)"
+        },
+        {
+            "Parameter": "--locarna-opts",
+            "Description": "Options passed directly to locarna (must be given as one string) (optional)"
+        },
+        {
+            "Parameter": "--mlocarna-opts",
+            "Description": "Options passed directly to mlocarna (must be given as one string). mlocarna is used if multiple alignments for the internal nodes will be calculated (see --malig). (optional)"
+        },
+        {
+            "Parameter": "--help",
+            "Description": "brief help message (optional)"
+        },
+        {
+            "Parameter": "--man",
+            "Description": "full documentation (optional)"
+        },
+        {
+            "Parameter": "--version",
+            "Description": "print version"
+        },
+        {
+            "Parameter": "--localbin",
+            "Description": "Use the rnaclust, rnasoup and pgma binaries from a local installation instead of the global one."
+        }
+    ]
+}

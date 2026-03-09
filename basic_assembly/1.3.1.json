@@ -1,0 +1,52 @@
+{
+    "Command": [
+        {
+            "Parameter": "-h, --help",
+            "Description": "show this help message and exit"
+        },
+        {
+            "Parameter": "-i TYPE",
+            "Description": "BCR or TCR (default: BCR)"
+        },
+        {
+            "Parameter": "-p NUM_THREADS",
+            "Description": "Launch p > 2 threads that will run on separate processors/cores (default: 2)"
+        },
+        {
+            "Parameter": "-n NAME",
+            "Description": "Name of output file (default: result)"
+        },
+        {
+            "Parameter": "-SE FASTQ",
+            "Description": "Single end FASTQ file. (example: se.fastq)"
+        },
+        {
+            "Parameter": "-PE_1 LEFT",
+            "Description": "Paired end (left) FASTQ file. -PE_2 is required and pairs must match order. (example: pe_1.fastq)"
+        },
+        {
+            "Parameter": "-PE_2 RIGHT",
+            "Description": "Paired end (right) FASTQ files. (example: pe_2.fastq)"
+        },
+        {
+            "Parameter": "-g GENOME",
+            "Description": "human or mouse (default: human)"
+        },
+        {
+            "Parameter": "-b BOWTIE",
+            "Description": "Absolute path to directory that contains the bowtie2 executable"
+        },
+        {
+            "Parameter": "-o OUTPUT_LOCATION",
+            "Description": "Output dir (default: none -- current working directory)"
+        },
+        {
+            "Parameter": "-v",
+            "Description": "Turns on verbosity (more details)"
+        },
+        {
+            "Parameter": "--version",
+            "Description": "show program's version number and exit"
+        }
+    ]
+}

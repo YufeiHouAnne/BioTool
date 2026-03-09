@@ -1,0 +1,20 @@
+{
+    "Command": [
+        {
+            "Parameter": "pseudoindex",
+            "Description": "builds a k-mer-based index"
+        },
+        {
+            "Parameter": "pseudomap",
+            "Description": "map reads using a k-mer-based index"
+        },
+        {
+            "Parameter": "quasiindex",
+            "Description": "builds a suffix array-based (SA) index"
+        },
+        {
+            "Parameter": "quasimap",
+            "Description": "map reads using the SA-based index"
+        }
+    ]
+}

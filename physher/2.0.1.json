@@ -1,0 +1,16 @@
+{
+    "Command": [
+        {
+            "Parameter": "input-file-name",
+            "Description": "JSON configuration file"
+        },
+        {
+            "Parameter": "--help",
+            "Description": "show this help message and exit"
+        },
+        {
+            "Parameter": "--seed",
+            "Description": "SEED  initialize seed"
+        }
+    ]
+}

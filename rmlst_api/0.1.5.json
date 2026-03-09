@@ -1,0 +1,24 @@
+{
+    "Command": [
+        {
+            "Parameter": "ASSEMBLY_FILE",
+            "Description": "bacterial assembly file"
+        },
+        {
+            "Parameter": "--sample",
+            "Description": "sample name used in tab output"
+        },
+        {
+            "Parameter": "--output-tab",
+            "Description": "rMLST tab output file"
+        },
+        {
+            "Parameter": "--output-json",
+            "Description": "rMLST json output file"
+        },
+        {
+            "Parameter": "--help",
+            "Description": "Show this message and exit."
+        }
+    ]
+}

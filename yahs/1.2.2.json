@@ -1,0 +1,68 @@
+{
+    "Command": [
+        {
+            "Parameter": "-a",
+            "Description": "AGP file (for rescaffolding) [none]"
+        },
+        {
+            "Parameter": "-r",
+            "Description": "list of resolutions in ascending order [automate]"
+        },
+        {
+            "Parameter": "-R",
+            "Description": "rounds to run at each resoultion level [1]"
+        },
+        {
+            "Parameter": "-e",
+            "Description": "restriction enzyme cutting sites [none]"
+        },
+        {
+            "Parameter": "-l",
+            "Description": "minimum length of a contig to scaffold [0]"
+        },
+        {
+            "Parameter": "-q",
+            "Description": "minimum mapping quality [10]"
+        },
+        {
+            "Parameter": "--no-contig-ec",
+            "Description": "do not do contig error correction"
+        },
+        {
+            "Parameter": "--no-scaffold-ec",
+            "Description": "do not do scaffold error correction"
+        },
+        {
+            "Parameter": "--no-mem-check",
+            "Description": "do not do memory check at runtime"
+        },
+        {
+            "Parameter": "--file-type",
+            "Description": "input file type BED|BAM|PA5|BIN, file name extension is ignored if set"
+        },
+        {
+            "Parameter": "--read-length",
+            "Description": "read length (required for PA5 format input) [150]"
+        },
+        {
+            "Parameter": "--telo-motif",
+            "Description": "telomeric sequence motif"
+        },
+        {
+            "Parameter": "-o",
+            "Description": "prefix of output files [yahs.out]"
+        },
+        {
+            "Parameter": "-v",
+            "Description": "verbose level [0]"
+        },
+        {
+            "Parameter": "-?",
+            "Description": "print long help with extra option list"
+        },
+        {
+            "Parameter": "--version",
+            "Description": "show version number"
+        }
+    ]
+}

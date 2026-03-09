@@ -1,0 +1,32 @@
+{
+    "Command": [
+        {
+            "Parameter": "--fastafile",
+            "Description": "FASTA file containing exactly one (1) reference sequence. All positions in the SNP report must correspond to one position in this sequence. DEFAULT: .fa/.fasta file in the working directory."
+        },
+        {
+            "Parameter": "--gtffile",
+            "Description": "tab-delimited Gene Transfer Format file containing non-redundant records for all \"CDS\" elements (i.e., open reading frames, or ORFs) present in the SNP report(s). DEFAULT: .gtf file in the working directory."
+        },
+        {
+            "Parameter": "--snpreport",
+            "Description": "CLC, Geneious, or VCF file containing SNP data with respect to positions in the provided reference sequence (FASTA). If VCF, the exact format must be specified (see documentation). DEFAULT: .txt or .vcf file(s) in the working directory."
+        },
+        {
+            "Parameter": "--vcfformat",
+            "Description": "(REQUIRED IF VCF): format ID of the VCF file (see documentation). Format 4 is the only option which provides support for concurrent analysis of multiple samples."
+        },
+        {
+            "Parameter": "--minfreq",
+            "Description": "minimum SNP frequency to consider when calculating diversity measures; useful if SNPs below a certain frequency are likely to be errors. DEFAULT: 0"
+        },
+        {
+            "Parameter": "--workdir",
+            "Description": "(OPTIONAL): user-specified working directory name. DEFAULT: current working directory."
+        },
+        {
+            "Parameter": "--outdir",
+            "Description": "(OPTIONAL): user-specified output directory name. Unless a full path, is given, the directory will be created in the working directory. DEFAULT: SNPGenie_Results (in working directory)."
+        }
+    ]
+}

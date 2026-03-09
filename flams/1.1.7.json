@@ -1,0 +1,76 @@
+{
+    "Command": [
+        {
+            "Parameter": "-h",
+            "Description": "show this help message and exit"
+        },
+        {
+            "Parameter": "--help",
+            "Description": "show this help message and exit"
+        },
+        {
+            "Parameter": "--in",
+            "Description": "Path to input .fasta file."
+        },
+        {
+            "Parameter": "--id",
+            "Description": "UniProt ID of input protein."
+        },
+        {
+            "Parameter": "--batch",
+            "Description": "Path to tab seperated input file for batch processing (1st column UniProt ID, 2nd column position). One query (UniProtID + position) per line."
+        },
+        {
+            "Parameter": "-p",
+            "Description": "Position in input protein that will be searched for conserved modifications."
+        },
+        {
+            "Parameter": "--pos",
+            "Description": "Position in input protein that will be searched for conserved modifications."
+        },
+        {
+            "Parameter": "--range",
+            "Description": "Allowed error range for position. [default: 0]"
+        },
+        {
+            "Parameter": "-o",
+            "Description": "Path to output .tsv file. [default: out.tsv] If FLAMS is run with --batch, the specified -o/--output is used as preposition, followed by '_$UniProtID_$position.tsv'. [default: '']"
+        },
+        {
+            "Parameter": "--output",
+            "Description": "Path to output .tsv file. [default: out.tsv] If FLAMS is run with --batch, the specified -o/--output is used as preposition, followed by '_$UniProtID_$position.tsv'. [default: '']"
+        },
+        {
+            "Parameter": "-d",
+            "Description": "Path to directory where intermediate files should be saved. [default: $PWD/data]"
+        },
+        {
+            "Parameter": "--data_dir",
+            "Description": "Path to directory where intermediate files should be saved. [default: $PWD/data]"
+        },
+        {
+            "Parameter": "-t",
+            "Description": "Number of threads to run BLAST with. [default: 1]"
+        },
+        {
+            "Parameter": "--num_threads",
+            "Description": "Number of threads to run BLAST with. [default: 1]"
+        },
+        {
+            "Parameter": "-e",
+            "Description": "Desired E-value of BLAST run. [default: 0.01]"
+        },
+        {
+            "Parameter": "--evalue",
+            "Description": "Desired E-value of BLAST run. [default: 0.01]"
+        },
+        {
+            "Parameter": "-m",
+            "Description": "Space-seperated list of modifications (all lower case) to search for at the given position. Possible values are any (combinations) of the CPLM, dbPTM and SCOP3P modifications. We also provide aggregated combinations for each amino acid (AA-All), and the CPLM combinations. For a full list of all supported PTMs, and how they are named, see the Supported PTM types section of the README. In general, PTMs are written all lowercase, and spaces within a PTM name are replaced by underscores. [default: K-All]"
+        },
+        {
+            "Parameter": "--modification",
+            "Description": "Space-seperated list of modifications (all lower case) to search for at the given position. Possible values are any (combinations) of the CPLM, dbPTM and SCOP3P modifications. We also provide aggregated combinations for each amino acid (AA-All), and the CPLM combinations. For a full list of all supported PTMs, and how they are named, see the Supported PTM types section of the README. In general, PTMs are written all lowercase, and spaces within a PTM name are replaced by underscores. [default: K-All]"
+        }
+    ]
+}

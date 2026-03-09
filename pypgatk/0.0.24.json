@@ -1,0 +1,68 @@
+{
+    "Command": [
+        {
+            "Parameter": "--version",
+            "Description": "Show the version and exit."
+        },
+        {
+            "Parameter": "-h, --help",
+            "Description": "Show this message and exit."
+        },
+        {
+            "Parameter": "blast_get_position",
+            "Description": "Blast peptide and refence protein database to find variation sites."
+        },
+        {
+            "Parameter": "cbioportal-downloader",
+            "Description": "Command to download the the cbioportal studies"
+        },
+        {
+            "Parameter": "cbioportal-to-proteindb",
+            "Description": "Command to translate cbioportal mutation data into proteindb"
+        },
+        {
+            "Parameter": "cosmic-downloader",
+            "Description": "Command to download the cosmic mutation database"
+        },
+        {
+            "Parameter": "cosmic-to-proteindb",
+            "Description": "Command to translate Cosmic mutation data into proteindb"
+        },
+        {
+            "Parameter": "dnaseq-to-proteindb",
+            "Description": "Generate peptides based on DNA sequences"
+        },
+        {
+            "Parameter": "ensembl-check",
+            "Description": "Command to check ensembl database for stop codons, gaps"
+        },
+        {
+            "Parameter": "ensembl-downloader",
+            "Description": "Command to download the ensembl information"
+        },
+        {
+            "Parameter": "generate-decoy",
+            "Description": "Create decoy protein sequences using multiple methods DecoyPYrat, Reverse/Shuffled Proteins."
+        },
+        {
+            "Parameter": "mztab_class_fdr",
+            "Description": "Extract psms from mzTab for global-fdr and class- fdr filtering"
+        },
+        {
+            "Parameter": "peptide-class-fdr",
+            "Description": "Command to compute the Peptide class FDR"
+        },
+        {
+            "Parameter": "threeframe-translation",
+            "Description": "Command to perform 3'frame translation"
+        },
+        {
+            "Parameter": "validate_peptides",
+            "Description": "Command to inspect MS2 spectra of single- subsitution peptide identifications"
+        },
+        {
+            "Parameter": "vcf-to-proteindb",
+            "Description": "Generate peptides based on DNA variants VCF files"
+        }
+    ]
+}

@@ -1,0 +1,172 @@
+{
+    "Command": [
+        {
+            "Parameter": "-o",
+            "Description": "Output file"
+        },
+        {
+            "Parameter": "-t_db",
+            "Description": "Template DB"
+        },
+        {
+            "Parameter": "-i",
+            "Description": "Input file name(s)"
+        },
+        {
+            "Parameter": "-ipe",
+            "Description": "Input paired end file name(s)"
+        },
+        {
+            "Parameter": "-int",
+            "Description": "Input interleaved file name(s)"
+        },
+        {
+            "Parameter": "-k",
+            "Description": "Kmersize"
+        },
+        {
+            "Parameter": "-e",
+            "Description": "evalue"
+        },
+        {
+            "Parameter": "-mem_mode",
+            "Description": "Use kmers to choose best template, and save memory"
+        },
+        {
+            "Parameter": "-ex_mode",
+            "Description": "Searh kmers exhaustively"
+        },
+        {
+            "Parameter": "-deCon",
+            "Description": "Remove contamination"
+        },
+        {
+            "Parameter": "-dense",
+            "Description": "Do not allow insertions in assembly"
+        },
+        {
+            "Parameter": "-ref_fsa",
+            "Description": "Consensus sequnce will have \"n\" instead of gaps"
+        },
+        {
+            "Parameter": "-matrix",
+            "Description": "Print assembly matrix"
+        },
+        {
+            "Parameter": "-a",
+            "Description": "Print all best mappings"
+        },
+        {
+            "Parameter": "-mp",
+            "Description": "Minimum phred score"
+        },
+        {
+            "Parameter": "-5p",
+            "Description": "Cut a constant number of nucleotides from the 5 prime."
+        },
+        {
+            "Parameter": "-Sparse",
+            "Description": "Only count kmers"
+        },
+        {
+            "Parameter": "-Mt1",
+            "Description": "Map only to \"num\" template."
+        },
+        {
+            "Parameter": "-ID",
+            "Description": "Minimum ID"
+        },
+        {
+            "Parameter": "-ss",
+            "Description": "Sparse sorting (q,c,d)"
+        },
+        {
+            "Parameter": "-pm",
+            "Description": "Pairing method (p,u,f)"
+        },
+        {
+            "Parameter": "-fpm",
+            "Description": "Fine Pairing method (p,u,f)"
+        },
+        {
+            "Parameter": "-apm",
+            "Description": "Sets both pm and fpm"
+        },
+        {
+            "Parameter": "-shm",
+            "Description": "Use shared DB made by kma_shm"
+        },
+        {
+            "Parameter": "-swap",
+            "Description": "Swap DB to disk"
+        },
+        {
+            "Parameter": "-1t1",
+            "Description": "Skip HMM"
+        },
+        {
+            "Parameter": "-ck",
+            "Description": "Count kmers instead of pseudo alignment"
+        },
+        {
+            "Parameter": "-ca",
+            "Description": "Make circular alignments"
+        },
+        {
+            "Parameter": "-boot",
+            "Description": "Bootstrap sequence"
+        },
+        {
+            "Parameter": "-bc",
+            "Description": "Base calls should be significantly overrepresented."
+        },
+        {
+            "Parameter": "-bc90",
+            "Description": "Base calls should be both significantly overrepresented, and have 90% agreement."
+        },
+        {
+            "Parameter": "-bcNano",
+            "Description": "Call bases at suspicious deletions, made for nanopore."
+        },
+        {
+            "Parameter": "-and",
+            "Description": "Both mrs and p_value thresholds has to reached to in order to report a template hit."
+        },
+        {
+            "Parameter": "-mrs",
+            "Description": "Minimum alignment score, normalized to alignment length"
+        },
+        {
+            "Parameter": "-reward",
+            "Description": "Score for match"
+        },
+        {
+            "Parameter": "-penalty",
+            "Description": "Penalty for mismatch"
+        },
+        {
+            "Parameter": "-gapopen",
+            "Description": "Penalty for gap opening"
+        },
+        {
+            "Parameter": "-gapextend",
+            "Description": "Penalty for gap extension"
+        },
+        {
+            "Parameter": "-per",
+            "Description": "Reward for pairing reads"
+        },
+        {
+            "Parameter": "-t",
+            "Description": "Number of threads"
+        },
+        {
+            "Parameter": "-v",
+            "Description": "Version"
+        },
+        {
+            "Parameter": "-h",
+            "Description": "Shows this help message"
+        }
+    ]
+}

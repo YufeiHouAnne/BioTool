@@ -1,0 +1,96 @@
+{
+    "Command": [
+        {
+            "Parameter": "-h",
+            "Description": "show this help message and exit"
+        },
+        {
+            "Parameter": "--help",
+            "Description": "show this help message and exit"
+        },
+        {
+            "Parameter": "--ilmn-in",
+            "Description": "Directory with Illumina input BAM files"
+        },
+        {
+            "Parameter": "--ont-in",
+            "Description": "Directory with ONT input BAM files"
+        },
+        {
+            "Parameter": "--ref-fasta",
+            "Description": "Reference FASTA file"
+        },
+        {
+            "Parameter": "--ref-bed",
+            "Description": "BED file with phage regions"
+        },
+        {
+            "Parameter": "--dir-working",
+            "Description": "Working directory"
+        },
+        {
+            "Parameter": "--output",
+            "Description": "Output directory"
+        },
+        {
+            "Parameter": "--output-html",
+            "Description": "Output report name"
+        },
+        {
+            "Parameter": "--use-mega",
+            "Description": "If set, MEGA is used for the construction of the phylogeny (instead of IQ-TREE)"
+        },
+        {
+            "Parameter": "--include-ref",
+            "Description": "If set, the reference genome is included in the phylogeny"
+        },
+        {
+            "Parameter": "--min-snp-af",
+            "Description": "Minimum allele frequency for variants"
+        },
+        {
+            "Parameter": "--min-snp-qual",
+            "Description": "Minimum SNP quality"
+        },
+        {
+            "Parameter": "--min-snp-depth",
+            "Description": "Minimum SNP depth"
+        },
+        {
+            "Parameter": "--min-snp-dist",
+            "Description": "Minimum distance between SNPs"
+        },
+        {
+            "Parameter": "--skip-gubbins",
+            "Description": "If set, gubbins is skipped"
+        },
+        {
+            "Parameter": "--min-global-depth",
+            "Description": "Minimum depth for all samples to include positions in SNP analysis"
+        },
+        {
+            "Parameter": "--min-mq-depth",
+            "Description": "MQ cutoff for samtools depth"
+        },
+        {
+            "Parameter": "--bcftools-filt-af1",
+            "Description": "If enabled, allele frequency filtering also considers the VAF value"
+        },
+        {
+            "Parameter": "--image-width",
+            "Description": "Image width"
+        },
+        {
+            "Parameter": "--image-height",
+            "Description": "Image height"
+        },
+        {
+            "Parameter": "--threads",
+            "Description": "THREADS"
+        },
+        {
+            "Parameter": "--version",
+            "Description": "Print version and exit"
+        }
+    ]
+}

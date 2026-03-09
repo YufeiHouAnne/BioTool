@@ -1,0 +1,16 @@
+{
+    "Command": [
+        {
+            "Parameter": "--help",
+            "Description": "Show this message and exit."
+        },
+        {
+            "Parameter": "fit",
+            "Description": "Fit PyClone-VI model to data."
+        },
+        {
+            "Parameter": "write-results-file",
+            "Description": "Write the results of a fitted model to file."
+        }
+    ]
+}

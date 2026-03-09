@@ -1,0 +1,104 @@
+{
+    "Command": [
+        {
+            "Parameter": "sequences",
+            "Description": "input file in FASTA/FASTQ format (can be compressed with gzip) containing sequences used for correction"
+        },
+        {
+            "Parameter": "-h, --help",
+            "Description": "show this help message and exit"
+        },
+        {
+            "Parameter": "-o OUTFILE, --outfile OUTFILE",
+            "Description": "output file (default: reads.corrected.fa)"
+        },
+        {
+            "Parameter": "--platform PLATFORM",
+            "Description": "sequencing platform: pb/ont (default: pb)"
+        },
+        {
+            "Parameter": "--split",
+            "Description": "split target sequences into chunks (recommend for FASTQ > 20G or FASTA > 10G) (default: False)"
+        },
+        {
+            "Parameter": "--split-size SPLIT_SIZE",
+            "Description": "split target sequences into chunks of desired size in lines, only valid when using --split (default: 1000000)"
+        },
+        {
+            "Parameter": "--scrub",
+            "Description": "scrub chimeric reads (default: False)"
+        },
+        {
+            "Parameter": "-u, --include-unpolished",
+            "Description": "output unpolished target sequences (default: False)"
+        },
+        {
+            "Parameter": "--base",
+            "Description": "perform base level alignment when computing read overlaps in the first iteration (default: False)"
+        },
+        {
+            "Parameter": "--min-identity MIN_IDENTITY",
+            "Description": "minimum identity used for filtering overlaps, only works combined with --base (default: 0.8)"
+        },
+        {
+            "Parameter": "--linear",
+            "Description": "perform linear based fragment correction rather than variation graph based fragment correction (default: False)"
+        },
+        {
+            "Parameter": "-d MIN_CONFIDENCE, --min-confidence MIN_CONFIDENCE",
+            "Description": "minimum confidence for keeping edges in the graph (default: 0.2)"
+        },
+        {
+            "Parameter": "-s MIN_SUPPORT, --min-support MIN_SUPPORT",
+            "Description": "minimum support for keeping edges in the graph (default: 0.2)"
+        },
+        {
+            "Parameter": "--min-ovlplen-cns MIN_OVLPLEN_CNS",
+            "Description": "minimum read overlap length in the consensus round (default: 1000)"
+        },
+        {
+            "Parameter": "--min-identity-cns MIN_IDENTITY_CNS",
+            "Description": "minimum sequence identity between read overlaps in the consensus round (default: 0.99)"
+        },
+        {
+            "Parameter": "-w WINDOW_LENGTH, --window-length WINDOW_LENGTH",
+            "Description": "size of window on which POA is performed (default: 500)"
+        },
+        {
+            "Parameter": "-q QUALITY_THRESHOLD, --quality-threshold QUALITY_THRESHOLD",
+            "Description": "threshold for average base quality of windows used in POA (default: 10.0)"
+        },
+        {
+            "Parameter": "-e ERROR_THRESHOLD, --error-threshold ERROR_THRESHOLD",
+            "Description": "maximum allowed error rate used for filtering overlaps (default: 0.3)"
+        },
+        {
+            "Parameter": "-t THREADS, --threads THREADS",
+            "Description": "number of threads (default: 1)"
+        },
+        {
+            "Parameter": "-m MATCH, --match MATCH",
+            "Description": "score for matching bases (default: 5)"
+        },
+        {
+            "Parameter": "-x MISMATCH, --mismatch MISMATCH",
+            "Description": "score for mismatching bases (default: -4)"
+        },
+        {
+            "Parameter": "-g GAP, --gap GAP",
+            "Description": "gap penalty (must be negative) (default: -8)"
+        },
+        {
+            "Parameter": "--cudaaligner-batches CUDAALIGNER_BATCHES",
+            "Description": "number of batches for CUDA accelerated alignment (default: 0)"
+        },
+        {
+            "Parameter": "-c CUDAPOA_BATCHES, --cudapoa-batches CUDAPOA_BATCHES",
+            "Description": "number of batches for CUDA accelerated polishing (default: 0)"
+        },
+        {
+            "Parameter": "-b, --cuda-banded-alignment",
+            "Description": "use banding approximation for polishing on GPU. Only applicable when -c is used. (default: False)"
+        }
+    ]
+}

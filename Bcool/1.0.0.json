@@ -1,0 +1,48 @@
+{
+    "Command": [
+        {
+            "Parameter": "-h, --help",
+            "Description": "show this help message and exit"
+        },
+        {
+            "Parameter": "-u SINGLE_READFILES",
+            "Description": "(MANDATORY) input fasta read files. Several read files must be concatenated"
+        },
+        {
+            "Parameter": "-o OUT_DIR",
+            "Description": "Path to store the results (Default = current directory)"
+        },
+        {
+            "Parameter": "-t NB_CORES",
+            "Description": "Number of cores used (Default = 1)"
+        },
+        {
+            "Parameter": "-k KSIZE",
+            "Description": "k-mer size (Default = AUTO)"
+        },
+        {
+            "Parameter": "-s MIN_COV",
+            "Description": "k-mers present strictly less than this number of times in the dataset will be discarded (Default = 2)"
+        },
+        {
+            "Parameter": "-S UNITIG_COVERAGE",
+            "Description": "Unitig Coverage for cleaning (Default = AUTO)"
+        },
+        {
+            "Parameter": "-m MISSMATCH_ALLOWED",
+            "Description": "(ADVANCED) Maximum number of corrected bases (Default = 10)"
+        },
+        {
+            "Parameter": "-i SUBSAMBLE_ANCHOR",
+            "Description": "(ADVANCED) index one out of i anchors to reduce memory consumption (Default = 1)"
+        },
+        {
+            "Parameter": "-n MAXIMUM_OCCURENCE",
+            "Description": "(ADVANCED) Maximum occurence of an anchor (Default = 1), better correction for repetitive genome but slower"
+        },
+        {
+            "Parameter": "-d DEBUG",
+            "Description": "(ADVANCED) Print command lines"
+        }
+    ]
+}

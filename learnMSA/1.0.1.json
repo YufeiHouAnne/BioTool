@@ -1,0 +1,32 @@
+{
+    "Command": [
+        {
+            "Parameter": "-h, --help",
+            "Description": "show this help message and exit"
+        },
+        {
+            "Parameter": "-i, --in_file INPUT_FILE",
+            "Description": "Input sequence file in fasta format."
+        },
+        {
+            "Parameter": "-o, --out_file OUTPUT_FILE",
+            "Description": "Filepath for the output alignment."
+        },
+        {
+            "Parameter": "-n, --num_runs NUM_RUNS",
+            "Description": "Number of trained models (default 1)."
+        },
+        {
+            "Parameter": "-s, --silent",
+            "Description": "Prevents output to stdout."
+        },
+        {
+            "Parameter": "-b, --batch BATCH_SIZE",
+            "Description": "Should be lowered if memory issues with the default settings occur. Default: Adaptive, depending on model length (128-512)."
+        },
+        {
+            "Parameter": "-d, --cuda_visible_devices CUDA_VISIBLE_DEVICES",
+            "Description": "Controls the GPU devices visible to learnMSA as a comma-separated list of device IDs. The value -1 forces learnMSA to run on CPU. Per default, learnMSA attempts to use all available GPUs."
+        }
+    ]
+}

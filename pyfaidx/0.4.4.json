@@ -1,0 +1,84 @@
+{
+    "Command": [
+        {
+            "Parameter": "fasta",
+            "Description": "FASTA file"
+        },
+        {
+            "Parameter": "regions",
+            "Description": "space separated regions of sequence to fetch e.g. chr1:1-1000"
+        },
+        {
+            "Parameter": "-h, --help",
+            "Description": "show this help message and exit"
+        },
+        {
+            "Parameter": "-b BED, --bed BED",
+            "Description": "bed file of regions"
+        },
+        {
+            "Parameter": "-o OUT, --out OUT",
+            "Description": "output file name (default: stdout)"
+        },
+        {
+            "Parameter": "-i {bed,chromsizes,nucleotide,transposed}, --transform {bed,chromsizes,nucleotide,transposed}",
+            "Description": "transform the requested regions into another format. default: None"
+        },
+        {
+            "Parameter": "-c, --complement",
+            "Description": "complement the sequence. default: False"
+        },
+        {
+            "Parameter": "-r, --reverse",
+            "Description": "reverse the sequence. default: False"
+        },
+        {
+            "Parameter": "-a SIZE_RANGE, --size-range SIZE_RANGE",
+            "Description": "selected sequences are in the size range [low, high]. example: 1,1000 default: None"
+        },
+        {
+            "Parameter": "-n, --no-names",
+            "Description": "omit sequence names from output. default: False"
+        },
+        {
+            "Parameter": "-f, --full-names",
+            "Description": "output full names including description. default: False"
+        },
+        {
+            "Parameter": "-x, --split-files",
+            "Description": "write each region to a separate file (names are derived from regions)"
+        },
+        {
+            "Parameter": "-l, --lazy",
+            "Description": "fill in --default-seq for missing ranges. default: False"
+        },
+        {
+            "Parameter": "-s DEFAULT_SEQ, --default-seq DEFAULT_SEQ",
+            "Description": "default base for missing positions and masking. default: N"
+        },
+        {
+            "Parameter": "-d DELIMITER, --delimiter DELIMITER",
+            "Description": "delimiter for splitting names to multiple values (duplicate names will be discarded). default: None"
+        },
+        {
+            "Parameter": "-g REGEX, --regex REGEX",
+            "Description": "selected sequences are those matching regular expression. default: .*"
+        },
+        {
+            "Parameter": "-v, --invert-match",
+            "Description": "selected sequences are those not matching 'regions' argument. default: False"
+        },
+        {
+            "Parameter": "-m, --mask-with-default-seq",
+            "Description": "mask the FASTA file using --default-seq default: False"
+        },
+        {
+            "Parameter": "-M, --mask-by-case",
+            "Description": "mask the FASTA file by changing to lowercase. default: False"
+        },
+        {
+            "Parameter": "--version",
+            "Description": "print pyfaidx version number"
+        }
+    ]
+}

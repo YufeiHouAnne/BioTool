@@ -1,0 +1,48 @@
+{
+    "Command": [
+        {
+            "Parameter": "-searchWL",
+            "Description": "Length of search window used to discover CRISPRs (range: 6-9). Default: 8"
+        },
+        {
+            "Parameter": "-minNR",
+            "Description": "Minimum number of repeats a CRISPR must contain. Default: 3"
+        },
+        {
+            "Parameter": "-minRL",
+            "Description": "Minimum length of the CRISPR repeats. Default: 23"
+        },
+        {
+            "Parameter": "-maxRL",
+            "Description": "Maximum length of the CRISPR repeats. Default: 47"
+        },
+        {
+            "Parameter": "-minSL",
+            "Description": "Minimum length of the CRISPR spacers. Default: 26"
+        },
+        {
+            "Parameter": "-maxSL",
+            "Description": "Maximum length of the CRISPR spacers. Default: 50"
+        },
+        {
+            "Parameter": "-gff",
+            "Description": "Output summary results in gff format containing only the positions of the CRISPR arrays. Default: false"
+        },
+        {
+            "Parameter": "-gffFull",
+            "Description": "Output detailed results in gff format containing positions of CRISPR arrays and all repeat units. Default: false"
+        },
+        {
+            "Parameter": "-spacers",
+            "Description": "Output a fasta formatted file containing the spacers. Default: false"
+        },
+        {
+            "Parameter": "-h --help",
+            "Description": "Output this handy help message"
+        },
+        {
+            "Parameter": "--version",
+            "Description": "Output version information"
+        }
+    ]
+}

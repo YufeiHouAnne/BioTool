@@ -1,0 +1,140 @@
+{
+    "Command": [
+        {
+            "Parameter": "-h",
+            "Description": "show this help message and exit"
+        },
+        {
+            "Parameter": "--help",
+            "Description": "show this help message and exit"
+        },
+        {
+            "Parameter": "-i",
+            "Description": "REQUIRED: interactions between fragment pairs are read from INTERSFILE"
+        },
+        {
+            "Parameter": "--interactions",
+            "Description": "REQUIRED: interactions between fragment pairs are read from INTERSFILE"
+        },
+        {
+            "Parameter": "-f",
+            "Description": "REQUIRED: midpoints (or start indices) of the fragments are read from FRAGSFILE"
+        },
+        {
+            "Parameter": "--fragments",
+            "Description": "REQUIRED: midpoints (or start indices) of the fragments are read from FRAGSFILE"
+        },
+        {
+            "Parameter": "-o",
+            "Description": "REQUIRED: where the output files will be written"
+        },
+        {
+            "Parameter": "--outdir",
+            "Description": "REQUIRED: where the output files will be written"
+        },
+        {
+            "Parameter": "-r",
+            "Description": "REQUIRED: If the files are fixed size, please supply the resolution of the dataset here; otherwise, please use a value of 0 if the data is not fixed size."
+        },
+        {
+            "Parameter": "--resolution",
+            "Description": "REQUIRED: If the files are fixed size, please supply the resolution of the dataset here; otherwise, please use a value of 0 if the data is not fixed size."
+        },
+        {
+            "Parameter": "-t",
+            "Description": "RECOMMENDED: biases calculated by ICE or KR norm for each locus are read from BIASFILE"
+        },
+        {
+            "Parameter": "--biases",
+            "Description": "RECOMMENDED: biases calculated by ICE or KR norm for each locus are read from BIASFILE"
+        },
+        {
+            "Parameter": "-p",
+            "Description": "OPTIONAL: number of spline passes to run Default is 1"
+        },
+        {
+            "Parameter": "--passes",
+            "Description": "OPTIONAL: number of spline passes to run Default is 1"
+        },
+        {
+            "Parameter": "-b",
+            "Description": "OPTIONAL: number of equal-occupancy (count) bins. Default is 100"
+        },
+        {
+            "Parameter": "--noOfBins",
+            "Description": "OPTIONAL: number of equal-occupancy (count) bins. Default is 100"
+        },
+        {
+            "Parameter": "-m",
+            "Description": "OPTIONAL: minimum number of hits per locus that has to exist to call it mappable. DEFAULT is 1."
+        },
+        {
+            "Parameter": "--mappabilityThres",
+            "Description": "OPTIONAL: minimum number of hits per locus that has to exist to call it mappable. DEFAULT is 1."
+        },
+        {
+            "Parameter": "-l",
+            "Description": "OPTIONAL: Name of the library that is analyzed to be used for name of file prefixes . DEFAULT is fithic"
+        },
+        {
+            "Parameter": "--lib",
+            "Description": "OPTIONAL: Name of the library that is analyzed to be used for name of file prefixes . DEFAULT is fithic"
+        },
+        {
+            "Parameter": "-U",
+            "Description": "OPTIONAL: upper bound on the intra-chromosomal distance range (unit: base pairs). DEFAULT no limit. STRONGLY suggested to have a limit for large genomes, such as human/mouse. ex. '1000000, 5000000, etc.'"
+        },
+        {
+            "Parameter": "--upperbound",
+            "Description": "OPTIONAL: upper bound on the intra-chromosomal distance range (unit: base pairs). DEFAULT no limit. STRONGLY suggested to have a limit for large genomes, such as human/mouse. ex. '1000000, 5000000, etc.'"
+        },
+        {
+            "Parameter": "-L",
+            "Description": "OPTIONAL: lower bound on the intra-chromosomal distance range (unit: base pairs). DEFAULT no limit. Suggested limit is 2x the resolution of the input files"
+        },
+        {
+            "Parameter": "--lowerbound",
+            "Description": "OPTIONAL: lower bound on the intra-chromosomal distance range (unit: base pairs). DEFAULT no limit. Suggested limit is 2x the resolution of the input files"
+        },
+        {
+            "Parameter": "-v",
+            "Description": "OPTIONAL: use this flag for generating plots. DEFAULT is False."
+        },
+        {
+            "Parameter": "--visual",
+            "Description": "OPTIONAL: use this flag for generating plots. DEFAULT is False."
+        },
+        {
+            "Parameter": "-x",
+            "Description": "OPTIONAL: use this flag to determine which chromosomal regions to study (intraOnly, interOnly, All) DEFAULT is intraOnly"
+        },
+        {
+            "Parameter": "--contactType",
+            "Description": "OPTIONAL: use this flag to determine which chromosomal regions to study (intraOnly, interOnly, All) DEFAULT is intraOnly"
+        },
+        {
+            "Parameter": "-tL",
+            "Description": "OPTIONAL: this flag is used to determine the lower bound of bias values to discard. DEFAULT is 0.5"
+        },
+        {
+            "Parameter": "--biasLowerBound",
+            "Description": "OPTIONAL: this flag is used to determine the lower bound of bias values to discard. DEFAULT is 0.5"
+        },
+        {
+            "Parameter": "-tU",
+            "Description": "OPTIONAL: this flag is used to determine the upper bound of bias values to discard. DEFAULT is 2"
+        },
+        {
+            "Parameter": "--biasUpperBound",
+            "Description": "OPTIONAL: this flag is used to determine the upper bound of bias values to discard. DEFAULT is 2"
+        },
+        {
+            "Parameter": "-V",
+            "Description": "Print version and exit"
+        },
+        {
+            "Parameter": "--version",
+            "Description": "Print version and exit"
+        }
+    ]
+}

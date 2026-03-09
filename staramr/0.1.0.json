@@ -1,0 +1,24 @@
+{
+    "Command": [
+        {
+            "Parameter": "search",
+            "Description": "Search for AMR genes"
+        },
+        {
+            "Parameter": "db",
+            "Description": "Download ResFinder/PointFinder databases"
+        },
+        {
+            "Parameter": "-h, --help",
+            "Description": "show this help message and exit"
+        },
+        {
+            "Parameter": "--verbose",
+            "Description": "Turn on verbose logging [False]."
+        },
+        {
+            "Parameter": "--version",
+            "Description": "Prints version information."
+        }
+    ]
+}

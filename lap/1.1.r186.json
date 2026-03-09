@@ -1,0 +1,68 @@
+{
+    "Command": [
+        {
+            "Parameter": "-i --input",
+            "Description": "filename for input reads separated by commas. Must enter a fasta OR fastq filename."
+        },
+        {
+            "Parameter": "-q --fastq",
+            "Description": "if set, input reads are fastq format (fasta by default)."
+        },
+        {
+            "Parameter": "-1 --1",
+            "Description": "Fastq filenames separated by commas that contain the first mates."
+        },
+        {
+            "Parameter": "-2 --2",
+            "Description": "Fastq filenames separated by commas that contain the second mates"
+        },
+        {
+            "Parameter": "-i --minins",
+            "Description": "Min insert sizes for mate pairs separated by commas."
+        },
+        {
+            "Parameter": "-x --maxins",
+            "Description": "Max insert sizes for mate pairs separated by commas."
+        },
+        {
+            "Parameter": "-o --orientations",
+            "Description": "Orientation of the mates."
+        },
+        {
+            "Parameter": "-b --bowtie2_index",
+            "Description": "name of bowtie index for the assembly."
+        },
+        {
+            "Parameter": "-p --threads",
+            "Description": "number of threads to use for bowtie."
+        },
+        {
+            "Parameter": "-a --assembly_fasta",
+            "Description": "name of the fasta file of the assembly. Used to calculate the length of the assembly."
+        },
+        {
+            "Parameter": "-s --input_sam_files",
+            "Description": "name of the SAM files for the corresponding reads."
+        },
+        {
+            "Parameter": "-S --output_sam_file",
+            "Description": "write bowtie SAM output to files starting with this prefix."
+        },
+        {
+            "Parameter": "-m --mu",
+            "Description": "average mate pair insert sizes."
+        },
+        {
+            "Parameter": "-t --sigma",
+            "Description": "standard deviation of mate pair insert sizes."
+        },
+        {
+            "Parameter": "-x --max_alignments",
+            "Description": "bowtie2 parameter to set the max number of alignments."
+        },
+        {
+            "Parameter": "-d --debug_level",
+            "Description": "determines how much debug output."
+        }
+    ]
+}

@@ -1,0 +1,100 @@
+{
+    "Command": [
+        {
+            "Parameter": "-h",
+            "Description": "show this help message and exit"
+        },
+        {
+            "Parameter": "--help",
+            "Description": "show this help message and exit"
+        },
+        {
+            "Parameter": "-t",
+            "Description": "number of threads for parallelization."
+        },
+        {
+            "Parameter": "--threads",
+            "Description": "number of threads for parallelization."
+        },
+        {
+            "Parameter": "--log_level",
+            "Description": "level of logging information (the lower, the less information will be printed to the output). Possible levels are: 0 (errors only), 1 (errors+warnings), 2 (errors+warnings+info), 3 (errors+warnings+info+debug)."
+        },
+        {
+            "Parameter": "-v",
+            "Description": "show program's version number and exit"
+        },
+        {
+            "Parameter": "--version",
+            "Description": "show program's version number and exit"
+        },
+        {
+            "Parameter": "--nwk",
+            "Description": "Input tree(s) in newick format (must be rooted)."
+        },
+        {
+            "Parameter": "-u",
+            "Description": "Number of unobserved trees. By default (-1) is estimated."
+        },
+        {
+            "Parameter": "--u",
+            "Description": "Number of unobserved trees. By default (-1) is estimated."
+        },
+        {
+            "Parameter": "--mu",
+            "Description": "Value to fix BDEI becoming-infectious rate mu. If not given, will be estimated."
+        },
+        {
+            "Parameter": "--la",
+            "Description": "Value to fix BDEI transmission rate lambda. If not given, will be estimated."
+        },
+        {
+            "Parameter": "--psi",
+            "Description": "Value to fix BDEI removal rate psi. If not given, will be estimated."
+        },
+        {
+            "Parameter": "-p",
+            "Description": "Value to fix BDEI sampling probability. If not given, will be estimated."
+        },
+        {
+            "Parameter": "--p",
+            "Description": "Value to fix BDEI sampling probability. If not given, will be estimated."
+        },
+        {
+            "Parameter": "--start",
+            "Description": "Starting values for parameter optimisation, should be 4 values in the following order: mu, lambda, psi, p. If not given, will be estimated."
+        },
+        {
+            "Parameter": "--upper_bounds",
+            "Description": "Upper bound on parameter values for parameter optimisation, should be in the following order: mu, lambda, psi, p. If not given, will be estimated."
+        },
+        {
+            "Parameter": "--pi_E",
+            "Description": "Frequency of E at time 0, should be between 0 and 1. If not given, will be estimated from the model parameters."
+        },
+        {
+            "Parameter": "--T",
+            "Description": "Total time between the tree roots and the end of the sampling period. If a positive value is given, the total time will be set to the maximum between this value and the maximal time between the start and the last sampled tip of all the trees. If a zero or negative value is given, the time will be tree-specific and estimated as the time between the root and the last sampled tip for each tree. In the latter case, one can additionally annotate each tree root with a feature 'T' (e.g. '(a:2,b:3):1[&&NHX:T=5];' is a tree with two tips, a and b, and the tree-specific time annotated to 5): then the tree-specific time will be set to the maximum between the annotated value and the time between the root and the last sampled tip of this tree."
+        },
+        {
+            "Parameter": "--u_policy",
+            "Description": "How to estimate the time for unobserved trees in case of tree-specific observed tree times. By default, the mean of tree-specific observed times is taken."
+        },
+        {
+            "Parameter": "-c",
+            "Description": "Number of repetitions for CI calculation (the higher, the more precise but also longer; a typical value is 100). If not specified, CIs will not be calculated."
+        },
+        {
+            "Parameter": "--CI_repetitions",
+            "Description": "Number of repetitions for CI calculation (the higher, the more precise but also longer; a typical value is 100). If not specified, CIs will not be calculated."
+        },
+        {
+            "Parameter": "--log",
+            "Description": "Path to the output file where to write the estimates. If not given, the estimates will only be printed in the stdout"
+        },
+        {
+            "Parameter": "--time_log",
+            "Description": "Path to the output file where to write the time. If not given, the time will only be printed in the stdout"
+        }
+    ]
+}

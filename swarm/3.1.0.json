@@ -1,0 +1,100 @@
+{
+    "Command": [
+        {
+            "Parameter": "-h, --help",
+            "Description": "display this help and exit"
+        },
+        {
+            "Parameter": "-t, --threads",
+            "Description": "number of threads to use (1)"
+        },
+        {
+            "Parameter": "-v, --version",
+            "Description": "display version information and exit"
+        },
+        {
+            "Parameter": "-x, --disable-sse3",
+            "Description": "disable SSE3 and later x86 instructions"
+        },
+        {
+            "Parameter": "-d, --differences",
+            "Description": "resolution (1)"
+        },
+        {
+            "Parameter": "-n, --no-otu-breaking",
+            "Description": "never break OTUs (not recommended!)"
+        },
+        {
+            "Parameter": "-b, --boundary",
+            "Description": "min mass of large OTUs (3)"
+        },
+        {
+            "Parameter": "-c, --ceiling",
+            "Description": "max memory in MB for Bloom filter (unlim.)"
+        },
+        {
+            "Parameter": "-f, --fastidious",
+            "Description": "link nearby low-abundance swarms"
+        },
+        {
+            "Parameter": "-y, --bloom-bits",
+            "Description": "bits used per Bloom filter entry (16)"
+        },
+        {
+            "Parameter": "-a, --append-abundance",
+            "Description": "value to use when abundance is missing"
+        },
+        {
+            "Parameter": "-i, --internal-structure",
+            "Description": "write internal OTU structure to file"
+        },
+        {
+            "Parameter": "-j, --network_file",
+            "Description": "dump sequence network to file"
+        },
+        {
+            "Parameter": "-l, --log",
+            "Description": "log to file, not to stderr"
+        },
+        {
+            "Parameter": "-o, --output-file",
+            "Description": "output result to file (stdout)"
+        },
+        {
+            "Parameter": "-r, --mothur",
+            "Description": "output using mothur-like format"
+        },
+        {
+            "Parameter": "-s, --statistics-file",
+            "Description": "dump OTU statistics to file"
+        },
+        {
+            "Parameter": "-u, --uclust-file",
+            "Description": "output using UCLUST-like format to file"
+        },
+        {
+            "Parameter": "-w, --seeds",
+            "Description": "write OTU representatives to FASTA file"
+        },
+        {
+            "Parameter": "-z, --usearch-abundance",
+            "Description": "abundance annotation in usearch style"
+        },
+        {
+            "Parameter": "-m, --match-reward",
+            "Description": "reward for nucleotide match (5)"
+        },
+        {
+            "Parameter": "-p, --mismatch-penalty",
+            "Description": "penalty for nucleotide mismatch (4)"
+        },
+        {
+            "Parameter": "-g, --gap-opening-penalty",
+            "Description": "gap open penalty (12)"
+        },
+        {
+            "Parameter": "-e, --gap-extension-penalty",
+            "Description": "gap extension penalty (4)"
+        }
+    ]
+}

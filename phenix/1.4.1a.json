@@ -1,0 +1,40 @@
+{
+    "Command": [
+        {
+            "Parameter": "run_snp_pipeline",
+            "Description": "Run SNP pipeline."
+        },
+        {
+            "Parameter": "filter_vcf",
+            "Description": "Filter a VCF."
+        },
+        {
+            "Parameter": "prepare_reference",
+            "Description": "Create aux files for reference."
+        },
+        {
+            "Parameter": "vcf2fasta",
+            "Description": "Convert VCFs to FASTA."
+        },
+        {
+            "Parameter": "vcf2distancematrix",
+            "Description": "Convert VCFs to a distance matrix."
+        },
+        {
+            "Parameter": "vcf2json",
+            "Description": "Convert VCFs to a JSON file containing variants and ignored positions as arrays of positions relative to reference chromosomes."
+        },
+        {
+            "Parameter": "-h, --help",
+            "Description": "show this help message and exit"
+        },
+        {
+            "Parameter": "--debug",
+            "Description": "More verbose logging (default: turned off)."
+        },
+        {
+            "Parameter": "--version",
+            "Description": "show program's version number and exit"
+        }
+    ]
+}

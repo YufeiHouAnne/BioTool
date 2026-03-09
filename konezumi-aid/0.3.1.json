@@ -1,0 +1,16 @@
+{
+    "Command": [
+        {
+            "Parameter": "preprocess",
+            "Description": "Format and export the dataset as pickle files."
+        },
+        {
+            "Parameter": "-h, --help",
+            "Description": "show this help message and exit"
+        },
+        {
+            "Parameter": "-n NAME, --name NAME",
+            "Description": "Gene name or transcript name (Refseq ID) you want to."
+        }
+    ]
+}

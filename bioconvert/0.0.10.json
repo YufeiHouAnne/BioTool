@@ -1,0 +1,60 @@
+{
+    "Command": [
+        {
+            "Parameter": "input_file",
+            "Description": "The path to the file to convert."
+        },
+        {
+            "Parameter": "output_file",
+            "Description": "The path where the result will be stored."
+        },
+        {
+            "Parameter": "-h, --help",
+            "Description": "show this help message and exit"
+        },
+        {
+            "Parameter": "-f, --formats",
+            "Description": "Display available formats and exit."
+        },
+        {
+            "Parameter": "-v VERBOSITY, --verbosity VERBOSITY",
+            "Description": "Set the outpout verbosity. Should be one of DEBUG, INFO, WARNING, ERROR, CRITICAL"
+        },
+        {
+            "Parameter": "-i INPUT_FORMAT, --input-format INPUT_FORMAT",
+            "Description": "Provide the input format. Check the --formats to see valid input name"
+        },
+        {
+            "Parameter": "-o OUTPUT_FORMAT, --output-format OUTPUT_FORMAT",
+            "Description": "Provide the output format. Check the --formats to see valid input name"
+        },
+        {
+            "Parameter": "-x THREADS, --threads THREADS",
+            "Description": "Number of threads. Depends on the underlying tool"
+        },
+        {
+            "Parameter": "-m, --batch",
+            "Description": "for batch effect"
+        },
+        {
+            "Parameter": "-c METHOD, --method METHOD",
+            "Description": "A converter may have several methods"
+        },
+        {
+            "Parameter": "-F, --force",
+            "Description": "if outfile exists, it is overwritten with this option"
+        },
+        {
+            "Parameter": "-s, --show-methods",
+            "Description": "A converter may have several methods"
+        },
+        {
+            "Parameter": "-b, --benchmark",
+            "Description": "Running all available methods"
+        },
+        {
+            "Parameter": "-N BENCHMARK_N, --benchmark-N BENCHMARK_N",
+            "Description": "Number of trials for each methods"
+        }
+    ]
+}

@@ -1,0 +1,28 @@
+{
+    "Command": [
+        {
+            "Parameter": "info",
+            "Description": "Retrieves information of the length and GC percentage of each FASTA read."
+        },
+        {
+            "Parameter": "extract",
+            "Description": "Extracts a sequence of a FASTA file using positional coordinates (independent from the existing headers of the FASTA files)."
+        },
+        {
+            "Parameter": "mapper",
+            "Description": "Computes low-complexity regions in a FASTA while providing bidirectional complexity profiles and structural similarity analysis."
+        },
+        {
+            "Parameter": "simulation",
+            "Description": "FASTA sequence simulation with features: file extraction, random generation, sequence modeling (with SNPs specific mutations)."
+        },
+        {
+            "Parameter": "visual",
+            "Description": "Computes an SVG file with the respective map containning the low-complexity regions."
+        },
+        {
+            "Parameter": "-h",
+            "Description": "for accessing each command menu."
+        }
+    ]
+}

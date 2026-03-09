@@ -1,0 +1,16 @@
+{
+    "Command": [
+        {
+            "Parameter": "--help",
+            "Description": "Show this message and exit."
+        },
+        {
+            "Parameter": "init",
+            "Description": "No description provided."
+        },
+        {
+            "Parameter": "run",
+            "Description": "No description provided."
+        }
+    ]
+}

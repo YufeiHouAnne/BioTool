@@ -1,0 +1,104 @@
+{
+    "Command": [
+        {
+            "Parameter": "-h",
+            "Description": "show this help message and exit"
+        },
+        {
+            "Parameter": "--help",
+            "Description": "show this help message and exit"
+        },
+        {
+            "Parameter": "--version",
+            "Description": "show program's version number and exit"
+        },
+        {
+            "Parameter": "--fastq_folder",
+            "Description": "Path to input fastq folder with reads in clusters (default: False)"
+        },
+        {
+            "Parameter": "--t",
+            "Description": "Number of cores allocated for clustering (default: 8)"
+        },
+        {
+            "Parameter": "--k",
+            "Description": "Kmer size (default: 20)"
+        },
+        {
+            "Parameter": "--w",
+            "Description": "Window size (default: 31)"
+        },
+        {
+            "Parameter": "--xmin",
+            "Description": "Lower interval length (default: 18)"
+        },
+        {
+            "Parameter": "--xmax",
+            "Description": "Upper interval length (default: 80)"
+        },
+        {
+            "Parameter": "--exact_instance_limit",
+            "Description": "Do exact correction for clusters under this threshold (default: 50)"
+        },
+        {
+            "Parameter": "--keep_old",
+            "Description": "Do not recompute previous results if corrected_reads.fq is found and has the smae number of reads as input file (i.e., is complete). (default: False)"
+        },
+        {
+            "Parameter": "--set_w_dynamically",
+            "Description": "Set w = k + max(2*k, floor(cluster_size/1000)). (default: False)"
+        },
+        {
+            "Parameter": "--max_seqs",
+            "Description": "Maximum number of seqs to correct at a time (in case of large clusters). (default: 1000)"
+        },
+        {
+            "Parameter": "--split_wrt_batches",
+            "Description": "Process reads per batch (of max_seqs sequences) instead of per cluster. Significantly decrease runtime when few very large clusters are less than the number of cores used. (default: False)"
+        },
+        {
+            "Parameter": "--clustered",
+            "Description": "Indicates whether we use the output of isONclust (i.e. we have uncorrected data) (default: False)"
+        },
+        {
+            "Parameter": "--outfolder",
+            "Description": "Outfolder with all corrected reads. (default: None)"
+        },
+        {
+            "Parameter": "--delta_len",
+            "Description": "Maximum length difference between two reads intervals for which they would still be merged (default: 5)"
+        },
+        {
+            "Parameter": "--delta",
+            "Description": "diversity rate used to compare sequences (default: 0.1)"
+        },
+        {
+            "Parameter": "--max_seqs_to_spoa",
+            "Description": "Maximum number of seqs to spoa (default: 200)"
+        },
+        {
+            "Parameter": "--verbose",
+            "Description": "Print various developer stats. (default: False)"
+        },
+        {
+            "Parameter": "--iso_abundance",
+            "Description": "Cutoff parameter: abundance of reads that have to support an isoform to show in results (default: 5)"
+        },
+        {
+            "Parameter": "--delta_iso_len_3",
+            "Description": "Cutoff parameter: maximum length difference at 3prime end, for which subisoforms are still merged into longer isoforms (default: 30)"
+        },
+        {
+            "Parameter": "--delta_iso_len_5",
+            "Description": "Cutoff parameter: maximum length difference at 5prime end, for which subisoforms are still merged into longer isoforms (default: 50)"
+        },
+        {
+            "Parameter": "--tmpdir",
+            "Description": "OPTIONAL PARAMETER: Absolute path to custom folder in which to store temporary files. If tmpdir is not specified, isONform will attempt to write the temporary files into the tmp folder on your system. It is advised to only use this parameter if the symlinking does not work on your system. (default: None)"
+        },
+        {
+            "Parameter": "--write_fastq",
+            "Description": "Indicates that we want to ouptut the final output (transcriptome) as fastq file (New standard: fasta) (default: False)"
+        }
+    ]
+}

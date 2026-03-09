@@ -1,0 +1,156 @@
+{
+    "Command": [
+        {
+            "Parameter": "-h",
+            "Description": "show this help message and exit"
+        },
+        {
+            "Parameter": "--help",
+            "Description": "show this help message and exit"
+        },
+        {
+            "Parameter": "-y",
+            "Description": "Deactivate pathfinder module for including smaller contigs."
+        },
+        {
+            "Parameter": "--no_score",
+            "Description": "Statistical scoring is not performed. BESST instead searches for paths between contigs."
+        },
+        {
+            "Parameter": "-c",
+            "Description": "Fasta file containing contigs."
+        },
+        {
+            "Parameter": "-f",
+            "Description": "Path(s) to bamfile(s)."
+        },
+        {
+            "Parameter": "-orientation",
+            "Description": "Mapped orientation for each library given with -f option. Valid input is either fr (forward reverse orientation) or rf (reverse forward orientation)."
+        },
+        {
+            "Parameter": "-r",
+            "Description": "Mean read length of libraries."
+        },
+        {
+            "Parameter": "-m",
+            "Description": "Mean insert size of libraries."
+        },
+        {
+            "Parameter": "-s",
+            "Description": "Estimated standard deviation of libraries."
+        },
+        {
+            "Parameter": "-z",
+            "Description": "User specified coverage cutoff. (Manually filter out contigs with coverage over this value)"
+        },
+        {
+            "Parameter": "-z_min",
+            "Description": "User specified coverage cutoff. (Manually filter out contigs with coverage under this value)"
+        },
+        {
+            "Parameter": "-a",
+            "Description": "Maximum length ratio for merging of haplotypic regions."
+        },
+        {
+            "Parameter": "-b",
+            "Description": "Number of standard deviations over mean/2 of coverage to allow for clasification of haplotype. Example: contigs with under mean/2 + 3sigma are indicated as potential haplotypes (tested later) if -b 3"
+        },
+        {
+            "Parameter": "-g",
+            "Description": "Haplotype detection function, default = off"
+        },
+        {
+            "Parameter": "-T",
+            "Description": "Threshold value filter out reads that are mapped too far apart given insert size."
+        },
+        {
+            "Parameter": "-e",
+            "Description": "Threshold value for the least nr of links that is needed to create an edge. Default for all libs: Inferred by BESST (see value in output in Statistics.txt)."
+        },
+        {
+            "Parameter": "-k",
+            "Description": "Contig size threshold for the library (all contigs below this size is discarded from the 'large contigs' scaffolding, but included in pathfinding). Default: Set to same as -T parameter"
+        },
+        {
+            "Parameter": "-filter_contigs",
+            "Description": "Contigs under this size is discarded from all scaffolding (including pathfinding). they are also not included in the resulting scaffold output fasta file and any of the other files as well as all statistics. Default: All contigs are included"
+        },
+        {
+            "Parameter": "--min_mapq",
+            "Description": "Lowest mapping quality allowed in order to use the read pair (both reads needs to have equal or bigger mapq than this value). This value is compared to the mapping quality column in the BAM file."
+        },
+        {
+            "Parameter": "--iter",
+            "Description": "The number of iterations performed in breadth first search for placing smaller contigs."
+        },
+        {
+            "Parameter": "--score_cutoff",
+            "Description": "Only store paths with score larger than score_cutoff."
+        },
+        {
+            "Parameter": "--max_extensions",
+            "Description": "Maximum number of (large) scaffolds to search for paths extensions with."
+        },
+        {
+            "Parameter": "--NO_ILP",
+            "Description": "Warning: Do not use this option! This option is included only for benchmarking purposes of old BESST algorithm. This option will give poor results as it mimics earlier versions of BESST."
+        },
+        {
+            "Parameter": "--FASTER_ILP",
+            "Description": "Faster but worse performing heuristic solution to solving ILPs. May be used if BESST is too slow. However, lowering --iter is usually more effective to reduce scaffolding time."
+        },
+        {
+            "Parameter": "--print_scores",
+            "Description": "Print BESST scores on edges in the Scaffolding graph."
+        },
+        {
+            "Parameter": "-K",
+            "Description": "k-mer size used in de brujin graph for obtaining contigs in assembly, default 50"
+        },
+        {
+            "Parameter": "-M",
+            "Description": "m-mer usted for creating connection graph. Should be set lower than k-mer size"
+        },
+        {
+            "Parameter": "-o",
+            "Description": "Path to output directory. BESST will create a folder named 'BESST_output' in the directory given by the path."
+        },
+        {
+            "Parameter": "-d",
+            "Description": "Deactivate sequencing duplicates detection"
+        },
+        {
+            "Parameter": "-q",
+            "Description": "Parallellize work load of path finder module in case of multiple processors available."
+        },
+        {
+            "Parameter": "-devel",
+            "Description": "Run in development mode (bug checking and memory usage etc.)"
+        },
+        {
+            "Parameter": "-plots",
+            "Description": "Plot coverage, histograms of scores e.t.c."
+        },
+        {
+            "Parameter": "--separate_repeats",
+            "Description": "Separates contigs classified as repeats by BESST into a file 'repeats.fa'. They are not included in the main scaffolding output file with this flag specified."
+        },
+        {
+            "Parameter": "--dfs_traversal",
+            "Description": "Depth first search with DP in the contig graph (default)."
+        },
+        {
+            "Parameter": "--bfs_traversal",
+            "Description": "Choose a breadth first search in the contig graph. Default is the new depth first search with a DP approch that seems to outperform previous traversals. This option is kept for evaluation but is not reccomended to specify."
+        },
+        {
+            "Parameter": "-max_contig_overlap",
+            "Description": "BESST checks for overlapping ends in contigs that are adjacent in a scaffold. This parameter sets the maximum identical overlap to search for, default is 200."
+        },
+        {
+            "Parameter": "--version",
+            "Description": "show program's version number and exit"
+        }
+    ]
+}

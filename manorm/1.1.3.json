@@ -1,0 +1,72 @@
+{
+    "Command": [
+        {
+            "Parameter": "-h, --help",
+            "Description": "show this help message and exit"
+        },
+        {
+            "Parameter": "-v, --version",
+            "Description": "show program's version number and exit"
+        },
+        {
+            "Parameter": "--p1 PEAKS_FILE1",
+            "Description": "Peaks file of sample 1. BED and MACS format are currently supported. Please refer to documents for details. (default: None)"
+        },
+        {
+            "Parameter": "--p2 PEAKS_FILE2",
+            "Description": "Peaks file of sample 2. (default: None)"
+        },
+        {
+            "Parameter": "--r1 READS_FILE1",
+            "Description": "Reads file of sample 1. BED format are currently supported. (default: None)"
+        },
+        {
+            "Parameter": "--r2 READS_FILE2",
+            "Description": "Reads file of sample 2. (default: None)"
+        },
+        {
+            "Parameter": "--s1 SHIFT_SIZE1",
+            "Description": "Reads shift size of sample 1. This value is used to shift reads towards 3' direction to determine the precise binding site. Set as half of the fragment length. (default: 100)"
+        },
+        {
+            "Parameter": "--s2 SHIFT_SIZE2",
+            "Description": "Reads shift size of sample 2. (default: 100)"
+        },
+        {
+            "Parameter": "-w WIDTH",
+            "Description": "Width of the window to calculate read densities. Windows with unified length of 2*width centered at peak summit/midpoint are used to quantify the binding signal. This should match the typical length of peaks, a value of 1000 is recommended for sharp histone marks like H3K4me3 and H3K9/27ac, and 500 for transcription factors or DNase-Seq. (default: 1000)"
+        },
+        {
+            "Parameter": "-d DIS_CUTOFF",
+            "Description": "Summit-to-summit distance cutoff for common peaks. Default=width/2. Only overlapped peaks with summit-to-summit distance less than than this value are considered as real common peaks of two samples when fitting M-A normalization model. (default: None)"
+        },
+        {
+            "Parameter": "-n N_RANDOM",
+            "Description": "Number of simulation to test the enrichment of peak overlap between two samples. (default: 10)"
+        },
+        {
+            "Parameter": "-m M_CUTOFF",
+            "Description": "M-value cutoff to distinguish biased peaks from unbiased peaks. Peaks with M-value>=M_cutoff and P-value<=P_cutoff are defined as sample1-biased(specific) peaks, while peaks with M-value<=-1*M_cutoff and P-value<=P_cutoff are defined as sample2-biased peaks. (default: 1.0)"
+        },
+        {
+            "Parameter": "-p P_CUTOFF",
+            "Description": "P-value cutoff to define biased (sample 1/2-specific) peaks. (default: 0.01)"
+        },
+        {
+            "Parameter": "-s",
+            "Description": "By default, MAnorm will write the comparison results of unique and merged common peaks in a single output file. With this option on, two extra files which contains the results of the original(unmerged) peaks will also be outputted. (default: False)"
+        },
+        {
+            "Parameter": "--name1 NAME1",
+            "Description": "Name (experiment condition/cell-type etc.) of sample1. If specified, it will be used to replace the peaks/reads input file name as the sample name in output files. (default: None)"
+        },
+        {
+            "Parameter": "--name2 NAME2",
+            "Description": "Name (experiment condition/cell-type etc.) of sample2. (default: None)"
+        },
+        {
+            "Parameter": "-o OUTPUT_NAME",
+            "Description": "Output directory. When --name1 and --name2 are not specified, MAnorm will use it as the prefix of comparison output file. (default: None)"
+        }
+    ]
+}

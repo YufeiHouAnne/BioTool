@@ -1,0 +1,80 @@
+{
+    "Command": [
+        {
+            "Parameter": "--help",
+            "Description": "show this usage message."
+        },
+        {
+            "Parameter": "--verbose",
+            "Description": "show more details and progress updates."
+        },
+        {
+            "Parameter": "--version",
+            "Description": "print the version of the program."
+        },
+        {
+            "Parameter": "--threads <n>",
+            "Description": "the maximum number of threads to use (right now, only for calculating TSS enrichment)."
+        },
+        {
+            "Parameter": "--peak-file \"file name\"",
+            "Description": "A BED file of peaks called for alignments in the BAM file. Specify \"auto\" to use the BAM file name with \".peaks\" appended, or if the BAM file contains read groups, to assume each read group has a peak file whose name is the read group ID with \".peaks\" appended. If you specify a single filename instead of \"auto\" with read groups, the same peaks will be used for all reads -- be sure this is what you want."
+        },
+        {
+            "Parameter": "--tss-file \"file name\"",
+            "Description": "A BED file of transcription start sites for the experiment organism. If supplied, a TSS enrichment score will be calculated according to the ENCODE data standards. This calculation requires that the BAM file of alignments be indexed."
+        },
+        {
+            "Parameter": "--tss-extension \"size\"",
+            "Description": "If a TSS enrichment score is requested, it will be calculated for a region of \"size\" bases to either side of transcription start sites. The default is 1000bp."
+        },
+        {
+            "Parameter": "--excluded-region-file \"file name\"",
+            "Description": "A BED file containing excluded regions. Peaks or TSS overlapping these will be ignored. May be given multiple times."
+        },
+        {
+            "Parameter": "--metrics-file \"file name\"",
+            "Description": "The JSON file to which metrics will be written. The default filename will be based on the BAM file, with the suffix \".ataqv.json\"."
+        },
+        {
+            "Parameter": "--log-problematic-reads",
+            "Description": "If given, problematic reads will be logged to a file per read group, with names derived from the read group IDs, with \".problems\" appended. If no read groups are found, the reads will be written to one file named after the BAM file."
+        },
+        {
+            "Parameter": "--less-redundant",
+            "Description": "If given, output a subset of metrics that should be less redundant. If this flag is used, the same flag should be passed to mkarv when making the viewer."
+        },
+        {
+            "Parameter": "--name \"name\"",
+            "Description": "A label to be used for the metrics when there are no read groups. If there are read groups, each will have its metrics named using its ID field. With no read groups and no --name given, your metrics will be named after the alignment file."
+        },
+        {
+            "Parameter": "--ignore-read-groups",
+            "Description": "Even if read groups are present in the BAM file, ignore them and combine metrics for all reads under a single sample and library named with the --name option. This also implies that a single peak file will be used for all reads; see the --peak option."
+        },
+        {
+            "Parameter": "--nucleus-barcode-tag \"nucleus_barcode_tag\"",
+            "Description": "Data is single-nucleus, with the barcode stored in this BAM tag. In this case, metrics will be collected per barcode."
+        },
+        {
+            "Parameter": "--description \"description\"",
+            "Description": "A short description of the experiment."
+        },
+        {
+            "Parameter": "--url \"URL\"",
+            "Description": "A URL for more detail on the experiment (perhaps using a DOI)."
+        },
+        {
+            "Parameter": "--library-description \"description\"",
+            "Description": "Use this description for all libraries in the BAM file, instead of using the DS field from each read group."
+        },
+        {
+            "Parameter": "--autosomal-reference-file \"file name\"",
+            "Description": "A file containing autosomal reference names, one per line. The names must match the reference names in the alignment file exactly, or the metrics based on counts of autosomal alignments will be wrong."
+        },
+        {
+            "Parameter": "--mitochondrial-reference-name \"name\"",
+            "Description": "If the reference name for mitochondrial DNA in your alignment file is not \"chrM\",. use this option to supply the correct name. Again, if this name is wrong, all the measurements involving mitochondrial alignments will be wrong."
+        }
+    ]
+}

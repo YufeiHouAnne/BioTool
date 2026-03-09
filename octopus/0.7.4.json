@@ -1,0 +1,684 @@
+{
+    "Command": [
+        {
+            "Parameter": "-h [ --help ]",
+            "Description": "Report detailed option information"
+        },
+        {
+            "Parameter": "--version",
+            "Description": "Report detailed version information"
+        },
+        {
+            "Parameter": "--config arg",
+            "Description": "Config file to populate command line options"
+        },
+        {
+            "Parameter": "--debug [=arg(=\"octopus_debug.log\")]",
+            "Description": "Create log file for debugging"
+        },
+        {
+            "Parameter": "--trace [=arg(=\"octopus_trace.log\")]",
+            "Description": "Create very verbose log file for debugging"
+        },
+        {
+            "Parameter": "-w [ --working-directory ] arg",
+            "Description": "Sets the working directory"
+        },
+        {
+            "Parameter": "--resolve-symlinks",
+            "Description": "Replace all symlinks to their resolved targets"
+        },
+        {
+            "Parameter": "--threads [=arg(=0)]",
+            "Description": "Maximum number of threads to be used. If no argument is provided unlimited threads are assumed"
+        },
+        {
+            "Parameter": "-X [ --max-reference-cache-memory ] arg (=500MB)",
+            "Description": "Maximum memory for cached reference sequence"
+        },
+        {
+            "Parameter": "-B [ --target-read-buffer-memory ] arg (=6GB)",
+            "Description": "None-binding request to limit the memory of buffered read data"
+        },
+        {
+            "Parameter": "--target-working-memory arg",
+            "Description": "Target working memory per thread for computation, not including read or reference data"
+        },
+        {
+            "Parameter": "--max-open-read-files arg (=250)",
+            "Description": "Limits the number of read files that are open simultaneously"
+        },
+        {
+            "Parameter": "--temp-directory-prefix arg (=\"octopus-temp\")",
+            "Description": "File name prefix of temporary directory for calling"
+        },
+        {
+            "Parameter": "-R [ --reference ] arg",
+            "Description": "Indexed FASTA format reference genome file to be analysed"
+        },
+        {
+            "Parameter": "-I [ --reads ] arg",
+            "Description": "Indexed BAM/CRAM files to be analysed"
+        },
+        {
+            "Parameter": "-i [ --reads-file ] arg",
+            "Description": "Files containing lists of BAM/CRAM files, one per line, to be analysed"
+        },
+        {
+            "Parameter": "-T [ --regions ] arg",
+            "Description": "Space-separated list of regions (chrom:begin-end) to be analysed"
+        },
+        {
+            "Parameter": "-t [ --regions-file ] arg",
+            "Description": "File containing a list of regions (chrom:begin-end), one per line, to be analysed"
+        },
+        {
+            "Parameter": "-K [ --skip-regions ] arg",
+            "Description": "Space-separated list of regions (chrom:begin-end) to skip"
+        },
+        {
+            "Parameter": "-k [ --skip-regions-file ] arg",
+            "Description": "File of regions (chrom:begin-end), one per line, to skip"
+        },
+        {
+            "Parameter": "--one-based-indexing",
+            "Description": "Assume one-based indexing rather than zero-based for input region options"
+        },
+        {
+            "Parameter": "-S [ --samples ] arg",
+            "Description": "Sub-set of sample names present in input read files to analyse"
+        },
+        {
+            "Parameter": "-s [ --samples-file ] arg",
+            "Description": "File of sample names to analyse, one per line"
+        },
+        {
+            "Parameter": "--ignore-unmapped-contigs",
+            "Description": "Ignore any contigs that are not mapped in the read files"
+        },
+        {
+            "Parameter": "--pedigree arg",
+            "Description": "PED file containing sample pedigree"
+        },
+        {
+            "Parameter": "-o [ --output ] arg",
+            "Description": "File to where output is written (calls are written to stdout if unspecified)"
+        },
+        {
+            "Parameter": "--contig-output-order arg (=REFERENCE_INDEX)",
+            "Description": "The order that contigs should be written to the output [LEXICOGRAPHICAL_ASCENDING, LEXICOGRAPHICAL_DESCENDING, CONTIG_SIZE_ASCENDING, CONTIG_SIZE_DESCENDING, REFERENCE_INDEX, REFERENCE_INDEX_REVERSED]"
+        },
+        {
+            "Parameter": "--sites-only",
+            "Description": "Only reports call sites (i.e. drop sample genotype information)"
+        },
+        {
+            "Parameter": "--bamout arg",
+            "Description": "Output realigned BAM files"
+        },
+        {
+            "Parameter": "--bamout-type arg (=MINI)",
+            "Description": "Type of realigned evidence BAM to output [MINI, FULL]"
+        },
+        {
+            "Parameter": "--data-profile arg",
+            "Description": "Output a profile of variation and errors found in the data"
+        },
+        {
+            "Parameter": "--fast",
+            "Description": "Turns off some features to improve runtime, at the cost of worse calling accuracy and phasing"
+        },
+        {
+            "Parameter": "--very-fast",
+            "Description": "Like --fast but even faster"
+        },
+        {
+            "Parameter": "--disable-read-preprocessing",
+            "Description": "Disable all read preprocessing"
+        },
+        {
+            "Parameter": "--max-base-quality arg",
+            "Description": "Cap all base qualities to this value"
+        },
+        {
+            "Parameter": "--mask-low-quality-tails [=arg(=3)]",
+            "Description": "Masks read tail bases with base quality less than this"
+        },
+        {
+            "Parameter": "--mask-tails [=arg(=1)]",
+            "Description": "Unconditionally mask this many read tail bases"
+        },
+        {
+            "Parameter": "--mask-soft-clipped-bases",
+            "Description": "Enable masking of soft clipped bases"
+        },
+        {
+            "Parameter": "--soft-clip-mask-threshold [=arg(=3)]",
+            "Description": "Only soft clipped bases with quality less than this will be recalibrated, rather than all bases"
+        },
+        {
+            "Parameter": "--mask-soft-clipped-boundary-bases arg (=2)",
+            "Description": "Masks this number of adjacent non soft clipped bases when soft clipped bases are present"
+        },
+        {
+            "Parameter": "--disable-adapter-masking",
+            "Description": "Disable adapter detection and masking"
+        },
+        {
+            "Parameter": "--disable-overlap-masking",
+            "Description": "Disable read segment overlap masking"
+        },
+        {
+            "Parameter": "--mask-inverted-soft-clipping",
+            "Description": "Mask soft clipped sequence that is an inverted copy of a proximate sequence"
+        },
+        {
+            "Parameter": "--mask-3prime-shifted-soft-clipped-heads",
+            "Description": "Mask soft clipped read head sequence that is a copy of a proximate 3' sequence"
+        },
+        {
+            "Parameter": "--split-long-reads",
+            "Description": "Split reads longer than 'max-read-length' into linked fragments"
+        },
+        {
+            "Parameter": "--consider-unmapped-reads",
+            "Description": "Allows reads marked as unmapped to be used for calling"
+        },
+        {
+            "Parameter": "--min-mapping-quality arg (=5)",
+            "Description": "Minimum read mapping quality required to consider a read for calling"
+        },
+        {
+            "Parameter": "--good-base-quality arg (=20)",
+            "Description": "Base quality threshold used by min-good-bases and min-good-base-fraction filters"
+        },
+        {
+            "Parameter": "--min-good-base-fraction [=arg(=0.5)]",
+            "Description": "Base quality threshold used by min-good-bases filter"
+        },
+        {
+            "Parameter": "--min-good-bases arg (=20)",
+            "Description": "Minimum number of bases with quality min-base-quality before read is considered"
+        },
+        {
+            "Parameter": "--allow-qc-fails",
+            "Description": "Filters reads marked as QC failed"
+        },
+        {
+            "Parameter": "--min-read-length arg",
+            "Description": "Filters reads shorter than this"
+        },
+        {
+            "Parameter": "--max-read-length arg (=10000)",
+            "Description": "Filter reads longer than this"
+        },
+        {
+            "Parameter": "--allow-marked-duplicates",
+            "Description": "Allows reads marked as duplicate in alignment record"
+        },
+        {
+            "Parameter": "--allow-octopus-duplicates",
+            "Description": "Allows reads considered duplicates by octopus"
+        },
+        {
+            "Parameter": "--duplicate-read-detection-policy arg (=RELAXED)",
+            "Description": "Policy to use for duplicate read detection [RELAXED, AGGRESSIVE]"
+        },
+        {
+            "Parameter": "--allow-secondary-alignments",
+            "Description": "Allows reads marked as secondary alignments"
+        },
+        {
+            "Parameter": "--allow-supplementary-alignments",
+            "Description": "Allows reads marked as supplementary alignments"
+        },
+        {
+            "Parameter": "--no-reads-with-unmapped-segments",
+            "Description": "Filter reads with unmapped template segments to be used for calling"
+        },
+        {
+            "Parameter": "--no-reads-with-distant-segments",
+            "Description": "Filter reads with template segments that are on different contigs"
+        },
+        {
+            "Parameter": "--no-adapter-contaminated-reads",
+            "Description": "Filter reads with possible adapter contamination"
+        },
+        {
+            "Parameter": "--max-decoy-supplementary-alignment-mapping-quality arg (=5)",
+            "Description": "Filter reads with supplementary alignments mapped to decoy contigs with mapping quality greater than this"
+        },
+        {
+            "Parameter": "--max-unplaced-supplementary-alignment-mapping-quality arg (=5)",
+            "Description": "Filter reads with supplementary alignments mapped to unplaced contigs with mapping quality greater than this"
+        },
+        {
+            "Parameter": "--max-unlocalized-supplementary-alignment-mapping-quality arg (=5)",
+            "Description": "Filter reads with supplementary alignments mapped to unlocalized contigs with mapping quality greater than this"
+        },
+        {
+            "Parameter": "--disable-downsampling",
+            "Description": "Disables downsampling"
+        },
+        {
+            "Parameter": "--downsample-above arg (=1000)",
+            "Description": "Downsample reads in regions where coverage is over this"
+        },
+        {
+            "Parameter": "--downsample-target arg (=500)",
+            "Description": "Target coverage for the downsampler"
+        },
+        {
+            "Parameter": "--use-same-read-profile-for-all-samples",
+            "Description": "Use the same read profile for all samples, rather than generating one per sample"
+        },
+        {
+            "Parameter": "--variant-discovery-mode arg (=ILLUMINA)",
+            "Description": "Protocol to use for candidate variant discovery [ILLUMINA, PACBIO]"
+        },
+        {
+            "Parameter": "--disable-denovo-variant-discovery",
+            "Description": "Disable all candidate variant discovery from input reads"
+        },
+        {
+            "Parameter": "--disable-pileup-candidate-generator",
+            "Description": "Disable candidate generation from raw read alignments (CIGAR strings)"
+        },
+        {
+            "Parameter": "--disable-repeat-candidate-generator",
+            "Description": "Disable candidate generation from adjusted read alignments (CIGAR strings) around tandem repeats"
+        },
+        {
+            "Parameter": "--disable-assembly-candidate-generator",
+            "Description": "Enable candidate generation using local re-assembly"
+        },
+        {
+            "Parameter": "-c [ --source-candidates ] arg",
+            "Description": "Variant file paths containing known variants. These variants will automatically become candidates"
+        },
+        {
+            "Parameter": "--source-candidates-file arg",
+            "Description": "Files containing lists of source candidate variant files"
+        },
+        {
+            "Parameter": "--min-source-candidate-quality arg",
+            "Description": "Only variants with quality above this value are considered for candidate generation"
+        },
+        {
+            "Parameter": "--use-filtered-source-candidates",
+            "Description": "Use variants from source VCF records that have been filtered"
+        },
+        {
+            "Parameter": "--min-pileup-base-quality arg (=20)",
+            "Description": "Only bases with quality above this value are considered for candidate generation"
+        },
+        {
+            "Parameter": "--min-supporting-reads [=arg(=2)]",
+            "Description": "Minimum number of reads that must support a variant if it is to be considered a candidate. By default octopus will automatically determine this value"
+        },
+        {
+            "Parameter": "--force-pileup-candidates",
+            "Description": "Include pileup candidate variants discovered from reads that are considered likely to be misaligned"
+        },
+        {
+            "Parameter": "--max-variant-size arg (=2000)",
+            "Description": "Maximum candidate variant size to consider (in region space)"
+        },
+        {
+            "Parameter": "--kmer-sizes arg (=10 15 20)",
+            "Description": "Kmer sizes to use for local assembly"
+        },
+        {
+            "Parameter": "--num-fallback-kmers arg (=10)",
+            "Description": "How many local assembly fallback kmer sizes to use if the default sizes fail"
+        },
+        {
+            "Parameter": "--fallback-kmer-gap arg (=10)",
+            "Description": "Gap size used to generate local assembly fallback kmers"
+        },
+        {
+            "Parameter": "--max-region-to-assemble arg (=600)",
+            "Description": "The maximum region size that can be used for local assembly"
+        },
+        {
+            "Parameter": "--max-assemble-region-overlap arg (=200)",
+            "Description": "Maximum number of bases allowed to overlap assembly regions"
+        },
+        {
+            "Parameter": "--assemble-all",
+            "Description": "Forces all regions to be assembled"
+        },
+        {
+            "Parameter": "--assembler-mask-base-quality arg (=10)",
+            "Description": "Aligned bases with quality less than this will be converted to reference before being inserted into the De Bruijn graph"
+        },
+        {
+            "Parameter": "--allow-cycles",
+            "Description": "Allow cyclic assembly graphs"
+        },
+        {
+            "Parameter": "--min-kmer-prune arg (=2)",
+            "Description": "Minimum number of read observations to keep a kmer in the assembly graph before bubble extraction"
+        },
+        {
+            "Parameter": "--max-bubbles arg (=30)",
+            "Description": "Maximum number of bubbles to extract from the assembly graph"
+        },
+        {
+            "Parameter": "--min-bubble-score arg (=2)",
+            "Description": "Minimum bubble score that will be extracted from the assembly graph"
+        },
+        {
+            "Parameter": "--min-candidate-credible-vaf-probability arg (=0.75)",
+            "Description": "Minimum probability that pileup candidate variant has frequency above '--min-credible-somatic-frequency'"
+        },
+        {
+            "Parameter": "-x [ --max-haplotypes ] arg (=200)",
+            "Description": "Maximum number of candidate haplotypes the caller may consider. If a region contains more candidate haplotypes than this then filtering is applied"
+        },
+        {
+            "Parameter": "--haplotype-holdout-threshold arg (=2500)",
+            "Description": "Forces the haplotype generator to temporarily hold out some alleles if the number of haplotypes in a region exceeds this threshold"
+        },
+        {
+            "Parameter": "--haplotype-overflow arg (=200000)",
+            "Description": "Regions with more haplotypes than this will be skipped"
+        },
+        {
+            "Parameter": "--max-holdout-depth arg (=20)",
+            "Description": "Maximum number of holdout attempts the haplotype generator can make before the region is skipped"
+        },
+        {
+            "Parameter": "--extension-level arg (=MODERATE)",
+            "Description": "Level of haplotype extension [MINIMAL, CONSERVATIVE, MODERATE, AGGRESSIVE, UNLIMITED]"
+        },
+        {
+            "Parameter": "--lagging-level arg (=MODERATE)",
+            "Description": "Level of haplotype lagging [NONE, CONSERVATIVE, MODERATE, OPTIMISTIC, AGGRESSIVE]"
+        },
+        {
+            "Parameter": "--backtrack-level arg (=NONE)",
+            "Description": "Level of backtracking [NONE, MODERATE, AGGRESSIVE]"
+        },
+        {
+            "Parameter": "--min-protected-haplotype-posterior arg (=1e-10)",
+            "Description": "Haplotypes with posterior probability less than this may be pruned from the haplotype tree"
+        },
+        {
+            "Parameter": "--dont-protect-reference-haplotype",
+            "Description": "Do not protect the reference haplotype from filtering"
+        },
+        {
+            "Parameter": "-C [ --caller ] arg (=population)",
+            "Description": "Which of the octopus calling models to use"
+        },
+        {
+            "Parameter": "-P [ --organism-ploidy ] arg (=2)",
+            "Description": "All contigs with unspecified ploidies are assumed the organism ploidy"
+        },
+        {
+            "Parameter": "-p [ --contig-ploidies ] arg (=Y=1 chrY=1 MT=1 chrM=1)",
+            "Description": "Space-separated list of contig (contig=ploidy) or sample contig (sample:contig=ploidy) ploidies"
+        },
+        {
+            "Parameter": "--contig-ploidies-file arg",
+            "Description": "File containing a list of contig (contig=ploidy) or sample contig (sample:contig=ploidy) ploidies, one per line"
+        },
+        {
+            "Parameter": "--min-variant-posterior arg (=0.1)",
+            "Description": "Report variant alleles with posterior probability (phred scale) greater than this"
+        },
+        {
+            "Parameter": "--refcall [=arg(=BLOCKED)]",
+            "Description": "Caller will report reference confidence calls for each position [POSITIONAL], or in automatically sized blocks [BLOCKED]"
+        },
+        {
+            "Parameter": "--refcall-block-merge-quality arg (=10)",
+            "Description": "Threshold to merge adjacent refcall positions when using blocked refcalling"
+        },
+        {
+            "Parameter": "--min-refcall-posterior arg (=0)",
+            "Description": "Report reference alleles with posterior probability (QUAL) greater than this"
+        },
+        {
+            "Parameter": "--max-refcall-posterior arg",
+            "Description": "Maximum allowed posterior probability (QUAL) for reference calls"
+        },
+        {
+            "Parameter": "-z [ --snp-heterozygosity ] arg (=0.001)",
+            "Description": "Germline SNP heterozygosity for the given samples"
+        },
+        {
+            "Parameter": "--snp-heterozygosity-stdev arg (=0.01)",
+            "Description": "Standard deviation of the germline SNP heterozygosity used for the given samples"
+        },
+        {
+            "Parameter": "-y [ --indel-heterozygosity ] arg (=0.0001)",
+            "Description": "Germline indel heterozygosity for the given samples"
+        },
+        {
+            "Parameter": "--use-uniform-genotype-priors",
+            "Description": "Use a uniform prior model when calculating genotype posteriors"
+        },
+        {
+            "Parameter": "--max-genotypes arg",
+            "Description": "Maximum number of genotypes that must be evaluated"
+        },
+        {
+            "Parameter": "--max-genotype-combinations arg",
+            "Description": "Maximum number of genotype combinations that can be considered when computing joint genotype posterior probabilities"
+        },
+        {
+            "Parameter": "--use-independent-genotype-priors",
+            "Description": "Use independent genotype priors for joint calling"
+        },
+        {
+            "Parameter": "--model-posterior arg (=SPECIAL)",
+            "Description": "Policy for calculating model posteriors for variant calls [ALL, OFF, SPECIAL]"
+        },
+        {
+            "Parameter": "--disable-inactive-flank-scoring",
+            "Description": "Disable additional calculation to adjust alignment score to account for inactive candidate variants"
+        },
+        {
+            "Parameter": "--dont-model-mapping-quality",
+            "Description": "Don't use read mapping quality information in the haplotype likelihood calculation"
+        },
+        {
+            "Parameter": "--sequence-error-model arg (=PCR-free.HiSeq-2500)",
+            "Description": "Sequencing error model to use by the haplotyoe likelihood model"
+        },
+        {
+            "Parameter": "--max-vb-seeds arg (=12)",
+            "Description": "Maximum number of seeds to use for Variational Bayes algorithms"
+        },
+        {
+            "Parameter": "--max-indel-errors arg (=16)",
+            "Description": "Maximum number of indel errors that must be tolerated for haplotype likelihood calculation"
+        },
+        {
+            "Parameter": "--use-wide-hmm-scores",
+            "Description": "Use 32-bits rather than 16-bits for HMM scores"
+        },
+        {
+            "Parameter": "--read-linkage arg (=PAIRED)",
+            "Description": "Read linkage information to use for calling [NONE, PAIRED, LINKED]"
+        },
+        {
+            "Parameter": "--min-phase-score arg (=5)",
+            "Description": "Minimum phase score (phred scale) required to report sites as phased"
+        },
+        {
+            "Parameter": "--phasing-policy arg (=AUTO)",
+            "Description": "Policy for applying phasing algorithm [AUTO, CONSERVATIVE, AGGRESSIVE]"
+        },
+        {
+            "Parameter": "--bad-region-tolerance arg (=NORMAL)",
+            "Description": "Tolerance for skipping regions that are considered unlikely to be callable [LOW, NORMAL, HIGH, UNLIMITED]"
+        },
+        {
+            "Parameter": "-N [ --normal-samples ] arg",
+            "Description": "Normal samples - all other samples are considered tumour"
+        },
+        {
+            "Parameter": "--max-somatic-haplotypes arg (=2)",
+            "Description": "Maximum number of somatic haplotypes that may be considered"
+        },
+        {
+            "Parameter": "--somatic-snv-prior arg (=0.0001)",
+            "Description": "Prior probability for an SNV somatic mutation at a given base for this sample"
+        },
+        {
+            "Parameter": "--somatic-indel-prior arg (=0.000001)",
+            "Description": "Prior probability for an INDEL somatic mutation at a given position for this sample"
+        },
+        {
+            "Parameter": "--min-expected-somatic-frequency arg (=0.01)",
+            "Description": "Minimum expected somatic allele frequency in the sample"
+        },
+        {
+            "Parameter": "--min-credible-somatic-frequency arg (=0.005)",
+            "Description": "Minimum credible somatic allele frequency that will be reported"
+        },
+        {
+            "Parameter": "--tumour-germline-concentration arg (=1.5)",
+            "Description": "Concentration parameter for germline haplotypes in tumour samples"
+        },
+        {
+            "Parameter": "--somatic-credible-mass arg (=0.9)",
+            "Description": "Mass of the posterior density to use for evaluating somatic allele frequencies"
+        },
+        {
+            "Parameter": "--min-somatic-posterior arg (=0.5)",
+            "Description": "Minimum posterior probability (phred scale) to emit a somatic mutation call"
+        },
+        {
+            "Parameter": "--normal-contamination-risk arg (=LOW)",
+            "Description": "Risk that the normal sample is contaminated by the tumour [LOW, HIGH]"
+        },
+        {
+            "Parameter": "--somatics-only",
+            "Description": "Only emit SOMATIC mutations"
+        },
+        {
+            "Parameter": "-M [ --maternal-sample ] arg",
+            "Description": "Maternal sample"
+        },
+        {
+            "Parameter": "-F [ --paternal-sample ] arg",
+            "Description": "Paternal sample"
+        },
+        {
+            "Parameter": "--denovo-snv-prior arg (=1.3e-8)",
+            "Description": "Prior probability for an SNV de novo mutation at a given base in the offspring"
+        },
+        {
+            "Parameter": "--denovo-indel-prior arg (=1e-9)",
+            "Description": "Prior probability for an INDEL de novo mutation at a given position in the offspring"
+        },
+        {
+            "Parameter": "--min-denovo-posterior arg (=3)",
+            "Description": "Minimum posterior probability (phred scale) to emit a de novo mutation call"
+        },
+        {
+            "Parameter": "--denovos-only",
+            "Description": "Only emit DENOVO mutations"
+        },
+        {
+            "Parameter": "--max-clones arg (=4)",
+            "Description": "Maximum number of unique clones to consider"
+        },
+        {
+            "Parameter": "--min-clone-frequency arg (=0.01)",
+            "Description": "Minimum expected clone frequency in the sample"
+        },
+        {
+            "Parameter": "--clone-prior arg (=0.01)",
+            "Description": "Prior probability of each clone in the sample"
+        },
+        {
+            "Parameter": "--clone-concentration arg (=1)",
+            "Description": "Prior mixture concentration for each clone in the sample"
+        },
+        {
+            "Parameter": "--max-copy-loss arg (=0)",
+            "Description": "Maximum number of haplotype losses in the phylogeny"
+        },
+        {
+            "Parameter": "--max-copy-gain arg (=0)",
+            "Description": "Maximum number of haplotype gains in the phylogeny"
+        },
+        {
+            "Parameter": "--somatic-cnv-prior arg (=1e-5)",
+            "Description": "Prior probability of a given base in a sample being affected by a CNV"
+        },
+        {
+            "Parameter": "--dropout-concentration arg (=5)",
+            "Description": "Allelic dropout concentration parameter (default for all samples)"
+        },
+        {
+            "Parameter": "--sample-dropout-concentrations arg",
+            "Description": "Sample allelic dropout concentration parameter (format SAMPLE=CONCENTRATION"
+        },
+        {
+            "Parameter": "--phylogeny-concentration arg (=20)",
+            "Description": "Concentration prior for clones in phylogeny"
+        },
+        {
+            "Parameter": "--disable-call-filtering",
+            "Description": "Disable call filtering"
+        },
+        {
+            "Parameter": "--filter-expression arg (=QUAL < 10 | MQ < 10 | MP < 10 | AD < 1 | AF < 0.01 | AFB > 0.25 | SB > 0.98 | BQ < 15 | DP < 1 | ADP < 1)",
+            "Description": "Boolean expression to use to filter variant calls"
+        },
+        {
+            "Parameter": "--somatic-filter-expression arg (=QUAL < 2 | GQ < 20 | MQ < 30 | SMQ < 40 | SB > 0.9 | SD > 0.9 | BQ < 20 | DP < 3 | ADP < 1 | MF > 0.2 | NC > 1 | FRF > 0.5 | AD < 1 | AF < 0.0001)",
+            "Description": "Boolean expression to use to filter somatic variant calls"
+        },
+        {
+            "Parameter": "--denovo-filter-expression arg (=QUAL < 50 | PP < 40 | GQ < 20 | MQ < 30 | AD < 1 | AF < 0.1 | AFB > 0.2 | SB > 0.95 | BQ < 20 | DP < 10 | ADP < 1 | DC > 1 | MF > 0.2 | FRF > 0.5 | MP < 30 | MQ0 > 2)",
+            "Description": "Boolean expression to use to filter somatic variant calls"
+        },
+        {
+            "Parameter": "--refcall-filter-expression arg (=QUAL < 2 | GQ < 20 | MQ < 10 | DP < 10 | MF > 0.2)",
+            "Description": "Boolean expression to use to filter homozygous reference calls"
+        },
+        {
+            "Parameter": "--use-preprocessed-reads-for-filtering",
+            "Description": "Use preprocessed reads, as used for calling, for call filtering"
+        },
+        {
+            "Parameter": "--keep-unfiltered-calls",
+            "Description": "Keep a copy of unfiltered calls"
+        },
+        {
+            "Parameter": "--annotations [=arg(=active)]",
+            "Description": "Annotations to write to final VCF"
+        },
+        {
+            "Parameter": "--aggregate-annotations",
+            "Description": "Aggregate all multi-value annotations into a single value"
+        },
+        {
+            "Parameter": "--filter-vcf arg",
+            "Description": "Filter the given Octopus VCF without calling"
+        },
+        {
+            "Parameter": "--forest-model arg",
+            "Description": "Trained Ranger random forest model file"
+        },
+        {
+            "Parameter": "--somatic-forest-model arg",
+            "Description": "Trained Ranger random forest model file for somatic variants"
+        },
+        {
+            "Parameter": "--min-forest-quality arg (=3)",
+            "Description": "Minimum PASSing random forest probability (Phred scale)"
+        },
+        {
+            "Parameter": "--use-germline-forest-for-somatic-normals",
+            "Description": "Use the germline forest model for evaluating somatic variant normal sample genotypes rather than the somatic forest model"
+        }
+    ]
+}

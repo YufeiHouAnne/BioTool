@@ -1,0 +1,32 @@
+{
+    "Command": [
+        {
+            "Parameter": "loci",
+            "Description": "Calculate callable sites from depth statistics."
+        },
+        {
+            "Parameter": "stat",
+            "Description": "Calculate population genetic statistics from VCF using callable sites."
+        },
+        {
+            "Parameter": "help",
+            "Description": "Print this message or the help of the given subcommand(s)"
+        },
+        {
+            "Parameter": "-v, --verbose...",
+            "Description": "Increase verbosity (-v, -vv for more verbosity)"
+        },
+        {
+            "Parameter": "-q, --quiet",
+            "Description": "Suppress output (overrides verbosity)"
+        },
+        {
+            "Parameter": "-h, --help",
+            "Description": "Print help"
+        },
+        {
+            "Parameter": "-V, --version",
+            "Description": "Print version"
+        }
+    ]
+}

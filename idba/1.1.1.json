@@ -1,0 +1,92 @@
+{
+    "Command": [
+        {
+            "Parameter": "-o, --out",
+            "Description": "output directory"
+        },
+        {
+            "Parameter": "-r, --read",
+            "Description": "fasta read file (<=128)"
+        },
+        {
+            "Parameter": "--read_level_2",
+            "Description": "paired-end reads fasta for second level scaffolds"
+        },
+        {
+            "Parameter": "--read_level_3",
+            "Description": "paired-end reads fasta for third level scaffolds"
+        },
+        {
+            "Parameter": "--read_level_4",
+            "Description": "paired-end reads fasta for fourth level scaffolds"
+        },
+        {
+            "Parameter": "--read_level_5",
+            "Description": "paired-end reads fasta for fifth level scaffolds"
+        },
+        {
+            "Parameter": "-l, --long_read",
+            "Description": "fasta long read file (>128)"
+        },
+        {
+            "Parameter": "--mink",
+            "Description": "minimum k value (<=124)"
+        },
+        {
+            "Parameter": "--maxk",
+            "Description": "maximum k value (<=124)"
+        },
+        {
+            "Parameter": "--step",
+            "Description": "increment of k-mer of each iteration"
+        },
+        {
+            "Parameter": "--prefix",
+            "Description": "prefix length used to build sub k-mer table"
+        },
+        {
+            "Parameter": "--min_count",
+            "Description": "minimum multiplicity for filtering k-mer when building the graph"
+        },
+        {
+            "Parameter": "--min_support",
+            "Description": "minimum supoort in each iteration"
+        },
+        {
+            "Parameter": "--num_threads",
+            "Description": "number of threads"
+        },
+        {
+            "Parameter": "--seed_kmer",
+            "Description": "seed kmer size for alignment"
+        },
+        {
+            "Parameter": "--min_contig",
+            "Description": "minimum size of contig"
+        },
+        {
+            "Parameter": "--similar",
+            "Description": "similarity for alignment"
+        },
+        {
+            "Parameter": "--max_mismatch",
+            "Description": "max mismatch of error correction"
+        },
+        {
+            "Parameter": "--min_pairs",
+            "Description": "minimum number of pairs"
+        },
+        {
+            "Parameter": "--no_coverage",
+            "Description": "do not iterate on coverage"
+        },
+        {
+            "Parameter": "--no_correct",
+            "Description": "do not do correction"
+        },
+        {
+            "Parameter": "--pre_correction",
+            "Description": "perform pre-correction before assembly"
+        }
+    ]
+}

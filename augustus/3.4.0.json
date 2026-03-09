@@ -1,0 +1,92 @@
+{
+    "Command": [
+        {
+            "Parameter": "--species",
+            "Description": "An identifier for the species. Use --species=help to see a list."
+        },
+        {
+            "Parameter": "--strand",
+            "Description": "Specify the strand for prediction: 'both', 'forward', or 'backward'."
+        },
+        {
+            "Parameter": "--genemodel",
+            "Description": "Specify the gene model for prediction:\n  partial      : allow prediction of incomplete genes at the sequence boundaries (default)\n  intronless   : only predict single-exon genes like in prokaryotes and some eukaryotes\n  complete     : only predict complete genes\n  atleastone   : predict at least one complete gene\n  exactlyone   : predict exactly one complete gene"
+        },
+        {
+            "Parameter": "--singlestrand",
+            "Description": "Predict genes independently on each strand, allow overlapping genes on opposite strands. This option is turned off by default."
+        },
+        {
+            "Parameter": "--hintsfile",
+            "Description": "When this option is used the prediction considering hints (extrinsic information) is turned on. hintsfilename contains the hints in gff format."
+        },
+        {
+            "Parameter": "--AUGUSTUS_CONFIG_PATH",
+            "Description": "Path to config directory (if not specified as environment variable)."
+        },
+        {
+            "Parameter": "--alternatives-from-evidence",
+            "Description": "Report alternative transcripts when they are suggested by hints."
+        },
+        {
+            "Parameter": "--alternatives-from-sampling",
+            "Description": "Report alternative transcripts generated through probabilistic sampling."
+        },
+        {
+            "Parameter": "--sample",
+            "Description": "For a description of this parameter see section 4 of README.TXT."
+        },
+        {
+            "Parameter": "--minexonintronprob",
+            "Description": "For a description of this parameter see section 4 of README.TXT."
+        },
+        {
+            "Parameter": "--minmeanexonintronprob",
+            "Description": "For a description of this parameter see section 4 of README.TXT."
+        },
+        {
+            "Parameter": "--maxtracks",
+            "Description": "For a description of this parameter see section 4 of README.TXT."
+        },
+        {
+            "Parameter": "--proteinprofile",
+            "Description": "When this option is used the prediction will consider the protein profile provided as parameter. The protein profile extension is described in section 7 of README.TXT."
+        },
+        {
+            "Parameter": "--progress",
+            "Description": "Show a progressmeter."
+        },
+        {
+            "Parameter": "--gff3",
+            "Description": "Output in gff3 format."
+        },
+        {
+            "Parameter": "--predictionStart",
+            "Description": "A and B define the range of the sequence for which predictions should be found."
+        },
+        {
+            "Parameter": "--predictionEnd",
+            "Description": "A and B define the range of the sequence for which predictions should be found."
+        },
+        {
+            "Parameter": "--UTR",
+            "Description": "Predict the untranslated regions in addition to the coding sequence. This currently works only for a subset of species."
+        },
+        {
+            "Parameter": "--noInFrameStop",
+            "Description": "Do not report transcripts with in-frame stop codons. Otherwise, intron-spanning stop codons could occur. Default: false"
+        },
+        {
+            "Parameter": "--noprediction",
+            "Description": "If true and input is in genbank format, no prediction is made. Useful for getting the annotated protein sequences."
+        },
+        {
+            "Parameter": "--uniqueGeneId",
+            "Description": "If true, output gene identifyers like this: seqname.gN"
+        },
+        {
+            "Parameter": "--/Testing/testMode",
+            "Description": "Test mode (disabled by default):\n  prepare      : prepare a new minimal data set to test comparative Augustus\n  intronless   : run prediction over some given minimal data set\n  (*) a minimal data set is one retaining only the information need in prediction, usually very small (order of Mb) compared to full sequence data sets (ordet of Gb)"
+        }
+    ]
+}

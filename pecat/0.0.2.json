@@ -1,0 +1,24 @@
+{
+    "Command": [
+        {
+            "Parameter": "correct",
+            "Description": "correct rawreads"
+        },
+        {
+            "Parameter": "assemble",
+            "Description": "generate contigs"
+        },
+        {
+            "Parameter": "unzip",
+            "Description": "generate diploid assembly"
+        },
+        {
+            "Parameter": "config",
+            "Description": "generate default config file"
+        },
+        {
+            "Parameter": "cfg_fname",
+            "Description": "configuration file name"
+        }
+    ]
+}

@@ -1,0 +1,148 @@
+{
+    "Command": [
+        {
+            "Parameter": "--bamfiles",
+            "Description": "Only process BAM files"
+        },
+        {
+            "Parameter": "--bedtools_path",
+            "Description": "path to BEDTools executable (leave blank if in path)"
+        },
+        {
+            "Parameter": "--bins",
+            "Description": "Width of bins to use for mapping reads [Current value: 75]"
+        },
+        {
+            "Parameter": "--bowtie",
+            "Description": "Perform bowtie2 alignment [1/0] [Current value: 1]"
+        },
+        {
+            "Parameter": "--bowtie2_genome_dir",
+            "Description": "Directory and basename for bowtie2 .bt2 indices"
+        },
+        {
+            "Parameter": "--bowtie2_path",
+            "Description": "path to bowtie2 executable (leave blank if in path)"
+        },
+        {
+            "Parameter": "--dam",
+            "Description": "Specify file to use as Dam control"
+        },
+        {
+            "Parameter": "--extend_reads",
+            "Description": "Perform read extension [1/0] [Current value: 1]"
+        },
+        {
+            "Parameter": "--extension_method",
+            "Description": "Read extension method to use; options are: full: Method used by version 1.3 and earlier.  Extends all reads to the value set with --len. gatc: Default for version 1.4 and above. Extends reads to --len or to the next GATC site, whichever is shorter.  Using this option increases peak resolution. [Current value: gatc]"
+        },
+        {
+            "Parameter": "--full_data_files",
+            "Description": "Output full binned ratio files (not only GATC array)"
+        },
+        {
+            "Parameter": "--gatc_frag_file",
+            "Description": "GFF file containing all instances of the sequence GATC"
+        },
+        {
+            "Parameter": "--just_align",
+            "Description": "Just align the FASTQ files, generate BAM files, and exit"
+        },
+        {
+            "Parameter": "--kde_plot",
+            "Description": "create an Rplot of the kernel density fit for normalisation (requires R)"
+        },
+        {
+            "Parameter": "--keep_sam",
+            "Description": "Do not delete .sam file"
+        },
+        {
+            "Parameter": "--len",
+            "Description": "Length to extend reads to [Current value: 300]"
+        },
+        {
+            "Parameter": "--load_defaults",
+            "Description": "Load this saved set of defaults (use 'list' to list current saved options)"
+        },
+        {
+            "Parameter": "--max_norm_value",
+            "Description": "Maximum log2 value to limit normalisation search at (default = +5) [Current value: 5]"
+        },
+        {
+            "Parameter": "--method_subtract",
+            "Description": "Output values are (Dam_fusion - Dam) instead of log2(Dam_fusion/Dam) (not recommended)"
+        },
+        {
+            "Parameter": "--min_norm_value",
+            "Description": "Minimum log2 value to limit normalisation search at (default = -5) [Current value: -5]"
+        },
+        {
+            "Parameter": "--no_file_filters",
+            "Description": "Do not trim filenames for output"
+        },
+        {
+            "Parameter": "--norm_method",
+            "Description": "Normalisation method to use; options are: kde: use kernel density estimation of log2 GATC fragment ratio (default) rpm: use readcounts per million reads (not recommended for most use cases) [Current value: kde]"
+        },
+        {
+            "Parameter": "--norm_override",
+            "Description": "Normalise by this amount instead"
+        },
+        {
+            "Parameter": "--norm_steps",
+            "Description": "Number of points in normalisation routine (default = 300) [Current value: 300]"
+        },
+        {
+            "Parameter": "--only_sam",
+            "Description": "Do not generate bam file"
+        },
+        {
+            "Parameter": "--out_name",
+            "Description": "Use this as the fusion-protein name when saving the final ratio"
+        },
+        {
+            "Parameter": "--output_format",
+            "Description": "Output tracks in this format [gff/bedgraph] [Current value: bedgraph]"
+        },
+        {
+            "Parameter": "--ps_factor",
+            "Description": "Value of c in c*(reads/bins) formula for calculating pseudocounts (default = 10) [Current value: 10]"
+        },
+        {
+            "Parameter": "--pseudocounts",
+            "Description": "Add this value of psuedocounts instead (default: optimal number of pseudocounts determined algorithmically)"
+        },
+        {
+            "Parameter": "--q",
+            "Description": "Cutoff average Q score for aligned reads [Current value: 30]"
+        },
+        {
+            "Parameter": "--qscore1max",
+            "Description": "max decile for normalising from Dam array [Current value: 1]"
+        },
+        {
+            "Parameter": "--qscore1min",
+            "Description": "min decile for normalising from Dam array [Current value: 0.4]"
+        },
+        {
+            "Parameter": "--qscore2max",
+            "Description": "max decile for normalising from fusion-protein array [Current value: 0.9]"
+        },
+        {
+            "Parameter": "--reset_defaults",
+            "Description": "Delete user-defined parameters"
+        },
+        {
+            "Parameter": "--samtools_path",
+            "Description": "path to samtools executable (leave blank if in path)"
+        },
+        {
+            "Parameter": "--save_defaults",
+            "Description": "Save runtime parameters as default (provide a name to differentiate different genomes -- these can be loaded with 'load_defaults')"
+        },
+        {
+            "Parameter": "--threads",
+            "Description": "threads for bowtie2 to use [Current value: 7]"
+        }
+    ]
+}

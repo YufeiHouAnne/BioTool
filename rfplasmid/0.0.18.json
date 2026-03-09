@@ -1,0 +1,44 @@
+{
+    "Command": [
+        {
+            "Parameter": "-h, --help",
+            "Description": "show this help message and exit"
+        },
+        {
+            "Parameter": "--species SPECIES",
+            "Description": "define species (required)"
+        },
+        {
+            "Parameter": "--input INPUT",
+            "Description": "directory with input fasta files (required)"
+        },
+        {
+            "Parameter": "--specieslist",
+            "Description": "list of available species models"
+        },
+        {
+            "Parameter": "--jelly",
+            "Description": "run jellyfish as kmer-count (faster)"
+        },
+        {
+            "Parameter": "--out OUT",
+            "Description": "specify output directory"
+        },
+        {
+            "Parameter": "--debug",
+            "Description": "no cleanup of intermediate files"
+        },
+        {
+            "Parameter": "--training",
+            "Description": "trainings mode Random Forest"
+        },
+        {
+            "Parameter": "--threads THREADS",
+            "Description": "specify number of threads to be used, default is max available threads up to 16 threads"
+        },
+        {
+            "Parameter": "--version",
+            "Description": "print version number"
+        }
+    ]
+}

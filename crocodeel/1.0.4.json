@@ -1,0 +1,32 @@
+{
+    "Command": [
+        {
+            "Parameter": "-h, --help",
+            "Description": "show this help message and exit"
+        },
+        {
+            "Parameter": "-v, --version",
+            "Description": "show program's version number and exit"
+        },
+        {
+            "Parameter": "easy_wf",
+            "Description": "Search cross-sample contamination and create a PDF report in one command."
+        },
+        {
+            "Parameter": "search_conta",
+            "Description": "Search cross-sample contamination"
+        },
+        {
+            "Parameter": "search_conta_distrib",
+            "Description": "Search cross-sample contamination. Command used in workflows to distribute computational load across multiple nodes."
+        },
+        {
+            "Parameter": "plot_conta",
+            "Description": "Create a PDF report with scatterplots representing species abundance profiles for each contamination event."
+        },
+        {
+            "Parameter": "test_install",
+            "Description": "Test if crocodeel is correctly installed and generates expected results"
+        }
+    ]
+}

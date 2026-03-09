@@ -1,0 +1,56 @@
+{
+    "Command": [
+        {
+            "Parameter": "-r, --reference",
+            "Description": "reference sequences in FASTA format (can be gzipped)"
+        },
+        {
+            "Parameter": "-1, --sample1",
+            "Description": "sample in FASTQ (can be gzipped)"
+        },
+        {
+            "Parameter": "-h, --help",
+            "Description": "display this help and exit"
+        },
+        {
+            "Parameter": "-2, --sample2",
+            "Description": "second sample in FASTQ (optional, can be gzipped)"
+        },
+        {
+            "Parameter": "-o, --out1",
+            "Description": "first output sample in FASTQ (default: sharked_sample.1)"
+        },
+        {
+            "Parameter": "-p, --out2",
+            "Description": "second output sample in FASTQ (default: sharked_sample.2)"
+        },
+        {
+            "Parameter": "-k, --kmer-size",
+            "Description": "size of the kmers to index (default:17, max:31)"
+        },
+        {
+            "Parameter": "-c, --confidence",
+            "Description": "confidence for associating a read to a gene (default:0.6)"
+        },
+        {
+            "Parameter": "-b, --bf-size",
+            "Description": "bloom filter size in GB (default:1)"
+        },
+        {
+            "Parameter": "-q, --min-base-quality",
+            "Description": "minimum base quality (assume FASTQ Illumina 1.8+ Phred scale, default:0, i.e., no filtering)"
+        },
+        {
+            "Parameter": "-s, --single",
+            "Description": "report an association only if a single gene is found"
+        },
+        {
+            "Parameter": "-t, --threads",
+            "Description": "number of threads (default:1)"
+        },
+        {
+            "Parameter": "-v, --verbose",
+            "Description": "verbose mode"
+        }
+    ]
+}

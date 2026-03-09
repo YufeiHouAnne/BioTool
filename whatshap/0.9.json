@@ -1,0 +1,60 @@
+{
+    "Command": [
+        {
+            "Parameter": "VCF",
+            "Description": "VCF file"
+        },
+        {
+            "Parameter": "BAM",
+            "Description": "BAM file"
+        },
+        {
+            "Parameter": "-h, --help",
+            "Description": "show this help message and exit"
+        },
+        {
+            "Parameter": "--version",
+            "Description": "show program's version number and exit"
+        },
+        {
+            "Parameter": "--debug",
+            "Description": "Show more verbose output"
+        },
+        {
+            "Parameter": "-o OUTPUT, --output OUTPUT",
+            "Description": "Output VCF file. If omitted, use standard output."
+        },
+        {
+            "Parameter": "--max-coverage MAXCOV, -H MAXCOV",
+            "Description": "Reduce coverage to at most MAXCOV (default: 15)."
+        },
+        {
+            "Parameter": "--mapping-quality QUAL, --mapq QUAL",
+            "Description": "Minimum mapping quality (default: 20)"
+        },
+        {
+            "Parameter": "--seed SEED",
+            "Description": "Random seed (default: 123)"
+        },
+        {
+            "Parameter": "--indels",
+            "Description": "Also phase indels (default: do not phase indels)"
+        },
+        {
+            "Parameter": "--distrust-genotypes",
+            "Description": "Allow switching variants from hetero- to homozygous in an optimal solution (see documentation)."
+        },
+        {
+            "Parameter": "--ignore-read-groups",
+            "Description": "Ignore read groups in BAM header and assume all reads come from the same sample."
+        },
+        {
+            "Parameter": "--sample SAMPLE",
+            "Description": "Name of a sample to phase. If not given, the first sample in the input VCF is phased."
+        },
+        {
+            "Parameter": "--haplotype-bams PREFIX",
+            "Description": "Write reads that have been used for phasing to haplotype-specific BAM files. Creates PREFIX.1.bam and PREFIX.2.bam"
+        }
+    ]
+}

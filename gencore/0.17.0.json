@@ -1,0 +1,84 @@
+{
+    "Command": [
+        {
+            "Parameter": "-i, --in",
+            "Description": "input sorted bam/sam file. STDIN will be read from if it's not specified (string [=-])"
+        },
+        {
+            "Parameter": "-o, --out",
+            "Description": "output bam/sam file. STDOUT will be written to if it's not specified (string [=-])"
+        },
+        {
+            "Parameter": "-r, --ref",
+            "Description": "reference fasta file name (should be an uncompressed .fa/.fasta file) (string)"
+        },
+        {
+            "Parameter": "-b, --bed",
+            "Description": "bed file to specify the capturing region, none by default (string [=])"
+        },
+        {
+            "Parameter": "-x, --duplex_only",
+            "Description": "only output duplex consensus sequences, which means single stranded consensus sequences will be discarded."
+        },
+        {
+            "Parameter": "-u, --umi_prefix",
+            "Description": "the prefix for UMI, if it has. None by default. Check the README for the defails of UMI formats. (string [=auto])"
+        },
+        {
+            "Parameter": "-s, --supporting_reads",
+            "Description": "only output consensus reads/pairs that merged by >= <supporting_reads> reads/pairs. The valud should be 1~10, and the default value is 1. (int [=1])"
+        },
+        {
+            "Parameter": "-a, --ratio_threshold",
+            "Description": "if the ratio of the major base in a cluster is less than <ratio_threshold>, it will be further compared to the reference. The valud should be 0.5~1.0, and the default value is 0.8 (double [=0.8])"
+        },
+        {
+            "Parameter": "-c, --score_threshold",
+            "Description": "if the score of the major base in a cluster is less than <score_threshold>, it will be further compared to the reference. The valud should be 1~20, and the default value is 6 (int [=6])"
+        },
+        {
+            "Parameter": "-d, --umi_diff_threshold",
+            "Description": "if two reads with identical mapping position have UMI difference <= <umi_diff_threshold>, then they will be merged to generate a consensus read. Default value is 1. (int [=1])"
+        },
+        {
+            "Parameter": "-D, --duplex_diff_threshold",
+            "Description": "if the forward consensus and reverse consensus sequences have <= <duplex_diff_threshold> mismatches, then they will be merged to generate a duplex consensus sequence, otherwise will be discarded. Default value is 2. (int [=2])"
+        },
+        {
+            "Parameter": "--high_qual",
+            "Description": "the threshold for a quality score to be considered as high quality. Default 30 means Q30. (int [=30])"
+        },
+        {
+            "Parameter": "--moderate_qual",
+            "Description": "the threshold for a quality score to be considered as moderate quality. Default 20 means Q20. (int [=20])"
+        },
+        {
+            "Parameter": "--low_qual",
+            "Description": "the threshold for a quality score to be considered as low quality. Default 15 means Q15. (int [=15])"
+        },
+        {
+            "Parameter": "--coverage_sampling",
+            "Description": "the sampling rate for genome scale coverage statistics. Default 10000 means 1/10000. (int [=10000])"
+        },
+        {
+            "Parameter": "-j, --json",
+            "Description": "the json format report file name (string [=gencore.json])"
+        },
+        {
+            "Parameter": "-h, --html",
+            "Description": "the html format report file name (string [=gencore.html])"
+        },
+        {
+            "Parameter": "--debug",
+            "Description": "output some debug information to STDERR."
+        },
+        {
+            "Parameter": "--quit_after_contig",
+            "Description": "stop when <quit_after_contig> contigs are processed. Only used for fast debugging. Default 0 means no limitation. (int [=0])"
+        },
+        {
+            "Parameter": "-?, --help",
+            "Description": "print this message"
+        }
+    ]
+}

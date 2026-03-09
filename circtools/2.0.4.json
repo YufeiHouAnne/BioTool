@@ -1,0 +1,60 @@
+{
+    "Command": [
+        {
+            "Parameter": "detect",
+            "Description": "circular RNA detection"
+        },
+        {
+            "Parameter": "quickcheck",
+            "Description": "circular RNA sequencing library quick checks"
+        },
+        {
+            "Parameter": "circtest",
+            "Description": "circular RNA statistical testing"
+        },
+        {
+            "Parameter": "primex",
+            "Description": "circular RNA primer design tool"
+        },
+        {
+            "Parameter": "nanopore",
+            "Description": "circular RNA detection from Oxford Nanopore data"
+        },
+        {
+            "Parameter": "padlock",
+            "Description": "circular RNA padlock probe design tool"
+        },
+        {
+            "Parameter": "sirna",
+            "Description": "circular RNA siRNA design tool"
+        },
+        {
+            "Parameter": "reconstruct",
+            "Description": "circular RNA reconstruction"
+        },
+        {
+            "Parameter": "enrich",
+            "Description": "circular RNA RBP enrichment scan"
+        },
+        {
+            "Parameter": "exon",
+            "Description": "circular RNA alternative exon analysis"
+        },
+        {
+            "Parameter": "conservation",
+            "Description": "circular RNA conservation analysis"
+        },
+        {
+            "Parameter": "command",
+            "Description": "Command to run"
+        },
+        {
+            "Parameter": "-h, --help",
+            "Description": "show this help message and exit"
+        },
+        {
+            "Parameter": "-V, --version",
+            "Description": "show program's version number and exit"
+        }
+    ]
+}

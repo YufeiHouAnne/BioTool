@@ -1,0 +1,144 @@
+{
+    "Command": [
+        {
+            "Parameter": "-h, --help",
+            "Description": "show this help message and exit"
+        },
+        {
+            "Parameter": "-v, --version",
+            "Description": "show program's version number and exit"
+        },
+        {
+            "Parameter": "-i INPUT_FILE, --input-file INPUT_FILE",
+            "Description": "Main input table with counts (Observation table, Count table, Contingency Tables, ...) or .biom file. By default rows contain observations and columns contain samples (use --tranpose if your file is reversed). First column and first row are used as headers."
+        },
+        {
+            "Parameter": "-m METADATA_FILE, --metadata-file METADATA_FILE",
+            "Description": "Input metadata file in simple tabular format with samples in rows and metadata fields in columns. QIIME 2 metadata format is also accepted, with an extra row to define categorical and numerical fields. If not provided and --input-file is a .biom files, will attempt to get metadata from it."
+        },
+        {
+            "Parameter": "-t {ncbi,gtdb,silva,greengenes,ott}, --taxonomy {ncbi,gtdb,silva,greengenes,ott}",
+            "Description": "Define taxonomy to convert entry and annotate samples. Will automatically download and parse or files can be provided with --tax-files."
+        },
+        {
+            "Parameter": "-b [TAX_FILES ...], --tax-files [TAX_FILES ...]",
+            "Description": "Optional specific taxonomy files to use."
+        },
+        {
+            "Parameter": "-r [RANKS ...], --ranks [RANKS ...]",
+            "Description": "Taxonomic ranks to generate visualizations. Use 'default' to use entries from the table directly. Default: default"
+        },
+        {
+            "Parameter": "-c CONFIG, --config CONFIG",
+            "Description": "Configuration file with definitions of references, controls and external tools."
+        },
+        {
+            "Parameter": "-g, --mgnify",
+            "Description": "Plot MGnify chart"
+        },
+        {
+            "Parameter": "-d, --decontam",
+            "Description": "Run and plot DECONTAM"
+        },
+        {
+            "Parameter": "-l TITLE, --title TITLE",
+            "Description": "Title to display on the header of the report."
+        },
+        {
+            "Parameter": "-p [{overview,samples,heatmap,correlation} ...], --output-plots [{overview,samples,heatmap,correlation} ...]",
+            "Description": "Plots to generate. Default: overview,samples,heatmap,correlation"
+        },
+        {
+            "Parameter": "-o OUTPUT_HTML, --output-html OUTPUT_HTML",
+            "Description": "File to output report. Default: output.html"
+        },
+        {
+            "Parameter": "--full-offline",
+            "Description": "Embed javascript library in the output file. File will be around 1.5MB bigger but also work without internet connection. That way your report will live forever."
+        },
+        {
+            "Parameter": "-f LEVEL_SEPARATOR, --level-separator LEVEL_SEPARATOR",
+            "Description": "If provided, consider --input-table to be a hierarchical multi-level table where the observations headers are separated by the indicated separator characther (usually ';' or '|')"
+        },
+        {
+            "Parameter": "-y VALUES, --values VALUES",
+            "Description": "Force 'count' or 'normalized' data parsing. Empty to auto-detect."
+        },
+        {
+            "Parameter": "-w, --cumm-levels",
+            "Description": "Activate if input table has already cummulative values among levels."
+        },
+        {
+            "Parameter": "-s, --transpose",
+            "Description": "Transpose --input-table (if samples are listed on columns and observations on rows)"
+        },
+        {
+            "Parameter": "-u [UNASSIGNED_HEADER ...], --unassigned-header [UNASSIGNED_HEADER ...]",
+            "Description": "Define one or more header names containing unsassinged/unclassified counts."
+        },
+        {
+            "Parameter": "--obs-replace [OBS_REPLACE ...]",
+            "Description": "Replace values on table observations labels/headers (support regex). Example: '_' ' ' will replace underscore with spaces, '^.+__' '' will remove the matching regex."
+        },
+        {
+            "Parameter": "--sample-replace [SAMPLE_REPLACE ...]",
+            "Description": "Replace values on table sample labels/headers (support regex). Example: '_' ' ' will replace underscore with spaces, '^.+__' '' will remove the matching regex."
+        },
+        {
+            "Parameter": "-z REPLACE_ZEROS, --replace-zeros REPLACE_ZEROS",
+            "Description": "INT (add 'smallest count'/INT to every raw count), FLOAT (add FLOAT to every raw count). Default: 1000"
+        },
+        {
+            "Parameter": "--min-frequency MIN_FREQUENCY",
+            "Description": "Define minimum number/percentage of samples containing an observation to keep the observation [values between 0-1 for percentage, >1 specific number]."
+        },
+        {
+            "Parameter": "--max-frequency MAX_FREQUENCY",
+            "Description": "Define maximum number/percentage of samples containing an observation to keep the observation [values between 0-1 for percentage, >1 specific number]."
+        },
+        {
+            "Parameter": "--min-count MIN_COUNT",
+            "Description": "Define minimum number/percentage of counts to keep an observation [values between 0-1 for percentage, >1 specific number]."
+        },
+        {
+            "Parameter": "--max-count MAX_COUNT",
+            "Description": "Define maximum number/percentage of counts to keep an observation [values between 0-1 for percentage, >1 specific number]."
+        },
+        {
+            "Parameter": "-j TOP_OBS_BARS, --top-obs-bars TOP_OBS_BARS",
+            "Description": "Top abundant observations to show in the bars."
+        },
+        {
+            "Parameter": "-a TRANSFORMATION, --transformation TRANSFORMATION",
+            "Description": "none (counts), norm (percentage), log (log10), clr (centre log ratio). Default: log"
+        },
+        {
+            "Parameter": "-e METADATA_COLS, --metadata-cols METADATA_COLS",
+            "Description": "How many metadata cols to show on the heatmap. Higher values makes plot slower to navigate."
+        },
+        {
+            "Parameter": "--optimal-ordering",
+            "Description": "Activate optimal_ordering on linkage, takes longer for large number of samples."
+        },
+        {
+            "Parameter": "--show-zeros",
+            "Description": "Do not skip zeros on heatmap. File will be bigger and iteraction with heatmap slower."
+        },
+        {
+            "Parameter": "--linkage-methods [{single,complete,average,centroid,median,ward,weighted} ...]",
+            "Description": ""
+        },
+        {
+            "Parameter": "--linkage-metrics [{braycurtis,canberra,chebyshev,cityblock,correlation,cosine,dice,euclidean,hamming,jaccard,jensenshannon,kulczynski1,mahalanobis,minkowski,rogerstanimoto,russellrao,seuclidean,sokalmichener,sokalsneath,sqeuclidean,yule} ...]",
+            "Description": ""
+        },
+        {
+            "Parameter": "--skip-dendrogram",
+            "Description": "Disable dendogram. Will create smaller files."
+        },
+        {
+            "Parameter": "-x TOP_OBS_CORR, --top-obs-corr TOP_OBS_CORR",
+            "Description": "Top abundant observations to build the correlationn matrix, based on the avg. percentage counts/sample. 0 for all"
+        }
+    ]
+}

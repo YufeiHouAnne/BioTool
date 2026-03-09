@@ -1,0 +1,116 @@
+{
+    "Command": [
+        {
+            "Parameter": "-window",
+            "Description": "Provide a console window"
+        },
+        {
+            "Parameter": "-options",
+            "Description": "Display an options dialog"
+        },
+        {
+            "Parameter": "-working",
+            "Description": "Change working directory to input file's directory"
+        },
+        {
+            "Parameter": "-seed",
+            "Description": "Specify a random number generator seed"
+        },
+        {
+            "Parameter": "-prefix <PREFIX>",
+            "Description": "Specify a prefix for all output log filenames"
+        },
+        {
+            "Parameter": "-statefile <STATEFILE>",
+            "Description": "Specify the filename for storing/restoring the state"
+        },
+        {
+            "Parameter": "-overwrite",
+            "Description": "Allow overwriting of log files"
+        },
+        {
+            "Parameter": "-resume",
+            "Description": "Allow appending of log files"
+        },
+        {
+            "Parameter": "-validate",
+            "Description": "Parse the XML, but do not run -- useful for debugging XML"
+        },
+        {
+            "Parameter": "-errors <i>",
+            "Description": "Specify maximum number of numerical errors before stopping"
+        },
+        {
+            "Parameter": "-threads <i>",
+            "Description": "The number of computational threads to use (default 1), -1 for number of cores"
+        },
+        {
+            "Parameter": "-java",
+            "Description": "Use Java only, no native implementations"
+        },
+        {
+            "Parameter": "-noerr",
+            "Description": "Suppress all output to standard error"
+        },
+        {
+            "Parameter": "-loglevel <LEVEL>",
+            "Description": "error,warning,info,debug,trace"
+        },
+        {
+            "Parameter": "-instances <i>",
+            "Description": "divide site patterns amongst number of threads (use with -threads option)"
+        },
+        {
+            "Parameter": "-beagle",
+            "Description": "Use beagle library if available"
+        },
+        {
+            "Parameter": "-beagle_info",
+            "Description": "BEAGLE: show information on available resources"
+        },
+        {
+            "Parameter": "-beagle_order <order>",
+            "Description": "BEAGLE: set order of resource use"
+        },
+        {
+            "Parameter": "-beagle_CPU",
+            "Description": "BEAGLE: use CPU instance"
+        },
+        {
+            "Parameter": "-beagle_GPU",
+            "Description": "BEAGLE: use GPU instance if available"
+        },
+        {
+            "Parameter": "-beagle_SSE",
+            "Description": "BEAGLE: use SSE extensions if available"
+        },
+        {
+            "Parameter": "-beagle_single",
+            "Description": "BEAGLE: use single precision if available"
+        },
+        {
+            "Parameter": "-beagle_double",
+            "Description": "BEAGLE: use double precision if available"
+        },
+        {
+            "Parameter": "-beagle_scaling <default|none|dynamic|always>",
+            "Description": "BEAGLE: specify scaling scheme to use"
+        },
+        {
+            "Parameter": "-help",
+            "Description": "Print this information and stop"
+        },
+        {
+            "Parameter": "-version",
+            "Description": "Print version and stop"
+        },
+        {
+            "Parameter": "-strictversions",
+            "Description": "Use only package versions as specified in the 'required' attribute"
+        },
+        {
+            "Parameter": "<input-file-name>",
+            "Description": "Input XML file"
+        }
+    ]
+}

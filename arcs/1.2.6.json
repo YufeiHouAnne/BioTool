@@ -1,0 +1,116 @@
+{
+    "Command": [
+        {
+            "Parameter": "-a, --fofName=FILE",
+            "Description": "text file listing input filenames"
+        },
+        {
+            "Parameter": "-u, --multfile",
+            "Description": "tsv or csv file listing barcode multiplicities [optional]"
+        },
+        {
+            "Parameter": "-f, --file=FILE",
+            "Description": "FASTA file of contig sequences to scaffold"
+        },
+        {
+            "Parameter": "-c, --min_reads=N",
+            "Description": "min aligned read pairs per barcode mapping [5]"
+        },
+        {
+            "Parameter": "-l, --min_links=N",
+            "Description": "min shared barcodes between contigs [0]"
+        },
+        {
+            "Parameter": "-z, --min_size=N",
+            "Description": "min contig length [500]"
+        },
+        {
+            "Parameter": "-b, --base_name=STR",
+            "Description": "output file prefix"
+        },
+        {
+            "Parameter": "-g, --graph=FILE",
+            "Description": "write the ABySS dist.gv to FILE"
+        },
+        {
+            "Parameter": "--gap=N",
+            "Description": "fixed gap size for ABySS dist.gv file [100]"
+        },
+        {
+            "Parameter": "--tsv=FILE",
+            "Description": "write graph in TSV format to FILE"
+        },
+        {
+            "Parameter": "--barcode-counts=FILE",
+            "Description": "write number of reads per barcode to FILE"
+        },
+        {
+            "Parameter": "-m, --index_multiplicity=RANGE",
+            "Description": "barcode multiplicity range [50-10000]"
+        },
+        {
+            "Parameter": "-d, --max_degree=N",
+            "Description": "max node degree in scaffold graph [0]"
+        },
+        {
+            "Parameter": "-e, --end_length=N",
+            "Description": "contig head/tail length for masking alignments [30000]"
+        },
+        {
+            "Parameter": "-r, --error_percent=N",
+            "Description": "p-value for head/tail assignment and link orientation (lower is more stringent) [0.05]"
+        },
+        {
+            "Parameter": "-v, --run_verbose",
+            "Description": "verbose logging"
+        },
+        {
+            "Parameter": "-s, --seq_id=N",
+            "Description": "min sequence identity for read alignments [98]"
+        },
+        {
+            "Parameter": "-k --k_value",
+            "Description": "size of a k-mer [30]"
+        },
+        {
+            "Parameter": "-j --j_index",
+            "Description": "minimum fraction of read kmers matching a contigId [0.55]"
+        },
+        {
+            "Parameter": "-t --threads",
+            "Description": "number of threads [1]"
+        },
+        {
+            "Parameter": "-B, --bin_size=N",
+            "Description": "estimate distance using N closest Jaccard scores [20]"
+        },
+        {
+            "Parameter": "-D, --dist_est",
+            "Description": "enable distance estimation"
+        },
+        {
+            "Parameter": "--no_dist_est",
+            "Description": "disable distance estimation [default]"
+        },
+        {
+            "Parameter": "--dist_median",
+            "Description": "use median distance in ABySS dist.gv [default]"
+        },
+        {
+            "Parameter": "--dist_upper",
+            "Description": "use upper bound distance in ABySS dist.gv"
+        },
+        {
+            "Parameter": "--dist_tsv=FILE",
+            "Description": "write min/max distance estimates to FILE"
+        },
+        {
+            "Parameter": "--samples_tsv=FILE",
+            "Description": "write intra-contig distance/barcode samples to FILE"
+        },
+        {
+            "Parameter": "-P, --pair",
+            "Description": "output scaffolds pairing TSV with number of barcode links (no p-value threshold)supporting each of the 4 possible orientation"
+        }
+    ]
+}

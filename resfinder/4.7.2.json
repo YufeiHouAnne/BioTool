@@ -1,0 +1,232 @@
+{
+    "Command": [
+        {
+            "Parameter": "-h",
+            "Description": "show this help message and exit"
+        },
+        {
+            "Parameter": "--help",
+            "Description": "show this help message and exit"
+        },
+        {
+            "Parameter": "-ifa",
+            "Description": "Input fasta file."
+        },
+        {
+            "Parameter": "--inputfasta",
+            "Description": "Input fasta file."
+        },
+        {
+            "Parameter": "-ifq",
+            "Description": "Input fastq file(s). Assumed to be single-end fastq if only one file is provided, and assumed to be paired- end data if two files are provided."
+        },
+        {
+            "Parameter": "--inputfastq",
+            "Description": "Input fastq file(s). Assumed to be single-end fastq if only one file is provided, and assumed to be paired- end data if two files are provided."
+        },
+        {
+            "Parameter": "--nanopore",
+            "Description": "If nanopore data is used"
+        },
+        {
+            "Parameter": "-o",
+            "Description": "Output directory. If it doesn't exist, it will be created."
+        },
+        {
+            "Parameter": "--outputPath",
+            "Description": "Output directory. If it doesn't exist, it will be created."
+        },
+        {
+            "Parameter": "-j",
+            "Description": "Specify JSON filename and output directory. If the directory doesn't exist, it will be created."
+        },
+        {
+            "Parameter": "--out_json",
+            "Description": "Specify JSON filename and output directory. If the directory doesn't exist, it will be created."
+        },
+        {
+            "Parameter": "-b",
+            "Description": "Path to blastn"
+        },
+        {
+            "Parameter": "--blastPath",
+            "Description": "Path to blastn"
+        },
+        {
+            "Parameter": "-k",
+            "Description": "Path to KMA"
+        },
+        {
+            "Parameter": "--kmaPath",
+            "Description": "Path to KMA"
+        },
+        {
+            "Parameter": "--kma_threads",
+            "Description": "Number of threads to use with KMA"
+        },
+        {
+            "Parameter": "-s",
+            "Description": "Species in the sample"
+        },
+        {
+            "Parameter": "--species",
+            "Description": "Species in the sample"
+        },
+        {
+            "Parameter": "--ignore_missing_species",
+            "Description": "If set, species is provided and --point flag is set, will not throw an error if no database is found for the provided species. If species is not found. Point mutations will silently be ignored."
+        },
+        {
+            "Parameter": "--output_aln",
+            "Description": "will add the alignments in the json output."
+        },
+        {
+            "Parameter": "-db_res",
+            "Description": "Path to the databases for ResFinder."
+        },
+        {
+            "Parameter": "--db_path_res",
+            "Description": "Path to the databases for ResFinder."
+        },
+        {
+            "Parameter": "-db_res_kma",
+            "Description": "Path to the ResFinder databases indexed with KMA. Defaults to the value of the --db_res flag."
+        },
+        {
+            "Parameter": "--db_path_res_kma",
+            "Description": "Path to the ResFinder databases indexed with KMA. Defaults to the value of the --db_res flag."
+        },
+        {
+            "Parameter": "-acq",
+            "Description": "Run resfinder for acquired resistance genes"
+        },
+        {
+            "Parameter": "--acquired",
+            "Description": "Run resfinder for acquired resistance genes"
+        },
+        {
+            "Parameter": "-ao",
+            "Description": "Genes are allowed to overlap this number of nucleotides. Default: 30."
+        },
+        {
+            "Parameter": "--acq_overlap",
+            "Description": "Genes are allowed to overlap this number of nucleotides. Default: 30."
+        },
+        {
+            "Parameter": "-l",
+            "Description": "Minimum (breadth-of) coverage of ResFinder within the range 0-1."
+        },
+        {
+            "Parameter": "--min_cov",
+            "Description": "Minimum (breadth-of) coverage of ResFinder within the range 0-1."
+        },
+        {
+            "Parameter": "-t",
+            "Description": "Threshold for identity of ResFinder within the range 0-1."
+        },
+        {
+            "Parameter": "--threshold",
+            "Description": "Threshold for identity of ResFinder within the range 0-1."
+        },
+        {
+            "Parameter": "-d",
+            "Description": "Run resfinder for disinfectant resistance genes"
+        },
+        {
+            "Parameter": "--disinfectant",
+            "Description": "Run resfinder for disinfectant resistance genes"
+        },
+        {
+            "Parameter": "-db_disinf",
+            "Description": "Path to the databases for DisinFinder."
+        },
+        {
+            "Parameter": "--db_path_disinf",
+            "Description": "Path to the databases for DisinFinder."
+        },
+        {
+            "Parameter": "-db_disinf_kma",
+            "Description": "Path to the DisinFinder databases indexed with KMA. Defaults to the value of the --db_res flag."
+        },
+        {
+            "Parameter": "--db_path_disinf_kma",
+            "Description": "Path to the DisinFinder databases indexed with KMA. Defaults to the value of the --db_res flag."
+        },
+        {
+            "Parameter": "-c",
+            "Description": "Run pointfinder for chromosomal mutations"
+        },
+        {
+            "Parameter": "--point",
+            "Description": "Run pointfinder for chromosomal mutations"
+        },
+        {
+            "Parameter": "-db_point",
+            "Description": "Path to the databases for PointFinder"
+        },
+        {
+            "Parameter": "--db_path_point",
+            "Description": "Path to the databases for PointFinder"
+        },
+        {
+            "Parameter": "-db_point_kma",
+            "Description": "Path to the PointFinder databases indexed with KMA. Defaults to the value of the --db_path_point flag."
+        },
+        {
+            "Parameter": "--db_path_point_kma",
+            "Description": "Path to the PointFinder databases indexed with KMA. Defaults to the value of the --db_path_point flag."
+        },
+        {
+            "Parameter": "-g",
+            "Description": "Specify genes existing in the database to search for - if none is specified all genes are included in the search."
+        },
+        {
+            "Parameter": "--specific_gene",
+            "Description": "Specify genes existing in the database to search for - if none is specified all genes are included in the search."
+        },
+        {
+            "Parameter": "-u",
+            "Description": "Show all mutations found even if in unknown to the resistance database"
+        },
+        {
+            "Parameter": "--unknown_mut",
+            "Description": "Show all mutations found even if in unknown to the resistance database"
+        },
+        {
+            "Parameter": "-l_p",
+            "Description": "Minimum (breadth-of) coverage of Pointfinder within the range 0-1. If None is selected, the minimum coverage of ResFinder will be used."
+        },
+        {
+            "Parameter": "--min_cov_point",
+            "Description": "Minimum (breadth-of) coverage of Pointfinder within the range 0-1. If None is selected, the minimum coverage of ResFinder will be used."
+        },
+        {
+            "Parameter": "-t_p",
+            "Description": "Threshold for identity of Pointfinder within the range 0-1. If None is selected, the minimum coverage of ResFinder will be used."
+        },
+        {
+            "Parameter": "--threshold_point",
+            "Description": "Threshold for identity of Pointfinder within the range 0-1. If None is selected, the minimum coverage of ResFinder will be used."
+        },
+        {
+            "Parameter": "--ignore_indels",
+            "Description": "Ignore frameshift-causing indels in Pointfinder."
+        },
+        {
+            "Parameter": "--ignore_stop_codons",
+            "Description": "Ignore premature stop codons in Pointfinder."
+        },
+        {
+            "Parameter": "-v",
+            "Description": "Show program's version number and exit"
+        },
+        {
+            "Parameter": "--version",
+            "Description": "Show program's version number and exit"
+        },
+        {
+            "Parameter": "--pickle",
+            "Description": "Create a pickle dump of the Isolate object. Currently needed in the CGE webserver. Dependency and this option is being removed."
+        }
+    ]
+}

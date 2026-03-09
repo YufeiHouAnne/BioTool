@@ -1,0 +1,60 @@
+{
+    "Command": [
+        {
+            "Parameter": "-h|help",
+            "Description": "Prints this help message.\n[OPTIONAL]"
+        },
+        {
+            "Parameter": "-d|dir",
+            "Description": "Output directory where all retrieved information will be stored.\n[REQUIRED]"
+        },
+        {
+            "Parameter": "-k|kingdom",
+            "Description": "Specify the kingdom which shall be analyzed.\n'pro' ... Protostomia\n'deu' ... Deuterostomia\n'fun' ... Fungi\n'pla' ... Plants\n[REQUIRED]"
+        },
+        {
+            "Parameter": "-i|info",
+            "Description": "File containing information of the organisms to be analyzed\nfile format: genome\tGenus epithet\t3-letter abbreviation (tab-separated)\nEspecially useful in case more than one organism shall be searched."
+        },
+        {
+            "Parameter": "-g|genome",
+            "Description": "Genome source to search for potential snoRNAs."
+        },
+        {
+            "Parameter": "-n|name",
+            "Description": "Name of the organism: 'Genus epithet'."
+        },
+        {
+            "Parameter": "-c|clan",
+            "Description": "Single snoRNA families to search for, e.g.,\n-c CD_12 HACA_100  [analyze CD_12.fa and HACA_100.fa]\n-c CD_1* HACA*     [analyze CD_10.fa, CD_11.fa, etc. and ALL HACA families]"
+        },
+        {
+            "Parameter": "-j|infernal",
+            "Description": "Incorporate infernal in the homology-based search procedure."
+        },
+        {
+            "Parameter": "-q|quiet",
+            "Description": "Suppress unnecessary output."
+        },
+        {
+            "Parameter": "-f|force",
+            "Description": "Force to search for novel snoRNA candidates in every organism, even though there are already species-specific sequences in the current family."
+        },
+        {
+            "Parameter": "--targets",
+            "Description": "Enable target prediction and make use of the target RNAs that were shipped with snoStrip.\nLocation: /home/houyufei/yfhou/biotoolbenchmark/benchmarkdata"
+        },
+        {
+            "Parameter": "-s|sequences",
+            "Description": "Directory of targetRNAs."
+        },
+        {
+            "Parameter": "-a|alignments",
+            "Description": "Directory of targetRNA alignments."
+        },
+        {
+            "Parameter": "-p|profiles",
+            "Description": "Directory of targetRNA profiles."
+        }
+    ]
+}

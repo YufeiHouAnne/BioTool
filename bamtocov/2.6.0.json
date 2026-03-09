@@ -1,0 +1,84 @@
+{
+    "Command": [
+        {
+            "Parameter": "<BAM>",
+            "Description": "the alignment file for which to calculate depth (default: STDIN)"
+        },
+        {
+            "Parameter": "-p, --physical",
+            "Description": "Calculate physical coverage"
+        },
+        {
+            "Parameter": "-s, --stranded",
+            "Description": "Report coverage separate by strand"
+        },
+        {
+            "Parameter": "-q, --quantize <breaks>",
+            "Description": "Comma separated list of breaks for quantized output"
+        },
+        {
+            "Parameter": "-w, --wig <SPAN>",
+            "Description": "Output in WIG format (using fixed <SPAN>), 0 will print in BED format [default: 0]"
+        },
+        {
+            "Parameter": "--op <func>",
+            "Description": "How to summarize coverage for each WIG span (mean/min/max) [default: max]"
+        },
+        {
+            "Parameter": "-o, --report <TXT>",
+            "Description": "Output coverage report"
+        },
+        {
+            "Parameter": "--skip-output",
+            "Description": "Do not output per-base coverage"
+        },
+        {
+            "Parameter": "--report-low <min>",
+            "Description": "Report coverage for bases with coverage < min [default: 0]"
+        },
+        {
+            "Parameter": "-r, --regions <bed>",
+            "Description": "Target file in BED or GFF3/GTF format (detected with the extension)"
+        },
+        {
+            "Parameter": "-t, --gff-type <feat>",
+            "Description": "GFF feature type to parse [default: CDS]"
+        },
+        {
+            "Parameter": "-i, --gff-id <ID>",
+            "Description": "GFF identifier [default: ID]"
+        },
+        {
+            "Parameter": "--gff-separator <sep>",
+            "Description": "GFF attributes separator [default: ;]"
+        },
+        {
+            "Parameter": "--gff",
+            "Description": "Force GFF input (otherwise assumed by extension .gff)"
+        },
+        {
+            "Parameter": "--gtf",
+            "Description": "Force GTF input (otherwise assumed by extension .gtf)"
+        },
+        {
+            "Parameter": "-T, --threads <threads>",
+            "Description": "BAM decompression threads [default: 0]"
+        },
+        {
+            "Parameter": "-F, --flag <FLAG>",
+            "Description": "Exclude reads with any of the bits in FLAG set [default: 1796]"
+        },
+        {
+            "Parameter": "-Q, --mapq <mapq>",
+            "Description": "Mapping quality threshold [default: 0]"
+        },
+        {
+            "Parameter": "--debug",
+            "Description": "Enable diagnostics"
+        },
+        {
+            "Parameter": "-h, --help",
+            "Description": "Show help"
+        }
+    ]
+}

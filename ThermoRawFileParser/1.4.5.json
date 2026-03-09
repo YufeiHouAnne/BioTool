@@ -1,0 +1,104 @@
+{
+    "Command": [
+        {
+            "Parameter": "-h, --help",
+            "Description": "Prints out the options."
+        },
+        {
+            "Parameter": "--version",
+            "Description": "Prints out the version of the executable."
+        },
+        {
+            "Parameter": "-i, --input=VALUE",
+            "Description": "The raw file input (Required). Specify this or an input directory -d."
+        },
+        {
+            "Parameter": "-d, --input_directory=VALUE",
+            "Description": "The directory containing the raw files (Required). Specify this or an input raw file -i."
+        },
+        {
+            "Parameter": "-b, --output=VALUE",
+            "Description": "The output file. Specify this or an output directory -o. Specifying neither writes to the input directory."
+        },
+        {
+            "Parameter": "-o, --output_directory=VALUE",
+            "Description": "The output directory. Specify this or an output file -b. Specifying neither writes to the input directory."
+        },
+        {
+            "Parameter": "-s, --stdout",
+            "Description": "Write to standard output. Cannot be combined with file or directory output. Implies silent logging, i.e. logging level 0"
+        },
+        {
+            "Parameter": "-f, --format=VALUE",
+            "Description": "The spectra output format: 0 for MGF, 1 for mzML, 2 for indexed mzML, 3 for Parquet, 4 for None ( no output); both numeric and text (case insensitive) value recognized. Defaults to indexed mzML if no format is specified."
+        },
+        {
+            "Parameter": "-m, --metadata=VALUE",
+            "Description": "The metadata output format: 0 for JSON, 1 for TXT, 2 for None (no output); both numeric and text ( case insensitive) value recognized. Defaults to None"
+        },
+        {
+            "Parameter": "-c, --metadata_output_file=VALUE",
+            "Description": "The metadata output file. By default the metadata file is written to the output directory."
+        },
+        {
+            "Parameter": "-g, --gzip",
+            "Description": "GZip the output file."
+        },
+        {
+            "Parameter": "-p, --noPeakPicking[=VALUE]",
+            "Description": "Don't use the peak picking provided by the native Thermo library. By default peak picking is enabled. Optional argument allows disabling peak peaking only for selected MS levels and should be a comma-separated list of integers (1,2,3) and/or intervals (1-3), open-end intervals (1-) are allowed"
+        },
+        {
+            "Parameter": "-z, --noZlibCompression",
+            "Description": "Don't use zlib compression for the m/z ratios and intensities. By default zlib compression is enabled."
+        },
+        {
+            "Parameter": "-a, --allDetectors",
+            "Description": "Extract additional detector data: UV/PDA etc"
+        },
+        {
+            "Parameter": "-l, --logging=VALUE",
+            "Description": "Optional logging level: 0 for silent, 1 for verbose, 2 for default, 3 for warning, 4 for error; both numeric and text (case insensitive) value recognized."
+        },
+        {
+            "Parameter": "-e, --ignoreInstrumentErrors",
+            "Description": "Ignore missing properties by the instrument."
+        },
+        {
+            "Parameter": "-x, --excludeExceptionData",
+            "Description": "Exclude reference and exception data"
+        },
+        {
+            "Parameter": "-L, --msLevel=VALUE",
+            "Description": "Select MS levels (MS1, MS2, etc) included in the output, should be a comma-separated list of integers (1,2,3) and/or intervals (1-3), open- end intervals (1-) are allowed"
+        },
+        {
+            "Parameter": "-P, --mgfPrecursor",
+            "Description": "Include precursor scan number in MGF file TITLE"
+        },
+        {
+            "Parameter": "-N, --noiseData",
+            "Description": "Include noise data in mzML output"
+        },
+        {
+            "Parameter": "-w, --warningsAreErrors",
+            "Description": "Return non-zero exit code for warnings; default only for errors"
+        },
+        {
+            "Parameter": "-u, --s3_url[=VALUE]",
+            "Description": "Optional property to write directly the data into S3 Storage."
+        },
+        {
+            "Parameter": "-k, --s3_accesskeyid[=VALUE]",
+            "Description": "Optional key for the S3 bucket to write the file output."
+        },
+        {
+            "Parameter": "-t, --s3_secretaccesskey[=VALUE]",
+            "Description": "Optional key for the S3 bucket to write the file output."
+        },
+        {
+            "Parameter": "-n, --s3_bucketName[=VALUE]",
+            "Description": "S3 bucket name"
+        }
+    ]
+}

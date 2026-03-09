@@ -1,0 +1,44 @@
+{
+    "Command": [
+        {
+            "Parameter": "distance",
+            "Description": "Distance will compare two sketches and return the Jaccard Similarity (atm)"
+        },
+        {
+            "Parameter": "help",
+            "Description": "Help about any command"
+        },
+        {
+            "Parameter": "print",
+            "Description": "Print will print a hulk sketch to screen in csv format"
+        },
+        {
+            "Parameter": "sketch",
+            "Description": "Create a histosketch from a set of reads"
+        },
+        {
+            "Parameter": "smash",
+            "Description": "Smash a bunch of sketches and return a similarity matrix"
+        },
+        {
+            "Parameter": "version",
+            "Description": "Prints current version number and exits"
+        },
+        {
+            "Parameter": "-h, --help",
+            "Description": "help for hulk"
+        },
+        {
+            "Parameter": "-y, --logFile string",
+            "Description": "filename for log file (default \"./hulk.log\")"
+        },
+        {
+            "Parameter": "-p, --processors int",
+            "Description": "number of processors to use (default 1)"
+        },
+        {
+            "Parameter": "--profiling",
+            "Description": "create the files needed to profile HULK using the go tool pprof"
+        }
+    ]
+}

@@ -1,0 +1,80 @@
+{
+    "Command": [
+        {
+            "Parameter": "<FASTA>",
+            "Description": "reference genome"
+        },
+        {
+            "Parameter": "<BAM>",
+            "Description": "BAM or CRAM file to call STRs in"
+        },
+        {
+            "Parameter": "-r, --region <REGION>",
+            "Description": "Region string to genotype expansion in (format: chr:start-end)"
+        },
+        {
+            "Parameter": "-R, --region-file <REGION_FILE>",
+            "Description": "Bed file with region(s) to genotype expansion(s) in"
+        },
+        {
+            "Parameter": "--pathogenic",
+            "Description": "Genotype the pathogenic STRs from STRchive"
+        },
+        {
+            "Parameter": "-m, --minlen <MINLEN>",
+            "Description": "minimal length of insertion/deletion operation [default: 5]"
+        },
+        {
+            "Parameter": "-s, --support <SUPPORT>",
+            "Description": "minimal number of supporting reads per haplotype [default: 3]"
+        },
+        {
+            "Parameter": "-t, --threads <THREADS>",
+            "Description": "Number of parallel threads to use [default: 1]"
+        },
+        {
+            "Parameter": "--sample <SAMPLE>",
+            "Description": "Sample name to use in VCF header, if not provided, the bam file name is used"
+        },
+        {
+            "Parameter": "--somatic",
+            "Description": "Print information on somatic variability"
+        },
+        {
+            "Parameter": "--unphased",
+            "Description": "Reads are not phased"
+        },
+        {
+            "Parameter": "--find-outliers",
+            "Description": "Identify poorly supported outlier expansions (only with --unphased)"
+        },
+        {
+            "Parameter": "--haploid <HAPLOID>",
+            "Description": "comma-separated list of haploid (sex) chromosomes"
+        },
+        {
+            "Parameter": "--debug",
+            "Description": "Debug mode"
+        },
+        {
+            "Parameter": "--sorted",
+            "Description": "Sort output by chrom, start and end"
+        },
+        {
+            "Parameter": "--consensus-reads <CONSENSUS_READS>",
+            "Description": "Max number of reads to use to generate consensus alt sequence [default: 20]"
+        },
+        {
+            "Parameter": "--max-number-reads <MAX_NUMBER_READS>",
+            "Description": "[default: 60]"
+        },
+        {
+            "Parameter": "-h, --help",
+            "Description": "Print help information"
+        },
+        {
+            "Parameter": "-V, --version",
+            "Description": "Print version information"
+        }
+    ]
+}

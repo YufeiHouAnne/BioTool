@@ -1,0 +1,24 @@
+{
+    "Command": [
+        {
+            "Parameter": "call-1",
+            "Description": "Call variants - 1 condition"
+        },
+        {
+            "Parameter": "call-2",
+            "Description": "Call variants - 2 conditions"
+        },
+        {
+            "Parameter": "pileup",
+            "Description": "SAMtools like mpileup - 2 conditions"
+        },
+        {
+            "Parameter": "rt-arrest",
+            "Description": "Reverse Transcription Arrest - 2 conditions"
+        },
+        {
+            "Parameter": "lrt-arrest",
+            "Description": "Linkage arrest to base substitution - 2 conditions"
+        }
+    ]
+}

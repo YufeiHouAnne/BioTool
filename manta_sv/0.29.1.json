@@ -1,0 +1,56 @@
+{
+    "Command": [
+        {
+            "Parameter": "--version",
+            "Description": "show program's version number and exit"
+        },
+        {
+            "Parameter": "-h, --help",
+            "Description": "show this help message and exit"
+        },
+        {
+            "Parameter": "--config=FILE",
+            "Description": "provide a configuration file to override defaults in global config file (/home/houyufei/miniconda3/envs/tmp_manta_3359fac8/bin/configManta.py.ini)"
+        },
+        {
+            "Parameter": "--allHelp",
+            "Description": "show all extended/hidden options"
+        },
+        {
+            "Parameter": "--bam=FILE, --normalBam=FILE",
+            "Description": "Normal sample BAM or CRAM file. May be specified more than once, multiple inputs will be treated as each BAM file representing a different sample. [optional] (no default)"
+        },
+        {
+            "Parameter": "--tumorBam=FILE, --tumourBam=FILE",
+            "Description": "Tumor sample BAM or CRAM file. Only up to one tumor bam file accepted. [optional] (no default)"
+        },
+        {
+            "Parameter": "--exome",
+            "Description": "Set options for WES input: turn off depth filters"
+        },
+        {
+            "Parameter": "--rna",
+            "Description": "Set options for RNA-Seq input: turn off depth filters and don't treat anomalous reads as SV evidence when the proper-pair bit is set."
+        },
+        {
+            "Parameter": "--unstrandedRNA",
+            "Description": "Set if RNA-Seq input is unstranded: Allows splice-junctions on either strand"
+        },
+        {
+            "Parameter": "--referenceFasta=FILE",
+            "Description": "samtools-indexed reference fasta file [required]"
+        },
+        {
+            "Parameter": "--runDir=DIR",
+            "Description": "Run script and run output will be written to this directory [required] (default: MantaWorkflow)"
+        },
+        {
+            "Parameter": "--scanSizeMb=INT",
+            "Description": "Maximum sequence region size (in megabases) scanned by each task during SV Locus graph generation. (default: 12)"
+        },
+        {
+            "Parameter": "--region=REGION",
+            "Description": "Limit the analysis to a region of the genome for debugging purposes. If this argument is provided multiple times all specified regions will be analyzed together. All regions must be non-overlapping to get a meaningful result. Examples: '--region chr20' (whole chromosome), '--region chr2:100-2000 --region chr3:2500-3000' (two regions)'"
+        }
+    ]
+}

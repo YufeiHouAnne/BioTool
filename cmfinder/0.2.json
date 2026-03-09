@@ -1,0 +1,40 @@
+{
+    "Command": [
+        {
+            "Parameter": "-b",
+            "Description": "Do not use BLAST search to locate anchors"
+        },
+        {
+            "Parameter": "-v",
+            "Description": "Verbose. Print running information, and save intermediate results."
+        },
+        {
+            "Parameter": "-c <number>",
+            "Description": "The maximum number of candidates in each sequence. Default 40. No bigger than 100."
+        },
+        {
+            "Parameter": "-m <number>",
+            "Description": "The minimum length of candidates. Default 30"
+        },
+        {
+            "Parameter": "-M <number>",
+            "Description": "The maximum length of candidates. Default 100"
+        },
+        {
+            "Parameter": "-n <number>",
+            "Description": "The maximum number of output motifs. Default 3"
+        },
+        {
+            "Parameter": "-f <number>",
+            "Description": "The fraction of the sequences expected to contain the motif. Default 0.80"
+        },
+        {
+            "Parameter": "-s <number>",
+            "Description": "The number of stem-loops in the motif"
+        },
+        {
+            "Parameter": "-h",
+            "Description": "Show this list"
+        }
+    ]
+}

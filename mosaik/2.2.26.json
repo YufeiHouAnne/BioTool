@@ -1,0 +1,156 @@
+{
+    "Command": [
+        {
+            "Parameter": "-ia",
+            "Description": "the input reference file"
+        },
+        {
+            "Parameter": "-in",
+            "Description": "the input read file"
+        },
+        {
+            "Parameter": "-out",
+            "Description": "the output alignment file"
+        },
+        {
+            "Parameter": "-ibs",
+            "Description": "enables colorspace to basespace conversion using the supplied BASESPACE reference archive"
+        },
+        {
+            "Parameter": "-annpe",
+            "Description": ""
+        },
+        {
+            "Parameter": "-annse",
+            "Description": ""
+        },
+        {
+            "Parameter": "-a",
+            "Description": "alignment algorithm: [fast, single, multi, all]. def: all"
+        },
+        {
+            "Parameter": "-m",
+            "Description": "alignment mode: [unique, all]. def: all"
+        },
+        {
+            "Parameter": "-hs",
+            "Description": "hash size [4 - 32]. def: 15"
+        },
+        {
+            "Parameter": "-act",
+            "Description": "the alignment candidate threshold (length)"
+        },
+        {
+            "Parameter": "-ls",
+            "Description": "enable local alignment search for PE reads"
+        },
+        {
+            "Parameter": "-mhp",
+            "Description": "the maximum # of positions stored per seed"
+        },
+        {
+            "Parameter": "-mhr",
+            "Description": "the maximum # of regions for aligning"
+        },
+        {
+            "Parameter": "-min",
+            "Description": "the minimum # of aligned nucleotides"
+        },
+        {
+            "Parameter": "-minp",
+            "Description": "the minimum alignment percentage [0.0 - 1.0]"
+        },
+        {
+            "Parameter": "-mm",
+            "Description": "the # of mismatches allowed"
+        },
+        {
+            "Parameter": "-mmp",
+            "Description": "the percentage of mismatches allowed [0.0 - 1.0]"
+        },
+        {
+            "Parameter": "-ncg",
+            "Description": "not count gaps as mismatches"
+        },
+        {
+            "Parameter": "-p",
+            "Description": "uses the specified number of processors"
+        },
+        {
+            "Parameter": "-bw",
+            "Description": "specifies the Smith-Waterman bandwidth. def: 9"
+        },
+        {
+            "Parameter": "-lm",
+            "Description": "enable low-memory functions"
+        },
+        {
+            "Parameter": "-j",
+            "Description": "uses the specified jump database"
+        },
+        {
+            "Parameter": "-kd",
+            "Description": "keeps the keys file on disk"
+        },
+        {
+            "Parameter": "-pd",
+            "Description": "keeps the positions file on disk"
+        },
+        {
+            "Parameter": "-sref",
+            "Description": "specifies the prefixes of special references"
+        },
+        {
+            "Parameter": "-srefn",
+            "Description": "the maximum special hashes"
+        },
+        {
+            "Parameter": "-statmq",
+            "Description": "enable mapping quality threshold for statistical map [0 - 255]"
+        },
+        {
+            "Parameter": "-omi",
+            "Description": "output chromosome ids and positions of multiply mapped alignments in the multiple.bam"
+        },
+        {
+            "Parameter": "-om",
+            "Description": "output complete multiply mapped alignments in the multiple.bam"
+        },
+        {
+            "Parameter": "-zn",
+            "Description": "output zn tags"
+        },
+        {
+            "Parameter": "-ms",
+            "Description": "the match score. def: 10.00"
+        },
+        {
+            "Parameter": "-mms",
+            "Description": "the mismatch score. def: -9.00"
+        },
+        {
+            "Parameter": "-gop",
+            "Description": "the gap open penalty. def: 15.00"
+        },
+        {
+            "Parameter": "-gep",
+            "Description": "the gap extend penalty. def: 1.00"
+        },
+        {
+            "Parameter": "-hgop",
+            "Description": "enables the homopolymer gop. def: 4.00"
+        },
+        {
+            "Parameter": "-quiet",
+            "Description": "disable progress bars and counters"
+        },
+        {
+            "Parameter": "--help",
+            "Description": "shows this help text"
+        },
+        {
+            "Parameter": "-h",
+            "Description": "shows this help text"
+        }
+    ]
+}

@@ -1,0 +1,180 @@
+{
+    "Command": [
+        {
+            "Parameter": "-verbose",
+            "Description": "Give verbose XML parsing messages"
+        },
+        {
+            "Parameter": "-warnings",
+            "Description": "Show warning messages about BEAST XML file"
+        },
+        {
+            "Parameter": "-strict",
+            "Description": "Fail on non-conforming BEAST XML file"
+        },
+        {
+            "Parameter": "-window",
+            "Description": "Provide a console window"
+        },
+        {
+            "Parameter": "-options",
+            "Description": "Display an options dialog"
+        },
+        {
+            "Parameter": "-working",
+            "Description": "Change working directory to input file's directory"
+        },
+        {
+            "Parameter": "-seed",
+            "Description": "Specify a random number generator seed"
+        },
+        {
+            "Parameter": "-prefix <PREFIX>",
+            "Description": "Specify a prefix for all output log filenames"
+        },
+        {
+            "Parameter": "-overwrite",
+            "Description": "Allow overwriting of log files"
+        },
+        {
+            "Parameter": "-errors <i>",
+            "Description": "Specify maximum number of numerical errors before stopping"
+        },
+        {
+            "Parameter": "-threads <i>",
+            "Description": "The number of computational threads to use (default auto)"
+        },
+        {
+            "Parameter": "-java",
+            "Description": "Use Java only, no native implementations"
+        },
+        {
+            "Parameter": "-tests",
+            "Description": "The number of full evaluation tests to perform (default 1000)"
+        },
+        {
+            "Parameter": "-threshold <r>",
+            "Description": "Full evaluation test threshold (default 0.1)"
+        },
+        {
+            "Parameter": "-beagle",
+            "Description": "Use BEAGLE library if available (default on)"
+        },
+        {
+            "Parameter": "-beagle_info",
+            "Description": "BEAGLE: show information on available resources"
+        },
+        {
+            "Parameter": "-beagle_order <order>",
+            "Description": "BEAGLE: set order of resource use"
+        },
+        {
+            "Parameter": "-beagle_instances <i>",
+            "Description": "BEAGLE: divide site patterns amongst instances"
+        },
+        {
+            "Parameter": "-beagle_CPU",
+            "Description": "BEAGLE: use CPU instance"
+        },
+        {
+            "Parameter": "-beagle_GPU",
+            "Description": "BEAGLE: use GPU instance if available"
+        },
+        {
+            "Parameter": "-beagle_SSE",
+            "Description": "BEAGLE: use SSE extensions if available"
+        },
+        {
+            "Parameter": "-beagle_SSE_off",
+            "Description": "BEAGLE: turn off use of SSE extensions"
+        },
+        {
+            "Parameter": "-beagle_cuda",
+            "Description": "BEAGLE: use CUDA parallization if available"
+        },
+        {
+            "Parameter": "-beagle_opencl",
+            "Description": "BEAGLE: use OpenCL parallization if available"
+        },
+        {
+            "Parameter": "-beagle_single",
+            "Description": "BEAGLE: use single precision if available"
+        },
+        {
+            "Parameter": "-beagle_double",
+            "Description": "BEAGLE: use double precision if available"
+        },
+        {
+            "Parameter": "-beagle_async",
+            "Description": "BEAGLE: use asynchronous kernels if available"
+        },
+        {
+            "Parameter": "-beagle_scaling <default|dynamic|delayed|always|none>",
+            "Description": "BEAGLE: specify scaling scheme to use"
+        },
+        {
+            "Parameter": "-beagle_delay_scaling_off",
+            "Description": "BEAGLE: don't wait until underflow for scaling option"
+        },
+        {
+            "Parameter": "-beagle_rescale",
+            "Description": "BEAGLE: frequency of rescaling (dynamic scaling only)"
+        },
+        {
+            "Parameter": "-mpi",
+            "Description": "Use MPI rank to label output"
+        },
+        {
+            "Parameter": "-mc3_chains <i>",
+            "Description": "number of chains"
+        },
+        {
+            "Parameter": "-mc3_delta <r>",
+            "Description": "temperature increment parameter"
+        },
+        {
+            "Parameter": "-mc3_temperatures",
+            "Description": "a comma-separated list of the hot chain temperatures"
+        },
+        {
+            "Parameter": "-mc3_swap <i>",
+            "Description": "frequency at which chains temperatures will be swapped"
+        },
+        {
+            "Parameter": "-load_dump <FILENAME>",
+            "Description": "Specify a filename to load a dumped state from"
+        },
+        {
+            "Parameter": "-dump_state",
+            "Description": "Specify a state at which to write a dump file"
+        },
+        {
+            "Parameter": "-dump_every",
+            "Description": "Specify a frequency to write a dump file"
+        },
+        {
+            "Parameter": "-save_dump <FILENAME>",
+            "Description": "Specify a filename to save a dumped state to"
+        },
+        {
+            "Parameter": "-force_resume",
+            "Description": "Force resuming from a dumped state"
+        },
+        {
+            "Parameter": "-citations_file <FILENAME>",
+            "Description": "Specify a filename to write a citation list to"
+        },
+        {
+            "Parameter": "-version",
+            "Description": "Print the version and credits and stop"
+        },
+        {
+            "Parameter": "-help",
+            "Description": "Print this information and stop"
+        },
+        {
+            "Parameter": "<input-file-name>",
+            "Description": "Input XML file"
+        }
+    ]
+}

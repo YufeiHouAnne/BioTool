@@ -1,0 +1,8 @@
+{
+    "Command": [
+        {
+            "Parameter": "--help",
+            "Description": "Show help message and exit."
+        }
+    ]
+}

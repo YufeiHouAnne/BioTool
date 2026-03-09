@@ -1,0 +1,76 @@
+{
+    "Command": [
+        {
+            "Parameter": "--help",
+            "Description": "This help."
+        },
+        {
+            "Parameter": "--debug",
+            "Description": "Verbose debug output."
+        },
+        {
+            "Parameter": "--quiet",
+            "Description": "Quiet mode, no stderr output."
+        },
+        {
+            "Parameter": "--version",
+            "Description": "Print version and exit."
+        },
+        {
+            "Parameter": "--check",
+            "Description": "Check dependencies are installed."
+        },
+        {
+            "Parameter": "--threads [N]",
+            "Description": "Use this many BLAST+ threads [1]."
+        },
+        {
+            "Parameter": "--fofn [X]",
+            "Description": "Run on files listed in this file []."
+        },
+        {
+            "Parameter": "--setupdb",
+            "Description": "Format all the BLAST databases."
+        },
+        {
+            "Parameter": "--list",
+            "Description": "List included databases."
+        },
+        {
+            "Parameter": "--datadir [X]",
+            "Description": "Databases folder [/home/houyufei/miniconda3/envs/tmp_abricate_c8b551c4/db]."
+        },
+        {
+            "Parameter": "--db [X]",
+            "Description": "Database to use [ncbi]."
+        },
+        {
+            "Parameter": "--noheader",
+            "Description": "Suppress column header row."
+        },
+        {
+            "Parameter": "--csv",
+            "Description": "Output CSV instead of TSV."
+        },
+        {
+            "Parameter": "--nopath",
+            "Description": "Strip filename paths from FILE column."
+        },
+        {
+            "Parameter": "--minid [n.n]",
+            "Description": "Minimum DNA %identity [80]."
+        },
+        {
+            "Parameter": "--mincov [n.n]",
+            "Description": "Minimum DNA %coverage [80]."
+        },
+        {
+            "Parameter": "--summary",
+            "Description": "Summarize multiple reports into a table."
+        },
+        {
+            "Parameter": "--identity",
+            "Description": "Use %IDENTITY instead of %COVERAGE in summary table."
+        }
+    ]
+}

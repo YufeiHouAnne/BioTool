@@ -1,0 +1,52 @@
+{
+    "Command": [
+        {
+            "Parameter": "--version",
+            "Description": "Show the version and exit."
+        },
+        {
+            "Parameter": "--fmt",
+            "Description": "Output file format. Default: json."
+        },
+        {
+            "Parameter": "--indent",
+            "Description": "Indentation level. Ignored if the --compact flag is set. Default: 2."
+        },
+        {
+            "Parameter": "--compact",
+            "Description": "Whether to create a compact JSON or not. Ignored if output format is YAML."
+        },
+        {
+            "Parameter": "--help",
+            "Description": "Show this message and exit."
+        },
+        {
+            "Parameter": "fastqc",
+            "Description": "Converts FastQC output."
+        },
+        {
+            "Parameter": "flagstat",
+            "Description": "Converts samtools flagstat output."
+        },
+        {
+            "Parameter": "fusioncatcher",
+            "Description": "Converts FusionCatcher output."
+        },
+        {
+            "Parameter": "picard",
+            "Description": "Converts Picard metrics output."
+        },
+        {
+            "Parameter": "star",
+            "Description": "Converts STAR Log.final.out file."
+        },
+        {
+            "Parameter": "star-fusion",
+            "Description": "Converts output of STAR-Fusion."
+        },
+        {
+            "Parameter": "vep",
+            "Description": "Converts plain text output of Variant Effect Predictor."
+        }
+    ]
+}

@@ -1,0 +1,80 @@
+{
+    "Command": [
+        {
+            "Parameter": "--help",
+            "Description": "prints this help messeage"
+        },
+        {
+            "Parameter": "--version",
+            "Description": "prints version information for this program and both nhmmscan and trf"
+        },
+        {
+            "Parameter": "--dfam_infile <s>",
+            "Description": "Use this is you've already run nhmmscan, and just want to perfom dfamscan filtering/sorting. The file must be the one produced by nhmmscan's --dfamtblout flag. (Note: must be nhmmscan output, not nhmmer output)"
+        },
+        {
+            "Parameter": "--fastafile <s>",
+            "Description": "Use these if you want dfamscan to control a run of nhmmscan, then do filtering/sorting"
+        },
+        {
+            "Parameter": "--hmmfile <s>",
+            "Description": "Use these if you want dfamscan to control a run of nhmmscan, then do filtering/sorting"
+        },
+        {
+            "Parameter": "--dfam_outfile <s>",
+            "Description": "Output file, also in dfamtblout format"
+        },
+        {
+            "Parameter": "-E <f>",
+            "Description": ">0, <=10000"
+        },
+        {
+            "Parameter": "-T <f>",
+            "Description": ""
+        },
+        {
+            "Parameter": "--masking_thresh/--cut_ga",
+            "Description": ""
+        },
+        {
+            "Parameter": "--annotation_thresh/--cut_tc",
+            "Description": "Default"
+        },
+        {
+            "Parameter": "--species <i>",
+            "Description": "Currently allowed are \"Other\", \"Homo sapiens\", \"Mus Musculus\", \"Danio rerio\", \"Drosophila melanogaster\", or \"Caenorhabditis elegans\""
+        },
+        {
+            "Parameter": "--sortby_eval",
+            "Description": ""
+        },
+        {
+            "Parameter": "--sortby_model",
+            "Description": ""
+        },
+        {
+            "Parameter": "--sortby_seq",
+            "Description": "Default"
+        },
+        {
+            "Parameter": "--min_cov_frac <f>",
+            "Description": "This is similar to the MaskLevel concept in crossmatch. A match is considered non-redundant if at least (100-min_cov_frac)% of it's aligned bases are not contained within the domain of any higher-scoring hit. Default: 0.75"
+        },
+        {
+            "Parameter": "--trf_outfile <s>",
+            "Description": "Runs trf, put results in <s>; only with --fastafile"
+        },
+        {
+            "Parameter": "--cpu <i>",
+            "Description": "Default 8"
+        },
+        {
+            "Parameter": "--no_rph_removal",
+            "Description": "Don't remove redundant profile hits"
+        },
+        {
+            "Parameter": "--log_file <s>",
+            "Description": ""
+        }
+    ]
+}

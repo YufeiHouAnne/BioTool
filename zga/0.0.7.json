@@ -1,0 +1,264 @@
+{
+    "Command": [
+        {
+            "Parameter": "-h",
+            "Description": "show this help message and exit"
+        },
+        {
+            "Parameter": "--help",
+            "Description": "show this help message and exit"
+        },
+        {
+            "Parameter": "-s",
+            "Description": "First step of the pipeline"
+        },
+        {
+            "Parameter": "--first-step",
+            "Description": "First step of the pipeline"
+        },
+        {
+            "Parameter": "-l",
+            "Description": "Last step of the pipeline"
+        },
+        {
+            "Parameter": "--last-step",
+            "Description": "Last step of the pipeline"
+        },
+        {
+            "Parameter": "-o",
+            "Description": "Output directory"
+        },
+        {
+            "Parameter": "--output-dir",
+            "Description": "Output directory"
+        },
+        {
+            "Parameter": "--force",
+            "Description": "Overwrite output directory if exists"
+        },
+        {
+            "Parameter": "-t",
+            "Description": "Number of CPU threads to use (where possible)"
+        },
+        {
+            "Parameter": "--threads",
+            "Description": "Number of CPU threads to use (where possible)"
+        },
+        {
+            "Parameter": "-m",
+            "Description": "Memory limit in GB (default 8)"
+        },
+        {
+            "Parameter": "--memory-limit",
+            "Description": "Memory limit in GB (default 8)"
+        },
+        {
+            "Parameter": "--genus",
+            "Description": "Provide genus if known"
+        },
+        {
+            "Parameter": "--species",
+            "Description": "Provide species if known"
+        },
+        {
+            "Parameter": "--strain",
+            "Description": "Provide strain if known"
+        },
+        {
+            "Parameter": "--transparent",
+            "Description": "Show output from tools inside the pipeline"
+        },
+        {
+            "Parameter": "--domain",
+            "Description": "Provide prokaryotic domain: bacteria or archaea"
+        },
+        {
+            "Parameter": "-1",
+            "Description": "FASTQ file with first (left) paired-end reads"
+        },
+        {
+            "Parameter": "--pe-1",
+            "Description": "FASTQ file with first (left) paired-end reads"
+        },
+        {
+            "Parameter": "-2",
+            "Description": "FASTQ file with second (right) paired-end reads"
+        },
+        {
+            "Parameter": "--pe-2",
+            "Description": "FASTQ file with second (right) paired-end reads"
+        },
+        {
+            "Parameter": "--pe-merged",
+            "Description": "FASTQ file with merged overlapped paired-end reads"
+        },
+        {
+            "Parameter": "-S",
+            "Description": "FASTQ file with unpaired or single-end reads"
+        },
+        {
+            "Parameter": "--single-end",
+            "Description": "FASTQ file with unpaired or single-end reads"
+        },
+        {
+            "Parameter": "--mp-1",
+            "Description": "Mate pair forward reads. SPAdes only"
+        },
+        {
+            "Parameter": "--mp-2",
+            "Description": "Mate pair forward reads. SPAdes only"
+        },
+        {
+            "Parameter": "--pacbio",
+            "Description": "PacBio reads"
+        },
+        {
+            "Parameter": "--nanopore",
+            "Description": "Nanopore reads"
+        },
+        {
+            "Parameter": "-q",
+            "Description": "Base quality cutoff for short reads, default: 18"
+        },
+        {
+            "Parameter": "--quality-cutoff",
+            "Description": "Base quality cutoff for short reads, default: 18"
+        },
+        {
+            "Parameter": "--adapters",
+            "Description": "Adapter sequences for short reads trimming (FASTA). By default Illumina and BGI adapter sequences are used."
+        },
+        {
+            "Parameter": "--filter-by-tile",
+            "Description": "Filter short reads based on positional quality over a flowcell."
+        },
+        {
+            "Parameter": "--min-short-read-length",
+            "Description": "Minimum short read length to keep after quality trimming."
+        },
+        {
+            "Parameter": "--bbmerge-extend",
+            "Description": "Perform read extension by specified length based on k-mers if initial merging wasn't succesfull."
+        },
+        {
+            "Parameter": "--bbmerge-extend-kmer",
+            "Description": "K-mer length for read extension, default 40."
+        },
+        {
+            "Parameter": "--bbmerge-trim",
+            "Description": "Before merging trim bases with phred score less than a specified value."
+        },
+        {
+            "Parameter": "--calculate-genome-size",
+            "Description": "Estimate genome size with mash."
+        },
+        {
+            "Parameter": "--genome-size-estimation",
+            "Description": "Genome size for Flye assembler, if known."
+        },
+        {
+            "Parameter": "--mash-kmer-copies",
+            "Description": "Minimum copies of each k-mer to inslude in size estimation"
+        },
+        {
+            "Parameter": "--use-unknown-mp",
+            "Description": "Include reads that are probably mate pairs (default: only known MP used)"
+        },
+        {
+            "Parameter": "-a",
+            "Description": "Assembler: unicycler (default; better quality), spades (faster, may use mate-pair reads) or Flye (long reads only)."
+        },
+        {
+            "Parameter": "--assembler",
+            "Description": "Assembler: unicycler (default; better quality), spades (faster, may use mate-pair reads) or Flye (long reads only)."
+        },
+        {
+            "Parameter": "--no-correction",
+            "Description": "Disable read correction in SPAdes"
+        },
+        {
+            "Parameter": "--use-scaffolds",
+            "Description": "SPAdes: Use assembled scaffolds."
+        },
+        {
+            "Parameter": "--spades-k-list",
+            "Description": "SPAdes: List of kmers, comma-separated even numbers e.g. '21,33,55,77'"
+        },
+        {
+            "Parameter": "--unicycler-mode",
+            "Description": "Unicycler: assember mode: conservative, normal (default) or bold."
+        },
+        {
+            "Parameter": "--linear-seqs",
+            "Description": "Expected number of linear sequences"
+        },
+        {
+            "Parameter": "--extract-replicons",
+            "Description": "Unicycler: extract replicons (e.g. plasmids) from the short-read based assembly to separate files"
+        },
+        {
+            "Parameter": "--flye-short-polish",
+            "Description": "Perform polishing of Flye assembly with short reads using racon."
+        },
+        {
+            "Parameter": "--flye-skip-long-polish",
+            "Description": "Skip stage of genome polishing with long reads."
+        },
+        {
+            "Parameter": "--perform-polishing",
+            "Description": "Perform polishing. Useful only for flye assembly of long reads and short reads available."
+        },
+        {
+            "Parameter": "--polishing-iterations",
+            "Description": "Number of polishing iterations."
+        },
+        {
+            "Parameter": "--check-phix",
+            "Description": "Check genome for presence of PhiX control sequence."
+        },
+        {
+            "Parameter": "--checkm-mode",
+            "Description": "Select CheckM working mode. Default is checking for domain-specific marker-set."
+        },
+        {
+            "Parameter": "--checkm-rank",
+            "Description": "Rank of taxon for CheckM. Run 'checkm taxon_list' for details."
+        },
+        {
+            "Parameter": "--checkm-taxon",
+            "Description": "Taxon for CheckM. Run 'checkm taxon_list' for details."
+        },
+        {
+            "Parameter": "--checkm-full-tree",
+            "Description": "Use full tree for inference of marker set, requires LOTS of memory."
+        },
+        {
+            "Parameter": "-g",
+            "Description": "Genome assembly (when starting from annotation)."
+        },
+        {
+            "Parameter": "--genome",
+            "Description": "Genome assembly (when starting from annotation)."
+        },
+        {
+            "Parameter": "--gcode",
+            "Description": "Genetic code."
+        },
+        {
+            "Parameter": "--locus-tag",
+            "Description": "Locus tag prefix. If not provided prefix will be generated from MD5 checksum."
+        },
+        {
+            "Parameter": "--locus-tag-inc",
+            "Description": "Locus tag increment, default = 10"
+        },
+        {
+            "Parameter": "--center-name",
+            "Description": "Genome center name."
+        },
+        {
+            "Parameter": "--minimum-contig-length",
+            "Description": "Minimum sequence length in genome assembly."
+        }
+    ]
+}

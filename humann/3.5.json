@@ -1,0 +1,200 @@
+{
+    "Command": [
+        {
+            "Parameter": "-h, --help",
+            "Description": "show this help message and exit"
+        },
+        {
+            "Parameter": "-i, --input <input.fastq>",
+            "Description": "input file of type {fastq,fastq.gz,fasta,fasta.gz,sam,bam,blastm8,genetable,biom} [REQUIRED]"
+        },
+        {
+            "Parameter": "-o, --output <output>",
+            "Description": "directory to write output files [REQUIRED]"
+        },
+        {
+            "Parameter": "--threads <1>",
+            "Description": "number of threads/processes [DEFAULT: 1]"
+        },
+        {
+            "Parameter": "--version",
+            "Description": "show program's version number and exit"
+        },
+        {
+            "Parameter": "-r, --resume",
+            "Description": "bypass commands if the output files exist"
+        },
+        {
+            "Parameter": "--bypass-nucleotide-index",
+            "Description": "bypass the nucleotide index step and run on the indexed ChocoPhlAn database"
+        },
+        {
+            "Parameter": "--bypass-nucleotide-search",
+            "Description": "bypass the nucleotide search steps"
+        },
+        {
+            "Parameter": "--bypass-prescreen",
+            "Description": "bypass the prescreen step and run on the full ChocoPhlAn database"
+        },
+        {
+            "Parameter": "--bypass-translated-search",
+            "Description": "bypass the translated search step"
+        },
+        {
+            "Parameter": "--taxonomic-profile <taxonomic_profile.tsv>",
+            "Description": "a taxonomic profile (the output file created by metaphlan) [DEFAULT: file will be created]"
+        },
+        {
+            "Parameter": "--memory-use {minimum,maximum}",
+            "Description": "the amount of memory to use [DEFAULT: minimum]"
+        },
+        {
+            "Parameter": "--input-format {fastq,fastq.gz,fasta,fasta.gz,sam,bam,blastm8,genetable,biom}",
+            "Description": "the format of the input file [DEFAULT: format identified by software]"
+        },
+        {
+            "Parameter": "--search-mode {uniref50,uniref90}",
+            "Description": "search for uniref50 or uniref90 gene families [DEFAULT: based on translated database selected]"
+        },
+        {
+            "Parameter": "-v, --verbose",
+            "Description": "additional output is printed"
+        },
+        {
+            "Parameter": "--metaphlan <metaphlan>",
+            "Description": "directory containing the MetaPhlAn software [DEFAULT: $PATH]"
+        },
+        {
+            "Parameter": "--metaphlan-options <metaphlan_options>",
+            "Description": "options to be provided to the MetaPhlAn software [DEFAULT: \"-t rel_ab\"]"
+        },
+        {
+            "Parameter": "--prescreen-threshold <0.01>",
+            "Description": "minimum percentage of reads matching a species [DEFAULT: 0.01]"
+        },
+        {
+            "Parameter": "--bowtie2 <bowtie2>",
+            "Description": "directory containing the bowtie2 executable [DEFAULT: $PATH]"
+        },
+        {
+            "Parameter": "--bowtie-options <bowtie_options>",
+            "Description": "options to be provided to the bowtie software [DEFAULT: \"--very-sensitive\"]"
+        },
+        {
+            "Parameter": "--nucleotide-database <nucleotide_database>",
+            "Description": "directory containing the nucleotide database [DEFAULT: /home/houyufei/miniconda3/envs/tmp_humann_c0e59610/lib/python3.13/site-packages/humann/data/chocophlan_DEMO]"
+        },
+        {
+            "Parameter": "--nucleotide-identity-threshold <0.0>",
+            "Description": "identity threshold for nuclotide alignments [DEFAULT: 0.0]"
+        },
+        {
+            "Parameter": "--nucleotide-query-coverage-threshold <90.0>",
+            "Description": "query coverage threshold for nucleotide alignments [DEFAULT: 90.0]"
+        },
+        {
+            "Parameter": "--nucleotide-subject-coverage-threshold <50.0>",
+            "Description": "subject coverage threshold for nucleotide alignments [DEFAULT: 50.0]"
+        },
+        {
+            "Parameter": "--diamond <diamond>",
+            "Description": "directory containing the diamond executable [DEFAULT: $PATH]"
+        },
+        {
+            "Parameter": "--diamond-options <diamond_options>",
+            "Description": "options to be provided to the diamond software [DEFAULT: \"--top 1 --outfmt 6\"]"
+        },
+        {
+            "Parameter": "--evalue <1.0>",
+            "Description": "the evalue threshold to use with the translated search [DEFAULT: 1.0]"
+        },
+        {
+            "Parameter": "--protein-database <protein_database>",
+            "Description": "directory containing the protein database [DEFAULT: /home/houyufei/miniconda3/envs/tmp_humann_c0e59610/lib/python3.13/site-packages/humann/data/uniref_DEMO]"
+        },
+        {
+            "Parameter": "--rapsearch <rapsearch>",
+            "Description": "directory containing the rapsearch executable [DEFAULT: $PATH]"
+        },
+        {
+            "Parameter": "--translated-alignment {usearch,rapsearch,diamond}",
+            "Description": "software to use for translated alignment [DEFAULT: diamond]"
+        },
+        {
+            "Parameter": "--translated-identity-threshold <Automatically: 50.0 or 80.0, Custom: 0.0-100.0>",
+            "Description": "identity threshold for translated alignments [DEFAULT: Tuned automatically (based on uniref mode) unless a custom value is specified]"
+        },
+        {
+            "Parameter": "--translated-query-coverage-threshold <90.0>",
+            "Description": "query coverage threshold for translated alignments [DEFAULT: 90.0]"
+        },
+        {
+            "Parameter": "--translated-subject-coverage-threshold <50.0>",
+            "Description": "subject coverage threshold for translated alignments [DEFAULT: 50.0]"
+        },
+        {
+            "Parameter": "--usearch <usearch>",
+            "Description": "directory containing the usearch executable [DEFAULT: $PATH]"
+        },
+        {
+            "Parameter": "--gap-fill {on,off}",
+            "Description": "turn on/off the gap fill computation [DEFAULT: on]"
+        },
+        {
+            "Parameter": "--minpath {on,off}",
+            "Description": "turn on/off the minpath computation [DEFAULT: on]"
+        },
+        {
+            "Parameter": "--pathways {metacyc,unipathway}",
+            "Description": "the database to use for pathway computations [DEFAULT: metacyc]"
+        },
+        {
+            "Parameter": "--pathways-database <pathways_database.tsv>",
+            "Description": "mapping file (or files, at most two in a comma-delimited list) to use for pathway computations [DEFAULT: metacyc database ]"
+        },
+        {
+            "Parameter": "--xipe {on,off}",
+            "Description": "turn on/off the xipe computation [DEFAULT: off]"
+        },
+        {
+            "Parameter": "--annotation-gene-index <3>",
+            "Description": "the index of the gene in the sequence annotation [DEFAULT: 3]"
+        },
+        {
+            "Parameter": "--id-mapping <id_mapping.tsv>",
+            "Description": "id mapping file for alignments [DEFAULT: alignment reference used]"
+        },
+        {
+            "Parameter": "--remove-temp-output",
+            "Description": "remove temp output files [DEFAULT: temp files are not removed]"
+        },
+        {
+            "Parameter": "--log-level {DEBUG,INFO,WARNING,ERROR,CRITICAL}",
+            "Description": "level of messages to display in log [DEFAULT: DEBUG]"
+        },
+        {
+            "Parameter": "--o-log <sample.log>",
+            "Description": "log file [DEFAULT: temp/sample.log]"
+        },
+        {
+            "Parameter": "--output-basename <sample_name>",
+            "Description": "the basename for the output files [DEFAULT: input file basename]"
+        },
+        {
+            "Parameter": "--output-format {tsv,biom}",
+            "Description": "the format of the output files [DEFAULT: tsv]"
+        },
+        {
+            "Parameter": "--output-max-decimals <10>",
+            "Description": "the number of decimals to output [DEFAULT: 10]"
+        },
+        {
+            "Parameter": "--remove-column-description-output",
+            "Description": "remove the description in the output column [DEFAULT: output column includes description]"
+        },
+        {
+            "Parameter": "--remove-stratified-output",
+            "Description": "remove stratification from output [DEFAULT: output is stratified]"
+        }
+    ]
+}

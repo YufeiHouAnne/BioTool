@@ -1,0 +1,232 @@
+{
+    "Command": [
+        {
+            "Parameter": "-h",
+            "Description": "show this help message and exit"
+        },
+        {
+            "Parameter": "--help",
+            "Description": "show this help message and exit"
+        },
+        {
+            "Parameter": "--create-db",
+            "Description": "Create pairwise distances database between reference sequences"
+        },
+        {
+            "Parameter": "--qc-db",
+            "Description": "Run quality control on a reference database"
+        },
+        {
+            "Parameter": "--fit-model",
+            "Description": "Fit a model to a (QCed) reference database"
+        },
+        {
+            "Parameter": "--use-model",
+            "Description": "Apply a fitted model to a reference database to restore database files"
+        },
+        {
+            "Parameter": "--ref-db",
+            "Description": "Location of built reference database"
+        },
+        {
+            "Parameter": "--r-files",
+            "Description": "File listing reference input assemblies"
+        },
+        {
+            "Parameter": "--distances",
+            "Description": "Prefix of input pickle of pre-calculated distances"
+        },
+        {
+            "Parameter": "--external-clustering",
+            "Description": "File with cluster definitions or other labels generated with any other method."
+        },
+        {
+            "Parameter": "--output",
+            "Description": "Prefix for output files"
+        },
+        {
+            "Parameter": "--plot-fit",
+            "Description": "Create this many plots of some fits relating k-mer to core/accessory distances [default = 0]"
+        },
+        {
+            "Parameter": "--overwrite",
+            "Description": "Overwrite any existing database files"
+        },
+        {
+            "Parameter": "--graph-weights",
+            "Description": "Save within-strain Euclidean distances into the graph"
+        },
+        {
+            "Parameter": "--min-k",
+            "Description": "Minimum kmer length [default = 13]"
+        },
+        {
+            "Parameter": "--max-k",
+            "Description": "Maximum kmer length [default = 29]"
+        },
+        {
+            "Parameter": "--k-step",
+            "Description": "K-mer step size [default = 4]"
+        },
+        {
+            "Parameter": "--sketch-size",
+            "Description": "Kmer sketch size [default = 10000]"
+        },
+        {
+            "Parameter": "--codon-phased",
+            "Description": "Used codon phased seeds X--X--X [default = False]"
+        },
+        {
+            "Parameter": "--min-kmer-count",
+            "Description": "Minimum k-mer count when using reads as input [default = 0]"
+        },
+        {
+            "Parameter": "--exact-count",
+            "Description": "Use the exact k-mer counter with reads [default = use countmin counter]"
+        },
+        {
+            "Parameter": "--strand-preserved",
+            "Description": "Treat input as being on the same strand, and ignore reverse complement k-mers [default = use canonical k-mers]"
+        },
+        {
+            "Parameter": "--qc-keep",
+            "Description": "Only write failing sequences to a file, don't remove them from the database file"
+        },
+        {
+            "Parameter": "--remove-samples",
+            "Description": "A list of names to remove from the database (regardless of any other QC)"
+        },
+        {
+            "Parameter": "--retain-failures",
+            "Description": "Retain sketches of genomes that do not pass QC filters in separate database [default = False]"
+        },
+        {
+            "Parameter": "--max-a-dist",
+            "Description": "Maximum accessory distance to permit [default = 0.5]"
+        },
+        {
+            "Parameter": "--max-pi-dist",
+            "Description": "Maximum core distance to permit [default = 0.1]"
+        },
+        {
+            "Parameter": "--max-zero-dist",
+            "Description": "Maximum proportion of zero distances to permit [default = 0.05]"
+        },
+        {
+            "Parameter": "--type-isolate",
+            "Description": "Isolate from which distances will be calculated for pruning [default = None]"
+        },
+        {
+            "Parameter": "--length-sigma",
+            "Description": "Number of standard deviations of length distribution beyond which sequences will be excluded [default = 5]"
+        },
+        {
+            "Parameter": "--length-range",
+            "Description": "Allowed length range, outside of which sequences will be excluded [two values needed - lower and upper bounds]"
+        },
+        {
+            "Parameter": "--prop-n",
+            "Description": "Threshold ambiguous base proportion above which sequences will be excluded [default = 0.1]"
+        },
+        {
+            "Parameter": "--upper-n",
+            "Description": "Threshold ambiguous base count above which sequences will be excluded"
+        },
+        {
+            "Parameter": "--K",
+            "Description": "Maximum number of mixture components [default = 2]"
+        },
+        {
+            "Parameter": "--D",
+            "Description": "Maximum number of clusters in DBSCAN fitting [default = 100]"
+        },
+        {
+            "Parameter": "--min-cluster-prop",
+            "Description": "Minimum proportion of points in a cluster in DBSCAN fitting [default = 0.0001]"
+        },
+        {
+            "Parameter": "--threshold",
+            "Description": "Cutoff if using --fit-model threshold"
+        },
+        {
+            "Parameter": "--pos-shift",
+            "Description": "Maximum amount to move the boundary right past between-strain mean"
+        },
+        {
+            "Parameter": "--neg-shift",
+            "Description": "Maximum amount to move the boundary left past within- strain mean]"
+        },
+        {
+            "Parameter": "--manual-start",
+            "Description": "A file containing information for a start point. See documentation for help."
+        },
+        {
+            "Parameter": "--model-dir",
+            "Description": "Directory containing model to use for assigning queries to clusters [default = reference database directory]"
+        },
+        {
+            "Parameter": "--score-idx",
+            "Description": "Index of score to use [default = 0]"
+        },
+        {
+            "Parameter": "--betweenness-sample",
+            "Description": "Number of sequences used to estimate betweeness with a GPU [default = 100]"
+        },
+        {
+            "Parameter": "--unconstrained",
+            "Description": "Optimise both boundary gradient and intercept"
+        },
+        {
+            "Parameter": "--multi-boundary",
+            "Description": "Produce multiple sets of clusters at different boundary positions. This argument sets thenumber of boundary positions between n-1 clusters and the refine optimum."
+        },
+        {
+            "Parameter": "--indiv-refine",
+            "Description": "Also run refinement for core and accessory individually"
+        },
+        {
+            "Parameter": "--ranks",
+            "Description": "Comma separated list of ranks used in lineage clustering [default = 1,2,3]"
+        },
+        {
+            "Parameter": "--use-accessory",
+            "Description": "Use accessory distances for lineage definitions [default = use core distances]"
+        },
+        {
+            "Parameter": "--threads",
+            "Description": "Number of threads to use [default = 1]"
+        },
+        {
+            "Parameter": "--gpu-sketch",
+            "Description": "Use a GPU when calculating sketches (read data only) [default = False]"
+        },
+        {
+            "Parameter": "--gpu-dist",
+            "Description": "Use a GPU when calculating distances [default = False]"
+        },
+        {
+            "Parameter": "--gpu-graph",
+            "Description": "Use a GPU when calculating networks [default = False]"
+        },
+        {
+            "Parameter": "--deviceid",
+            "Description": "CUDA device ID, if using GPU [default = 0]"
+        },
+        {
+            "Parameter": "--no-plot",
+            "Description": "Switch off model plotting, which can be slow for large datasets"
+        },
+        {
+            "Parameter": "--no-local",
+            "Description": "Do not perform the local optimization step in model refinement (speed up on very large datasets)"
+        },
+        {
+            "Parameter": "--version",
+            "Description": "show program's version number and exit"
+        },
+        {
+            "Parameter": "--citation",
+            "Description": "Give a citation, and possible methods paragraph based on the command line"
+        }
+    ]
+}

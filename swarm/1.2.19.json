@@ -1,0 +1,64 @@
+{
+    "Command": [
+        {
+            "Parameter": "-d, --differences",
+            "Description": "resolution (1)"
+        },
+        {
+            "Parameter": "-h, --help",
+            "Description": "display this help and exit"
+        },
+        {
+            "Parameter": "-o, --output-file",
+            "Description": "output result filename (stdout)"
+        },
+        {
+            "Parameter": "-t, --threads",
+            "Description": "number of threads to use (1)"
+        },
+        {
+            "Parameter": "-v, --version",
+            "Description": "display version information and exit"
+        },
+        {
+            "Parameter": "-m, --match-reward",
+            "Description": "reward for nucleotide match (5)"
+        },
+        {
+            "Parameter": "-p, --mismatch-penalty",
+            "Description": "penalty for nucleotide mismatch (4)"
+        },
+        {
+            "Parameter": "-g, --gap-opening-penalty",
+            "Description": "gap open penalty (12)"
+        },
+        {
+            "Parameter": "-e, --gap-extension-penalty",
+            "Description": "gap extension penalty (4)"
+        },
+        {
+            "Parameter": "-s, --statistics-file",
+            "Description": "dump swarm statistics to file (no)"
+        },
+        {
+            "Parameter": "-u, --uclust-file",
+            "Description": "output in UCLUST-like format to file (no)"
+        },
+        {
+            "Parameter": "-b, --break-swarms",
+            "Description": "output all pairs of amplicons found (no)"
+        },
+        {
+            "Parameter": "-r, --mothur",
+            "Description": "output in mothur list file format (no)"
+        },
+        {
+            "Parameter": "-a, --alternative-algorithm",
+            "Description": "use an alternative algorithm when d=1"
+        },
+        {
+            "Parameter": "-z, --usearch_abundance",
+            "Description": "abundance annotation in usearch style"
+        }
+    ]
+}

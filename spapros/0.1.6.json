@@ -1,0 +1,28 @@
+{
+    "Command": [
+        {
+            "Parameter": "--version",
+            "Description": "Show the version and exit."
+        },
+        {
+            "Parameter": "-v, --verbose",
+            "Description": "Enable verbose output (print debug statements)."
+        },
+        {
+            "Parameter": "-l, --log-file",
+            "Description": "Save a verbose log to a file."
+        },
+        {
+            "Parameter": "--help",
+            "Description": "Show this message and exit."
+        },
+        {
+            "Parameter": "evaluation",
+            "Description": "Create a selection of probesets for an h5ad file."
+        },
+        {
+            "Parameter": "selection",
+            "Description": "Create a selection of probesets for an h5ad file."
+        }
+    ]
+}

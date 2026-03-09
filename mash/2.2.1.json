@@ -1,0 +1,32 @@
+{
+    "Command": [
+        {
+            "Parameter": "bounds",
+            "Description": "Print a table of Mash error bounds."
+        },
+        {
+            "Parameter": "dist",
+            "Description": "Estimate the distance of query sequences to references."
+        },
+        {
+            "Parameter": "info",
+            "Description": "Display information about sketch files."
+        },
+        {
+            "Parameter": "paste",
+            "Description": "Create a single sketch file from multiple sketch files."
+        },
+        {
+            "Parameter": "screen",
+            "Description": "Determine whether query sequences are within a larger mixture of sequences."
+        },
+        {
+            "Parameter": "sketch",
+            "Description": "Create sketches (reduced representations for fast operations)."
+        },
+        {
+            "Parameter": "triangle",
+            "Description": "Estimate a lower-triangular distance matrix."
+        }
+    ]
+}

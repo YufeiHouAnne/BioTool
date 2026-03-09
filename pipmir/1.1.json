@@ -1,0 +1,20 @@
+{
+    "Command": [
+        {
+            "Parameter": "PIPELINE",
+            "Description": "Run the entire pipeline (Identifying putative miRNAs, precursor identification & classification)"
+        },
+        {
+            "Parameter": "PRECURSOR",
+            "Description": "Predict precursors for sets of genomic coordinates"
+        },
+        {
+            "Parameter": "CLASSIFIER",
+            "Description": "Run the classifier on a set of putative miRNAs"
+        },
+        {
+            "Parameter": "TRAIN",
+            "Description": "Create a new data file for training the classifier"
+        }
+    ]
+}

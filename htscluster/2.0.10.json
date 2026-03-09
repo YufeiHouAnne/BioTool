@@ -1,0 +1,52 @@
+{
+    "Command": [
+        {
+            "Parameter": "n",
+            "Description": "Number of observations to simulate."
+        },
+        {
+            "Parameter": "libsize",
+            "Description": "Library size setting, e.g., \"A\" for high cluster separation."
+        },
+        {
+            "Parameter": "separation",
+            "Description": "Separation level of clusters, e.g., \"high\"."
+        },
+        {
+            "Parameter": "y",
+            "Description": "The count data matrix."
+        },
+        {
+            "Parameter": "g",
+            "Description": "The number of clusters."
+        },
+        {
+            "Parameter": "conds",
+            "Description": "A vector indicating the experimental conditions for each sample."
+        },
+        {
+            "Parameter": "norm",
+            "Description": "Normalization method, e.g., \"TC\" for trimmed mean of M-values."
+        },
+        {
+            "Parameter": "fixed.lambda",
+            "Description": "A list specifying fixed lambda values for certain clusters."
+        },
+        {
+            "Parameter": "equal.proportions",
+            "Description": "Logical, if TRUE, forces equal proportions for the clusters."
+        },
+        {
+            "Parameter": "gmin",
+            "Description": "Minimum number of clusters to consider."
+        },
+        {
+            "Parameter": "gmax",
+            "Description": "Maximum number of clusters to consider."
+        },
+        {
+            "Parameter": "split.init",
+            "Description": "Logical, if TRUE, uses Split Small-EM initialization; otherwise, uses Small-EM initialization."
+        }
+    ]
+}

@@ -1,0 +1,84 @@
+{
+    "Command": [
+        {
+            "Parameter": "-t",
+            "Description": "number of threads [3]"
+        },
+        {
+            "Parameter": "-o",
+            "Description": "redirect output to file [stdout]"
+        },
+        {
+            "Parameter": "-x",
+            "Description": "Only map reads, no base level alignment (produces paf file)"
+        },
+        {
+            "Parameter": "-N",
+            "Description": "retain at most INT secondary alignments (is upper bounded by -M, and depends on -S) [0]"
+        },
+        {
+            "Parameter": "-L",
+            "Description": "Print statistics of indexing to logfie [log.csv]"
+        },
+        {
+            "Parameter": "-r",
+            "Description": "Mean read length. This parameter is estimated from first 500 records in each read file. No need to set this explicitly unless you have a reason. [disabled]"
+        },
+        {
+            "Parameter": "-m",
+            "Description": "Maximum seed length. Defaults to r - 50. For reasonable values on -l and -u, the seed length distribution is usually determined by parameters l and u. Then, this parameter is only active in regions where syncmers are very sparse."
+        },
+        {
+            "Parameter": "-k",
+            "Description": "strobe length, has to be below 32. [20]"
+        },
+        {
+            "Parameter": "-l",
+            "Description": "Lower syncmer offset from k/(k-s+1). Start sample second syncmer k/(k-s+1) + l syncmers downstream [0]"
+        },
+        {
+            "Parameter": "-u",
+            "Description": "Upper syncmer offset from k/(k-s+1). End sample second syncmer k/(k-s+1) + u syncmers downstream [7]"
+        },
+        {
+            "Parameter": "-c",
+            "Description": "Bitcount length between 2 and 63. [8]"
+        },
+        {
+            "Parameter": "-s",
+            "Description": "Submer size used for creating syncmers [k-4]. Only even numbers on k-s allowed. A value of s=k-4 roughly represents w=10 as minimizer window [k-4]. It is recommended not to change this parameter unless you have a good understanding of syncmenrs as it will drastically change the memory usage and results with non default values."
+        },
+        {
+            "Parameter": "-A",
+            "Description": "matching score [2]"
+        },
+        {
+            "Parameter": "-B",
+            "Description": "mismatch penalty [8]"
+        },
+        {
+            "Parameter": "-O",
+            "Description": "gap open penalty [12]"
+        },
+        {
+            "Parameter": "-E",
+            "Description": "gap extension penalty [1]"
+        },
+        {
+            "Parameter": "-f",
+            "Description": "top fraction of repetitive strobemers to filter out from sampling [0.0002]"
+        },
+        {
+            "Parameter": "-S",
+            "Description": "Try candidate sites with mapping score at least S of maximum mapping score [0.5]"
+        },
+        {
+            "Parameter": "-M",
+            "Description": "Maximum number of mapping sites to try [20]"
+        },
+        {
+            "Parameter": "-R",
+            "Description": "Rescue level. Perform additional search for reads with many repetitive seeds filtered out. This search includes seeds of R*repetitive_seed_size_filter (default: R=2). Higher R than default makes StrobeAlign significantly slower but more accurate. R <= 1 deactivates rescue and is the fastest."
+        }
+    ]
+}

@@ -1,0 +1,140 @@
+{
+    "Command": [
+        {
+            "Parameter": "Demultiplex",
+            "Description": "Builds individual fastq files for different samples from a single file containing reads from a whole sequencing lane (Former Deconvolute)"
+        },
+        {
+            "Parameter": "KmersExtractor",
+            "Description": "Extract k-mers and count abundances from fasta and fastq files"
+        },
+        {
+            "Parameter": "ReadsFileErrorsCorrector",
+            "Description": "Corrects errors in read files based on k-mer abundance"
+        },
+        {
+            "Parameter": "DeNovoGBS",
+            "Description": "De novo variants discovery from a GBS experiment"
+        },
+        {
+            "Parameter": "IndividualGenomeBuilder",
+            "Description": "Builds a genome in fasta format from homozygous variants in a VCF file"
+        },
+        {
+            "Parameter": "GenomeIndexer",
+            "Description": "Creates an FM index for indexing the genome"
+        },
+        {
+            "Parameter": "ReadsAligner",
+            "Description": "Aligns sequencing reads to a reference genome"
+        },
+        {
+            "Parameter": "BasePairQualStats",
+            "Description": "Detects sequencing error biases"
+        },
+        {
+            "Parameter": "CoverageStats",
+            "Description": "Shows the uniformity of the sequencing process over the genome"
+        },
+        {
+            "Parameter": "MultisampleVariantsDetector",
+            "Description": "Module for direct calculation of variants from multiple samples."
+        },
+        {
+            "Parameter": "SingleSampleVariantsDetector",
+            "Description": "The classic module of NGSEP for variants detection in individual samples."
+        },
+        {
+            "Parameter": "MergeVariants",
+            "Description": "Generates a VCF file including the whole set of variants called in at least one of the given samples."
+        },
+        {
+            "Parameter": "VCFMerge",
+            "Description": "Writes a final VCF file with the genotype calls for each variant on each sample."
+        },
+        {
+            "Parameter": "RelativeAlleleCountsCalculator",
+            "Description": "Calculates the distribution of relative allele counts"
+        },
+        {
+            "Parameter": "ReadDepthComparator",
+            "Description": "Compares the read depth of two samples"
+        },
+        {
+            "Parameter": "TranscriptomeAnalyzer",
+            "Description": "Provides statistics on a transcriptome file in GFF3 format"
+        },
+        {
+            "Parameter": "TranscriptomeFilter",
+            "Description": "Executes filter criteria on a transcriptome file in GFF3 format"
+        },
+        {
+            "Parameter": "GenomesAligner",
+            "Description": "Compares two partially or completely assembled genomes based on their gene annotations"
+        },
+        {
+            "Parameter": "CDNACatalogAligner",
+            "Description": "Infer ortholog groups from a set of organisms' transcriptomes"
+        },
+        {
+            "Parameter": "VCFAnnotate",
+            "Description": "Generates a VCF file which includes the functional information related with each variant."
+        },
+        {
+            "Parameter": "VCFFilter",
+            "Description": "Implements different filters on VCF files with genotype information"
+        },
+        {
+            "Parameter": "VCFConverter",
+            "Description": "Converts genotype calls in VCF format to other formats"
+        },
+        {
+            "Parameter": "VCFComparator",
+            "Description": "Compares the genotype calls included in two different VCF files"
+        },
+        {
+            "Parameter": "VCFSummaryStats",
+            "Description": "Generates a report with the numbers of variants included in a VCF file for different categories."
+        },
+        {
+            "Parameter": "VCFDiversityStats",
+            "Description": "Calculates basic diversity statistics for each variant in a VCF file."
+        },
+        {
+            "Parameter": "VCFVariantDensityCalculator",
+            "Description": "Calculates the density of variants in a VCF file across the genome"
+        },
+        {
+            "Parameter": "VCFDistanceMatrixCalculator",
+            "Description": "Calculates a genetic distance matrix from genomic variants in a given VCF file"
+        },
+        {
+            "Parameter": "NeighborJoining",
+            "Description": "Construct a neighbor joining dendrogam given a distance matrix file"
+        },
+        {
+            "Parameter": "VCFAlleleSharingStats",
+            "Description": "Calculates allele sharing diversity statistics, either through windows or through genes for inbred populations"
+        },
+        {
+            "Parameter": "VCFImpute",
+            "Description": "Imputes missing genotypes from unphased multilocus SNP genotype data in a VCF."
+        },
+        {
+            "Parameter": "VCFIntrogressionAnalysis",
+            "Description": "Runs a window-based haplotype introgression analysis."
+        },
+        {
+            "Parameter": "SingleIndividualSimulator",
+            "Description": "Simulates a single individual with homozygous and heterozygous mutations from a reference genome"
+        },
+        {
+            "Parameter": "SingleReadsSimulator",
+            "Description": "Generates random single reads from a given reference genome"
+        },
+        {
+            "Parameter": "VCFGoldStandardComparator",
+            "Description": "Compares a gold standard phased VCF with a VCF with test genotype calls"
+        }
+    ]
+}

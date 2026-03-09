@@ -1,0 +1,52 @@
+{
+    "Command": [
+        {
+            "Parameter": "-c, --contigs",
+            "Description": "path to the contigs file  [required]"
+        },
+        {
+            "Parameter": "-ta, --taxa",
+            "Description": "path to the taxanomic classification results file  [required]"
+        },
+        {
+            "Parameter": "-g, --genes",
+            "Description": "path to the genes file  [required]"
+        },
+        {
+            "Parameter": "-cov, --coverages",
+            "Description": "path to the contig coverages file [required]"
+        },
+        {
+            "Parameter": "-as, --assembly-summary",
+            "Description": "path to the assembly_summary.txt file [required]"
+        },
+        {
+            "Parameter": "-ra, --rel-abundance",
+            "Description": "minimum relative abundance cut-off [default: 0.0001; 0<=x<=1]"
+        },
+        {
+            "Parameter": "-gc, --genome-coverage",
+            "Description": "minimum genome coverage cut-off  [default: 0.001; 0<=x<=1]"
+        },
+        {
+            "Parameter": "-mt, --map-threshold",
+            "Description": "minimum mapping length threshold cut-off [default: 0.5; 0<=x<=1]"
+        },
+        {
+            "Parameter": "-t, --nthreads",
+            "Description": "number of threads to use  [default: 8]"
+        },
+        {
+            "Parameter": "-o, --output",
+            "Description": "path to the output folder  [required]"
+        },
+        {
+            "Parameter": "-v, --version",
+            "Description": "Show the version and exit."
+        },
+        {
+            "Parameter": "--help",
+            "Description": "Show this message and exit."
+        }
+    ]
+}

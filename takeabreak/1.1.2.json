@@ -1,0 +1,68 @@
+{
+    "Command": [
+        {
+            "Parameter": "-in",
+            "Description": "input read file(s)"
+        },
+        {
+            "Parameter": "-graph",
+            "Description": "input graph file (likely a hdf5 file)"
+        },
+        {
+            "Parameter": "-out",
+            "Description": "prefix for output files"
+        },
+        {
+            "Parameter": "-kmer-size",
+            "Description": "size of a kmer"
+        },
+        {
+            "Parameter": "-abundance-min",
+            "Description": "minimal abundance threshold for solid kmers"
+        },
+        {
+            "Parameter": "-abundance-max",
+            "Description": "maximal abundance threshold for solid kmers"
+        },
+        {
+            "Parameter": "-solidity-kind",
+            "Description": "way to consider a solid kmer with several datasets (sum, one, or all)"
+        },
+        {
+            "Parameter": "-max-disk",
+            "Description": "max disk   (in MBytes)"
+        },
+        {
+            "Parameter": "-max-memory",
+            "Description": "max memory (in MBytes)"
+        },
+        {
+            "Parameter": "-max-sim",
+            "Description": "max similarity percentage between a and b' and between u and v'"
+        },
+        {
+            "Parameter": "-repeat",
+            "Description": "maximal repeat size at the breakpoint (longest common suffix between a and b')"
+        },
+        {
+            "Parameter": "-lct",
+            "Description": "local complexity threshold (LCT)"
+        },
+        {
+            "Parameter": "-help",
+            "Description": "help"
+        },
+        {
+            "Parameter": "-version",
+            "Description": "version"
+        },
+        {
+            "Parameter": "-nb-cores",
+            "Description": "number of cores"
+        },
+        {
+            "Parameter": "-verbose",
+            "Description": "verbosity level"
+        }
+    ]
+}

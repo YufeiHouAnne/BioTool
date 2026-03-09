@@ -1,0 +1,176 @@
+{
+    "Command": [
+        {
+            "Parameter": "--setup",
+            "Description": "Setup additional dependencies [False]"
+        },
+        {
+            "Parameter": "--update",
+            "Description": "Update downloaded databases [False]"
+        },
+        {
+            "Parameter": "--list-db",
+            "Description": "List available and downloaded databases [False]"
+        },
+        {
+            "Parameter": "--download",
+            "Description": "Downloads selected HMMs. Use the option --list-db for a list of available databases, default is to download all available databases"
+        },
+        {
+            "Parameter": "--uninstall",
+            "Description": "Remove downloaded databases and FragGeneScan+ [False]"
+        },
+        {
+            "Parameter": "-c",
+            "Description": "Path to config file, command line takes priority"
+        },
+        {
+            "Parameter": "--config",
+            "Description": "Path to config file, command line takes priority"
+        },
+        {
+            "Parameter": "--prodigal",
+            "Description": "Prokaryote nucleotide sequence (includes microbes, bacteriophage)"
+        },
+        {
+            "Parameter": "--fraggenescan",
+            "Description": "Eukaryote nucleotide sequence (includes other viruses, works all around for everything)"
+        },
+        {
+            "Parameter": "--super",
+            "Description": "Run sequence in both --prodigal and --fraggenescan modes"
+        },
+        {
+            "Parameter": "--prodigalgv",
+            "Description": "Giant virus nucleotide sequence"
+        },
+        {
+            "Parameter": "--phanotate",
+            "Description": "Phage sequence (EXPERIMENTAL)"
+        },
+        {
+            "Parameter": "--protein",
+            "Description": "Protein Amino Acid sequence"
+        },
+        {
+            "Parameter": "--amino",
+            "Description": "Protein Amino Acid sequence"
+        },
+        {
+            "Parameter": "--hmmer-tsv",
+            "Description": "Annotations tsv file from HMMER (experimental)"
+        },
+        {
+            "Parameter": "--class",
+            "Description": "path to a tsv file which has class information for the samples. If this file is included scripts will be included to run Pathview in R"
+        },
+        {
+            "Parameter": "--illumina",
+            "Description": "Specifies that the given FASTQ files are from Illumina"
+        },
+        {
+            "Parameter": "--nanopore",
+            "Description": "Specifies that the given FASTQ files are from Nanopore"
+        },
+        {
+            "Parameter": "--pacbio",
+            "Description": "Specifies that the given FASTQ files are from PacBio"
+        },
+        {
+            "Parameter": "--dir-out",
+            "Description": "path to output directory, defaults to \"results-metacerberus\" in current directory. [./results-metacerberus]"
+        },
+        {
+            "Parameter": "--dir_out",
+            "Description": "path to output directory, defaults to \"results-metacerberus\" in current directory. [./results-metacerberus]"
+        },
+        {
+            "Parameter": "--replace",
+            "Description": "Flag to replace existing files. [False]"
+        },
+        {
+            "Parameter": "--keep",
+            "Description": "Flag to keep temporary files. [False]"
+        },
+        {
+            "Parameter": "--hmm",
+            "Description": "A list of databases for HMMER. 'ALL' uses all downloaded databases. Use the option --list-db for a list of available databases [KOFam_all]"
+        },
+        {
+            "Parameter": "--db-path",
+            "Description": "Path to folder of databases [Default: under the library path of MetaCerberus]"
+        },
+        {
+            "Parameter": "--address",
+            "Description": "Address for MPP. local=no networking, host=make this machine a host, ip-address=connect to remote host [local]"
+        },
+        {
+            "Parameter": "--port",
+            "Description": "The port to listen/connect to [24515]"
+        },
+        {
+            "Parameter": "--meta",
+            "Description": "Metagenomic nucleotide sequences (for prodigal) [False]"
+        },
+        {
+            "Parameter": "--scaffolds",
+            "Description": "Sequences are treated as scaffolds [False]"
+        },
+        {
+            "Parameter": "--minscore",
+            "Description": "Score cutoff for parsing HMMER results [60]"
+        },
+        {
+            "Parameter": "--evalue",
+            "Description": "E-value cutoff for parsing HMMER results [1e-09]"
+        },
+        {
+            "Parameter": "--remove-n-repeats",
+            "Description": "Remove N repeats, splitting contigs [False]"
+        },
+        {
+            "Parameter": "--skip-decon",
+            "Description": "Skip decontamination step [False]"
+        },
+        {
+            "Parameter": "--skip-pca",
+            "Description": "Skip PCA [False]"
+        },
+        {
+            "Parameter": "--cpus",
+            "Description": "Number of CPUs to use per task. System will try to detect available CPUs if not specified [Auto Detect]"
+        },
+        {
+            "Parameter": "--chunker",
+            "Description": "Split files into smaller chunks, in Megabytes [Disabled by default]"
+        },
+        {
+            "Parameter": "--grouped",
+            "Description": "Group multiple fasta files into a single file before processing. When used with chunker can improve speed"
+        },
+        {
+            "Parameter": "--version",
+            "Description": "show the version number and exit"
+        },
+        {
+            "Parameter": "-v",
+            "Description": "show the version number and exit"
+        },
+        {
+            "Parameter": "-h",
+            "Description": "show this help message and exit"
+        },
+        {
+            "Parameter": "--help",
+            "Description": "show this help message and exit"
+        },
+        {
+            "Parameter": "--adapters",
+            "Description": "FASTA File containing adapter sequences for trimming"
+        },
+        {
+            "Parameter": "--qc_seq",
+            "Description": "FASTA File containing control sequences for decontamination"
+        }
+    ]
+}

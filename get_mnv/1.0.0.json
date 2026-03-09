@@ -1,0 +1,32 @@
+{
+    "Command": [
+        {
+            "Parameter": "-v, --vcf <VCF_FILE>",
+            "Description": "VCF file with SNPs"
+        },
+        {
+            "Parameter": "-b, --bam <BAM_FILE>",
+            "Description": "BAM file with aligned reads (optional)"
+        },
+        {
+            "Parameter": "-f, --fasta <FASTA_FILE>",
+            "Description": "FASTA file with reference sequence"
+        },
+        {
+            "Parameter": "-g, --genes <GENES_FILE>",
+            "Description": "File with gene information"
+        },
+        {
+            "Parameter": "-q, --quality <QUALITY>",
+            "Description": "Minimum Phred quality score (default: 20) [default: 20]"
+        },
+        {
+            "Parameter": "-h, --help",
+            "Description": "Print help"
+        },
+        {
+            "Parameter": "-V, --version",
+            "Description": "Print version"
+        }
+    ]
+}

@@ -1,0 +1,132 @@
+{
+    "Command": [
+        {
+            "Parameter": "-help",
+            "Description": "Display the help page"
+        },
+        {
+            "Parameter": "-countdatafile",
+            "Description": "Allele Count Data File"
+        },
+        {
+            "Parameter": "-pooldatafile",
+            "Description": "Read Count Data File (e.g., Pool-Seq data)"
+        },
+        {
+            "Parameter": "-poolsizefile",
+            "Description": "Name of the Pool Size file => activates PoolSeq mode"
+        },
+        {
+            "Parameter": "-gldatafile",
+            "Description": "Genotype-Likelihood Data File (e.g., Ind-Seq data)"
+        },
+        {
+            "Parameter": "-contrastfile",
+            "Description": "Contrast to be computed"
+        },
+        {
+            "Parameter": "-efile",
+            "Description": "Covariate file    => activates Covariate Mode"
+        },
+        {
+            "Parameter": "-outprefix",
+            "Description": "Prefix used for the output files"
+        },
+        {
+            "Parameter": "-nocovscaling",
+            "Description": "Disable default scaling of pop. covariates (not recommended)"
+        },
+        {
+            "Parameter": "-omegafile",
+            "Description": "Omega matrix file => disable Omega estimation"
+        },
+        {
+            "Parameter": "-rho",
+            "Description": "Rho parameter of the Wishart prior on omega"
+        },
+        {
+            "Parameter": "-nicholsonprior",
+            "Description": "A Nicholson prior is assumed for Omega (i.e., Omega is diagonal)"
+        },
+        {
+            "Parameter": "-setpibetapar",
+            "Description": "Disable estimation of the Pi beta priors parameters"
+        },
+        {
+            "Parameter": "-betapiprior",
+            "Description": "Pi Beta prior parameters (if -setpibetapar)"
+        },
+        {
+            "Parameter": "-minbeta",
+            "Description": "Lower beta coef. value"
+        },
+        {
+            "Parameter": "-maxbeta",
+            "Description": "Upper beta coef. value"
+        },
+        {
+            "Parameter": "-nbetagrid",
+            "Description": "Number of grid points (IS covariate mode)"
+        },
+        {
+            "Parameter": "-covmcmc",
+            "Description": "Activate MCMC covariate mode (desactivate estim. of omega)"
+        },
+        {
+            "Parameter": "-auxmodel",
+            "Description": "Activate Auxiliary variable mode to estimate BF"
+        },
+        {
+            "Parameter": "-isingbeta",
+            "Description": "Beta (so-called inverse temperature) of the Ising model"
+        },
+        {
+            "Parameter": "-auxPbetaprior",
+            "Description": "Auxiliary P Beta prior parameters"
+        },
+        {
+            "Parameter": "-nthreads",
+            "Description": "Number of threads"
+        },
+        {
+            "Parameter": "-nval",
+            "Description": "Number of post-burnin and thinned samples to generate"
+        },
+        {
+            "Parameter": "-thin",
+            "Description": "Size of the thinning (record one every thin post-burnin sample)"
+        },
+        {
+            "Parameter": "-burnin",
+            "Description": "Burn-in length"
+        },
+        {
+            "Parameter": "-npilot",
+            "Description": "Number of pilot runs (to adjust proposal distributions)"
+        },
+        {
+            "Parameter": "-pilotlength",
+            "Description": "Pilot run length"
+        },
+        {
+            "Parameter": "-upalphaalt",
+            "Description": "Alternative update of the pij"
+        },
+        {
+            "Parameter": "-uppibetaparslc",
+            "Description": "Enable slice-sampling algo. to sample the Pi beta parameters"
+        },
+        {
+            "Parameter": "-seed",
+            "Description": "Random Number Generator seed"
+        },
+        {
+            "Parameter": "-print_omega_samples",
+            "Description": "Print post-burnin and thinned samples of Omega in the file omegasamples.out"
+        },
+        {
+            "Parameter": "-print_beta_samples",
+            "Description": "Print post-burnin and thinned samples of Beta reg. coef. (or IS estimate) in the file betasamples.out"
+        }
+    ]
+}

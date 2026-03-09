@@ -1,0 +1,188 @@
+{
+    "Command": [
+        {
+            "Parameter": "target[[start..end]]",
+            "Description": "spec/file containing target sequence (fasta, fastq, nib, 2bit or hsx); [start..end] defines a subrange of the file (use --help=files for more details)"
+        },
+        {
+            "Parameter": "query[[start..end]]",
+            "Description": "spec/file containing query sequences; if absent, queries come from stdin (if needed)"
+        },
+        {
+            "Parameter": "--self",
+            "Description": "the target sequence is also the query (this replaces the query file)"
+        },
+        {
+            "Parameter": "--seed=match<length>",
+            "Description": "use a word with no gaps instead of a seed pattern"
+        },
+        {
+            "Parameter": "--[no]transition[=2]",
+            "Description": "allow one or two transitions in a seed hit (by default a transition is allowed)"
+        },
+        {
+            "Parameter": "--step=<length>",
+            "Description": "set step length (default is 1)"
+        },
+        {
+            "Parameter": "--strand=both",
+            "Description": "search both strands"
+        },
+        {
+            "Parameter": "--strand=plus",
+            "Description": "search + strand only (matching strand of query spec)"
+        },
+        {
+            "Parameter": "--strand=minus",
+            "Description": "search - strand only (opposite strand of query spec) (by default both strands are searched)"
+        },
+        {
+            "Parameter": "--ambiguous=n[,<penalty>]",
+            "Description": "treat N as an ambiguous nucleotide (by default N is treated as a sequence splicing character)"
+        },
+        {
+            "Parameter": "--ambiguous=iupac[,<penalty>]",
+            "Description": "treat any ambiguous IUPAC-IUB character as a completely ambiguous nucleotide (by default any sequence file with B,D,H,K,M,R,S,V,W,Y is rejected)"
+        },
+        {
+            "Parameter": "--[no]gfextend",
+            "Description": "perform gap-free extension of seed hits to HSPs (by default extension is performed)"
+        },
+        {
+            "Parameter": "--[no]chain",
+            "Description": "perform chaining"
+        },
+        {
+            "Parameter": "--chain=<diag,anti>",
+            "Description": "perform chaining with given penalties for diagonal and anti-diagonal (by default no chaining is performed)"
+        },
+        {
+            "Parameter": "--[no]gapped",
+            "Description": "perform gapped alignment (instead of gap-free) (by default gapped alignment is performed)"
+        },
+        {
+            "Parameter": "--notrivial",
+            "Description": "do not output a trivial self-alignment block if the target and query happen to be identical"
+        },
+        {
+            "Parameter": "--scores=<file>",
+            "Description": "read substitution scores from a file (default is HOXD70)"
+        },
+        {
+            "Parameter": "--match=<R>,<P>",
+            "Description": "scores are +R/-P for match/mismatch"
+        },
+        {
+            "Parameter": "--gap=<open,extend>",
+            "Description": "set gap open and extend penalties (default is 400,30)"
+        },
+        {
+            "Parameter": "--xdrop=<score>",
+            "Description": "set x-drop threshold (default is 10*sub[A][A])"
+        },
+        {
+            "Parameter": "--ydrop=<score>",
+            "Description": "set y-drop threshold (default is open+300extend)"
+        },
+        {
+            "Parameter": "--noxtrim",
+            "Description": "if x-drop extension encounters end of sequence, don't trim back to peak score (use this for short reads)"
+        },
+        {
+            "Parameter": "--noytrim",
+            "Description": "if y-drop extension encounters end of sequence, don't trim back to peak score (use this for short reads)"
+        },
+        {
+            "Parameter": "--hspthresh=<score>",
+            "Description": "set threshold for high scoring pairs (default is 3000) ungapped extensions scoring lower are discarded <score> can also be a percentage or base count"
+        },
+        {
+            "Parameter": "--exact=<length>",
+            "Description": "set threshold for exact matches if specified, exact matches are found rather than high scoring pairs (replaces --hspthresh)"
+        },
+        {
+            "Parameter": "--inner=<score>",
+            "Description": "set threshold for HSPs during interpolation (default is no interpolation)"
+        },
+        {
+            "Parameter": "--gappedthresh=<score>",
+            "Description": "set threshold for gapped alignments gapped extensions scoring lower are discarded <score> can also be a percentage or base count (default is to use same value as --hspthresh)"
+        },
+        {
+            "Parameter": "--[no]entropy",
+            "Description": "involve entropy in filtering high scoring pairs (default is \"entropy\")"
+        },
+        {
+            "Parameter": "--nomirror",
+            "Description": "don't report mirror-image alignments when using --self (default is to skip processing them, but recreate them in the output)"
+        },
+        {
+            "Parameter": "--allocate:traceback=<bytes>",
+            "Description": "space for trace-back information (default is 80.0M)"
+        },
+        {
+            "Parameter": "--masking=<count>",
+            "Description": "mask any position in target hit this many times zero indicates no masking (default is no masking)"
+        },
+        {
+            "Parameter": "--identity=<min>[..<max>]",
+            "Description": "filter alignments by percent identity 0<=min<=max<=100; blocks (or HSPs) outside min..max are discarded (default is no identity filtering)"
+        },
+        {
+            "Parameter": "--coverage=<min>[..<max>]",
+            "Description": "filter alignments by percentage of query covered 0<=min<=max<=100; blocks (or HSPs) outside min..max are discarded (default is no query coverage filtering)"
+        },
+        {
+            "Parameter": "--output=<file>",
+            "Description": "specify output alignment file; otherwise alignments are written to stdout"
+        },
+        {
+            "Parameter": "--format=<type>",
+            "Description": "specify output format; one of lav, axt, maf, cigar, rdotplot, text or general (use --help=formats for more details) (by default output is LAV)"
+        },
+        {
+            "Parameter": "--rdotplot=<file>",
+            "Description": "create an output file suitable for plotting in R."
+        },
+        {
+            "Parameter": "--axt=<file>",
+            "Description": "create an output file in AXT format."
+        },
+        {
+            "Parameter": "--maf=<file>",
+            "Description": "create an output file in MAF format."
+        },
+        {
+            "Parameter": "--progress=<n>",
+            "Description": "report processing of every nth query"
+        },
+        {
+            "Parameter": "--version",
+            "Description": "report the program version and quit"
+        },
+        {
+            "Parameter": "--help",
+            "Description": "list all options"
+        },
+        {
+            "Parameter": "--help=files",
+            "Description": "list information about file specifiers"
+        },
+        {
+            "Parameter": "--help=formats",
+            "Description": "list information about output file formats"
+        },
+        {
+            "Parameter": "--help=shortcuts",
+            "Description": "list blastz-compatible shortcuts"
+        },
+        {
+            "Parameter": "--help=defaults",
+            "Description": "list scoring defaults for your current settings"
+        },
+        {
+            "Parameter": "--help=yasra",
+            "Description": "list yasra-specific shortcuts"
+        }
+    ]
+}

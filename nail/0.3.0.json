@@ -1,0 +1,16 @@
+{
+    "Command": [
+        {
+            "Parameter": "search",
+            "Description": "Run nail's protein search pipeline"
+        },
+        {
+            "Parameter": "help",
+            "Description": "Print this message or the help of the given subcommand(s)"
+        },
+        {
+            "Parameter": "-h, --help",
+            "Description": "Print help"
+        }
+    ]
+}

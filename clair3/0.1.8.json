@@ -1,0 +1,164 @@
+{
+    "Command": [
+        {
+            "Parameter": "--bam_fn",
+            "Description": "BAM file input. The input file must be samtools indexed."
+        },
+        {
+            "Parameter": "-b",
+            "Description": "BAM file input. The input file must be samtools indexed."
+        },
+        {
+            "Parameter": "--ref_fn",
+            "Description": "FASTA reference file input. The input file must be samtools indexed."
+        },
+        {
+            "Parameter": "-f",
+            "Description": "FASTA reference file input. The input file must be samtools indexed."
+        },
+        {
+            "Parameter": "--model_path",
+            "Description": "The folder path containing a Clair3 model (requiring six files in the folder, including pileup.data-00000-of-00002, pileup.data-00001-of-00002 pileup.index, full_alignment.data-00000-of-00002, full_alignment.data-00001-of-00002 and full_alignment.index)."
+        },
+        {
+            "Parameter": "-m",
+            "Description": "The folder path containing a Clair3 model (requiring six files in the folder, including pileup.data-00000-of-00002, pileup.data-00001-of-00002 pileup.index, full_alignment.data-00000-of-00002, full_alignment.data-00001-of-00002 and full_alignment.index)."
+        },
+        {
+            "Parameter": "--threads",
+            "Description": "Max #threads to be used. The full genome will be divided into small chunks for parallel processing. Each chunk will use 4 threads. The #chunks being processed simultaneously is ceil(#threads/4)*3. 3 is the overloading factor."
+        },
+        {
+            "Parameter": "-t",
+            "Description": "Max #threads to be used. The full genome will be divided into small chunks for parallel processing. Each chunk will use 4 threads. The #chunks being processed simultaneously is ceil(#threads/4)*3. 3 is the overloading factor."
+        },
+        {
+            "Parameter": "--platform",
+            "Description": "Select the sequencing platform of the input. Possible options: {ont,hifi,ilmn}."
+        },
+        {
+            "Parameter": "-p",
+            "Description": "Select the sequencing platform of the input. Possible options: {ont,hifi,ilmn}."
+        },
+        {
+            "Parameter": "--output",
+            "Description": "VCF/GVCF output directory."
+        },
+        {
+            "Parameter": "-o",
+            "Description": "VCF/GVCF output directory."
+        },
+        {
+            "Parameter": "--bed_fn",
+            "Description": "Call variants only in the provided bed regions."
+        },
+        {
+            "Parameter": "--vcf_fn",
+            "Description": "Candidate sites VCF file input, variants will only be called at the sites in the VCF file if provided."
+        },
+        {
+            "Parameter": "--ctg_name",
+            "Description": "The name of the sequence to be processed."
+        },
+        {
+            "Parameter": "--sample_name",
+            "Description": "Define the sample name to be shown in the VCF file."
+        },
+        {
+            "Parameter": "--qual",
+            "Description": "If set, variants with >$qual will be marked PASS, or LowQual otherwise."
+        },
+        {
+            "Parameter": "--samtools",
+            "Description": "Path of samtools, samtools version >= 1.10 is required."
+        },
+        {
+            "Parameter": "--python",
+            "Description": "Path of python, python3 >= 3.6 is required."
+        },
+        {
+            "Parameter": "--pypy",
+            "Description": "Path of pypy3, pypy3 >= 3.6 is required."
+        },
+        {
+            "Parameter": "--parallel",
+            "Description": "Path of parallel, parallel >= 20191122 is required."
+        },
+        {
+            "Parameter": "--whatshap",
+            "Description": "Path of whatshap, whatshap >= 1.0 is required."
+        },
+        {
+            "Parameter": "--chunk_size",
+            "Description": "The size of each chuck for parallel processing, default: 5000000."
+        },
+        {
+            "Parameter": "--pileup_only",
+            "Description": "Use the pileup model only when calling, default: disable."
+        },
+        {
+            "Parameter": "--print_ref_calls",
+            "Description": "Show reference calls (0/0) in VCF file, default: disable."
+        },
+        {
+            "Parameter": "--include_all_ctgs",
+            "Description": "Call variants on all contigs, otherwise call in chr{1..22,X,Y} and {1..22,X,Y}, default: disable."
+        },
+        {
+            "Parameter": "--gvcf",
+            "Description": "Enable GVCF output, default: disable."
+        },
+        {
+            "Parameter": "--enable_phasing",
+            "Description": "Output phased variants using whatshap, default: disable."
+        },
+        {
+            "Parameter": "--remove_intermediate_dir",
+            "Description": "Remove intermediate directory, including intermediate phased BAM, pileup and full-alignment results. default: disable."
+        },
+        {
+            "Parameter": "--snp_min_af",
+            "Description": "Minimum SNP AF required for a candidate variant. Lowering the value might increase a bit of sensitivity in trade of speed and accuracy, default: ont:0.08,hifi:0.08,ilmn:0.08."
+        },
+        {
+            "Parameter": "--indel_min_af",
+            "Description": "Minimum Indel AF required for a candidate variant. Lowering the value might increase a bit of sensitivity in trade of speed and accuracy, default: ont:0.15,hifi:0.08,ilmn:0.08."
+        },
+        {
+            "Parameter": "--var_pct_full",
+            "Description": "EXPERIMENTAL: Specify an expected percentage of low quality 0/1 and 1/1 variants called in the pileup mode for full-alignment mode calling, default: 0.3."
+        },
+        {
+            "Parameter": "--ref_pct_full",
+            "Description": "EXPERIMENTAL: Specify an expected percentage of low quality 0/0 variants called in the pileup mode for full-alignment mode calling, default: 0.3 for ilmn and hifi, 0.1 for ont."
+        },
+        {
+            "Parameter": "--pileup_model_prefix",
+            "Description": "EXPERIMENTAL: Model prefix in pileup calling, including $prefix.data-00000-of-00002, $prefix.data-00001-of-00002 $prefix.index. default: pileup."
+        },
+        {
+            "Parameter": "--fa_model_prefix",
+            "Description": "EXPERIMENTAL: Model prefix in full-alignment calling, including $prefix.data-00000-of-00002, $prefix.data-00001-of-00002 $prefix.index, default: full_alignment."
+        },
+        {
+            "Parameter": "--fast_mode",
+            "Description": "EXPERIMENTAL: Skip variant candidates with AF <= 0.15, default: disable."
+        },
+        {
+            "Parameter": "--haploid_precise",
+            "Description": "EXPERIMENTAL: Enable haploid calling mode. Only 1/1 is considered as a variant, default: disable."
+        },
+        {
+            "Parameter": "--haploid_sensitive",
+            "Description": "EXPERIMENTAL: Enable haploid calling mode. 0/1 and 1/1 are considered as a variant, default: disable."
+        },
+        {
+            "Parameter": "--no_phasing_for_fa",
+            "Description": "EXPERIMENTAL: Call variants without whatshap phasing in full alignment calling, default: disable."
+        },
+        {
+            "Parameter": "--call_snp_only",
+            "Description": "EXPERIMENTAL: Call candidates pass SNP minimum AF only, ignore Indel candidates, default: disable."
+        }
+    ]
+}

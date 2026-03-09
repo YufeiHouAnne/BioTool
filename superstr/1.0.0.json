@@ -1,0 +1,36 @@
+{
+    "Command": [
+        {
+            "Parameter": "--help",
+            "Description": "display this help and exit"
+        },
+        {
+            "Parameter": "--version",
+            "Description": "display version info and exit"
+        },
+        {
+            "Parameter": "--mode=<fastq|bam>",
+            "Description": "type of input data"
+        },
+        {
+            "Parameter": "-s, --stream",
+            "Description": "run on named streams, not files (see manual for instructions)"
+        },
+        {
+            "Parameter": "-o myfile",
+            "Description": "output directory"
+        },
+        {
+            "Parameter": "<file>",
+            "Description": "input files (or names of pipes in stream mode)"
+        },
+        {
+            "Parameter": "-t, --threshold=float",
+            "Description": "compression threshold for processing strings"
+        },
+        {
+            "Parameter": "-r, --retain=<int>",
+            "Description": "write retained reads"
+        }
+    ]
+}

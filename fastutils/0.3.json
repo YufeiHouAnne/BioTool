@@ -1,0 +1,36 @@
+{
+    "Command": [
+        {
+            "Parameter": "stat",
+            "Description": "prints general statistics of fasta/q files"
+        },
+        {
+            "Parameter": "length",
+            "Description": "prints read ids and their length in tabular format"
+        },
+        {
+            "Parameter": "format",
+            "Description": "re-formats the fasta/q file based on user's needs"
+        },
+        {
+            "Parameter": "interleave",
+            "Description": "generate interleave paired end reads"
+        },
+        {
+            "Parameter": "revcomp",
+            "Description": "prints the reverse complement of each sequence"
+        },
+        {
+            "Parameter": "subsample",
+            "Description": "output a fraction of reads depending on the desired coverage"
+        },
+        {
+            "Parameter": "subseq",
+            "Description": "extracts a subsequence from the fasta/q file"
+        },
+        {
+            "Parameter": "cutN",
+            "Description": "breaks fasta entries into contigs (if containing N's)"
+        }
+    ]
+}

@@ -1,0 +1,56 @@
+{
+    "Command": [
+        {
+            "Parameter": "-h",
+            "Description": "show this help message and exit"
+        },
+        {
+            "Parameter": "--help",
+            "Description": "show this help message and exit"
+        },
+        {
+            "Parameter": "-i",
+            "Description": "BCR, TCR, or HLA (default: BCR)"
+        },
+        {
+            "Parameter": "-p",
+            "Description": "Launch p > 2 threads that will run on separate processors/cores (default: 2)"
+        },
+        {
+            "Parameter": "-n",
+            "Description": "Name of output file (default: result)"
+        },
+        {
+            "Parameter": "-SE",
+            "Description": "Single end FASTQ file. (example: se.fastq)"
+        },
+        {
+            "Parameter": "-PE_1",
+            "Description": "Paired end (left) FASTQ file. -PE_2 is required and pairs must match order. (example: pe_1.fastq)"
+        },
+        {
+            "Parameter": "-PE_2",
+            "Description": "Paired end (right) FASTQ files. (example: pe_2.fastq)"
+        },
+        {
+            "Parameter": "-g",
+            "Description": "hg19 or mm10 (default: hg19)"
+        },
+        {
+            "Parameter": "-b",
+            "Description": "Absolute path to directory that contains the bowtie2 executable"
+        },
+        {
+            "Parameter": "-o",
+            "Description": "Output dir (default: none -- current working directory)"
+        },
+        {
+            "Parameter": "-v",
+            "Description": "Turns on verbosity (more details)"
+        },
+        {
+            "Parameter": "--version",
+            "Description": "show program's version number and exit"
+        }
+    ]
+}

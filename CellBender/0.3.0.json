@@ -1,0 +1,16 @@
+{
+    "Command": [
+        {
+            "Parameter": "-h, --help",
+            "Description": "show this help message and exit"
+        },
+        {
+            "Parameter": "-v, --version",
+            "Description": "show program's version number and exit"
+        },
+        {
+            "Parameter": "remove-background",
+            "Description": "Remove background ambient RNA and barcode-swapped reads from a count matrix, producing a new count matrix and determining which barcodes contain real cells."
+        }
+    ]
+}

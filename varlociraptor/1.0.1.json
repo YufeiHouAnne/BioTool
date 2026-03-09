@@ -1,0 +1,28 @@
+{
+    "Command": [
+        {
+            "Parameter": "-h, --help",
+            "Description": "Prints help information"
+        },
+        {
+            "Parameter": "-V, --version",
+            "Description": "Prints version information"
+        },
+        {
+            "Parameter": "call",
+            "Description": "Call variants."
+        },
+        {
+            "Parameter": "decode-phred",
+            "Description": "Decode PHRED-scaled values to human readable probabilities."
+        },
+        {
+            "Parameter": "filter-calls",
+            "Description": "Filter calls by either controlling the false discovery rate (FDR) at given level, or by posterior odds against the given events."
+        },
+        {
+            "Parameter": "help",
+            "Description": "Prints this message or the help of the given subcommand(s)"
+        }
+    ]
+}

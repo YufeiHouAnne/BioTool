@@ -1,0 +1,160 @@
+{
+    "Command": [
+        {
+            "Parameter": "--samples",
+            "Description": "A FOFN (via bactopia prepare) with sample names and paths to FASTQ/FASTAs to process"
+        },
+        {
+            "Parameter": "--r1",
+            "Description": "First set of compressed (gzip) Illumina paired-end FASTQ reads (requires --r2 and --sample)"
+        },
+        {
+            "Parameter": "--r2",
+            "Description": "Second set of compressed (gzip) Illumina paired-end FASTQ reads (requires --r1 and --sample)"
+        },
+        {
+            "Parameter": "--se",
+            "Description": "Compressed (gzip) Illumina single-end FASTQ reads  (requires --sample)"
+        },
+        {
+            "Parameter": "--ont",
+            "Description": "Compressed (gzip) Oxford Nanopore FASTQ reads  (requires --sample)"
+        },
+        {
+            "Parameter": "--hybrid",
+            "Description": "Create hybrid assembly using Unicycler.  (requires --r1, --r2, --ont and --sample)"
+        },
+        {
+            "Parameter": "--short_polish",
+            "Description": "Create hybrid assembly from long-read assembly and short read polishing.  (requires --r1, --r2, --ont and --sample)"
+        },
+        {
+            "Parameter": "--sample",
+            "Description": "Sample name to use for the input sequences"
+        },
+        {
+            "Parameter": "--accessions",
+            "Description": "A file containing ENA/SRA Experiment accessions or NCBI Assembly accessions to processed"
+        },
+        {
+            "Parameter": "--accession",
+            "Description": "Sample name to use for the input sequences"
+        },
+        {
+            "Parameter": "--assembly",
+            "Description": "A assembled genome in compressed FASTA format. (requires --sample)"
+        },
+        {
+            "Parameter": "--check_samples",
+            "Description": "Validate the input FOFN provided by --samples"
+        },
+        {
+            "Parameter": "--species",
+            "Description": "Name of species for species-specific dataset to use"
+        },
+        {
+            "Parameter": "--ask_merlin",
+            "Description": "Ask Merlin to execute species specific Bactopia tools based on Mash distances"
+        },
+        {
+            "Parameter": "--coverage",
+            "Description": "Reduce samples to a given coverage, requires a genome size [default: 100]"
+        },
+        {
+            "Parameter": "--genome_size",
+            "Description": "Expected genome size (bp) for all samples, required for read error correction and read subsampling [default: 0]"
+        },
+        {
+            "Parameter": "--use_bakta",
+            "Description": "Use Bakta for annotation, instead of Prokka"
+        },
+        {
+            "Parameter": "--use_bbmap",
+            "Description": "Illumina reads will be QC'd using BBMap"
+        },
+        {
+            "Parameter": "--use_porechop",
+            "Description": "Use Porechop to remove adapters from ONT reads"
+        },
+        {
+            "Parameter": "--nanohq",
+            "Description": "For Flye, use '--nano-hq' instead of --nano-raw"
+        },
+        {
+            "Parameter": "--organism",
+            "Description": "Taxonomy group to run additional screens against"
+        },
+        {
+            "Parameter": "--amrfinder_noplus",
+            "Description": "Disable running AMRFinder+ with the --plus option"
+        },
+        {
+            "Parameter": "--amrfinder_opts",
+            "Description": "Extra AMRFinder+ options in quotes."
+        },
+        {
+            "Parameter": "--amrfinder_db",
+            "Description": "A custom AMRFinder+ database to use, either a tarball or a folder"
+        },
+        {
+            "Parameter": "--scheme",
+            "Description": "Don't autodetect, force this scheme on all inputs"
+        },
+        {
+            "Parameter": "--minid",
+            "Description": "Minimum DNA percent identity of full allelle to consider 'similar' [default: 95]"
+        },
+        {
+            "Parameter": "--mincov",
+            "Description": "Minimum DNA percent coverage to report partial allele at all [default: 10]"
+        },
+        {
+            "Parameter": "--minscore",
+            "Description": "Minimum score out of 100 to match a scheme [default: 50]"
+        },
+        {
+            "Parameter": "--nopath",
+            "Description": "Strip filename paths from FILE column"
+        },
+        {
+            "Parameter": "--mlst_db",
+            "Description": "A custom MLST database to use, either a tarball or a directory"
+        },
+        {
+            "Parameter": "--proteins",
+            "Description": "FASTA file of trusted proteins to first annotate from"
+        },
+        {
+            "Parameter": "--prodigal_tf",
+            "Description": "Training file to use for Prodigal"
+        },
+        {
+            "Parameter": "--prokka_coverage",
+            "Description": "Minimum coverage on query protein [default: 80]"
+        },
+        {
+            "Parameter": "--outdir",
+            "Description": "Base directory to write results to [default: bactopia]"
+        },
+        {
+            "Parameter": "--datasets_cache",
+            "Description": "Directory where downloaded datasets should be stored. [default: <BACTOPIA_DIR>/data/datasets]"
+        },
+        {
+            "Parameter": "--wf",
+            "Description": "Specify which workflow or Bactopia Tool to execute [default: bactopia]"
+        },
+        {
+            "Parameter": "--list_wfs",
+            "Description": "List the available workflows and Bactopia Tools to use with '--wf'"
+        },
+        {
+            "Parameter": "--help_all",
+            "Description": "An alias for --help --show_hidden_params"
+        },
+        {
+            "Parameter": "--version",
+            "Description": "Display version text."
+        }
+    ]
+}

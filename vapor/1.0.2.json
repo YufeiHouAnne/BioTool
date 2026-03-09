@@ -1,0 +1,100 @@
+{
+    "Command": [
+        {
+            "Parameter": "-h",
+            "Description": "show this help message and exit"
+        },
+        {
+            "Parameter": "--help",
+            "Description": "show this help message and exit"
+        },
+        {
+            "Parameter": "--return_seqs",
+            "Description": ""
+        },
+        {
+            "Parameter": "-o",
+            "Description": "Prefix to write full output to, stout by default"
+        },
+        {
+            "Parameter": "--output_prefix",
+            "Description": "Prefix to write full output to, stout by default"
+        },
+        {
+            "Parameter": "-q",
+            "Description": ""
+        },
+        {
+            "Parameter": "--quiet",
+            "Description": ""
+        },
+        {
+            "Parameter": "--return_best_n",
+            "Description": ""
+        },
+        {
+            "Parameter": "-m",
+            "Description": "Minimum proportion of matched kmers allowed for queries [default=0.1]"
+        },
+        {
+            "Parameter": "--min_kmer_prop",
+            "Description": "Minimum proportion of matched kmers allowed for queries [default=0.1]"
+        },
+        {
+            "Parameter": "-k",
+            "Description": "Kmer Length [5 > int > 30, default=21]"
+        },
+        {
+            "Parameter": "-t",
+            "Description": "Read kmer filtering threshold [0 > float > 1, default=0.0]"
+        },
+        {
+            "Parameter": "--threshold",
+            "Description": "Read kmer filtering threshold [0 > float > 1, default=0.0]"
+        },
+        {
+            "Parameter": "-c",
+            "Description": "Minimum coverage kmer culling [default=5]"
+        },
+        {
+            "Parameter": "--min_kmer_cov",
+            "Description": "Minimum coverage kmer culling [default=5]"
+        },
+        {
+            "Parameter": "-fa",
+            "Description": "Fasta file"
+        },
+        {
+            "Parameter": "-fq",
+            "Description": "Fastq file/files"
+        },
+        {
+            "Parameter": "-s",
+            "Description": "Number of reads to subsample [default=all reads]"
+        },
+        {
+            "Parameter": "--subsample",
+            "Description": "Number of reads to subsample [default=all reads]"
+        },
+        {
+            "Parameter": "-dbg",
+            "Description": "Debug query [default=all reads]"
+        },
+        {
+            "Parameter": "--debug_query",
+            "Description": "Debug query [default=all reads]"
+        },
+        {
+            "Parameter": "-f",
+            "Description": "Fraction of best seeds to extend [default=0.2]"
+        },
+        {
+            "Parameter": "--top_seed_frac",
+            "Description": "Fraction of best seeds to extend [default=0.2]"
+        },
+        {
+            "Parameter": "--nocache",
+            "Description": ""
+        }
+    ]
+}

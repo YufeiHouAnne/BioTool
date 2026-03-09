@@ -1,0 +1,28 @@
+{
+    "Command": [
+        {
+            "Parameter": "-h, --help",
+            "Description": "show this help message and exit"
+        },
+        {
+            "Parameter": "--version",
+            "Description": "mykrobe version"
+        },
+        {
+            "Parameter": "predict",
+            "Description": "predict the sample's drug susceptibility"
+        },
+        {
+            "Parameter": "panels",
+            "Description": "A description of the AMR panels available within Mykrobe predict"
+        },
+        {
+            "Parameter": "variants (vars)",
+            "Description": "build variant probes"
+        },
+        {
+            "Parameter": "genotype",
+            "Description": "genotype a sample using a probe set"
+        }
+    ]
+}

@@ -1,0 +1,352 @@
+{
+    "Command": [
+        {
+            "Parameter": "-i",
+            "Description": "Single end input(s)"
+        },
+        {
+            "Parameter": "-ipe",
+            "Description": "Paired end input(s)"
+        },
+        {
+            "Parameter": "-int",
+            "Description": "Interleaved input(s)"
+        },
+        {
+            "Parameter": "-o",
+            "Description": "Output prefix"
+        },
+        {
+            "Parameter": "-ef",
+            "Description": "Output additional features"
+        },
+        {
+            "Parameter": "-vcf",
+            "Description": "Output vcf file, 2 to apply FT"
+        },
+        {
+            "Parameter": "-sam",
+            "Description": "Output sam, 4/2096 for mapped/aligned"
+        },
+        {
+            "Parameter": "-nc",
+            "Description": "No consensus file"
+        },
+        {
+            "Parameter": "-na",
+            "Description": "No aln file"
+        },
+        {
+            "Parameter": "-nf",
+            "Description": "No frag file"
+        },
+        {
+            "Parameter": "-matrix",
+            "Description": "Output assembly matrix"
+        },
+        {
+            "Parameter": "-a",
+            "Description": "Output all template mappings"
+        },
+        {
+            "Parameter": "-and",
+            "Description": "Use both mrs and p-value on consensus"
+        },
+        {
+            "Parameter": "-oa",
+            "Description": "Use neither mrs or p-value on consensus"
+        },
+        {
+            "Parameter": "-tsv",
+            "Description": "Tsv flag"
+        },
+        {
+            "Parameter": "-tsvh",
+            "Description": "Help on -tsv"
+        },
+        {
+            "Parameter": "-reassign",
+            "Description": "Reassign consensus sequences"
+        },
+        {
+            "Parameter": "-bc",
+            "Description": "Minimum support to call bases"
+        },
+        {
+            "Parameter": "-bcNano",
+            "Description": "Altered indel calling for ONT data"
+        },
+        {
+            "Parameter": "-bcd",
+            "Description": "Minimum depth to cal bases"
+        },
+        {
+            "Parameter": "-bcg",
+            "Description": "Maintain insignificant gaps"
+        },
+        {
+            "Parameter": "-ID",
+            "Description": "Minimum consensus ID"
+        },
+        {
+            "Parameter": "-md",
+            "Description": "Minimum depth"
+        },
+        {
+            "Parameter": "-dense",
+            "Description": "Skip insertion in consensus"
+        },
+        {
+            "Parameter": "-ref_fsa",
+            "Description": "Use n's on indels"
+        },
+        {
+            "Parameter": "-t_db",
+            "Description": "Template DB"
+        },
+        {
+            "Parameter": "-p",
+            "Description": "P-value"
+        },
+        {
+            "Parameter": "-shm",
+            "Description": "Use DB in shared memory"
+        },
+        {
+            "Parameter": "-mmap",
+            "Description": "Memory map *.comp.b"
+        },
+        {
+            "Parameter": "-tmp",
+            "Description": "Set directory for temporary files"
+        },
+        {
+            "Parameter": "-mf",
+            "Description": "Max number of fragments to store in memory"
+        },
+        {
+            "Parameter": "-t",
+            "Description": "Number of threads"
+        },
+        {
+            "Parameter": "-status",
+            "Description": "Extra status"
+        },
+        {
+            "Parameter": "-verbose",
+            "Description": "Extra verbose"
+        },
+        {
+            "Parameter": "-c",
+            "Description": "Citation"
+        },
+        {
+            "Parameter": "-v",
+            "Description": "Version"
+        },
+        {
+            "Parameter": "-h",
+            "Description": "Shows this help message"
+        },
+        {
+            "Parameter": "-ConClave",
+            "Description": "ConClave version"
+        },
+        {
+            "Parameter": "-mem_mode",
+            "Description": "Base ConClave on template mappings"
+        },
+        {
+            "Parameter": "-proxi",
+            "Description": "Proximity scoring (negative for soft)"
+        },
+        {
+            "Parameter": "-ex_mode",
+            "Description": "Searh kmers exhaustively"
+        },
+        {
+            "Parameter": "-deCon",
+            "Description": "Remove contamination"
+        },
+        {
+            "Parameter": "-Sparse",
+            "Description": "Only count kmers"
+        },
+        {
+            "Parameter": "-ss",
+            "Description": "Sparse sorting (q,c,d,n)"
+        },
+        {
+            "Parameter": "-Mt1",
+            "Description": "Map everything to one template"
+        },
+        {
+            "Parameter": "-pm",
+            "Description": "Pairing method (p,u,f)"
+        },
+        {
+            "Parameter": "-1t1",
+            "Description": "One query to one template"
+        },
+        {
+            "Parameter": "-hmm",
+            "Description": "Use a HMM to assign template(s)"
+        },
+        {
+            "Parameter": "-ck",
+            "Description": "Count k-mers over pseudo alignment"
+        },
+        {
+            "Parameter": "-localopen",
+            "Description": "Penalty for opening a local chain"
+        },
+        {
+            "Parameter": "-mct",
+            "Description": "Max overlap between templates"
+        },
+        {
+            "Parameter": "-lc",
+            "Description": "Length corrected template chaining"
+        },
+        {
+            "Parameter": "-k",
+            "Description": "K-mersize"
+        },
+        {
+            "Parameter": "-ts",
+            "Description": "Trim front of seeds"
+        },
+        {
+            "Parameter": "-ssa",
+            "Description": "Seeds soround alignments"
+        },
+        {
+            "Parameter": "-ex_mode",
+            "Description": "Searh kmers exhaustively"
+        },
+        {
+            "Parameter": "-fpm",
+            "Description": "Pairing method (p,u,f)"
+        },
+        {
+            "Parameter": "-mq",
+            "Description": "Minimum mapping quality"
+        },
+        {
+            "Parameter": "-localopen",
+            "Description": "Penalty for local opening"
+        },
+        {
+            "Parameter": "-ca",
+            "Description": "Circular alignments"
+        },
+        {
+            "Parameter": "-mrs",
+            "Description": "Minimum relative alignment score"
+        },
+        {
+            "Parameter": "-mrc",
+            "Description": "Minimum query coverage"
+        },
+        {
+            "Parameter": "-ml",
+            "Description": "Minimum alignment length"
+        },
+        {
+            "Parameter": "-reward",
+            "Description": "Score for match"
+        },
+        {
+            "Parameter": "-penalty",
+            "Description": "Penalty for mismatch"
+        },
+        {
+            "Parameter": "-gapopen",
+            "Description": "Penalty for gap opening"
+        },
+        {
+            "Parameter": "-gapextend",
+            "Description": "Penalty for gap extension"
+        },
+        {
+            "Parameter": "-per",
+            "Description": "Reward for pairing reads"
+        },
+        {
+            "Parameter": "-Npenalty",
+            "Description": "Penalty matching N"
+        },
+        {
+            "Parameter": "-transition",
+            "Description": "Penalty for transition"
+        },
+        {
+            "Parameter": "-transversion",
+            "Description": "Penalty for transversion"
+        },
+        {
+            "Parameter": "-sasm",
+            "Description": "Skip alignment"
+        },
+        {
+            "Parameter": "-mp",
+            "Description": "Minimum phred score"
+        },
+        {
+            "Parameter": "-mi",
+            "Description": "Minimum internal phred score"
+        },
+        {
+            "Parameter": "-eq",
+            "Description": "Minimum avg. quality score"
+        },
+        {
+            "Parameter": "-5p",
+            "Description": "Trim 5 prime"
+        },
+        {
+            "Parameter": "-3p",
+            "Description": "Trim 3 prime"
+        },
+        {
+            "Parameter": "-ml",
+            "Description": "Minimum length"
+        },
+        {
+            "Parameter": "-xl",
+            "Description": "Maximum length on se"
+        },
+        {
+            "Parameter": "-boot",
+            "Description": "Bootstrap sub-sequence"
+        },
+        {
+            "Parameter": "-apm",
+            "Description": "Sets both pm and fpm"
+        },
+        {
+            "Parameter": "-cge",
+            "Description": "Set CGE penalties and rewards"
+        },
+        {
+            "Parameter": "-mint2",
+            "Description": "Set 2nd gen Mintyper preset"
+        },
+        {
+            "Parameter": "-mint3",
+            "Description": "Set 3rd gen Mintyper preset"
+        },
+        {
+            "Parameter": "-ont",
+            "Description": "Set 3rd gen genefinding preset"
+        },
+        {
+            "Parameter": "-ill",
+            "Description": "Set 2nd gen genefinding preset"
+        },
+        {
+            "Parameter": "-asm",
+            "Description": "Set assembly genefinding preset"
+        }
+    ]
+}

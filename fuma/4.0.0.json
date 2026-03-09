@@ -1,0 +1,100 @@
+{
+    "Command": [
+        {
+            "Parameter": "-h",
+            "Description": "show this help message and exit"
+        },
+        {
+            "Parameter": "--help",
+            "Description": "show this help message and exit"
+        },
+        {
+            "Parameter": "-V",
+            "Description": "show program's version number and exit"
+        },
+        {
+            "Parameter": "--version",
+            "Description": "show program's version number and exit"
+        },
+        {
+            "Parameter": "--formats",
+            "Description": "show accepted dataset formats"
+        },
+        {
+            "Parameter": "-m",
+            "Description": "The used method to match two gene sets. Overlap matches when two gene set have one or more genes overlapping. Subset matches when one gene set is a subset of the other. EGM is exact gene matching; all genes in both sets need to be identical to match."
+        },
+        {
+            "Parameter": "--matching-method",
+            "Description": "The used method to match two gene sets. Overlap matches when two gene set have one or more genes overlapping. Subset matches when one gene set is a subset of the other. EGM is exact gene matching; all genes in both sets need to be identical to match."
+        },
+        {
+            "Parameter": "--strand-specific-matching",
+            "Description": "Consider fusion genes distinct when the breakpoints have different strands: (A<-,B<-) != (->A,B<-); default"
+        },
+        {
+            "Parameter": "--no-strand-specific-matching",
+            "Description": "Consider fusion genes identical when the breakpoints have different strands: (A<-,B<-) == (->A,B<-)"
+        },
+        {
+            "Parameter": "--acceptor-donor-order-specific-matching",
+            "Description": "Consider fusion genes distinct when the donor and acceptor sites are swapped: (A,B) != (B,A)"
+        },
+        {
+            "Parameter": "--no-acceptor-donor-order-specific-matching",
+            "Description": "Consider fusion genes identical when the donor and acceptor sites are swapped: (A,B) == (B,A); default"
+        },
+        {
+            "Parameter": "--verbose",
+            "Description": "increase output verbosity"
+        },
+        {
+            "Parameter": "-a",
+            "Description": "annotation_alias:filename * file in BED format"
+        },
+        {
+            "Parameter": "--add-gene-annotation",
+            "Description": "annotation_alias:filename * file in BED format"
+        },
+        {
+            "Parameter": "-s",
+            "Description": "sample_alias:format:filename (available formats: fuma --formats)"
+        },
+        {
+            "Parameter": "--add-sample",
+            "Description": "sample_alias:format:filename (available formats: fuma --formats)"
+        },
+        {
+            "Parameter": "-l",
+            "Description": "sample_alias:annotation_alias"
+        },
+        {
+            "Parameter": "--link-sample-to-annotation",
+            "Description": "sample_alias:annotation_alias"
+        },
+        {
+            "Parameter": "-f",
+            "Description": "Output-format"
+        },
+        {
+            "Parameter": "--format",
+            "Description": "Output-format"
+        },
+        {
+            "Parameter": "-g",
+            "Description": "Gene-name based matching is more sensitive to long genes. This is the gene size used to mark fusion genes spanning a 'long gene' as reported the output. Use 0 to disable this feature."
+        },
+        {
+            "Parameter": "--long-gene-size",
+            "Description": "Gene-name based matching is more sensitive to long genes. This is the gene size used to mark fusion genes spanning a 'long gene' as reported the output. Use 0 to disable this feature."
+        },
+        {
+            "Parameter": "-o",
+            "Description": "output filename; '-' for stdout"
+        },
+        {
+            "Parameter": "--output",
+            "Description": "output filename; '-' for stdout"
+        }
+    ]
+}

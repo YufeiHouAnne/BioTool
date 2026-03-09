@@ -1,0 +1,60 @@
+{
+    "Command": [
+        {
+            "Parameter": "-h",
+            "Description": "help - print version and usage info"
+        },
+        {
+            "Parameter": "-m <meth file>",
+            "Description": "specify methylation sites"
+        },
+        {
+            "Parameter": "-o <outfile>",
+            "Description": "save candidates in <outfile>"
+        },
+        {
+            "Parameter": "-s",
+            "Description": "save snoRNA sequences with hit info"
+        },
+        {
+            "Parameter": "-l <length>",
+            "Description": "set minimim length for snoRNA-rRNA pairing (def=9bp)"
+        },
+        {
+            "Parameter": "-C <Score>",
+            "Description": "set C Box score cutoff to <Score>"
+        },
+        {
+            "Parameter": "-D <Score>",
+            "Description": "set D prime Box score cutoff to <Score>"
+        },
+        {
+            "Parameter": "-X <Score>",
+            "Description": "set final score cutoff to <Score>"
+        },
+        {
+            "Parameter": "-c <score>",
+            "Description": "set min score for complementary region match"
+        },
+        {
+            "Parameter": "-d <dist>",
+            "Description": "set max distance between C & D boxes"
+        },
+        {
+            "Parameter": "-p <dist>",
+            "Description": "set min distance between rRNA match & D box when D prime box is present (def=10bp)"
+        },
+        {
+            "Parameter": "-i <position>",
+            "Description": "Initiate scan at <position> in sequence (def=1)"
+        },
+        {
+            "Parameter": "-M <integer>",
+            "Description": "set max distance to known meth site (Def=0)"
+        },
+        {
+            "Parameter": "-V",
+            "Description": "verbose output"
+        }
+    ]
+}

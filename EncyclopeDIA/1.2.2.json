@@ -1,0 +1,172 @@
+{
+    "Command": [
+        {
+            "Parameter": "-i",
+            "Description": "input .DIA or .MZML file"
+        },
+        {
+            "Parameter": "-f",
+            "Description": "protein .FASTA database"
+        },
+        {
+            "Parameter": "-l",
+            "Description": "library .ELIB file"
+        },
+        {
+            "Parameter": "-walnut",
+            "Description": "run Walnut FASTA search (use -walnut -h for help)"
+        },
+        {
+            "Parameter": "-thesaurus",
+            "Description": "run Thesaurus localization search (use -thesaurus -h for help)"
+        },
+        {
+            "Parameter": "-browser",
+            "Description": "run ELIB Browser (use -browser -h for ELIB Browser help)"
+        },
+        {
+            "Parameter": "-libexport",
+            "Description": "run Library Export (use -libexport -h for Library Export help)"
+        },
+        {
+            "Parameter": "-convert",
+            "Description": "run files converter (use -convert -h for help)"
+        },
+        {
+            "Parameter": "-o",
+            "Description": "output report file (default: [input file].encyclopedia.txt)"
+        },
+        {
+            "Parameter": "-acquisition",
+            "Description": "(default: DIA)"
+        },
+        {
+            "Parameter": "-enzyme",
+            "Description": "(default: trypsin)"
+        },
+        {
+            "Parameter": "-expectedPeakWidth",
+            "Description": "(default: 25)"
+        },
+        {
+            "Parameter": "-filterPeaklists",
+            "Description": "(default: false)"
+        },
+        {
+            "Parameter": "-fixed",
+            "Description": "(default: C=57.0214635)"
+        },
+        {
+            "Parameter": "-foffset",
+            "Description": "(default: 0)"
+        },
+        {
+            "Parameter": "-frag",
+            "Description": "(default: CID)"
+        },
+        {
+            "Parameter": "-ftol",
+            "Description": "(default: 10)"
+        },
+        {
+            "Parameter": "-ftolunits",
+            "Description": "(default: ppm)"
+        },
+        {
+            "Parameter": "-lftol",
+            "Description": "(default: 10)"
+        },
+        {
+            "Parameter": "-lftolunits",
+            "Description": "(default: ppm)"
+        },
+        {
+            "Parameter": "-localizationModification",
+            "Description": "(default: none)"
+        },
+        {
+            "Parameter": "-minIntensity",
+            "Description": "(default: -1.0)"
+        },
+        {
+            "Parameter": "-minNumOfQuantitativePeaks",
+            "Description": "(default: 3)"
+        },
+        {
+            "Parameter": "-minQuantitativeIonNumber",
+            "Description": "(default: 3)"
+        },
+        {
+            "Parameter": "-numberOfExtraDecoyLibrariesSearche",
+            "Description": "(default: 0.0)"
+        },
+        {
+            "Parameter": "-numberOfQuantitativePeaks",
+            "Description": "(default: 5)"
+        },
+        {
+            "Parameter": "-numberOfThreadsUsed",
+            "Description": "(default: 160)"
+        },
+        {
+            "Parameter": "-percolatorProteinThreshold",
+            "Description": "(default: 0.01)"
+        },
+        {
+            "Parameter": "-percolatorThreshold",
+            "Description": "(default: 0.01)"
+        },
+        {
+            "Parameter": "-percolatorTrainingFDR",
+            "Description": "(default: 0.0)"
+        },
+        {
+            "Parameter": "-percolatorTrainingSetSize",
+            "Description": "(default: 500000)"
+        },
+        {
+            "Parameter": "-percolatorVersionNumber",
+            "Description": "(default: 3)"
+        },
+        {
+            "Parameter": "-poffset",
+            "Description": "(default: 0)"
+        },
+        {
+            "Parameter": "-precursorIsolationMargin",
+            "Description": "(default: 0)"
+        },
+        {
+            "Parameter": "-precursorWindowSize",
+            "Description": "(default: -1)"
+        },
+        {
+            "Parameter": "-ptol",
+            "Description": "(default: 10)"
+        },
+        {
+            "Parameter": "-ptolunits",
+            "Description": "(default: ppm)"
+        },
+        {
+            "Parameter": "-rtWindowInMin",
+            "Description": "(default: -1.0)"
+        },
+        {
+            "Parameter": "-scoringBreadthType",
+            "Description": "(default: window)"
+        },
+        {
+            "Parameter": "-topNTargetsUsed",
+            "Description": "(default: -1)"
+        },
+        {
+            "Parameter": "-verifyModificationIons",
+            "Description": "(default: true)"
+        },
+        {
+            "Parameter": "-quiet",
+            "Description": "suppress log output to stdout/stderr"
+        }
+    ]
+}

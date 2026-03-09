@@ -1,0 +1,36 @@
+{
+    "Command": [
+        {
+            "Parameter": "data",
+            "Description": "The main data frame consisting of what organs to plot, colours, and values. Default is NULL"
+        },
+        {
+            "Parameter": "outline",
+            "Description": "logical indicating if the outline of the organism should be plotted"
+        },
+        {
+            "Parameter": "fillOutline",
+            "Description": "Fill colour of outline. Default is #a6bddb"
+        },
+        {
+            "Parameter": "organism",
+            "Description": "The organism to be plotted. Currently, only \u2018human\u2019 is accepted."
+        },
+        {
+            "Parameter": "sex",
+            "Description": "Sex of the organism"
+        },
+        {
+            "Parameter": "fill",
+            "Description": "How to fill"
+        },
+        {
+            "Parameter": "anatogram",
+            "Description": "A list, similar to \u2018hgMale_list\u2019 that will create the outline and has the corresponding organ \u2018data.frame\u2019s in that list"
+        },
+        {
+            "Parameter": "ggplot2_only",
+            "Description": "If \u2018TRUE\u2019, will try to use only \u2018ggplot2\u2019 functionality"
+        }
+    ]
+}

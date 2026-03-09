@@ -1,0 +1,68 @@
+{
+    "Command": [
+        {
+            "Parameter": "-i",
+            "Description": "Name of the input file in FASTA format"
+        },
+        {
+            "Parameter": "-b",
+            "Description": "Name of the background file in FASTA format or order of the Markov model to generate background sequences (default: 3; 3rd order Markov model)"
+        },
+        {
+            "Parameter": "-d",
+            "Description": "The cutoff of Hamming Distance between any two k-mers in a PWM (default: 1)"
+        },
+        {
+            "Parameter": "-o",
+            "Description": "Prefix of the names of output files"
+        },
+        {
+            "Parameter": "-m",
+            "Description": "Number of motifs to be output (default: All)"
+        },
+        {
+            "Parameter": "-f",
+            "Description": "Number of cycles of Gibbs Sampling to find each preliminary motif (default: 100)"
+        },
+        {
+            "Parameter": "-k",
+            "Description": "Length of preliminary motifs (default: 8)"
+        },
+        {
+            "Parameter": "-l",
+            "Description": "Length of the flanking l-mers (default: 6)"
+        },
+        {
+            "Parameter": "-c",
+            "Description": "Cutoff of Hamming distance to merge similar k-mers (default: 1)"
+        },
+        {
+            "Parameter": "-r",
+            "Description": "Cutoff of Hamming distance to delete redundant motifs basedn on consensus (default: 1)"
+        },
+        {
+            "Parameter": "-p",
+            "Description": "Number(1 or 2) of strands to be considered(default: 2)"
+        },
+        {
+            "Parameter": "-t",
+            "Description": "Cutoff of z-value to choose significant k-mers (default: 8.00)"
+        },
+        {
+            "Parameter": "-w",
+            "Description": "Cutoff of z-value to choose sub-significant k-mers (default: 4.50)"
+        },
+        {
+            "Parameter": "-z",
+            "Description": "Cutoff of z-value to extend preliniary motifs(default: 1.96)"
+        },
+        {
+            "Parameter": "-s",
+            "Description": "Cutoff of SW score to construct graph (default: 1.80)"
+        },
+        {
+            "Parameter": "-h",
+            "Description": "Print this message (default: 0)"
+        }
+    ]
+}

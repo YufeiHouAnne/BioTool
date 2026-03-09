@@ -1,0 +1,100 @@
+{
+    "Command": [
+        {
+            "Parameter": "hybrid_assembly_fasta",
+            "Description": "the output of a hybrid assembly program such as DBG2OLC"
+        },
+        {
+            "Parameter": "self_assembly_fasta",
+            "Description": "the output of a self assembly program such as PBcR"
+        },
+        {
+            "Parameter": "-h",
+            "Description": "show this help message and exit"
+        },
+        {
+            "Parameter": "--help",
+            "Description": "show this help message and exit"
+        },
+        {
+            "Parameter": "-pre",
+            "Description": "the prefix for all output files"
+        },
+        {
+            "Parameter": "--prefix",
+            "Description": "the prefix for all output files"
+        },
+        {
+            "Parameter": "PREFIX",
+            "Description": "the prefix for all output files"
+        },
+        {
+            "Parameter": "-hco",
+            "Description": "the quickmerge hco parameter (default=5.0)"
+        },
+        {
+            "Parameter": "--hco",
+            "Description": "the quickmerge hco parameter (default=5.0)"
+        },
+        {
+            "Parameter": "HCO",
+            "Description": "the quickmerge hco parameter (default=5.0)"
+        },
+        {
+            "Parameter": "-c",
+            "Description": "the quickmerge c parameter (default=1.5)"
+        },
+        {
+            "Parameter": "--c",
+            "Description": "the quickmerge c parameter (default=1.5)"
+        },
+        {
+            "Parameter": "C",
+            "Description": "the quickmerge c parameter (default=1.5)"
+        },
+        {
+            "Parameter": "-l",
+            "Description": "minimum seed contig length to be merged (default=0)"
+        },
+        {
+            "Parameter": "--length_cutoff",
+            "Description": "minimum seed contig length to be merged (default=0)"
+        },
+        {
+            "Parameter": "LENGTH_CUTOFF",
+            "Description": "minimum seed contig length to be merged (default=0)"
+        },
+        {
+            "Parameter": "--no_nucmer",
+            "Description": "skip the nucmer step"
+        },
+        {
+            "Parameter": "--no_delta",
+            "Description": "skip the nucmer and delta-filter steps"
+        },
+        {
+            "Parameter": "--stop_after_nucmer",
+            "Description": "do not perform the delta-filter and merger steps"
+        },
+        {
+            "Parameter": "--stop_after_df",
+            "Description": "do not perform the merger step"
+        },
+        {
+            "Parameter": "-ml",
+            "Description": "set the merging length cutoff necessary for use in quickmerge (default 5000)"
+        },
+        {
+            "Parameter": "--merging_length_cutoff",
+            "Description": "set the merging length cutoff necessary for use in quickmerge (default 5000)"
+        },
+        {
+            "Parameter": "MERGING_LENGTH_CUTOFF",
+            "Description": "set the merging length cutoff necessary for use in quickmerge (default 5000)"
+        },
+        {
+            "Parameter": "--clean_only",
+            "Description": "generate safe FASTA files for merging, but do not merge"
+        }
+    ]
+}

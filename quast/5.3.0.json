@@ -1,0 +1,364 @@
+{
+    "Command": [
+        {
+            "Parameter": "-o",
+            "Description": "Directory to store all result files [default: quast_results/results_<datetime>]"
+        },
+        {
+            "Parameter": "--output-dir",
+            "Description": "Directory to store all result files [default: quast_results/results_<datetime>]"
+        },
+        {
+            "Parameter": "-r",
+            "Description": "Reference genome file"
+        },
+        {
+            "Parameter": "-g",
+            "Description": "File with genomic feature coordinates in the reference (GFF, BED, NCBI or TXT) Optional 'type' can be specified for extracting only a specific feature type from GFF"
+        },
+        {
+            "Parameter": "--features",
+            "Description": "File with genomic feature coordinates in the reference (GFF, BED, NCBI or TXT) Optional 'type' can be specified for extracting only a specific feature type from GFF"
+        },
+        {
+            "Parameter": "-m",
+            "Description": "Lower threshold for contig length [default: 500]"
+        },
+        {
+            "Parameter": "--min-contig",
+            "Description": "Lower threshold for contig length [default: 500]"
+        },
+        {
+            "Parameter": "-t",
+            "Description": "Maximum number of threads [default: 25% of CPUs]"
+        },
+        {
+            "Parameter": "--threads",
+            "Description": "Maximum number of threads [default: 25% of CPUs]"
+        },
+        {
+            "Parameter": "-s",
+            "Description": "Split assemblies by continuous fragments of N's and add such \"contigs\" to the comparison"
+        },
+        {
+            "Parameter": "--split-scaffolds",
+            "Description": "Split assemblies by continuous fragments of N's and add such \"contigs\" to the comparison"
+        },
+        {
+            "Parameter": "-l",
+            "Description": "Names of assemblies to use in reports, comma-separated. If contain spaces, use quotes"
+        },
+        {
+            "Parameter": "--labels",
+            "Description": "Names of assemblies to use in reports, comma-separated. If contain spaces, use quotes"
+        },
+        {
+            "Parameter": "-L",
+            "Description": "Take assembly names from their parent directory names"
+        },
+        {
+            "Parameter": "-e",
+            "Description": "Genome is eukaryotic (primarily affects gene prediction)"
+        },
+        {
+            "Parameter": "--eukaryote",
+            "Description": "Genome is eukaryotic (primarily affects gene prediction)"
+        },
+        {
+            "Parameter": "--fungus",
+            "Description": "Genome is fungal (primarily affects gene prediction)"
+        },
+        {
+            "Parameter": "--large",
+            "Description": "Use optimal parameters for evaluation of large genomes In particular, imposes '-e -m 3000 -i 500 -x 7000' (can be overridden manually)"
+        },
+        {
+            "Parameter": "-k",
+            "Description": "Compute k-mer-based quality metrics (recommended for large genomes) This may significantly increase memory and time consumption on large genomes"
+        },
+        {
+            "Parameter": "--k-mer-stats",
+            "Description": "Compute k-mer-based quality metrics (recommended for large genomes) This may significantly increase memory and time consumption on large genomes"
+        },
+        {
+            "Parameter": "--k-mer-size",
+            "Description": "Size of k used in --k-mer-stats [default: 101]"
+        },
+        {
+            "Parameter": "--circos",
+            "Description": "Draw Circos plot"
+        },
+        {
+            "Parameter": "-f",
+            "Description": "Predict genes using GeneMarkS (prokaryotes, default) or GeneMark-ES (eukaryotes, use --eukaryote)"
+        },
+        {
+            "Parameter": "--gene-finding",
+            "Description": "Predict genes using GeneMarkS (prokaryotes, default) or GeneMark-ES (eukaryotes, use --eukaryote)"
+        },
+        {
+            "Parameter": "--mgm",
+            "Description": "Use MetaGeneMark for gene prediction (instead of the default finder, see above)"
+        },
+        {
+            "Parameter": "--glimmer",
+            "Description": "Use GlimmerHMM for gene prediction (instead of the default finder, see above)"
+        },
+        {
+            "Parameter": "--gene-thresholds",
+            "Description": "Comma-separated list of threshold lengths of genes to search with Gene Finding module [default: 0,300,1500,3000]"
+        },
+        {
+            "Parameter": "--rna-finding",
+            "Description": "Predict ribosomal RNA genes using Barrnap"
+        },
+        {
+            "Parameter": "-b",
+            "Description": "Count conserved orthologs using BUSCO (only on Linux)"
+        },
+        {
+            "Parameter": "--conserved-genes-finding",
+            "Description": "Count conserved orthologs using BUSCO (only on Linux)"
+        },
+        {
+            "Parameter": "--operons",
+            "Description": "File with operon coordinates in the reference (GFF, BED, NCBI or TXT)"
+        },
+        {
+            "Parameter": "--est-ref-size",
+            "Description": "Estimated reference size (for computing NGx metrics without a reference)"
+        },
+        {
+            "Parameter": "--contig-thresholds",
+            "Description": "Comma-separated list of contig length thresholds [default: 0,1000,5000,10000,25000,50000]"
+        },
+        {
+            "Parameter": "--x-for-Nx",
+            "Description": "Value of 'x' for Nx, Lx, etc metrics reported in addition to N50, L50, etc (0, 100) [default: 90]"
+        },
+        {
+            "Parameter": "-u",
+            "Description": "Compute genome fraction, # genes, # operons in QUAST v1.* style. By default, QUAST filters Minimap's alignments to keep only best ones"
+        },
+        {
+            "Parameter": "--use-all-alignments",
+            "Description": "Compute genome fraction, # genes, # operons in QUAST v1.* style. By default, QUAST filters Minimap's alignments to keep only best ones"
+        },
+        {
+            "Parameter": "-i",
+            "Description": "The minimum alignment length [default: 65]"
+        },
+        {
+            "Parameter": "--min-alignment",
+            "Description": "The minimum alignment length [default: 65]"
+        },
+        {
+            "Parameter": "--min-identity",
+            "Description": "The minimum alignment identity (80.0, 100.0) [default: 95.0]"
+        },
+        {
+            "Parameter": "-a",
+            "Description": "Use none, one, or all alignments of a contig when all of them are almost equally good (see --ambiguity-score) [default: one]"
+        },
+        {
+            "Parameter": "--ambiguity-usage",
+            "Description": "Use none, one, or all alignments of a contig when all of them are almost equally good (see --ambiguity-score) [default: one]"
+        },
+        {
+            "Parameter": "--ambiguity-score",
+            "Description": "Score S for defining equally good alignments of a single contig. All alignments are sorted by decreasing LEN * IDY% value. All alignments with LEN * IDY% < S * best(LEN * IDY%) are discarded. S should be between 0.8 and 1.0 [default: 0.99]"
+        },
+        {
+            "Parameter": "--strict-NA",
+            "Description": "Break contigs in any misassembly event when compute NAx and NGAx. By default, QUAST breaks contigs only by extensive misassemblies (not local ones)"
+        },
+        {
+            "Parameter": "-x",
+            "Description": "Lower threshold for extensive misassembly size. All relocations with inconsistency less than extensive-mis-size are counted as local misassemblies [default: 1000]"
+        },
+        {
+            "Parameter": "--extensive-mis-size",
+            "Description": "Lower threshold for extensive misassembly size. All relocations with inconsistency less than extensive-mis-size are counted as local misassemblies [default: 1000]"
+        },
+        {
+            "Parameter": "--local-mis-size",
+            "Description": "Lower threshold on local misassembly size. Local misassemblies with inconsistency less than local-mis-size are counted as (long) indels [default: 200]"
+        },
+        {
+            "Parameter": "--scaffold-gap-max-size",
+            "Description": "Max allowed scaffold gap length difference. All relocations with inconsistency less than scaffold-gap-size are counted as scaffold gap misassemblies [default: 10000]"
+        },
+        {
+            "Parameter": "--unaligned-part-size",
+            "Description": "Lower threshold for detecting partially unaligned contigs. Such contig should have at least one unaligned fragment >= the threshold [default: 500]"
+        },
+        {
+            "Parameter": "--skip-unaligned-mis-contigs",
+            "Description": "Do not distinguish contigs with >= 50% unaligned bases as a separate group By default, QUAST does not count misassemblies in them"
+        },
+        {
+            "Parameter": "--fragmented",
+            "Description": "Reference genome may be fragmented into small pieces (e.g. scaffolded reference)"
+        },
+        {
+            "Parameter": "--fragmented-max-indent",
+            "Description": "Mark translocation as fake if both alignments are located no further than N bases from the ends of the reference fragments [default: 200] Requires --fragmented option"
+        },
+        {
+            "Parameter": "--upper-bound-assembly",
+            "Description": "Simulate upper bound assembly based on the reference genome and reads"
+        },
+        {
+            "Parameter": "--upper-bound-min-con",
+            "Description": "Minimal number of 'connecting reads' needed for joining upper bound contigs into a scaffold [default: 2 for mate-pairs and 1 for long reads]"
+        },
+        {
+            "Parameter": "--est-insert-size",
+            "Description": "Use provided insert size in upper bound assembly simulation [default: auto detect from reads or 255]"
+        },
+        {
+            "Parameter": "--report-all-metrics",
+            "Description": "Keep all quality metrics in the main report even if their values are '-' for all assemblies or if they are not applicable (e.g., reference-based metrics in the no-reference mode)"
+        },
+        {
+            "Parameter": "--plots-format",
+            "Description": "Save plots in specified format [default: pdf]. Supported formats: emf, eps, pdf, png, ps, raw, rgba, svg, svgz"
+        },
+        {
+            "Parameter": "--memory-efficient",
+            "Description": "Run everything using one thread, separately per each assembly. This may significantly reduce memory consumption on large genomes"
+        },
+        {
+            "Parameter": "--space-efficient",
+            "Description": "Create only reports and plots files. Aux files including .stdout, .stderr, .coords will not be created. This may significantly reduce space consumption on large genomes. Icarus viewers also will not be built"
+        },
+        {
+            "Parameter": "-1",
+            "Description": "File with forward paired-end reads (in FASTQ format, may be gzipped)"
+        },
+        {
+            "Parameter": "--pe1",
+            "Description": "File with forward paired-end reads (in FASTQ format, may be gzipped)"
+        },
+        {
+            "Parameter": "-2",
+            "Description": "File with reverse paired-end reads (in FASTQ format, may be gzipped)"
+        },
+        {
+            "Parameter": "--pe2",
+            "Description": "File with reverse paired-end reads (in FASTQ format, may be gzipped)"
+        },
+        {
+            "Parameter": "--pe12",
+            "Description": "File with interlaced forward and reverse paired-end reads. (in FASTQ format, may be gzipped)"
+        },
+        {
+            "Parameter": "--mp1",
+            "Description": "File with forward mate-pair reads (in FASTQ format, may be gzipped)"
+        },
+        {
+            "Parameter": "--mp2",
+            "Description": "File with reverse mate-pair reads (in FASTQ format, may be gzipped)"
+        },
+        {
+            "Parameter": "--mp12",
+            "Description": "File with interlaced forward and reverse mate-pair reads (in FASTQ format, may be gzipped)"
+        },
+        {
+            "Parameter": "--single",
+            "Description": "File with unpaired short reads (in FASTQ format, may be gzipped)"
+        },
+        {
+            "Parameter": "--pacbio",
+            "Description": "File with PacBio reads (in FASTQ format, may be gzipped)"
+        },
+        {
+            "Parameter": "--nanopore",
+            "Description": "File with Oxford Nanopore reads (in FASTQ format, may be gzipped)"
+        },
+        {
+            "Parameter": "--ref-sam",
+            "Description": "SAM alignment file obtained by aligning reads to reference genome file"
+        },
+        {
+            "Parameter": "--ref-bam",
+            "Description": "BAM alignment file obtained by aligning reads to reference genome file"
+        },
+        {
+            "Parameter": "--sam",
+            "Description": "Comma-separated list of SAM alignment files obtained by aligning reads to assemblies (use the same order as for files with contigs)"
+        },
+        {
+            "Parameter": "--bam",
+            "Description": "Comma-separated list of BAM alignment files obtained by aligning reads to assemblies (use the same order as for files with contigs) Reads (or SAM/BAM file) are used for structural variation detection and coverage histogram building in Icarus"
+        },
+        {
+            "Parameter": "--sv-bedpe",
+            "Description": "File with structural variations (in BEDPE format)"
+        },
+        {
+            "Parameter": "--no-check",
+            "Description": "Do not check and correct input fasta files. Use at your own risk (see manual)"
+        },
+        {
+            "Parameter": "--no-plots",
+            "Description": "Do not draw static plots"
+        },
+        {
+            "Parameter": "--no-html",
+            "Description": "Do not build html reports and Icarus viewers"
+        },
+        {
+            "Parameter": "--no-icarus",
+            "Description": "Do not build Icarus viewers"
+        },
+        {
+            "Parameter": "--no-snps",
+            "Description": "Do not report SNPs (may significantly reduce memory consumption on large genomes)"
+        },
+        {
+            "Parameter": "--no-gc",
+            "Description": "Do not compute GC% and GC-distribution"
+        },
+        {
+            "Parameter": "--no-sv",
+            "Description": "Do not run structural variation detection (make sense only if reads are specified)"
+        },
+        {
+            "Parameter": "--no-read-stats",
+            "Description": "Do not align reads to assemblies Reads will be aligned to reference and used for coverage analysis, upper bound assembly simulation, and structural variation detection. Use this option if you do not need read statistics for assemblies."
+        },
+        {
+            "Parameter": "--fast",
+            "Description": "A combination of all speedup options except --no-check"
+        },
+        {
+            "Parameter": "--silent",
+            "Description": "Do not print detailed information about each step to stdout (log file is not affected)"
+        },
+        {
+            "Parameter": "--test",
+            "Description": "Run QUAST on the data from the test_data folder, output to quast_test_output"
+        },
+        {
+            "Parameter": "--test-sv",
+            "Description": "Run QUAST with structural variants detection on the data from the test_data folder, output to quast_test_output"
+        },
+        {
+            "Parameter": "-h",
+            "Description": "Print full usage message"
+        },
+        {
+            "Parameter": "--help",
+            "Description": "Print full usage message"
+        },
+        {
+            "Parameter": "-v",
+            "Description": "Print version"
+        },
+        {
+            "Parameter": "--version",
+            "Description": "Print version"
+        }
+    ]
+}

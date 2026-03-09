@@ -1,0 +1,84 @@
+{
+    "Command": [
+        {
+            "Parameter": "--version",
+            "Description": "Show the version and exit."
+        },
+        {
+            "Parameter": "-w, --workflow",
+            "Description": "Choose workflow  [default: blast]"
+        },
+        {
+            "Parameter": "-d, --blast_db",
+            "Description": "Path to EMM BLAST DB  [default: /home/houyufei/miniconda3/envs/tmp_emmtyper_240582cd/lib/python3.14/site-packages/emmtyper/db/emm.fna]"
+        },
+        {
+            "Parameter": "-k, --keep",
+            "Description": "Keep BLAST and isPcr output files."
+        },
+        {
+            "Parameter": "-d, --cluster-distance",
+            "Description": "Distance between cluster of matches to consider as different clusters.  [default: 500]"
+        },
+        {
+            "Parameter": "-o, --output",
+            "Description": "Output stream. Path to file for output to a file.  [default: stdout]"
+        },
+        {
+            "Parameter": "-f, --output-format",
+            "Description": "Output format."
+        },
+        {
+            "Parameter": "--dust",
+            "Description": "[BLAST] Filter query sequence with DUST. [default: no]"
+        },
+        {
+            "Parameter": "--percent-identity",
+            "Description": "[BLAST] Minimal percent identity of sequence.  [default: 95]"
+        },
+        {
+            "Parameter": "--culling-limit",
+            "Description": "[BLAST] Total hits to return in a position. [default: 5]"
+        },
+        {
+            "Parameter": "--mismatch",
+            "Description": "[BLAST] Threshold for number of mismatch to allow in BLAST hit.  [default: 4]"
+        },
+        {
+            "Parameter": "--align-diff",
+            "Description": "[BLAST] Threshold for difference between alignment length and subject length in BLAST hit.  [default: 5]"
+        },
+        {
+            "Parameter": "--gap",
+            "Description": "[BLAST] Threshold gap to allow in BLAST hit. [default: 2]"
+        },
+        {
+            "Parameter": "--blast-path",
+            "Description": "[BLAST] Specify full path to blastn executable."
+        },
+        {
+            "Parameter": "--primer-db",
+            "Description": "[isPcr] PCR primer. Text file with 3 columns: Name, Forward Primer, Reverse Primer.  [default: /home/houyufei/miniconda3/envs/tmp_emmtyper_240582cd/lib/python3.14/site-packages/emmtyper/data/isPcrPrim.tsv]"
+        },
+        {
+            "Parameter": "--min-perfect",
+            "Description": "[isPcr] Minimum size of perfect match at 3' primer end.  [default: 15]"
+        },
+        {
+            "Parameter": "--min-good",
+            "Description": "[isPcr] Minimum size where there must be 2 matches for each mismatch.  [default: 15]"
+        },
+        {
+            "Parameter": "--max-size",
+            "Description": "[isPcr] Maximum size of PCR product. [default: 2000]"
+        },
+        {
+            "Parameter": "--ispcr-path",
+            "Description": "[isPcr] Specify full path to isPcr executable."
+        },
+        {
+            "Parameter": "--help",
+            "Description": "Show this message and exit."
+        }
+    ]
+}

@@ -1,0 +1,108 @@
+{
+    "Command": [
+        {
+            "Parameter": "Virus_Index",
+            "Description": "Virus genome reference index key. e.g. FHV_Genome"
+        },
+        {
+            "Parameter": "Input_Data",
+            "Description": "File containing single reads in FASTQ format"
+        },
+        {
+            "Parameter": "Output_Data",
+            "Description": "Destination file for results"
+        },
+        {
+            "Parameter": "-h, --help",
+            "Description": "show this help message and exit"
+        },
+        {
+            "Parameter": "--Host_Index HOST_INDEX",
+            "Description": "Host genome reference index key, e.g. d_melanogaster_fb5_22"
+        },
+        {
+            "Parameter": "--N N",
+            "Description": "Number of mismatches tolerated in mapped seed and in mapped segments. Default is 1."
+        },
+        {
+            "Parameter": "--Seed SEED",
+            "Description": "Number of nucleotides in the Seed region. Default is 25."
+        },
+        {
+            "Parameter": "--ThreePad THREEPAD",
+            "Description": "Number of nucleotides not allowed to have mismatches at 3' end of segment. Default is 5."
+        },
+        {
+            "Parameter": "--FivePad FIVEPAD",
+            "Description": "Number of nucleotides not allowed to have mismatches at 5' end of segment. Default is 5."
+        },
+        {
+            "Parameter": "--X X",
+            "Description": "Number of nucleotides not allowed to have mismatches at 3' end and 5' of segment. Overrides seperate ThreePad and FivePad settings. Default is 5."
+        },
+        {
+            "Parameter": "--Host_Seed HOST_SEED",
+            "Description": "Number of nucleotides in the Seed region when mapping to the Host Genome. Default is same as Seed value."
+        },
+        {
+            "Parameter": "-F",
+            "Description": "Select '-F' if data is in FASTA format fasta. Default is FASTQ."
+        },
+        {
+            "Parameter": "--Defuzz DEFUZZ",
+            "Description": "Choose how to defuzz data: '5' to report at 5' end of fuzzy region, '3' to report at 3' end, or '0' to report in centre of fuzzy region. Default is no fuzz handling (similar to choosing Right - see Routh et al)."
+        },
+        {
+            "Parameter": "--MaxFuzz MAXFUZZ",
+            "Description": "Select maximum allowed length of fuzzy region. Recombination events with longer fuzzy regions will not be reported. Default is Seed Length."
+        },
+        {
+            "Parameter": "-DeDup",
+            "Description": "Remove potential PCR duplicates. Default is 'off'."
+        },
+        {
+            "Parameter": "-ReadNamesEntry",
+            "Description": "Append Read Names contributing to each compiled result. Default is off."
+        },
+        {
+            "Parameter": "--MicroInDel_Length MICROINDEL_LENGTH",
+            "Description": "Size of MicroInDels - these are common artifacts of cDNA preparation. See Routh et al JMB 2012. Default size is 0)"
+        },
+        {
+            "Parameter": "--Compound_Handling COMPOUND_HANDLING",
+            "Description": "Select this option for compound recombination event mapping (see manual for details). Enter number of nucleotides to map (must be less than Seed, and greater than number of nts in MicroInDel). Default is off."
+        },
+        {
+            "Parameter": "--Output_Tag OUTPUT_TAG",
+            "Description": "Enter a tag name that will be appended to end of each output file."
+        },
+        {
+            "Parameter": "--Output_Dir OUTPUT_DIR",
+            "Description": "Enter a directory name that all compiled output files will be saved in."
+        },
+        {
+            "Parameter": "--p P",
+            "Description": "Enter number of available processors. Default is 1."
+        },
+        {
+            "Parameter": "--Chunk CHUNK",
+            "Description": "Enter number of reads to process together."
+        },
+        {
+            "Parameter": "--Aligner ALIGNER",
+            "Description": "Enter Alignment Software: 'bwa', 'bowtie'. Default is bowtie."
+        },
+        {
+            "Parameter": "-No_Compile",
+            "Description": "Select this option if you do not wish to compile the results file into. Maybe useful when combining results from different datasets."
+        },
+        {
+            "Parameter": "-BED",
+            "Description": "Output recombination data into BED files."
+        },
+        {
+            "Parameter": "-Win",
+            "Description": "Select this option if running ViReMa from a Windows/Cygwin shell."
+        }
+    ]
+}

@@ -1,0 +1,100 @@
+{
+    "Command": [
+        {
+            "Parameter": "-i",
+            "Description": "Long reads sequences file (REQUIRED; can be multiple), []"
+        },
+        {
+            "Parameter": "-I",
+            "Description": "Error-free sequences file (can be multiple), []"
+        },
+        {
+            "Parameter": "-o",
+            "Description": "Prefix of output files (REQUIRED), []"
+        },
+        {
+            "Parameter": "-t",
+            "Description": "Number of threads, 0 for all cores, [4]"
+        },
+        {
+            "Parameter": "-f",
+            "Description": "Force to overwrite output files"
+        },
+        {
+            "Parameter": "-L",
+            "Description": "Choose the longest subread and drop reads shorter than <int> (5000 recommended for PacBio) [0]"
+        },
+        {
+            "Parameter": "-k",
+            "Description": "Kmer fsize, 0 <= k <= 25, [0]"
+        },
+        {
+            "Parameter": "-p",
+            "Description": "Kmer psize, 0 <= p <= 25, [21]\n             k + p <= 25, seed is <k-mer>+<p-homopolymer-compressed>"
+        },
+        {
+            "Parameter": "-K",
+            "Description": "Filter high frequency kmers, maybe repetitive, [1000]\n             if K >= 1, take the integer value as cutoff, MUST <= 65535\n             else, mask the top fraction part high frequency kmers"
+        },
+        {
+            "Parameter": "-E",
+            "Description": "Min kmer frequency, [2]"
+        },
+        {
+            "Parameter": "-F",
+            "Description": "Filter low frequency kmers by a 4G-bytes array (max_occ=3 2-bits). Here, -E must greater than 1"
+        },
+        {
+            "Parameter": "-S",
+            "Description": "Subsampling kmers, 1/(<-S>) kmers are indexed, [4]\n             -S is very useful in saving memeory and speeding up\n             please note that subsampling kmers will have less matched length"
+        },
+        {
+            "Parameter": "-X",
+            "Description": "Max number of bin(256bp) in one gap, [4]"
+        },
+        {
+            "Parameter": "-Y",
+            "Description": "Max number of bin(256bp) in one deviation, [4]"
+        },
+        {
+            "Parameter": "-x",
+            "Description": "penalty for BIN gap, [-7]"
+        },
+        {
+            "Parameter": "-y",
+            "Description": "penalty for BIN deviation, [-21]"
+        },
+        {
+            "Parameter": "-l",
+            "Description": "Min length of alignment, [2048]"
+        },
+        {
+            "Parameter": "-m",
+            "Description": "Min matched, [200]"
+        },
+        {
+            "Parameter": "-A",
+            "Description": "Keep contained reads during alignment"
+        },
+        {
+            "Parameter": "-s",
+            "Description": "Max length variation of two aligned fragments, [0.2]"
+        },
+        {
+            "Parameter": "-e",
+            "Description": "Min read depth of a valid edge, [3]"
+        },
+        {
+            "Parameter": "-q",
+            "Description": "Quiet"
+        },
+        {
+            "Parameter": "-v",
+            "Description": "Verbose (can be multiple)"
+        },
+        {
+            "Parameter": "--help",
+            "Description": "Show more options"
+        }
+    ]
+}

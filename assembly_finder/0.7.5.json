@@ -1,0 +1,124 @@
+{
+    "Command": [
+        {
+            "Parameter": "--input",
+            "Description": "Comma seperated queries or input file [required]"
+        },
+        {
+            "Parameter": "-i",
+            "Description": "Comma seperated queries or input file [required]"
+        },
+        {
+            "Parameter": "--output",
+            "Description": "Output directory"
+        },
+        {
+            "Parameter": "-o",
+            "Description": "Output directory"
+        },
+        {
+            "Parameter": "--taxonkit",
+            "Description": "Define path to taxonkit data-dir"
+        },
+        {
+            "Parameter": "--threads",
+            "Description": "Number of threads to use [default: 1]"
+        },
+        {
+            "Parameter": "--requests",
+            "Description": "Number of NCBI datasets commands to run in parallel [default: 1]"
+        },
+        {
+            "Parameter": "--taxon/--accession",
+            "Description": "Are queries taxa names or accession [default: taxon]"
+        },
+        {
+            "Parameter": "--rank",
+            "Description": "Select genomes at taxonomic rank (superkingdom|phylum|class|order|family|genus|species)"
+        },
+        {
+            "Parameter": "--nrank",
+            "Description": "Number of genomes per taxonomic rank"
+        },
+        {
+            "Parameter": "--api-key",
+            "Description": "NCBI api-key"
+        },
+        {
+            "Parameter": "--limit",
+            "Description": "Limit number of genomes per query"
+        },
+        {
+            "Parameter": "-nb",
+            "Description": "Limit number of genomes per query"
+        },
+        {
+            "Parameter": "--compressed",
+            "Description": "Download compressed files [default: True]"
+        },
+        {
+            "Parameter": "--source",
+            "Description": "Download from refseq or genbank [default: all] (refseq|genbank|all)"
+        },
+        {
+            "Parameter": "--include",
+            "Description": "Comma seperated files to download : genome,rna,protein,cds,gff3,gtf,gbff,seq-report,none [default: genome,seq-report]"
+        },
+        {
+            "Parameter": "--reference",
+            "Description": "Limit to reference and representative genomes [default: True]"
+        },
+        {
+            "Parameter": "--assembly-level",
+            "Description": "Comma seperated list of assembly level: complete,chromosome,scaffold,contig"
+        },
+        {
+            "Parameter": "--annotated",
+            "Description": "Select annotated genomes only [default: False]"
+        },
+        {
+            "Parameter": "--atypical",
+            "Description": "Exclude atypical genomes [default: True]"
+        },
+        {
+            "Parameter": "--mag",
+            "Description": "Exclude, include or limit to metagenome assembled genomes [default: all] (exclude|all|only)"
+        },
+        {
+            "Parameter": "--configfile",
+            "Description": "Custom config file [default: (outputDir)/config.yaml]"
+        },
+        {
+            "Parameter": "--profile",
+            "Description": "Snakemake profile to use"
+        },
+        {
+            "Parameter": "--use-conda/--no-use-conda",
+            "Description": "Use conda for Snakemake rules [default: use-conda]"
+        },
+        {
+            "Parameter": "--conda-prefix",
+            "Description": "Custom conda env directory"
+        },
+        {
+            "Parameter": "--snake-default",
+            "Description": "Customise Snakemake runtime args [default: --printshellcmds, --nolock, --show-failed-logs]"
+        },
+        {
+            "Parameter": "--help",
+            "Description": "Show this message and exit."
+        },
+        {
+            "Parameter": "-h",
+            "Description": "Show this message and exit."
+        },
+        {
+            "Parameter": "--version",
+            "Description": "Show the version and exit."
+        },
+        {
+            "Parameter": "-v",
+            "Description": "Show the version and exit."
+        }
+    ]
+}

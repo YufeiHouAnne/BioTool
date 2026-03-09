@@ -1,0 +1,28 @@
+{
+    "Command": [
+        {
+            "Parameter": "-h",
+            "Description": "Print this help"
+        },
+        {
+            "Parameter": "-v",
+            "Description": "Print version and exit"
+        },
+        {
+            "Parameter": "-q",
+            "Description": "No output while running, only errors"
+        },
+        {
+            "Parameter": "-n",
+            "Description": "Replace ambiguous IUPAC letters with 'N'"
+        },
+        {
+            "Parameter": "-l",
+            "Description": "Lowercase the sequence"
+        },
+        {
+            "Parameter": "-u",
+            "Description": "Uppercase the sequence"
+        }
+    ]
+}

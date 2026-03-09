@@ -1,0 +1,12 @@
+{
+    "Command": [
+        {
+            "Parameter": "cov",
+            "Description": "Calculate coverage of BED coordinates in BAM file(s). Outputs are raw read counts, FPKM and TPM normalized values."
+        },
+        {
+            "Parameter": "scale",
+            "Description": "Convert BAM files to BigWigs; scale one or multiple files to genome size or to each other."
+        }
+    ]
+}

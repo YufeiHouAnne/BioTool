@@ -1,0 +1,72 @@
+{
+    "Command": [
+        {
+            "Parameter": "--input",
+            "Description": "Input file in FASTA format to classify [required]"
+        },
+        {
+            "Parameter": "-i",
+            "Description": "Input file in FASTA format to classify [required]"
+        },
+        {
+            "Parameter": "--yaml",
+            "Description": "YAML file documenting the targets and types [default: /home/houyufei/miniconda3/envs/tmp_pasty_4c2fb924/bin/../share/pasty/pa-osa.yaml] [required]"
+        },
+        {
+            "Parameter": "-y",
+            "Description": "YAML file documenting the targets and types [default: /home/houyufei/miniconda3/envs/tmp_pasty_4c2fb924/bin/../share/pasty/pa-osa.yaml] [required]"
+        },
+        {
+            "Parameter": "--targets",
+            "Description": "Query targets in FASTA format [default: /home/houyufei/miniconda3/envs/tmp_pasty_4c2fb924/bin/../share/pasty/pa-osa.fasta] [required]"
+        },
+        {
+            "Parameter": "-t",
+            "Description": "Query targets in FASTA format [default: /home/houyufei/miniconda3/envs/tmp_pasty_4c2fb924/bin/../share/pasty/pa-osa.fasta] [required]"
+        },
+        {
+            "Parameter": "--outdir",
+            "Description": "Directory to write output [default: ./]"
+        },
+        {
+            "Parameter": "-o",
+            "Description": "Directory to write output [default: ./]"
+        },
+        {
+            "Parameter": "--prefix",
+            "Description": "Prefix to use for output files [default: camlhmp]"
+        },
+        {
+            "Parameter": "-p",
+            "Description": "Prefix to use for output files [default: camlhmp]"
+        },
+        {
+            "Parameter": "--min-pident",
+            "Description": "Minimum percent identity to count a hit [default: 95]"
+        },
+        {
+            "Parameter": "--min-coverage",
+            "Description": "Minimum percent coverage to count a hit [default: 95]"
+        },
+        {
+            "Parameter": "--force",
+            "Description": "Overwrite existing reports"
+        },
+        {
+            "Parameter": "--verbose",
+            "Description": "Increase the verbosity of output"
+        },
+        {
+            "Parameter": "--silent",
+            "Description": "Only critical errors will be printed"
+        },
+        {
+            "Parameter": "--version",
+            "Description": "Print schema and camlhmp version"
+        },
+        {
+            "Parameter": "--help",
+            "Description": "Show this message and exit."
+        }
+    ]
+}

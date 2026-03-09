@@ -1,0 +1,32 @@
+{
+    "Command": [
+        {
+            "Parameter": "build",
+            "Description": "Build database based on the list of FASTA files."
+        },
+        {
+            "Parameter": "updateDB",
+            "Description": "Update database based on the list of FASTA files."
+        },
+        {
+            "Parameter": "classify",
+            "Description": "Assigning taxonomy label to query reads"
+        },
+        {
+            "Parameter": "add-to-library",
+            "Description": "It bins sequences into distinct files according to their species referring their accession number. It requires a mapping file (accession to tax ID) and NCBI style tax dump files in a taxonomy directory."
+        },
+        {
+            "Parameter": "apply-threshold",
+            "Description": "Assigning taxonomy label to query reads"
+        },
+        {
+            "Parameter": "databases",
+            "Description": "List and download databases"
+        },
+        {
+            "Parameter": "binning2report",
+            "Description": "It generates Kraken style report file from binning results"
+        }
+    ]
+}

@@ -1,0 +1,68 @@
+{
+    "Command": [
+        {
+            "Parameter": "-h",
+            "Description": "show this help message and exit"
+        },
+        {
+            "Parameter": "--help",
+            "Description": "show this help message and exit"
+        },
+        {
+            "Parameter": "run",
+            "Description": "Run a job"
+        },
+        {
+            "Parameter": "report",
+            "Description": "Generate a report from a job"
+        },
+        {
+            "Parameter": "module",
+            "Description": "Manages OakVar modules"
+        },
+        {
+            "Parameter": "gui",
+            "Description": "Start the GUI"
+        },
+        {
+            "Parameter": "config",
+            "Description": "Manages OakVar configurations"
+        },
+        {
+            "Parameter": "new",
+            "Description": "Create OakVar example input files and module templates"
+        },
+        {
+            "Parameter": "store",
+            "Description": "Publish modules to the store"
+        },
+        {
+            "Parameter": "util",
+            "Description": "OakVar utilities"
+        },
+        {
+            "Parameter": "test",
+            "Description": "Run tests on OakVar modules. `def test` should be defined in tested modules."
+        },
+        {
+            "Parameter": "version",
+            "Description": "Show version"
+        },
+        {
+            "Parameter": "issue",
+            "Description": "Send an issue report"
+        },
+        {
+            "Parameter": "system",
+            "Description": "Commands on OakVar system"
+        },
+        {
+            "Parameter": "license",
+            "Description": "Shows license information."
+        },
+        {
+            "Parameter": "update",
+            "Description": "Updates OakVar to the latest version."
+        }
+    ]
+}

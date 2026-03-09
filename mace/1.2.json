@@ -1,0 +1,48 @@
+{
+    "Command": [
+        {
+            "Parameter": "--version",
+            "Description": "show program's version number and exit"
+        },
+        {
+            "Parameter": "-h, --help",
+            "Description": "show this help message and exit"
+        },
+        {
+            "Parameter": "-f FORWARD_BW, --forward=FORWARD_BW",
+            "Description": "BigWig format file containing coverage calcualted from reads mapped to *forward* strand."
+        },
+        {
+            "Parameter": "-r REVERSE_BW, --reverse=REVERSE_BW",
+            "Description": "BigWig format file containing coverage calcualted from reads mapped to *reverse* strand."
+        },
+        {
+            "Parameter": "-s CHROMSIZE, --chromSize=CHROMSIZE",
+            "Description": "Chromosome size file. Tab or space separated text file with 2 columns: first column contains chromosome name, second column contains chromosome size. Example:chr1 249250621 <NewLine> chr2        243199373 <NewLine> chr3        198022430 <NewLine> ..."
+        },
+        {
+            "Parameter": "-o OUTPUT_PREFIX, --out-prefix=OUTPUT_PREFIX",
+            "Description": "Prefix of output files. NOTE: if 'prefix.border.bed' exists and was non-empty, peak calling step will be skipped! So if you want to rerun mace.py from scratch, use different 'prefix' or delete old 'prefix.border.bed' before starting."
+        },
+        {
+            "Parameter": "-p PVALUE_CUTOFF, --pvalue=PVALUE_CUTOFF",
+            "Description": "Pvalue cutoff for border detection and subsequent border pairing. default=0.05"
+        },
+        {
+            "Parameter": "-m MAX_DISTANCE, --max-dist=MAX_DISTANCE",
+            "Description": "Maximum distance allowed for border pairing. default=100"
+        },
+        {
+            "Parameter": "-e FUZZY_SIZE, --fz-window=FUZZY_SIZE",
+            "Description": "Peaks located closely within this window will be merged. default=5 (bp)"
+        },
+        {
+            "Parameter": "-w WINDOW_SIZE, --bg-window=WINDOW_SIZE",
+            "Description": "Background window size used to determine background signal level. default=100 (bp)"
+        },
+        {
+            "Parameter": "-n SIGNAL_FOLD, --fold=SIGNAL_FOLD",
+            "Description": "Minmum coverage signal used to build model (i.e. estimate optimal peak pair size). default=2.0"
+        }
+    ]
+}

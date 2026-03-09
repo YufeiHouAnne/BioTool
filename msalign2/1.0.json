@@ -1,0 +1,44 @@
+{
+    "Command": [
+        {
+            "Parameter": "-1",
+            "Description": "LC-MS dataset 1 filename"
+        },
+        {
+            "Parameter": "-2",
+            "Description": "LC-MS dataset 2 filename"
+        },
+        {
+            "Parameter": "-e",
+            "Description": "max. mass error in MS-only data (in ppm)"
+        },
+        {
+            "Parameter": "-b",
+            "Description": "background"
+        },
+        {
+            "Parameter": "-l",
+            "Description": "typical standard deviation in LC retention time in LC-MS data"
+        },
+        {
+            "Parameter": "-X",
+            "Description": "Xmax"
+        },
+        {
+            "Parameter": "-Y",
+            "Description": "Ymax"
+        },
+        {
+            "Parameter": "-R",
+            "Description": "MS start scan, MS end scan"
+        },
+        {
+            "Parameter": "-o",
+            "Description": "output file"
+        },
+        {
+            "Parameter": "-nographics",
+            "Description": "Disable graphical output"
+        }
+    ]
+}

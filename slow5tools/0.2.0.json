@@ -1,0 +1,48 @@
+{
+    "Command": [
+        {
+            "Parameter": "-h, --help",
+            "Description": "Display this message and exit."
+        },
+        {
+            "Parameter": "-v, --verbose",
+            "Description": "Verbosity level."
+        },
+        {
+            "Parameter": "-V, --version",
+            "Description": "Output version information and exit."
+        },
+        {
+            "Parameter": "f2s or fast5toslow5",
+            "Description": "convert fast5 file(s) to slow5"
+        },
+        {
+            "Parameter": "s2f or slow5tofast5",
+            "Description": "convert slow5 file(s) to fast5"
+        },
+        {
+            "Parameter": "merge",
+            "Description": "merge slow5 files"
+        },
+        {
+            "Parameter": "split",
+            "Description": "split slow5 files"
+        },
+        {
+            "Parameter": "index",
+            "Description": "create a slow5 or blow5 index file."
+        },
+        {
+            "Parameter": "get",
+            "Description": "display the read entry for each specified read id."
+        },
+        {
+            "Parameter": "view",
+            "Description": "view the contents of a SLOW5/BLOW5 file or convert between different SLOW5/BLOW5 formats and compressions."
+        },
+        {
+            "Parameter": "stats",
+            "Description": "prints statistics of a SLOW5/BLOW5 file to the stdout"
+        }
+    ]
+}

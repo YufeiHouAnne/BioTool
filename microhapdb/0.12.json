@@ -1,0 +1,24 @@
+{
+    "Command": [
+        {
+            "Parameter": "cmd",
+            "Description": "frequency, lookup, marker, population, summarize"
+        },
+        {
+            "Parameter": "-h, --help",
+            "Description": "show this help message and exit"
+        },
+        {
+            "Parameter": "-v, --version",
+            "Description": "show program's version number and exit"
+        },
+        {
+            "Parameter": "-f, --files",
+            "Description": "print data table filenames and exit"
+        },
+        {
+            "Parameter": "--download",
+            "Description": "download the GRCh38 genome and exit"
+        }
+    ]
+}

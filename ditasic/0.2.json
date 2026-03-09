@@ -1,0 +1,48 @@
+{
+    "Command": [
+        {
+            "Parameter": "-h, --help",
+            "Description": "show this help message and exit"
+        },
+        {
+            "Parameter": "--startprob=STARTPROB",
+            "Description": "Mismatch probability at the first base."
+        },
+        {
+            "Parameter": "--avgprob=AVGPROB",
+            "Description": "Average per base mismatch probability."
+        },
+        {
+            "Parameter": "--endprob=ENDPROB",
+            "Description": "Mismatch probability at the last base."
+        },
+        {
+            "Parameter": "--prob-file=PROB_FILE",
+            "Description": "File with mismatch (start, avg, end) probabilities for each reference."
+        },
+        {
+            "Parameter": "-l LENGTH, --length=LENGTH",
+            "Description": "Length of reads used in similarity matrix creation (Required)."
+        },
+        {
+            "Parameter": "-n NUMBER",
+            "Description": "Number of reads sampled from each reference. [default: 250000]"
+        },
+        {
+            "Parameter": "-i INDEX, --index=INDEX",
+            "Description": "Path to existing kallisto index for all files (has to be constructed in same order as the paths in FILES)."
+        },
+        {
+            "Parameter": "-t TEMP, --temp=TEMP",
+            "Description": "Directory to store temporary simulated datasets and TSV files. [default: ./temp]"
+        },
+        {
+            "Parameter": "--skip",
+            "Description": "Skip read simulation (assume existing reads in temp) [default: False]."
+        },
+        {
+            "Parameter": "-o OUT, --output=OUT",
+            "Description": "Output similarity matrix file. [default: similarity_matrix.npy]"
+        }
+    ]
+}

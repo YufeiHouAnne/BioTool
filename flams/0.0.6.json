@@ -1,0 +1,64 @@
+{
+    "Command": [
+        {
+            "Parameter": "-h",
+            "Description": "show this help message and exit"
+        },
+        {
+            "Parameter": "--help",
+            "Description": "show this help message and exit"
+        },
+        {
+            "Parameter": "--in inputFilePath",
+            "Description": "Path to input .fasta file."
+        },
+        {
+            "Parameter": "--id UniProtID",
+            "Description": "UniProt ID of input protein."
+        },
+        {
+            "Parameter": "-p position",
+            "Description": "Position in input protein that will be searched for conserved modifications."
+        },
+        {
+            "Parameter": "--pos position",
+            "Description": "Position in input protein that will be searched for conserved modifications."
+        },
+        {
+            "Parameter": "-m modification [modification ...]",
+            "Description": "List of modifications to search for at the given lysine position. Possible values is one or a combination (seperated by spaces) of: ubiquitination, sumoylation, pupylation, neddylation, acetylation, succinylation, crotonylation, malonylation, 2-hydroxyisobutyrylation, beta-hydroxybutyrylation, butyrylation, propionylation, glutarylation, lactylation, formylation, benzoylation, hmgylation, mgcylation, mgylation, methylation, glycation, hydroxylation, phosphoglycerylation, carboxymethylation, lipoylation, carboxylation, dietylphosphorylation, biotinylation, carboxyethylation. We also provide aggregated combinations: 'All','Ubs','Acylations' and'Others', in analogy to the CPLM database. [default: Acylations]"
+        },
+        {
+            "Parameter": "--modification modification [modification ...]",
+            "Description": "List of modifications to search for at the given lysine position. Possible values is one or a combination (seperated by spaces) of: ubiquitination, sumoylation, pupylation, neddylation, acetylation, succinylation, crotonylation, malonylation, 2-hydroxyisobutyrylation, beta-hydroxybutyrylation, butyrylation, propionylation, glutarylation, lactylation, formylation, benzoylation, hmgylation, mgcylation, mgylation, methylation, glycation, hydroxylation, phosphoglycerylation, carboxymethylation, lipoylation, carboxylation, dietylphosphorylation, biotinylation, carboxyethylation. We also provide aggregated combinations: 'All','Ubs','Acylations' and'Others', in analogy to the CPLM database. [default: Acylations]"
+        },
+        {
+            "Parameter": "--range errorRange",
+            "Description": "Allowed error range for position. [default: 0]"
+        },
+        {
+            "Parameter": "-t threadsBLAST",
+            "Description": "Number of threads to run BLAST with. [default: 1]"
+        },
+        {
+            "Parameter": "--num_threads threadsBLAST",
+            "Description": "Number of threads to run BLAST with. [default: 1]"
+        },
+        {
+            "Parameter": "-o outputFilePath",
+            "Description": "Path to output .tsv file. [default: out.tsv]"
+        },
+        {
+            "Parameter": "--output outputFilePath",
+            "Description": "Path to output .tsv file. [default: out.tsv]"
+        },
+        {
+            "Parameter": "-d dataDir",
+            "Description": "Path to directory where intermediate files should be saved. [default: $PWD/data]"
+        },
+        {
+            "Parameter": "--data_dir dataDir",
+            "Description": "Path to directory where intermediate files should be saved. [default: $PWD/data]"
+        }
+    ]
+}

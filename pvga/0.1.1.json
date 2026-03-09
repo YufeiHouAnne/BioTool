@@ -1,0 +1,44 @@
+{
+    "Command": [
+        {
+            "Parameter": "-h",
+            "Description": "show this help message and exit"
+        },
+        {
+            "Parameter": "--help",
+            "Description": "show this help message and exit"
+        },
+        {
+            "Parameter": "-r READS",
+            "Description": "Reads file for graph construction (in fasta format)."
+        },
+        {
+            "Parameter": "--reads READS",
+            "Description": "Reads file for graph construction (in fasta format)."
+        },
+        {
+            "Parameter": "-b BACKBONE",
+            "Description": "Backbone sequence file for graph construction (in fasta format)."
+        },
+        {
+            "Parameter": "--backbone BACKBONE",
+            "Description": "Backbone sequence file for graph construction (in fasta format)."
+        },
+        {
+            "Parameter": "-n ITERATIONS",
+            "Description": "Maximum Number of Iterations for graph construction."
+        },
+        {
+            "Parameter": "--iterations ITERATIONS",
+            "Description": "Maximum Number of Iterations for graph construction."
+        },
+        {
+            "Parameter": "-od OUTPUT_DIR",
+            "Description": "Outdir"
+        },
+        {
+            "Parameter": "--output_dir OUTPUT_DIR",
+            "Description": "Outdir"
+        }
+    ]
+}

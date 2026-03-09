@@ -1,0 +1,148 @@
+{
+    "Command": [
+        {
+            "Parameter": "-h",
+            "Description": "show this help message and exit"
+        },
+        {
+            "Parameter": "--help",
+            "Description": "show this help message and exit"
+        },
+        {
+            "Parameter": "--version",
+            "Description": "show program's version number and exit"
+        },
+        {
+            "Parameter": "--se",
+            "Description": "single-end read files"
+        },
+        {
+            "Parameter": "--pe",
+            "Description": "paired-end read files"
+        },
+        {
+            "Parameter": "--SS",
+            "Description": "input reads are strand-specific"
+        },
+        {
+            "Parameter": "--outdir",
+            "Description": "output directory [/home/houyufei/yfhou/biotoolbenchmark/benchmarkdata/transabyss_1.5.5_assembly]"
+        },
+        {
+            "Parameter": "--name",
+            "Description": "assembly name [transabyss] (ie. output assembly: 'transabyss-final.fa')"
+        },
+        {
+            "Parameter": "--stage",
+            "Description": "run up to the specified stage [final]"
+        },
+        {
+            "Parameter": "--length",
+            "Description": "minimum output sequence length [100]"
+        },
+        {
+            "Parameter": "--cleanup",
+            "Description": "level of clean-up of intermediate files [1]"
+        },
+        {
+            "Parameter": "--threads",
+            "Description": "number of threads ('j' in abyss-pe) [1]"
+        },
+        {
+            "Parameter": "--mpi",
+            "Description": "number of MPI processes ('np' in abyss-pe) [0]"
+        },
+        {
+            "Parameter": "-k",
+            "Description": "k-mer size [32]"
+        },
+        {
+            "Parameter": "--kmer",
+            "Description": "k-mer size [32]"
+        },
+        {
+            "Parameter": "-c",
+            "Description": "minimum mean k-mer coverage of a unitig [2]"
+        },
+        {
+            "Parameter": "--cov",
+            "Description": "minimum mean k-mer coverage of a unitig [2]"
+        },
+        {
+            "Parameter": "-e",
+            "Description": "minimum erosion k-mer coverage [c]"
+        },
+        {
+            "Parameter": "--eros",
+            "Description": "minimum erosion k-mer coverage [c]"
+        },
+        {
+            "Parameter": "-E",
+            "Description": "minimum erosion k-mer coverage per strand [0]"
+        },
+        {
+            "Parameter": "--seros",
+            "Description": "minimum erosion k-mer coverage per strand [0]"
+        },
+        {
+            "Parameter": "-q",
+            "Description": "minimum base quality on 5' and 3' ends of a read [3]"
+        },
+        {
+            "Parameter": "--qends",
+            "Description": "minimum base quality on 5' and 3' ends of a read [3]"
+        },
+        {
+            "Parameter": "-Q",
+            "Description": "minimum base quality throughout a read"
+        },
+        {
+            "Parameter": "--qall",
+            "Description": "minimum base quality throughout a read"
+        },
+        {
+            "Parameter": "-n",
+            "Description": "minimum number of pairs for building contigs [2]"
+        },
+        {
+            "Parameter": "--pairs",
+            "Description": "minimum number of pairs for building contigs [2]"
+        },
+        {
+            "Parameter": "-s",
+            "Description": "minimum unitig size for building contigs [k]"
+        },
+        {
+            "Parameter": "--seed",
+            "Description": "minimum unitig size for building contigs [k]"
+        },
+        {
+            "Parameter": "--gsim",
+            "Description": "maximum iterations of graph simplification [2]"
+        },
+        {
+            "Parameter": "--indel",
+            "Description": "indel size tolerance [1]"
+        },
+        {
+            "Parameter": "--island",
+            "Description": "minimum length of island unitigs [0]"
+        },
+        {
+            "Parameter": "--useblat",
+            "Description": "use BLAT alignments to remove redundant sequences."
+        },
+        {
+            "Parameter": "--pid",
+            "Description": "minimum percent sequence identity of redundant sequences [0.95]"
+        },
+        {
+            "Parameter": "--walk",
+            "Description": "percentage of mean k-mer coverage of seed for path-walking [0.05]"
+        },
+        {
+            "Parameter": "--noref",
+            "Description": "do not include reference paths in final assembly"
+        }
+    ]
+}

@@ -1,0 +1,16 @@
+{
+    "Command": [
+        {
+            "Parameter": "compare",
+            "Description": "Compare and cluster a set of genomes"
+        },
+        {
+            "Parameter": "dereplicate",
+            "Description": "De-replicate a set of genomes"
+        },
+        {
+            "Parameter": "check_dependencies",
+            "Description": "Check which dependencies are properly installed"
+        }
+    ]
+}

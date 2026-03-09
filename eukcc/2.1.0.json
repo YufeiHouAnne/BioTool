@@ -1,0 +1,24 @@
+{
+    "Command": [
+        {
+            "Parameter": "-h, --help",
+            "Description": "show this help message and exit"
+        },
+        {
+            "Parameter": "--quiet, -q",
+            "Description": "Silcence most output"
+        },
+        {
+            "Parameter": "--debug, -d",
+            "Description": "Debug and thus ignore safety"
+        },
+        {
+            "Parameter": "-v, --version",
+            "Description": "show program's version number and exit"
+        },
+        {
+            "Parameter": "{single,folder,ncbi_update}",
+            "Description": "Subcommands:"
+        }
+    ]
+}

@@ -1,0 +1,32 @@
+{
+    "Command": [
+        {
+            "Parameter": "input",
+            "Description": "Path to an input file. The input file is a text file in which each row consists of four comma separated values, with the first element being a protein ID, the second, the namespace in which that ID is valid (uniprot or hgnc),third, an amino acid represented as a single capital letter, and fourth, a site position on the protein."
+        },
+        {
+            "Parameter": "output",
+            "Description": "Path to the output file to be generated. Each line of the output file corresponds to a line in the input file. Each linerepresents a mapped site produced by Protmapper."
+        },
+        {
+            "Parameter": "-h, --help",
+            "Description": "show this help message and exit"
+        },
+        {
+            "Parameter": "--peptide",
+            "Description": "If given, the third element of each row of the input file is a peptide (amino acid sequence) rather than a single amino acid residue. In this case, peptide-oriented mappings are applied. In this mode the following boolean arguments are ignored."
+        },
+        {
+            "Parameter": "--no_methionine_offset",
+            "Description": "If given, will not check for off-by-one errors in site position (possibly) attributable to site numbering from mature proteins after cleavage of the initial methionine."
+        },
+        {
+            "Parameter": "--no_orthology_mapping",
+            "Description": "If given, will not check sequence positions for known modification sites in mouse or rat sequences (based on PhosphoSitePlus data)."
+        },
+        {
+            "Parameter": "--no_isoform_mapping",
+            "Description": "If given, will not check sequence positions for known modifications in other human isoforms of the protein (based on PhosphoSitePlus data)."
+        }
+    ]
+}

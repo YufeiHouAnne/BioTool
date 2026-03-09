@@ -1,0 +1,56 @@
+{
+    "Command": [
+        {
+            "Parameter": "<model>",
+            "Description": "Path to model file"
+        },
+        {
+            "Parameter": "<native>",
+            "Description": "Path to native file"
+        },
+        {
+            "Parameter": "-h, --help",
+            "Description": "show this help message and exit"
+        },
+        {
+            "Parameter": "--capri_peptide",
+            "Description": "use version for capri_peptide (DockQ cannot not be trusted for this setting)"
+        },
+        {
+            "Parameter": "--small_molecule",
+            "Description": "If the docking pose of a small molecule should be evaluated"
+        },
+        {
+            "Parameter": "--short",
+            "Description": "Short output"
+        },
+        {
+            "Parameter": "--json out.json",
+            "Description": "Write outputs to a chosen json file"
+        },
+        {
+            "Parameter": "--verbose, -v",
+            "Description": "Verbose output"
+        },
+        {
+            "Parameter": "--no_align",
+            "Description": "Do not align native and model using sequence alignments, but use the numbering of residues instead"
+        },
+        {
+            "Parameter": "--n_cpu CPU",
+            "Description": "Number of cores to use"
+        },
+        {
+            "Parameter": "--max_chunk CHUNK",
+            "Description": "Maximum size of chunks given to the cores, actual chunksize is min(max_chunk,combos/cpus)"
+        },
+        {
+            "Parameter": "--allowed_mismatches ALLOWED_MISMATCHES",
+            "Description": "Number of allowed mismatches when mapping model sequence to native sequence."
+        },
+        {
+            "Parameter": "--mapping MODELCHAINS:NATIVECHAINS",
+            "Description": "Specify a chain mapping between model and native structure. If the native contains two chains \"H\" and \"L\" while the model contains two chains \"A\" and \"B\", and chain A is a model of native chain H and chain B is a model of native chain L, the flag can be set as: '--mapping AB:HL'. This can also help limit the search to specific native interfaces. For example, if the native is a tetramer (ABCD) but the user is only interested in the interface between chains B and C, the flag can be set as: '--mapping :BC' or the equivalent '--mapping *:BC'."
+        }
+    ]
+}

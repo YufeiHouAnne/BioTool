@@ -1,0 +1,64 @@
+{
+    "Command": [
+        {
+            "Parameter": "-I, --index STR",
+            "Description": "Path to the reference genome file in FASTA format which is supposed to be indexed. [required]"
+        },
+        {
+            "Parameter": "-S, --search STR",
+            "Description": "Path to the reference genome file in FASTA format. [required]"
+        },
+        {
+            "Parameter": "-s, --seq STR",
+            "Description": "Path to the file containing read sequences in FASTA/FASTQ format. [required]"
+        },
+        {
+            "Parameter": "-o, --out STR",
+            "Description": "Write output to STR file rather than standard output. [stdout]"
+        },
+        {
+            "Parameter": "-t, --threads INT",
+            "Description": "Use INT number of CPU cores. Pass 0 to use all the available cores. [1]"
+        },
+        {
+            "Parameter": "-k, --minAnchorLen INT",
+            "Description": "Minimum required length of anchors to be considered. [14]"
+        },
+        {
+            "Parameter": "-n, --numMap INT",
+            "Description": "Perform alignment for at most INT candidates. [10]"
+        },
+        {
+            "Parameter": "-l, --minReadLen INT",
+            "Description": "Do not try to map any read shorter than INT bp and report them as unmapped. [1000]"
+        },
+        {
+            "Parameter": "-c, --anchorCount INT",
+            "Description": "Consider INT anchoring positions on the long read. [1000]"
+        },
+        {
+            "Parameter": "-m, --maxRefHit INT",
+            "Description": "Ignore anchoring positions with more than INT reference hits. [1000]"
+        },
+        {
+            "Parameter": "-R, --readGroup STR",
+            "Description": "SAM read group line in a format like '@RGID:fooSM:bar'. []"
+        },
+        {
+            "Parameter": "-a, --chainAlg INT",
+            "Description": "Chaining algorithm to use. Options are \"dp-n2\" and \"clasp\". [dp- n2]"
+        },
+        {
+            "Parameter": "--noSamHeader",
+            "Description": "Do not print sam header in the output."
+        },
+        {
+            "Parameter": "-h, --help",
+            "Description": "Print this help file."
+        },
+        {
+            "Parameter": "-v, --version",
+            "Description": "Print the version of software."
+        }
+    ]
+}

@@ -1,0 +1,56 @@
+{
+    "Command": [
+        {
+            "Parameter": "-i",
+            "Description": "<string> readFile1 (sequence file in FASTA/FASTQ format)"
+        },
+        {
+            "Parameter": "-p",
+            "Description": "<string> readFile2 (sequence file in FASTA/FASTQ format for paired scenarios)"
+        },
+        {
+            "Parameter": "-o",
+            "Description": "<string> outFile1 (output sequence file in FASTA/FASTQ format, default = readFile1.NonDup)"
+        },
+        {
+            "Parameter": "-r",
+            "Description": "<string> outFile2 (second output sequence file in FASTA/FASTQ format for paired scenarios, default = readFile2.NonDup)"
+        },
+        {
+            "Parameter": "-m",
+            "Description": "<int> (number of allowed mismatches, default = 0)"
+        },
+        {
+            "Parameter": "-l",
+            "Description": "<int> (prefix length used for computation, default = 20)"
+        },
+        {
+            "Parameter": "-c",
+            "Description": "<int> (number of bases to compare for each sequence (starting from the beginning), default is equal to the sequence length (all bases are compared))"
+        },
+        {
+            "Parameter": "-d",
+            "Description": "<int> (in case you only want to discard optical duplicates, specify with this parameter the Euclidean distance that you consider two sequences are optical duplicates. By default, all duplicates or near-duplicates, either optical or PCR, are removed)"
+        },
+        {
+            "Parameter": "-b",
+            "Description": "<int> (number of sequences that will be read in a block, default = 50000)"
+        },
+        {
+            "Parameter": "-t",
+            "Description": "<int> (number of threads per process, default = 1)"
+        },
+        {
+            "Parameter": "-z",
+            "Description": "[<int>] (for gzip-compressed input and output, with optional compression level (1=fast, 9=best), if no level specified, uses gzip default; if 0 orno -z option, no compression.)"
+        },
+        {
+            "Parameter": "-np",
+            "Description": "(do not write output files, just report on stderr)"
+        },
+        {
+            "Parameter": "-h",
+            "Description": "(print out the usage of the program)"
+        }
+    ]
+}

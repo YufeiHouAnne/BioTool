@@ -1,0 +1,60 @@
+{
+    "Command": [
+        {
+            "Parameter": "index",
+            "Description": "index sequences in the FASTA format"
+        },
+        {
+            "Parameter": "mem",
+            "Description": "BWA-MEM algorithm"
+        },
+        {
+            "Parameter": "fastmap",
+            "Description": "identify super-maximal exact matches"
+        },
+        {
+            "Parameter": "pemerge",
+            "Description": "merge overlapping paired ends (EXPERIMENTAL)"
+        },
+        {
+            "Parameter": "aln",
+            "Description": "gapped/ungapped alignment"
+        },
+        {
+            "Parameter": "samse",
+            "Description": "generate alignment (single ended)"
+        },
+        {
+            "Parameter": "sampe",
+            "Description": "generate alignment (paired ended)"
+        },
+        {
+            "Parameter": "bwasw",
+            "Description": "BWA-SW for long queries (DEPRECATED)"
+        },
+        {
+            "Parameter": "shm",
+            "Description": "manage indices in shared memory"
+        },
+        {
+            "Parameter": "fa2pac",
+            "Description": "convert FASTA to PAC format"
+        },
+        {
+            "Parameter": "pac2bwt",
+            "Description": "generate BWT from PAC"
+        },
+        {
+            "Parameter": "pac2bwtgen",
+            "Description": "alternative algorithm for generating BWT"
+        },
+        {
+            "Parameter": "bwtupdate",
+            "Description": "update .bwt to the new format"
+        },
+        {
+            "Parameter": "bwt2sa",
+            "Description": "generate SA from BWT and Occ"
+        }
+    ]
+}

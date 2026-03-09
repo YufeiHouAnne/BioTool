@@ -1,0 +1,52 @@
+{
+    "Command": [
+        {
+            "Parameter": "-h",
+            "Description": "show this help message and exit"
+        },
+        {
+            "Parameter": "--help",
+            "Description": "show this help message and exit"
+        },
+        {
+            "Parameter": "-v",
+            "Description": "show program's version number and exit"
+        },
+        {
+            "Parameter": "--version",
+            "Description": "show program's version number and exit"
+        },
+        {
+            "Parameter": "plot",
+            "Description": "Plot read/reference - signal alignments."
+        },
+        {
+            "Parameter": "reform",
+            "Description": "Convert basecaller's move table to ss string format."
+        },
+        {
+            "Parameter": "realign",
+            "Description": "Realign signal to reference using cigar string and the move table."
+        },
+        {
+            "Parameter": "plot_pileup",
+            "Description": "Plot a reference - signal alignment pileup."
+        },
+        {
+            "Parameter": "plot_tracks",
+            "Description": "Plot multiple reference - signal alignment pileup tracks."
+        },
+        {
+            "Parameter": "calculate_offsets",
+            "Description": "A utility program to calculate the most significant base index given a kmer model or a read - signal alignment."
+        },
+        {
+            "Parameter": "metric",
+            "Description": "A utility program to calculate some statistics of the signal alignment."
+        },
+        {
+            "Parameter": "plot_signal",
+            "Description": "A utility program to plot signal from a slow5 file."
+        }
+    ]
+}

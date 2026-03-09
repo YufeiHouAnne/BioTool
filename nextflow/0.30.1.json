@@ -1,0 +1,100 @@
+{
+    "Command": [
+        {
+            "Parameter": "-C",
+            "Description": "Use the specified configuration file(s) overriding any defaults"
+        },
+        {
+            "Parameter": "-D",
+            "Description": "Set JVM properties"
+        },
+        {
+            "Parameter": "-bg",
+            "Description": "Execute nextflow in background"
+        },
+        {
+            "Parameter": "-c, -config",
+            "Description": "Add the specified file to configuration set"
+        },
+        {
+            "Parameter": "-d, -dockerize",
+            "Description": "Launch nextflow via Docker (experimental)"
+        },
+        {
+            "Parameter": "-h",
+            "Description": "Print this help"
+        },
+        {
+            "Parameter": "-log",
+            "Description": "Set nextflow log file path"
+        },
+        {
+            "Parameter": "-q, -quiet",
+            "Description": "Do not print information messages"
+        },
+        {
+            "Parameter": "-syslog",
+            "Description": "Send logs to syslog server (eg. localhost:514)"
+        },
+        {
+            "Parameter": "-v, -version",
+            "Description": "Print the program version"
+        },
+        {
+            "Parameter": "clean",
+            "Description": "Clean up project cache and work directories"
+        },
+        {
+            "Parameter": "clone",
+            "Description": "Clone a project into a folder"
+        },
+        {
+            "Parameter": "cloud",
+            "Description": "Manage Nextflow clusters in the cloud"
+        },
+        {
+            "Parameter": "config",
+            "Description": "Print a project configuration"
+        },
+        {
+            "Parameter": "drop",
+            "Description": "Delete the local copy of a project"
+        },
+        {
+            "Parameter": "help",
+            "Description": "Print the usage help for a command"
+        },
+        {
+            "Parameter": "info",
+            "Description": "Print project and system runtime information"
+        },
+        {
+            "Parameter": "kuberun",
+            "Description": "Execute a workflow in a Kubernetes cluster (experimental)"
+        },
+        {
+            "Parameter": "list",
+            "Description": "List all downloaded projects"
+        },
+        {
+            "Parameter": "log",
+            "Description": "Print executions log and runtime info"
+        },
+        {
+            "Parameter": "pull",
+            "Description": "Download or update a project"
+        },
+        {
+            "Parameter": "run",
+            "Description": "Execute a pipeline project"
+        },
+        {
+            "Parameter": "self-update",
+            "Description": "Update nextflow runtime to the latest available version"
+        },
+        {
+            "Parameter": "view",
+            "Description": "View project script file(s)"
+        }
+    ]
+}

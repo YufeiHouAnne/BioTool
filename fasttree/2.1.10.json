@@ -1,0 +1,84 @@
+{
+    "Command": [
+        {
+            "Parameter": "-quiet",
+            "Description": "to suppress reporting information"
+        },
+        {
+            "Parameter": "-nopr",
+            "Description": "to suppress progress indicator"
+        },
+        {
+            "Parameter": "-log",
+            "Description": "logfile -- save intermediate trees, settings, and model details"
+        },
+        {
+            "Parameter": "-fastest",
+            "Description": "-- speed up the neighbor joining phase & reduce memory usage (recommended for >50,000 sequences)"
+        },
+        {
+            "Parameter": "-n",
+            "Description": "<number> to analyze multiple alignments (phylip format only) (use for global bootstrap, with seqboot and CompareToBootstrap.pl)"
+        },
+        {
+            "Parameter": "-nosupport",
+            "Description": "to not compute support values"
+        },
+        {
+            "Parameter": "-intree",
+            "Description": "newick_file to set the starting tree(s)"
+        },
+        {
+            "Parameter": "-intree1",
+            "Description": "newick_file to use this starting tree for all the alignments (for faster global bootstrap on huge alignments)"
+        },
+        {
+            "Parameter": "-pseudo",
+            "Description": "to use pseudocounts (recommended for highly gapped sequences)"
+        },
+        {
+            "Parameter": "-gtr",
+            "Description": "-- generalized time-reversible model (nucleotide alignments only)"
+        },
+        {
+            "Parameter": "-lg",
+            "Description": "-- Le-Gascuel 2008 model (amino acid alignments only)"
+        },
+        {
+            "Parameter": "-wag",
+            "Description": "-- Whelan-And-Goldman 2001 model (amino acid alignments only)"
+        },
+        {
+            "Parameter": "-quote",
+            "Description": "-- allow spaces and other restricted characters (but not ' ) in sequence names and quote names in the output tree (fasta input only; FastTree will not be able to read these trees back in)"
+        },
+        {
+            "Parameter": "-noml",
+            "Description": "to turn off maximum-likelihood"
+        },
+        {
+            "Parameter": "-nome",
+            "Description": "to turn off minimum-evolution NNIs and SPRs (recommended if running additional ML NNIs with -intree)"
+        },
+        {
+            "Parameter": "-nome -mllen",
+            "Description": "with -intree to optimize branch lengths for a fixed topology"
+        },
+        {
+            "Parameter": "-cat",
+            "Description": "# to specify the number of rate categories of sites (default 20) or -nocat to use constant rates"
+        },
+        {
+            "Parameter": "-gamma",
+            "Description": "-- after optimizing the tree under the CAT approximation, rescale the lengths to optimize the Gamma20 likelihood"
+        },
+        {
+            "Parameter": "-constraints",
+            "Description": "constraintAlignment to constrain the topology search constraintAlignment should have 1s or 0s to indicates splits"
+        },
+        {
+            "Parameter": "-expert",
+            "Description": "-- see more options"
+        }
+    ]
+}

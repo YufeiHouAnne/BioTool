@@ -1,0 +1,28 @@
+{
+    "Command": [
+        {
+            "Parameter": "-h, --help",
+            "Description": "Prints help information"
+        },
+        {
+            "Parameter": "-V, --version",
+            "Description": "Prints version information"
+        },
+        {
+            "Parameter": "base-depth",
+            "Description": "Calculate the depth at each base, per-nucleotide"
+        },
+        {
+            "Parameter": "help",
+            "Description": "Prints this message or the help of the given subcommand(s)"
+        },
+        {
+            "Parameter": "merge-adjacent",
+            "Description": "Merge adjacent intervals that have the same depth. Input must be sorted like: `sort -k1,1 -k2,2n in.bed > in.sorted.bed`"
+        },
+        {
+            "Parameter": "only-depth",
+            "Description": "Calculate the only the depth at each base"
+        }
+    ]
+}

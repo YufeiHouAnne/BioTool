@@ -1,0 +1,220 @@
+{
+    "Command": [
+        {
+            "Parameter": "-h",
+            "Description": "show this help message and exit"
+        },
+        {
+            "Parameter": "--help",
+            "Description": "show this help message and exit"
+        },
+        {
+            "Parameter": "-i",
+            "Description": "Input fasta file."
+        },
+        {
+            "Parameter": "--in_file",
+            "Description": "Input fasta file."
+        },
+        {
+            "Parameter": "-o",
+            "Description": "Output file. Use -f to change format."
+        },
+        {
+            "Parameter": "--out_file",
+            "Description": "Output file. Use -f to change format."
+        },
+        {
+            "Parameter": "-f",
+            "Description": "Format of the output alignment file."
+        },
+        {
+            "Parameter": "--format",
+            "Description": "Format of the output alignment file."
+        },
+        {
+            "Parameter": "--input_format",
+            "Description": "Format of the input alignment file."
+        },
+        {
+            "Parameter": "--save_model",
+            "Description": "Save a trained model for later reuse"
+        },
+        {
+            "Parameter": "--load_model",
+            "Description": "Load a saved model."
+        },
+        {
+            "Parameter": "-s",
+            "Description": "Suppresses all standard output messages."
+        },
+        {
+            "Parameter": "--silent",
+            "Description": "Suppresses all standard output messages."
+        },
+        {
+            "Parameter": "-d",
+            "Description": "GPU device(s) visible to learnMSA. Use -1 for CPU."
+        },
+        {
+            "Parameter": "--cuda_visible_devices",
+            "Description": "GPU device(s) visible to learnMSA. Use -1 for CPU."
+        },
+        {
+            "Parameter": "--work_dir",
+            "Description": "Working directory. (default: tmp)"
+        },
+        {
+            "Parameter": "--convert",
+            "Description": "Convert input files to format specific by --format."
+        },
+        {
+            "Parameter": "-n",
+            "Description": "Number of models to train. (default: 4)"
+        },
+        {
+            "Parameter": "--num_model",
+            "Description": "Number of models to train. (default: 4)"
+        },
+        {
+            "Parameter": "-b",
+            "Description": "Batch size for training. Default: adaptive"
+        },
+        {
+            "Parameter": "--batch",
+            "Description": "Batch size for training. Default: adaptive"
+        },
+        {
+            "Parameter": "--learning_rate",
+            "Description": "Learning rate for gradient descent. (default: 0.1)"
+        },
+        {
+            "Parameter": "--epochs",
+            "Description": "Number of training epochs (see detailed help)."
+        },
+        {
+            "Parameter": "--max_iterations",
+            "Description": "Maximum number of training iterations. If greater than 2, modelsurgery will be applied. (default: 2)"
+        },
+        {
+            "Parameter": "--length_init_quantile",
+            "Description": "Check learnMSA help length_init_quantile for details."
+        },
+        {
+            "Parameter": "--surgery_quantile",
+            "Description": "Check learnMSA help surgery_quantile for details."
+        },
+        {
+            "Parameter": "--min_surgery_seqs",
+            "Description": "Check learnMSA help min_surgery_seqs for details."
+        },
+        {
+            "Parameter": "--len_mul",
+            "Description": "Check learnMSA help len_mul for details."
+        },
+        {
+            "Parameter": "--surgery_del",
+            "Description": "Discard match states expected less often than this fraction. (default: 0.5)"
+        },
+        {
+            "Parameter": "--surgery_ins",
+            "Description": "Expand insertions expected more often than this fraction. (default: 0.5)"
+        },
+        {
+            "Parameter": "--model_criterion",
+            "Description": "Criterion for model selection. (default: AIC)"
+        },
+        {
+            "Parameter": "--indexed_data",
+            "Description": "Stream training data at the cost of training time."
+        },
+        {
+            "Parameter": "--unaligned_insertions",
+            "Description": "Insertions will be left unaligned."
+        },
+        {
+            "Parameter": "--crop",
+            "Description": "Crop sequences longer than the given value during training."
+        },
+        {
+            "Parameter": "--auto_crop_scale",
+            "Description": "Automatically crop sequences longer than this factor times the average length during training. (default: 2.0)"
+        },
+        {
+            "Parameter": "--frozen_insertions",
+            "Description": "Insertions will be frozen during training."
+        },
+        {
+            "Parameter": "--no_sequence_weights",
+            "Description": "Do not use sequence weights and strip mmseqs2 from requirements. In general not recommended."
+        },
+        {
+            "Parameter": "--skip_training",
+            "Description": "Only decode an alignment from the provided model."
+        },
+        {
+            "Parameter": "--from_msa",
+            "Description": "If set, the initial HMM parameters will inferred from the provided MSA in FASTA format."
+        },
+        {
+            "Parameter": "--match_threshold",
+            "Description": "When inferring HMM parameters from an MSA, a column is considered a match state if its occupancy (fraction of non-gap characters) is at least this value. (default: 0.5)"
+        },
+        {
+            "Parameter": "--global_factor",
+            "Description": "A value in [0, 1] that describes the degree to which the MSA provided with --from_msa is considered a global alignment. This value is used as a mixing factor and affects how states are counted when the data contains fragmentary sequences. A global alignment counts flanks as deletions, while a local alignment counts them as jumps into the profile using only a single edge. (default: 0.1)"
+        },
+        {
+            "Parameter": "--random_scale",
+            "Description": "When initializing from an MSA, the initial parameters are slightly perturbed by random noise. This parameter controls the scale of the noise. (default: 0.001)"
+        },
+        {
+            "Parameter": "--pseudocounts",
+            "Description": "If set, pseudocounts inferred from Dirichlet priors will be added on state transition and emissions counted in the MSA input via --from_msa."
+        },
+        {
+            "Parameter": "--use_language_model",
+            "Description": "Uses a large protein lanague model to generate per- token embeddings that guide the MSA step. (default: False)"
+        },
+        {
+            "Parameter": "--plm_cache_dir",
+            "Description": "Directory where the protein language model is stored. (default: learnMSA install dir)"
+        },
+        {
+            "Parameter": "--language_model",
+            "Description": "Name of the language model to use. (default: protT5)"
+        },
+        {
+            "Parameter": "--scoring_model_dim",
+            "Description": "Reduced embedding dimension of the scoring model. (default: 16)"
+        },
+        {
+            "Parameter": "--scoring_model_activation",
+            "Description": "Activation function of the scoring model. (default: sigmoid)"
+        },
+        {
+            "Parameter": "--scoring_model_suffix",
+            "Description": "Suffix to identify a specific scoring model. (default: )"
+        },
+        {
+            "Parameter": "--temperature",
+            "Description": "Temperature of the softmax function. (default: 3.0)"
+        },
+        {
+            "Parameter": "--logo",
+            "Description": "Produces a pdf of the learned sequence logo."
+        },
+        {
+            "Parameter": "--logo_gif",
+            "Description": "Produces a gif that animates the learned sequence logo over training time. Slows down training significantly."
+        },
+        {
+            "Parameter": "--noA2M",
+            "Description": "Deprecated: Use --format fasta instead."
+        },
+        {
+            "Parameter": "--cluster_dir",
+            "Description": "Deprecated: Use --work_dir instead."
+        }
+    ]
+}

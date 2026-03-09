@@ -1,0 +1,276 @@
+{
+    "Command": [
+        {
+            "Parameter": "target[[start..end]]",
+            "Description": "spec/file containing target sequence (fasta, nib, 2bit or hsx); [start..end] defines a subrange of the file (use --help=files for more details)"
+        },
+        {
+            "Parameter": "query[[start..end]]",
+            "Description": "spec/file containing query sequences; if absent, queries come from stdin (if needed)"
+        },
+        {
+            "Parameter": "--self",
+            "Description": "the target sequence is also the query"
+        },
+        {
+            "Parameter": "--seed=match<length>",
+            "Description": "use a word with no gaps instead of a seed pattern"
+        },
+        {
+            "Parameter": "--seed=half<length>",
+            "Description": "use space-free half-weight word instead of seed pattern"
+        },
+        {
+            "Parameter": "--[no]transition[=2]",
+            "Description": "allow one or two transitions in a seed hit (by default a transition is allowed)"
+        },
+        {
+            "Parameter": "--word=<bits>",
+            "Description": "set max bits for word hash; use this to trade time for memory, eliminating thrashing for heavy seeds (default is 28 bits)"
+        },
+        {
+            "Parameter": "--filter=<T>,<M>",
+            "Description": "filter seed hits, requiring at least M matches and allowing no more than T transversions (default is no filtering)"
+        },
+        {
+            "Parameter": "--notwins",
+            "Description": "require just one seed hit"
+        },
+        {
+            "Parameter": "--twins=<min>..<maxgap>",
+            "Description": "require two nearby seed hits on the same diagonal (default is twins aren't required)"
+        },
+        {
+            "Parameter": "--seedqueue=<entries>",
+            "Description": "set number of entries in seed hit queue (default is 262144)"
+        },
+        {
+            "Parameter": "--segments=<file>",
+            "Description": "read anchor segments from a file, instead of discovering anchors via seeding"
+        },
+        {
+            "Parameter": "--norecoverseeds",
+            "Description": "don't recover hash-collision seed hits"
+        },
+        {
+            "Parameter": "--recoverseeds",
+            "Description": "recover hash-collision seed hits (default is not to recover seed hits)"
+        },
+        {
+            "Parameter": "--step=<length>",
+            "Description": "set step length (default is 1)"
+        },
+        {
+            "Parameter": "--strand=both",
+            "Description": "search both strands"
+        },
+        {
+            "Parameter": "--strand=plus",
+            "Description": "search + strand only (matching strand of query spec)"
+        },
+        {
+            "Parameter": "--strand=minus",
+            "Description": "search - strand only (opposite strand of query spec) (by default both strands are searched)"
+        },
+        {
+            "Parameter": "--ambiguous=n",
+            "Description": "treat N as an ambiguous nucleotide (by default N is treated as a sequence splicing character)"
+        },
+        {
+            "Parameter": "--ambiguous=iupac",
+            "Description": "treat any ambiguous IUPAC-IUB character as a completely ambiguous nucleotide (by default any sequence file with B,D,H,K,M,R,S,V,W,Y is rejected)"
+        },
+        {
+            "Parameter": "--[no]gfextend",
+            "Description": "perform gap-free extension of seed hits to HSPs (by default extension is performed)"
+        },
+        {
+            "Parameter": "--[no]chain",
+            "Description": "perform chaining"
+        },
+        {
+            "Parameter": "--chain=<diag,anti>",
+            "Description": "perform chaining with given penalties for diagonal and anti-diagonal (by default no chaining is performed)"
+        },
+        {
+            "Parameter": "--[no]gapped",
+            "Description": "perform gapped alignment (instead of gap-free) (by default gapped alignment is performed)"
+        },
+        {
+            "Parameter": "--notrivial",
+            "Description": "do not output a trivial self-alignment block if the target and query happen to be identical"
+        },
+        {
+            "Parameter": "--scores=<file>",
+            "Description": "read substitution scores from a file (default is HOXD70)"
+        },
+        {
+            "Parameter": "--match=<R>,<P>",
+            "Description": "scores are +R/-P for match/mismatch"
+        },
+        {
+            "Parameter": "--gap=<open,extend>",
+            "Description": "set gap open and extend penalties (default is 400,30)"
+        },
+        {
+            "Parameter": "--xdrop=<score>",
+            "Description": "set x-drop threshold (default is 10*sub[A][A])"
+        },
+        {
+            "Parameter": "--ydrop=<score>",
+            "Description": "set y-drop threshold (default is open+300extend)"
+        },
+        {
+            "Parameter": "--noxtrim",
+            "Description": "if x-drop extension encounters end of sequence, don't trim back to peak score (use this for short reads)"
+        },
+        {
+            "Parameter": "--noytrim",
+            "Description": "if y-drop extension encounters end of sequence, don't trim back to peak score (use this for short reads)"
+        },
+        {
+            "Parameter": "--infer=<control>",
+            "Description": "infer scores from the sequences, then use them"
+        },
+        {
+            "Parameter": "--inferonly=<control>",
+            "Description": "infer scores but don't use them (requires --infscores) all inference options are read from the control file"
+        },
+        {
+            "Parameter": "--infscores[=<file>]",
+            "Description": "write inferred scores to a file"
+        },
+        {
+            "Parameter": "--hspthresh=<score>",
+            "Description": "set threshold for high scoring pairs (default is 3000) ungapped extensions scoring lower are discarded <score> can also be a percentage or base count"
+        },
+        {
+            "Parameter": "--exact=<length>",
+            "Description": "set threshold for exact matches if specified, exact matches are found rather than high scoring pairs (replaces --hspthresh)"
+        },
+        {
+            "Parameter": "--mismatch=<N>,<length>",
+            "Description": "set threshold for mismatches if specified, N-mismatch segments are found rather than high scoring pairs (replaces --hspthresh)"
+        },
+        {
+            "Parameter": "--inner=<score>",
+            "Description": "set threshold for HSPs during interpolation (default is no interpolation)"
+        },
+        {
+            "Parameter": "--gappedthresh=<score>",
+            "Description": "set threshold for gapped alignments gapped extensions scoring lower are discarded <score> can also be a percentage or base count (default is to use same value as --hspthresh)"
+        },
+        {
+            "Parameter": "--ball=<score>[%]",
+            "Description": "set minimum score required of words 'in' a quantum ball"
+        },
+        {
+            "Parameter": "--[no]entropy",
+            "Description": "involve entropy in filtering high scoring pairs (default is \"entropy\")"
+        },
+        {
+            "Parameter": "--nomirror",
+            "Description": "don't report mirror-image alignments when using --self (default is to skip processing them, but recreate them in the output)"
+        },
+        {
+            "Parameter": "--traceback=<bytes>",
+            "Description": "space for trace-back information (default is 80.0M)"
+        },
+        {
+            "Parameter": "--maxwordcount=<limit>[%]",
+            "Description": "limit seed word-repeats in target words occurring too often are not used in seed hits (default is no word-repeat limit)"
+        },
+        {
+            "Parameter": "--masking=<count>",
+            "Description": "mask any position in target hit this many times zero indicates no masking (default is no masking)"
+        },
+        {
+            "Parameter": "--[no]census[=<file>]",
+            "Description": "count/report how many times each target base aligns (default is to not report census)"
+        },
+        {
+            "Parameter": "--identity=<min>[..<max>]",
+            "Description": "filter alignments by percent identity 0<=min<=max<=100; blocks (or HSPs) outside min..max are discarded (default is no identity filtering)"
+        },
+        {
+            "Parameter": "--coverage=<min>[..<max>]",
+            "Description": "filter alignments by percentage of query covered 0<=min<=max<=100; blocks (or HSPs) outside min..max are discarded (default is no query coverage filtering)"
+        },
+        {
+            "Parameter": "--continuity=<min>[..<max>]",
+            "Description": "filter alignments by percent continuity 0<=min<=max<=100; blocks (or HSPs) outside min..max are discarded (default is no continuity filtering)"
+        },
+        {
+            "Parameter": "--matchcount=<min>",
+            "Description": "filter alignments by match-count 0<min; blocks (or HSPs) with fewer than min matched bases are discarded (default is no match-count filtering)"
+        },
+        {
+            "Parameter": "--output=<file>",
+            "Description": "specify output alignment file; otherwise alignments are written to stdout"
+        },
+        {
+            "Parameter": "--format=<type>",
+            "Description": "specify output format; one of lav, axt, maf, cigar, rdotplot, text or general (use --help=formats for more details) (by default output is LAV)"
+        },
+        {
+            "Parameter": "--markend",
+            "Description": "Write a comment at the end of the output file"
+        },
+        {
+            "Parameter": "--rdotplot=<file>",
+            "Description": "create an output file suitable for plotting in R."
+        },
+        {
+            "Parameter": "--verbosity=<level>",
+            "Description": "set info level (0 is minimum, 10 is everything) (default is 0)"
+        },
+        {
+            "Parameter": "--[no]runtime",
+            "Description": "report runtime in the output file (default is to not report runtime)"
+        },
+        {
+            "Parameter": "--tableonly[=count]",
+            "Description": "just produce the target position table, don't search for seeds"
+        },
+        {
+            "Parameter": "--writesegments=<file>",
+            "Description": "just produce the anchor segments table, don't perform gapped alignment"
+        },
+        {
+            "Parameter": "--writecapsule=<file>",
+            "Description": "write the target and seed word table to a file"
+        },
+        {
+            "Parameter": "--targetcapsule=<file>",
+            "Description": "read the target seed word table from a file (this replaces the target specifier)"
+        },
+        {
+            "Parameter": "--progress=<n>",
+            "Description": "report processing of every nth query"
+        },
+        {
+            "Parameter": "--version",
+            "Description": "report the program version and quit"
+        },
+        {
+            "Parameter": "--help",
+            "Description": "list all options"
+        },
+        {
+            "Parameter": "--help=files",
+            "Description": "list information about file specifiers"
+        },
+        {
+            "Parameter": "--help=formats",
+            "Description": "list information about output file formats"
+        },
+        {
+            "Parameter": "--help=shortcuts",
+            "Description": "list blastz-compatible shortcuts"
+        },
+        {
+            "Parameter": "--help=yasra",
+            "Description": "list yasra-specific shortcuts"
+        }
+    ]
+}

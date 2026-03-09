@@ -1,0 +1,8 @@
+{
+    "Command": [
+        {
+            "Parameter": "-h",
+            "Description": "This parameter is present in the command line, but its description is not provided in the given output. The output indicates a HeadlessException, suggesting the tool tried to launch a GUI and failed, rather than printing help information."
+        }
+    ]
+}

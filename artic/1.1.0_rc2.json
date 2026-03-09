@@ -1,0 +1,60 @@
+{
+    "Command": [
+        {
+            "Parameter": "-h",
+            "Description": "show this help message and exit"
+        },
+        {
+            "Parameter": "--help",
+            "Description": "show this help message and exit"
+        },
+        {
+            "Parameter": "-v",
+            "Description": "Installed Artic version"
+        },
+        {
+            "Parameter": "--version",
+            "Description": "Installed Artic version"
+        },
+        {
+            "Parameter": "extract",
+            "Description": "Create an empty poredb database"
+        },
+        {
+            "Parameter": "basecaller",
+            "Description": "Display basecallers in files"
+        },
+        {
+            "Parameter": "demultiplex",
+            "Description": "Run demultiplex"
+        },
+        {
+            "Parameter": "minion",
+            "Description": "Run the alignment/variant-call/consensus pipeline"
+        },
+        {
+            "Parameter": "gather",
+            "Description": "Gather up demultiplexed files"
+        },
+        {
+            "Parameter": "guppyplex",
+            "Description": "Aggregate pre-demultiplexed reads from MinKNOW/Guppy"
+        },
+        {
+            "Parameter": "filter",
+            "Description": "Filter FASTQ files by length"
+        },
+        {
+            "Parameter": "rampart",
+            "Description": "Interactive prompts to start RAMPART"
+        },
+        {
+            "Parameter": "export",
+            "Description": "Export reads and fAST5 into a neat archive"
+        },
+        {
+            "Parameter": "run",
+            "Description": "Process an entire run folder interactively"
+        }
+    ]
+}

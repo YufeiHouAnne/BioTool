@@ -1,0 +1,312 @@
+{
+    "Command": [
+        {
+            "Parameter": "-h",
+            "Description": "prints this help"
+        },
+        {
+            "Parameter": "--help",
+            "Description": "prints this help"
+        },
+        {
+            "Parameter": "-i",
+            "Description": "name of parameter file"
+        },
+        {
+            "Parameter": "--ifile",
+            "Description": "name of parameter file"
+        },
+        {
+            "Parameter": "-n",
+            "Description": "number of simulations to perform\n                           Also applies for parameter estimation"
+        },
+        {
+            "Parameter": "--numsims",
+            "Description": "number of simulations to perform\n                           Also applies for parameter estimation"
+        },
+        {
+            "Parameter": "-t",
+            "Description": "name of template parameter file (optional)"
+        },
+        {
+            "Parameter": "--tplfile",
+            "Description": "name of template parameter file (optional)"
+        },
+        {
+            "Parameter": "-f",
+            "Description": "name of parameter definition file (optional)"
+        },
+        {
+            "Parameter": "--dfile",
+            "Description": "name of parameter definition file (optional)"
+        },
+        {
+            "Parameter": "-F",
+            "Description": "same as -f, but only uses simple parameters defined\n                           in template file. Complex params are recomputed"
+        },
+        {
+            "Parameter": "--dFile",
+            "Description": "same as -f, but only uses simple parameters defined\n                           in template file. Complex params are recomputed"
+        },
+        {
+            "Parameter": "-e",
+            "Description": "parameter prior definition file (optional)\n                           Parameters drawn from specified distributions are \n                           substituted into template file."
+        },
+        {
+            "Parameter": "--estfile",
+            "Description": "parameter prior definition file (optional)\n                           Parameters drawn from specified distributions are \n                           substituted into template file."
+        },
+        {
+            "Parameter": "-E",
+            "Description": "number of draws from parameter priors (optional)\n                           Listed parameter values are substituted in template file"
+        },
+        {
+            "Parameter": "--numest",
+            "Description": "number of draws from parameter priors (optional)\n                           Listed parameter values are substituted in template file"
+        },
+        {
+            "Parameter": "-g",
+            "Description": "generates arlequin projects with genotypic data"
+        },
+        {
+            "Parameter": "--genotypic",
+            "Description": "generates arlequin projects with genotypic data"
+        },
+        {
+            "Parameter": "-p",
+            "Description": "specifies that phase is known in arlequin output\n                           default: phase is unknown"
+        },
+        {
+            "Parameter": "--phased",
+            "Description": "specifies that phase is known in arlequin output\n                           default: phase is unknown"
+        },
+        {
+            "Parameter": "-s",
+            "Description": "output DNA as SNP data, and specify maximum no. of SNPs\n                           to output (use 0 to output all SNPs)."
+        },
+        {
+            "Parameter": "--dnatosnp",
+            "Description": "output DNA as SNP data, and specify maximum no. of SNPs\n                           to output (use 0 to output all SNPs)."
+        },
+        {
+            "Parameter": "-S",
+            "Description": "output the whole DNA sequence, incl. monomorphic sites"
+        },
+        {
+            "Parameter": "--allsites",
+            "Description": "output the whole DNA sequence, incl. monomorphic sites"
+        },
+        {
+            "Parameter": "-I",
+            "Description": "generates DNA mutations according to an\n                           infinite site (IS) mutation model"
+        },
+        {
+            "Parameter": "--inf",
+            "Description": "generates DNA mutations according to an\n                           infinite site (IS) mutation model"
+        },
+        {
+            "Parameter": "-d",
+            "Description": "computes derived site frequency spectrum\n                           (for SNP or DNA as SNP (-s) data only)."
+        },
+        {
+            "Parameter": "--dsfs",
+            "Description": "computes derived site frequency spectrum\n                           (for SNP or DNA as SNP (-s) data only)."
+        },
+        {
+            "Parameter": "-m",
+            "Description": "computes minor site frequency spectrum\n                           (for SNP or DNA as SNP (-s) data only)"
+        },
+        {
+            "Parameter": "--msfs",
+            "Description": "computes minor site frequency spectrum\n                           (for SNP or DNA as SNP (-s) data only)"
+        },
+        {
+            "Parameter": "-j",
+            "Description": "output one simulated or bootstrapped SFS per file\n                           in a separate directory for easier analysis\n                           (requires -d or -m and -s0 options)"
+        },
+        {
+            "Parameter": "--jobs",
+            "Description": "output one simulated or bootstrapped SFS per file\n                           in a separate directory for easier analysis\n                           (requires -d or -m and -s0 options)"
+        },
+        {
+            "Parameter": "-b",
+            "Description": "number of bootstraps to perform on polymorphic sites to extract SFS\n                           (should be used in addition to -s0 and -j options)"
+        },
+        {
+            "Parameter": "--numboot",
+            "Description": "number of bootstraps to perform on polymorphic sites to extract SFS\n                           (should be used in addition to -s0 and -j options)"
+        },
+        {
+            "Parameter": "-H",
+            "Description": "generates header in site frequency spectrum files"
+        },
+        {
+            "Parameter": "--header",
+            "Description": "generates header in site frequency spectrum files"
+        },
+        {
+            "Parameter": "-q",
+            "Description": "minimal message output to console"
+        },
+        {
+            "Parameter": "--quiet",
+            "Description": "minimal message output to console"
+        },
+        {
+            "Parameter": "-T",
+            "Description": "outputs coalescent tree in nexus format"
+        },
+        {
+            "Parameter": "--tree",
+            "Description": "outputs coalescent tree in nexus format"
+        },
+        {
+            "Parameter": "-k",
+            "Description": "number of simulated polymorphic sites kept in memory\n                           If the simulated no. is larger, then temporary files\n                           are created. Default value is 10000"
+        },
+        {
+            "Parameter": "--keep",
+            "Description": "number of simulated polymorphic sites kept in memory\n                           If the simulated no. is larger, then temporary files\n                           are created. Default value is 10000"
+        },
+        {
+            "Parameter": "-r",
+            "Description": "seed for random number generator (positive integer <= 1E6)"
+        },
+        {
+            "Parameter": "--seed",
+            "Description": "seed for random number generator (positive integer <= 1E6)"
+        },
+        {
+            "Parameter": "-x",
+            "Description": "does not generate Arlequin output"
+        },
+        {
+            "Parameter": "--noarloutput",
+            "Description": "does not generate Arlequin output"
+        },
+        {
+            "Parameter": "-G",
+            "Description": "generates an individual genotype table"
+        },
+        {
+            "Parameter": "--indgenot",
+            "Description": "generates an individual genotype table"
+        },
+        {
+            "Parameter": "-M",
+            "Description": "perform parameter estimation by max lhood from SFS\n                           values between iterations"
+        },
+        {
+            "Parameter": "--maxlhood",
+            "Description": "perform parameter estimation by max lhood from SFS\n                           values between iterations"
+        },
+        {
+            "Parameter": "-L",
+            "Description": "number of loops (ECM cycles) to perform during\n                           lhood maximization. Default is 20"
+        },
+        {
+            "Parameter": "--numloops",
+            "Description": "number of loops (ECM cycles) to perform during\n                           lhood maximization. Default is 20"
+        },
+        {
+            "Parameter": "-l",
+            "Description": "number of  loops (ECM cycles) for which the lhood is \n                           computed on both monomorphic and polymorphic sites\n                           if REFERENCE parameter is defined"
+        },
+        {
+            "Parameter": "--minnumloops",
+            "Description": "number of  loops (ECM cycles) for which the lhood is \n                           computed on both monomorphic and polymorphic sites\n                           if REFERENCE parameter is defined"
+        },
+        {
+            "Parameter": "-C",
+            "Description": "minimum observed SFS entry count taken into account in\n                           likelihood computation (default = 1, but value can be < 1. e.g  0.5)"
+        },
+        {
+            "Parameter": "--minSFSCount",
+            "Description": "minimum observed SFS entry count taken into account in\n                           likelihood computation (default = 1, but value can be < 1. e.g  0.5)"
+        },
+        {
+            "Parameter": "-0",
+            "Description": "do not take into account monomorphic sites for SFS\n                           likelihood computation"
+        },
+        {
+            "Parameter": "--removeZeroSFS",
+            "Description": "do not take into account monomorphic sites for SFS\n                           likelihood computation"
+        },
+        {
+            "Parameter": "-a",
+            "Description": "This is the deme id where ascertainment is performed\n                           when simulating SNPs. Default: no ascertainment."
+        },
+        {
+            "Parameter": "--ascDeme",
+            "Description": "This is the deme id where ascertainment is performed\n                           when simulating SNPs. Default: no ascertainment."
+        },
+        {
+            "Parameter": "-A",
+            "Description": "number of ascertained chromosomes used to define SNPs in\n                           a given deme. Optional parameter. Default value is 2"
+        },
+        {
+            "Parameter": "--ascSize",
+            "Description": "number of ascertained chromosomes used to define SNPs in\n                           a given deme. Optional parameter. Default value is 2"
+        },
+        {
+            "Parameter": "-u",
+            "Description": "generate or use multidimensional SFS"
+        },
+        {
+            "Parameter": "--multiSFS",
+            "Description": "generate or use multidimensional SFS"
+        },
+        {
+            "Parameter": "-w",
+            "Description": "tolerance for Brent optimization\n                           Default = 0.01. Smaller value imply more precise estimations\n                           but require more computation time (min;max) = (1e-1;1e-5)"
+        },
+        {
+            "Parameter": "--brentol",
+            "Description": "tolerance for Brent optimization\n                           Default = 0.01. Smaller value imply more precise estimations\n                           but require more computation time (min;max) = (1e-1;1e-5)"
+        },
+        {
+            "Parameter": "-c",
+            "Description": "number of openMP threads for parameter estimation\n                           (default=1, max=numBatches, use 0 to let openMP choose optimal value)"
+        },
+        {
+            "Parameter": "--cores",
+            "Description": "number of openMP threads for parameter estimation\n                           (default=1, max=numBatches, use 0 to let openMP choose optimal value)"
+        },
+        {
+            "Parameter": "-B",
+            "Description": "max. no. of batches for multi-threaded runs\n                           (default=12)"
+        },
+        {
+            "Parameter": "--numBatches",
+            "Description": "max. no. of batches for multi-threaded runs\n                           (default=12)"
+        },
+        {
+            "Parameter": "-P",
+            "Description": "computes pooled SFS over all samples.\n                           Assumes -d or -m, but not -u flag activated"
+        },
+        {
+            "Parameter": "--pooledsfs",
+            "Description": "computes pooled SFS over all samples.\n                           Assumes -d or -m, but not -u flag activated"
+        },
+        {
+            "Parameter": "--recordMRCA",
+            "Description": "records tMRCAs for each non recombining segment and outputs\n                           results in <generic name>_mrca.txt. Beware: huge slow down of computing time"
+        },
+        {
+            "Parameter": "--foldedSFS",
+            "Description": "computes the 1D and 2D MAF SFS by simply folding the DAF SFS"
+        },
+        {
+            "Parameter": "--logprecision",
+            "Description": "precision for computation of logs of random numbers. Max value is 23\n                           Default value is 23 (full precision). Recommended lower value is 18"
+        },
+        {
+            "Parameter": "--initValues",
+            "Description": "specifies a file (*.pv) containing initial parameter values\n                           for parameter optimization"
+        },
+        {
+            "Parameter": "--nosingleton",
+            "Description": "ignores singletons in likelihood computation"
+        }
+    ]
+}

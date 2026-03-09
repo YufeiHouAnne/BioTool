@@ -1,0 +1,20 @@
+{
+    "Command": [
+        {
+            "Parameter": "build",
+            "Description": "Builds the Cuttlefish index."
+        },
+        {
+            "Parameter": "help",
+            "Description": "Displays help information for Cuttlefish or a specific command."
+        },
+        {
+            "Parameter": "version",
+            "Description": "Displays the Cuttlefish version."
+        },
+        {
+            "Parameter": "[options]",
+            "Description": "Additional options for the 'build' command."
+        }
+    ]
+}

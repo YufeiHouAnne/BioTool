@@ -1,0 +1,128 @@
+{
+    "Command": [
+        {
+            "Parameter": "-a",
+            "Description": "query a file, FASTA/FASTQ/BAM format"
+        },
+        {
+            "Parameter": "-d",
+            "Description": "reference sequences file, FASTA format"
+        },
+        {
+            "Parameter": "-o",
+            "Description": "output alignment file, BSP/SAM/BAM format, if omitted, the output will be written to STDOUT in SAM format."
+        },
+        {
+            "Parameter": "-s",
+            "Description": "seed size, default=16(WGBS mode), 12(RRBS mode). min=8, max=16."
+        },
+        {
+            "Parameter": "-v",
+            "Description": "if this value is between 0 and 1, it's interpreted as the mismatch rate w.r.t to the read length.\n                   otherwise it's interpreted as the maximum number of mismatches allowed on a read, <=15.\n                   example: -v 5 (max #mismatches = 5), -v 0.1 (max #mismatches = read_length * 10%)\n                   default=0.08."
+        },
+        {
+            "Parameter": "-g",
+            "Description": "gap size, BSMAP only allow 1 continuous gap (insert or deletion) with up to 3 nucleotides\n                   default=0"
+        },
+        {
+            "Parameter": "-w",
+            "Description": "maximum number of equal best hits to count, <=1000"
+        },
+        {
+            "Parameter": "-3",
+            "Description": "using 3-nucleotide mapping approach"
+        },
+        {
+            "Parameter": "-B",
+            "Description": "start from the Nth read or read pair, default: 1"
+        },
+        {
+            "Parameter": "-E",
+            "Description": "end at the Nth read or read pair, default: 4,294,967,295"
+        },
+        {
+            "Parameter": "-I",
+            "Description": "index interval, default=4"
+        },
+        {
+            "Parameter": "-k",
+            "Description": "set the cut-off ratio for over-represented kmers, default=5e-07\n                   example: -k 1e-6 means the top 0.0001% over-represented kmer will be skipped in alignment"
+        },
+        {
+            "Parameter": "-p",
+            "Description": "number of processors to use, default=8"
+        },
+        {
+            "Parameter": "-D",
+            "Description": "activating RRBS mapping mode and set restriction enzyme digestion sites. \n                   digestion position marked by '-', example: -D C-CGG for MspI digestion.\n                   default: none (whole genome shotgun bisulfite mapping mode)"
+        },
+        {
+            "Parameter": "-S",
+            "Description": "seed for random number generation used in selecting multiple hits\n                   other seed values generate pseudo random number based on read index number, to allow reproducible mapping results. \n                   default=0. (get seed from system clock, mapping results not resproducible.)"
+        },
+        {
+            "Parameter": "-n",
+            "Description": "set mapping strand information. default: 0\n                   -n 0: only map to 2 forward strands, i.e. BSW(++) and BSC(-+), \n                   for PE sequencing, map read#1 to ++ and -+, read#2 to +- and --.\n                   -n 1: map SE or PE reads to all 4 strands, i.e. ++, +-, -+, --"
+        },
+        {
+            "Parameter": "-M",
+            "Description": "set alignment information for the additional nucleotide transition. \n                   <str> is in the form of two different nucleotides N1N2, \n                   indicating N1 in the reads could be mapped to N2 in the reference sequences.\n                   default: -M TC, corresponds to C=>U(T) transition in bisulfite conversion. \n                   example: -M GA could be used to detect A=>I(G) transition in RNA editing."
+        },
+        {
+            "Parameter": "-q",
+            "Description": "quality threshold in trimming, 0-40, default=0 (no trim)"
+        },
+        {
+            "Parameter": "-z",
+            "Description": "base quality, default=33 [Illumina is using 64, Sanger Institute is using 33]"
+        },
+        {
+            "Parameter": "-f",
+            "Description": "filter low-quality reads containing >n Ns, default=5"
+        },
+        {
+            "Parameter": "-A",
+            "Description": "3-end adapter sequence, default: none (no trim)"
+        },
+        {
+            "Parameter": "-L",
+            "Description": "map the first N nucleotides of the read, default:160 (map the whole read)."
+        },
+        {
+            "Parameter": "-r",
+            "Description": "how to report repeat hits, 0=none(unique hit/pair); 1=random one; 2=all(slow), default:1."
+        },
+        {
+            "Parameter": "-R",
+            "Description": "print corresponding reference sequences in SAM output, default=off"
+        },
+        {
+            "Parameter": "-u",
+            "Description": "report unmapped reads, default=off"
+        },
+        {
+            "Parameter": "-H",
+            "Description": "do not print header information in SAM format output"
+        },
+        {
+            "Parameter": "-V",
+            "Description": "verbose level: 0=no message displayed (quiet mode); \n                   1=major message (default); 2=detailed message."
+        },
+        {
+            "Parameter": "-b",
+            "Description": "query b file"
+        },
+        {
+            "Parameter": "-m",
+            "Description": "minimal insert size allowed, default=28"
+        },
+        {
+            "Parameter": "-x",
+            "Description": "maximal insert size allowed, default=1000"
+        },
+        {
+            "Parameter": "-h",
+            "Description": "help"
+        }
+    ]
+}

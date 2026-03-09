@@ -1,0 +1,48 @@
+{
+    "Command": [
+        {
+            "Parameter": "-h, --help",
+            "Description": "show this help message and exit"
+        },
+        {
+            "Parameter": "-f FILE, --file FILE",
+            "Description": "Input OMAmer file - obtained as output from an OMAmer search."
+        },
+        {
+            "Parameter": "-c, --output_cHOGs",
+            "Description": "Switch OMArk mode to only computing a list of conserved HOGs and output it as list. Can be used to obtain a set of genes on which to train"
+        },
+        {
+            "Parameter": "-d DATABASE, --database DATABASE",
+            "Description": "The OMAmer database."
+        },
+        {
+            "Parameter": "-t TAXID, --taxid TAXID",
+            "Description": "Taxonomic identifier"
+        },
+        {
+            "Parameter": "-o OUTPUTFOLDER, --outputFolder OUTPUTFOLDER",
+            "Description": "The folder containing output data the script wilp generate."
+        },
+        {
+            "Parameter": "-r TAXONOMIC_RANK, --taxonomic_rank TAXONOMIC_RANK",
+            "Description": "The narrowest taxonomic rank (genus, order, family...) that should be used as ancestral lineage."
+        },
+        {
+            "Parameter": "-e ETE_NCBI_DB, --ete_ncbi_db ETE_NCBI_DB",
+            "Description": "Path to the ete3 NCBI database to be used. Default will use the default location at ~/.etetoolkit/taxa.sqlite"
+        },
+        {
+            "Parameter": "-of OG_FASTA, --og_fasta OG_FASTA",
+            "Description": "Original FASTA file"
+        },
+        {
+            "Parameter": "-i ISOFORM_FILE, --isoform_file ISOFORM_FILE",
+            "Description": "A semi-colon separated file, listing all isoforoms of each genes, with one gene per line."
+        },
+        {
+            "Parameter": "-v, --verbose",
+            "Description": "Turn on logging information about OMArk process"
+        }
+    ]
+}

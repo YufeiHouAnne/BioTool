@@ -1,0 +1,48 @@
+{
+    "Command": [
+        {
+            "Parameter": "-h, --help",
+            "Description": "show this help message and exit"
+        },
+        {
+            "Parameter": "--fastq FASTQ, -f FASTQ",
+            "Description": "A .fastq, .fq, .fastq.gz or .fq.gz file. Interleaved or not."
+        },
+        {
+            "Parameter": "--single_end, -s",
+            "Description": "A flag to specify if the fastq file is interleaved single-ended (not paired). Default is false."
+        },
+        {
+            "Parameter": "--fastq2 FASTQ2, -f2 FASTQ2",
+            "Description": "A .fastq, .fq, .fastq.gz or .fq.gz file. representing read 2 (optional)"
+        },
+        {
+            "Parameter": "--outfile OUTFILE, -o OUTFILE",
+            "Description": "the trimmed Fastq file, if it ends in 'gz' it will be gzipped"
+        },
+        {
+            "Parameter": "--tempdir TEMPDIR",
+            "Description": "Specify the temp file directory"
+        },
+        {
+            "Parameter": "--keeptemp",
+            "Description": "Should intermediate files be kept?"
+        },
+        {
+            "Parameter": "--region {ITS2,ITS1,ALL}",
+            "Description": ""
+        },
+        {
+            "Parameter": "--taxa {Alveolata,Bryophyta,Bacillariophyta,Amoebozoa,Euglenozoa,Fungi,Chlorophyta,Rhodophyta,Phaeophyceae,Marchantiophyta,Metazoa,Oomycota,Haptophyceae,Raphidophyceae, Rhizaria,Synurophyceae,Tracheophyta,Eustigmatophyceae,All}",
+            "Description": "Select the taxonomic group sequenced"
+        },
+        {
+            "Parameter": "--log LOG",
+            "Description": "Log file"
+        },
+        {
+            "Parameter": "--threads THREADS",
+            "Description": "Number of processor threads to use"
+        }
+    ]
+}

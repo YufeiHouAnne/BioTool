@@ -1,0 +1,228 @@
+{
+    "Command": [
+        {
+            "Parameter": "-h",
+            "Description": "show this help message and exit"
+        },
+        {
+            "Parameter": "-v",
+            "Description": "show program's version number and exit"
+        },
+        {
+            "Parameter": "-i INPUT_FILE",
+            "Description": "Tab-separatad file with table with counts (Observation table, Count table, Contingency Tables, ...) or .biom file. By default rows contain observations and columns contain samples (use --transpose if your file is reversed). The first column and first row are used as headers. (default: None)"
+        },
+        {
+            "Parameter": "--input-file INPUT_FILE",
+            "Description": "Tab-separatad file with table with counts (Observation table, Count table, Contingency Tables, ...) or .biom file. By default rows contain observations and columns contain samples (use --transpose if your file is reversed). The first column and first row are used as headers. (default: None)"
+        },
+        {
+            "Parameter": "-m METADATA_FILE",
+            "Description": "Tab-separated file with metadata. Rows should contain samples and columns the metadata fields. QIIME2 metadata format is accepted, with an extra row to define categorical and numerical fields. If --input-file is a .biom file, metadata will be extracted from it if available. (default: None)"
+        },
+        {
+            "Parameter": "--metadata-file METADATA_FILE",
+            "Description": "Tab-separated file with metadata. Rows should contain samples and columns the metadata fields. QIIME2 metadata format is accepted, with an extra row to define categorical and numerical fields. If --input-file is a .biom file, metadata will be extracted from it if available. (default: None)"
+        },
+        {
+            "Parameter": "-c CONFIG",
+            "Description": "Configuration file with definitions of references, controls and external tools. (default: None)"
+        },
+        {
+            "Parameter": "--config CONFIG",
+            "Description": "Configuration file with definitions of references, controls and external tools. (default: None)"
+        },
+        {
+            "Parameter": "-t {ncbi,gtdb,silva,greengenes,ott}",
+            "Description": "Enable taxonomic analysis, convert entries and annotate samples. Files will be automatically downloaded and parsed. Optionally, stored files can be provided with --taxonomy-files. (default: None)"
+        },
+        {
+            "Parameter": "--taxonomy {ncbi,gtdb,silva,greengenes,ott}",
+            "Description": "Enable taxonomic analysis, convert entries and annotate samples. Files will be automatically downloaded and parsed. Optionally, stored files can be provided with --taxonomy-files. (default: None)"
+        },
+        {
+            "Parameter": "-b [TAXONOMY_FILES ...]",
+            "Description": "Specific taxonomy files to use with --taxonomy. (default: [])"
+        },
+        {
+            "Parameter": "--taxonomy-files [TAXONOMY_FILES ...]",
+            "Description": "Specific taxonomy files to use with --taxonomy. (default: [])"
+        },
+        {
+            "Parameter": "-r [RANKS ...]",
+            "Description": "Taxonomic ranks to generate visualizations. Use 'default' to use entries from the table directly. (default: ['default'])"
+        },
+        {
+            "Parameter": "--ranks [RANKS ...]",
+            "Description": "Taxonomic ranks to generate visualizations. Use 'default' to use entries from the table directly. (default: ['default'])"
+        },
+        {
+            "Parameter": "-l TITLE",
+            "Description": "Title to display on the top of the report. (default: )"
+        },
+        {
+            "Parameter": "--title TITLE",
+            "Description": "Title to display on the top of the report. (default: )"
+        },
+        {
+            "Parameter": "-p [{overview,samples,heatmap,correlation} ...]",
+            "Description": "Plots to generate. (default: ['overview', 'samples', 'heatmap', 'correlation'])"
+        },
+        {
+            "Parameter": "--output-plots [{overview,samples,heatmap,correlation} ...]",
+            "Description": "Plots to generate. (default: ['overview', 'samples', 'heatmap', 'correlation'])"
+        },
+        {
+            "Parameter": "-o OUTPUT_HTML",
+            "Description": "Filename of the HTML report output. (default: output.html)"
+        },
+        {
+            "Parameter": "--output-html OUTPUT_HTML",
+            "Description": "Filename of the HTML report output. (default: output.html)"
+        },
+        {
+            "Parameter": "--full-offline",
+            "Description": "Embed Bokeh javascript library in the output file. Output will be around 1.5MB bigger but it will work without internet connection. ~your report will live forever~ (default: False)"
+        },
+        {
+            "Parameter": "-g",
+            "Description": "Plot MGnify, requires --config file with parsed MGnify database. (default: False)"
+        },
+        {
+            "Parameter": "--mgnify",
+            "Description": "Plot MGnify, requires --config file with parsed MGnify database. (default: False)"
+        },
+        {
+            "Parameter": "-d",
+            "Description": "Run DECONTAM and generate plots. requires --config file with DECONTAM configuration. (default: False)"
+        },
+        {
+            "Parameter": "--decontam",
+            "Description": "Run DECONTAM and generate plots. requires --config file with DECONTAM configuration. (default: False)"
+        },
+        {
+            "Parameter": "-f LEVEL_SEPARATOR",
+            "Description": "If provided, consider --input-table to be a hierarchical multi-level table where the observations headers are separated by the indicated separator char (usually ';' or '|') (default: None)"
+        },
+        {
+            "Parameter": "--level-separator LEVEL_SEPARATOR",
+            "Description": "If provided, consider --input-table to be a hierarchical multi-level table where the observations headers are separated by the indicated separator char (usually ';' or '|') (default: None)"
+        },
+        {
+            "Parameter": "-y VALUES",
+            "Description": "Force 'count' or 'normalized' data parsing. Empty to auto-detect. (default: None)"
+        },
+        {
+            "Parameter": "--values VALUES",
+            "Description": "Force 'count' or 'normalized' data parsing. Empty to auto-detect. (default: None)"
+        },
+        {
+            "Parameter": "-w",
+            "Description": "Activate if input table has already cummulative values on parent taxonomic levels. (default: False)"
+        },
+        {
+            "Parameter": "--cumm-levels",
+            "Description": "Activate if input table has already cummulative values on parent taxonomic levels. (default: False)"
+        },
+        {
+            "Parameter": "-s",
+            "Description": "Transpose --input-table before parsing (if samples are listed on columns and observations on rows) (default: False)"
+        },
+        {
+            "Parameter": "--transpose",
+            "Description": "Transpose --input-table before parsing (if samples are listed on columns and observations on rows) (default: False)"
+        },
+        {
+            "Parameter": "-u [UNASSIGNED_HEADER ...]",
+            "Description": "Define one or more header names containing unsassinged/unclassified counts. (default: None)"
+        },
+        {
+            "Parameter": "--unassigned-header [UNASSIGNED_HEADER ...]",
+            "Description": "Define one or more header names containing unsassinged/unclassified counts. (default: None)"
+        },
+        {
+            "Parameter": "-z REPLACE_ZEROS",
+            "Description": "Treat zeros in the input table. INT (add 'smallest count' divided by INT to every value), FLOAT (add FLOAT to every value). Default: 1000 (default: 1000)"
+        },
+        {
+            "Parameter": "--replace-zeros REPLACE_ZEROS",
+            "Description": "Treat zeros in the input table. INT (add 'smallest count' divided by INT to every value), FLOAT (add FLOAT to every value). Default: 1000 (default: 1000)"
+        },
+        {
+            "Parameter": "--obs-replace [OBS_REPLACE ...]",
+            "Description": "Replace values on observations labels/headers (supports regex). Example: '_' ' ' will replace underscore with spaces, '^.+__' '' will remove the matching regex. Several pairs of instructions are supported. (default: [])"
+        },
+        {
+            "Parameter": "--sample-replace [SAMPLE_REPLACE ...]",
+            "Description": "Replace values on sample labels/headers (supports regex). Example: '_' ' ' will replace underscore with spaces, '^.+__' '' will remove the matching regex. Several pairs of instructions are supported. (default: [])"
+        },
+        {
+            "Parameter": "--min-frequency MIN_FREQUENCY",
+            "Description": "Define minimum number/percentage of samples containing an observation to keep the observation [values between 0-1 for percentage, >1 specific number]. (default: None)"
+        },
+        {
+            "Parameter": "--max-frequency MAX_FREQUENCY",
+            "Description": "Define maximum number/percentage of samples containing an observation to keep the observation [values between 0-1 for percentage, >1 specific number]. (default: None)"
+        },
+        {
+            "Parameter": "--min-count MIN_COUNT",
+            "Description": "Define minimum number/percentage of counts to keep an observation [values between 0-1 for percentage, >1 specific number]. (default: None)"
+        },
+        {
+            "Parameter": "--max-count MAX_COUNT",
+            "Description": "Define maximum number/percentage of counts to keep an observation [values between 0-1 for percentage, >1 specific number]. (default: None)"
+        },
+        {
+            "Parameter": "-j TOP_OBS_BARS",
+            "Description": "Number of top abundant observations to show in the Samples panel, based on the avg. percentage counts/sample. (default: 20)"
+        },
+        {
+            "Parameter": "--top-obs-bars TOP_OBS_BARS",
+            "Description": "Number of top abundant observations to show in the Samples panel, based on the avg. percentage counts/sample. (default: 20)"
+        },
+        {
+            "Parameter": "-a {none,norm,log,clr}",
+            "Description": "Transformation of counts for Heatmap. none (counts), norm (percentage), log (log10), clr (centre log ratio). (default: log)"
+        },
+        {
+            "Parameter": "--transformation {none,norm,log,clr}",
+            "Description": "Transformation of counts for Heatmap. none (counts), norm (percentage), log (log10), clr (centre log ratio). (default: log)"
+        },
+        {
+            "Parameter": "-e METADATA_COLS",
+            "Description": "Available metadata cols to be selected on the Heatmap panel. Higher values will slow down the report navigation. (default: 3)"
+        },
+        {
+            "Parameter": "--metadata-cols METADATA_COLS",
+            "Description": "Available metadata cols to be selected on the Heatmap panel. Higher values will slow down the report navigation. (default: 3)"
+        },
+        {
+            "Parameter": "--optimal-ordering",
+            "Description": "Activate optimal_ordering on scipy linkage method, takes longer for large number of samples. (default: False)"
+        },
+        {
+            "Parameter": "--show-zeros",
+            "Description": "Do not skip zeros on heatmap plot. File will be bigger and iteraction with heatmap slower. By default, zeros will be omitted. (default: False)"
+        },
+        {
+            "Parameter": "--linkage-methods [{single,complete,average,centroid,median,ward,weighted} ...]",
+            "Description": " "
+        },
+        {
+            "Parameter": "--linkage-metrics [{braycurtis,canberra,chebyshev,cityblock,correlation,cosine,dice,euclidean,hamming,jaccard,jensenshannon,kulczynski1,mahalanobis,minkowski,rogerstanimoto,russellrao,seuclidean,sokalmichener,sokalsneath,sqeuclidean,yule} ...]",
+            "Description": " "
+        },
+        {
+            "Parameter": "--skip-dendrogram",
+            "Description": "Disable dendogram plots for clustering. (default: False)"
+        },
+        {
+            "Parameter": "-x TOP_OBS_CORR",
+            "Description": "Number of top abundant observations to build the correlationn matrix, based on the avg. percentage counts/sample. 0 for all (default: 50)"
+        },
+        {
+            "Parameter": "--top-obs-corr TOP_OBS_CORR",
+            "Description": "Number of top abundant observations to build the correlationn matrix, based on the avg. percentage counts/sample. 0 for all (default: 50)"
+        }
+    ]
+}

@@ -1,0 +1,104 @@
+{
+    "Command": [
+        {
+            "Parameter": "input",
+            "Description": "A path to fast5 files."
+        },
+        {
+            "Parameter": "-h, --help",
+            "Description": "show this help message and exit"
+        },
+        {
+            "Parameter": "--watch",
+            "Description": "Switch to watching folder, argument value used as timeout period."
+        },
+        {
+            "Parameter": "--section",
+            "Description": "Section of read for which to produce basecalls, will override that stored in model file."
+        },
+        {
+            "Parameter": "--event_detect",
+            "Description": "Perform event detection, else use existing event data"
+        },
+        {
+            "Parameter": "--no-event_detect",
+            "Description": "Perform event detection, else use existing event data"
+        },
+        {
+            "Parameter": "--output",
+            "Description": "Output name, output will be in fasta format."
+        },
+        {
+            "Parameter": "--fastq",
+            "Description": "Output fastq rather than fasta."
+        },
+        {
+            "Parameter": "--no-fastq",
+            "Description": "Output fastq rather than fasta."
+        },
+        {
+            "Parameter": "--write_events",
+            "Description": "Write event datasets to .fast5."
+        },
+        {
+            "Parameter": "--no-write_events",
+            "Description": "Write event datasets to .fast5."
+        },
+        {
+            "Parameter": "--strand_list",
+            "Description": "List of reads to process."
+        },
+        {
+            "Parameter": "--limit",
+            "Description": "Limit the number of input for processing."
+        },
+        {
+            "Parameter": "--min_len",
+            "Description": "Min. read length (events) to basecall."
+        },
+        {
+            "Parameter": "--max_len",
+            "Description": "Max. read length (events) to basecall."
+        },
+        {
+            "Parameter": "--model",
+            "Description": "Trained ANN."
+        },
+        {
+            "Parameter": "--jobs",
+            "Description": "No of decoding jobs to run in parallel."
+        },
+        {
+            "Parameter": "--trans",
+            "Description": "Base transition probabilities"
+        },
+        {
+            "Parameter": "--fast_decode",
+            "Description": "Use simple, fast decoder with no transition estimates."
+        },
+        {
+            "Parameter": "--no-fast_decode",
+            "Description": "Use simple, fast decoder with no transition estimates."
+        },
+        {
+            "Parameter": "--exc_opencl",
+            "Description": "Do not use CPU alongside OpenCL, overrides --jobs."
+        },
+        {
+            "Parameter": "--no-exc_opencl",
+            "Description": "Do not use CPU alongside OpenCL, overrides --jobs."
+        },
+        {
+            "Parameter": "--list_platforms",
+            "Description": "Output list of available OpenCL GPU platforms."
+        },
+        {
+            "Parameter": "--no-list_platforms",
+            "Description": "Output list of available OpenCL GPU platforms."
+        },
+        {
+            "Parameter": "--platforms",
+            "Description": "List of OpenCL GPU platforms and devices to be used in a format VENDOR:DEVICE:N_Files space separated, i.e. --platforms nvidia:0:1 amd:0:2 amd:1:2."
+        }
+    ]
+}

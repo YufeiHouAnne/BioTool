@@ -1,0 +1,84 @@
+{
+    "Command": [
+        {
+            "Parameter": "-h, --help",
+            "Description": "show this help message and exit"
+        },
+        {
+            "Parameter": "-v, --version",
+            "Description": "Installed oncogemini version"
+        },
+        {
+            "Parameter": "--annotation-dir ANNOTATION_DIR",
+            "Description": "Path to the annotation database. This argument is optional and if given will take precedence over the default location stored in the oncogemini config file. (default: None)"
+        },
+        {
+            "Parameter": "amend",
+            "Description": "Amend an already loaded OncoGEMINI database."
+        },
+        {
+            "Parameter": "annotate",
+            "Description": "Add new columns for custom annotations"
+        },
+        {
+            "Parameter": "bottleneck",
+            "Description": "Report bottleneck mutations"
+        },
+        {
+            "Parameter": "db_info",
+            "Description": "Get the names and types of cols. database tables"
+        },
+        {
+            "Parameter": "dump",
+            "Description": "shortcuts for extracting data from the DB"
+        },
+        {
+            "Parameter": "examples",
+            "Description": "show usage examples"
+        },
+        {
+            "Parameter": "fusions",
+            "Description": "Identify somatic fusion genes from a OncoGEMINI database."
+        },
+        {
+            "Parameter": "loh",
+            "Description": "Report loss of heterozygosity (LOH) mutations between normal tissue and all tumor samples"
+        },
+        {
+            "Parameter": "query",
+            "Description": "issue ad hoc SQL queries to the DB"
+        },
+        {
+            "Parameter": "region",
+            "Description": "extract variants from specific genomic loci"
+        },
+        {
+            "Parameter": "roh",
+            "Description": "Identify runs of homozygosity"
+        },
+        {
+            "Parameter": "set_somatic",
+            "Description": "Tag somatic mutations (is_somatic) by comparint tumor/normal pairs."
+        },
+        {
+            "Parameter": "stats",
+            "Description": "compute useful variant stastics"
+        },
+        {
+            "Parameter": "truncal",
+            "Description": "Report truncal mutations"
+        },
+        {
+            "Parameter": "unique",
+            "Description": "Report unique mutations for specified sample(s)"
+        },
+        {
+            "Parameter": "update",
+            "Description": "Update oncogemini software and data files."
+        },
+        {
+            "Parameter": "windower",
+            "Description": "Compute statistics across genome \"windows\""
+        }
+    ]
+}

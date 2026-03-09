@@ -1,0 +1,32 @@
+{
+    "Command": [
+        {
+            "Parameter": "-a",
+            "Description": "Input MSA file in the PSICOV format. A contact score matrix is internally computed using the PSICOV method (Jones et al., 2012). This option conflicts with the -m option. REQUIRED if -m is not set"
+        },
+        {
+            "Parameter": "-m",
+            "Description": "Read a pre-computed residue contact score matrix from file. This option conflicts with the -c option. REQUIRED if -a is not set"
+        },
+        {
+            "Parameter": "-s",
+            "Description": "Read beta strand boundaries from file. REQUIRED."
+        },
+        {
+            "Parameter": "-c",
+            "Description": "Write predicted beta contact map to file. REQUIRED."
+        },
+        {
+            "Parameter": "-o",
+            "Description": "Write predicted beta strand pairing to file. REQUIRED."
+        },
+        {
+            "Parameter": "-n",
+            "Description": "Minimum sequence separation for parallel strand pairing. 0 = no threshold. OPTIONAL, default: 6"
+        },
+        {
+            "Parameter": "-v",
+            "Description": "Verbose level, 0/1 (default: 0)."
+        }
+    ]
+}

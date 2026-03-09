@@ -1,0 +1,20 @@
+{
+    "Command": [
+        {
+            "Parameter": "-h, --help",
+            "Description": "Prints help information"
+        },
+        {
+            "Parameter": "-V, --version",
+            "Description": "Prints version information"
+        },
+        {
+            "Parameter": "help",
+            "Description": "Prints this message or the help of the given subcommand(s)"
+        },
+        {
+            "Parameter": "simple-depth",
+            "Description": "Calculate the depth at each base, per-nucleotide"
+        }
+    ]
+}

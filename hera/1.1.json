@@ -1,0 +1,32 @@
+{
+    "Command": [
+        {
+            "Parameter": "-o",
+            "Description": "Output directory (default: ./)"
+        },
+        {
+            "Parameter": "-t",
+            "Description": "Number of threads (default: 1)"
+        },
+        {
+            "Parameter": "-z",
+            "Description": "Compress level (1 - 9) (default: -1)"
+        },
+        {
+            "Parameter": "-b",
+            "Description": "Number of bootstraps (default: 0)"
+        },
+        {
+            "Parameter": "-w",
+            "Description": "Output bam file 0:true, 1: false (default: 0)"
+        },
+        {
+            "Parameter": "-f",
+            "Description": "Genome fasta file (if not define, genome mapping will be ignore"
+        },
+        {
+            "Parameter": "-p",
+            "Description": "Output prefix (default: '')"
+        }
+    ]
+}

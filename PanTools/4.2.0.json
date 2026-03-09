@@ -1,0 +1,224 @@
+{
+    "Command": [
+        {
+            "Parameter": "<databaseDirectory>",
+            "Description": "Path to the database root directory."
+        },
+        {
+            "Parameter": "consensus_tree",
+            "Description": "Create a consensus tree by combining gene trees from homology groups using ASTRAL-Pro. By default, only nucleotide sequences are aligned for pangenome databases and only protein sequences are aligned for panproteome databases. If variants are present in the pangenome, these will be used as well."
+        },
+        {
+            "Parameter": "mlsa_concatenate",
+            "Description": "Step 2/3 of mlsa. Concatenate the gene selection into a single continuous sequence."
+        },
+        {
+            "Parameter": "mlsa_find_genes",
+            "Description": "Step 1/3 of mlsa. Search and filter suitable genes for the mlsa."
+        },
+        {
+            "Parameter": "core_phylogeny, core_snp_tree",
+            "Description": "Create a SNP tree from single-copy genes. By default, only nucleotide sequences are aligned for pangenome databases and only protein sequences are aligned for panproteome databases. If variants are present in the pangenome, these will be used as well."
+        },
+        {
+            "Parameter": "ani",
+            "Description": "Calculate Average Nucleotide Identity (ANI) scores between genomes."
+        },
+        {
+            "Parameter": "mlsa",
+            "Description": "Step 3/3 of mlsa. Run IQ-tree on the concatenated sequences."
+        },
+        {
+            "Parameter": "add_phenotypes",
+            "Description": "Add phenotype data to the pangenome."
+        },
+        {
+            "Parameter": "add_antismash",
+            "Description": "Add antiSMASH gene clusters to the pangenome."
+        },
+        {
+            "Parameter": "busco_protein",
+            "Description": "Identify BUSCO genes in the pangenome."
+        },
+        {
+            "Parameter": "add_variants, add_variant",
+            "Description": "Add variant data to the pangenome."
+        },
+        {
+            "Parameter": "add_functions",
+            "Description": "Add functional annotations to the pangenome."
+        },
+        {
+            "Parameter": "add_annotations",
+            "Description": "Construct or expand the annotations of an existing pangenome."
+        },
+        {
+            "Parameter": "add_pavs, add_pav",
+            "Description": "Add PAV data to the pangenome."
+        },
+        {
+            "Parameter": "rename_phylogeny",
+            "Description": "Update or alter the terminal nodes (leaves) of a phylogenic tree."
+        },
+        {
+            "Parameter": "create_tree_template",
+            "Description": "Create templates for coloring phylogenetic trees in iTOL."
+        },
+        {
+            "Parameter": "root_phylogeny",
+            "Description": "(Re)root a phylogenetic tree."
+        },
+        {
+            "Parameter": "find_genes_by_annotation",
+            "Description": "Find genes of interest in the pangenome that share a functional annotation node and extract the nucleotide and protein sequence."
+        },
+        {
+            "Parameter": "find_genes_in_region",
+            "Description": "Find genes in a given genomic region."
+        },
+        {
+            "Parameter": "find_genes_by_name",
+            "Description": "Find your genes of interest in the pangenome by using the gene name and extract the nucleotide and protein sequence."
+        },
+        {
+            "Parameter": "remove_grouping",
+            "Description": "Remove an homology grouping from the pangenome."
+        },
+        {
+            "Parameter": "remove_nodes",
+            "Description": "Remove a selection of nodes and their relationships from the pangenome."
+        },
+        {
+            "Parameter": "remove_annotations",
+            "Description": "Remove all the genomic features that belong to annotations."
+        },
+        {
+            "Parameter": "remove_variants, remove_variant",
+            "Description": "Remove variant data from the pangenome."
+        },
+        {
+            "Parameter": "move_grouping",
+            "Description": "Deactivate the currently active homology grouping."
+        },
+        {
+            "Parameter": "remove_phenotypes",
+            "Description": "Delete phenotype nodes or remove specific phenotype information from the nodes."
+        },
+        {
+            "Parameter": "remove_pavs, remove_pav",
+            "Description": "Remove PAV data from the pangenome."
+        },
+        {
+            "Parameter": "remove_functions",
+            "Description": "Remove functional annotations from the pangenome."
+        },
+        {
+            "Parameter": "order_matrix",
+            "Description": "Order the values of a matrix file created by PanTools."
+        },
+        {
+            "Parameter": "rename_matrix",
+            "Description": "Rename the headers (first row and leftmost column) of CSV formatted matrix files."
+        },
+        {
+            "Parameter": "k_mer_classification, kmer_classification",
+            "Description": "Calculate the number of core, accessory, unique, (and phenotype specific) k-mer sequences."
+        },
+        {
+            "Parameter": "pangenome_structure",
+            "Description": "Determine the openness of the pangenome based on homology groups or k-mer sequences."
+        },
+        {
+            "Parameter": "gene_classification",
+            "Description": "Classify the gene repertoire as core, accessory or unique."
+        },
+        {
+            "Parameter": "core_unique_thresholds",
+            "Description": "Test the effect of changing the core and unique threshold."
+        },
+        {
+            "Parameter": "grouping_overview",
+            "Description": "Create an overview table for every homology grouping in the pangenome."
+        },
+        {
+            "Parameter": "locate_genes",
+            "Description": "Identify and compare gene clusters of from a set of homology groups."
+        },
+        {
+            "Parameter": "group",
+            "Description": "Generate homology groups based on similarity of protein sequences."
+        },
+        {
+            "Parameter": "change_grouping",
+            "Description": "Change the active version of the homology grouping."
+        },
+        {
+            "Parameter": "optimal_grouping",
+            "Description": "Find the most suitable settings for group."
+        },
+        {
+            "Parameter": "show_go",
+            "Description": "For a given GO term, show the child terms, all parent terms higher in the hierarchy, and connected mRNA nodes."
+        },
+        {
+            "Parameter": "compare_go",
+            "Description": "For two given GO terms, move up in the GO hierarchy to see if they are related."
+        },
+        {
+            "Parameter": "msa",
+            "Description": "Create multiple sequence alignments. By default, only nucleotide sequences are aligned for pangenome databases and only protein sequences are aligned for panproteome databases. If variants were added to a pangenome, these will be aligned by default. Required software: MAFFT, FastTree."
+        },
+        {
+            "Parameter": "build_pangenome",
+            "Description": "Build a pangenome from a set of genomes. Please see the manual with 'build_pangenome --manual' for a description of the options."
+        },
+        {
+            "Parameter": "add_genomes",
+            "Description": "Add additional genomes to an existing pangenome."
+        },
+        {
+            "Parameter": "build_panproteome",
+            "Description": "Build a panproteome from a set of proteins."
+        },
+        {
+            "Parameter": "map",
+            "Description": "Map single or paired-end short reads to one or multiple genomes in the pangenome. One SAM or BAM file is generated for each genome included in the analysis."
+        },
+        {
+            "Parameter": "go_enrichment",
+            "Description": "Identify over- or underrepresented GO terms in a set of genes."
+        },
+        {
+            "Parameter": "function_overview",
+            "Description": "Create an overview table for each functional annotation type in the pangenome."
+        },
+        {
+            "Parameter": "functional_classification",
+            "Description": "Classify functional annotations as core, accessory or unique."
+        },
+        {
+            "Parameter": "retrieve_regions",
+            "Description": "Retrieve the sequence of genomic regions from the pangenome."
+        },
+        {
+            "Parameter": "retrieve_features",
+            "Description": "Retrieve the sequence of annotated features from the pangenome."
+        },
+        {
+            "Parameter": "export_pangenome",
+            "Description": "Export a pangenome built with build_pangenome into node properties, relationship properties and node sequence anchors files."
+        },
+        {
+            "Parameter": "metrics",
+            "Description": "Generates relevant metrics of the pangenome and the individual genomes and sequences."
+        },
+        {
+            "Parameter": "variation_overview",
+            "Description": "Write an overview of all accessions added to the pangenome (both VCF and PAV information)."
+        },
+        {
+            "Parameter": "group_info",
+            "Description": "Report all available information of one or multiple homology groups."
+        }
+    ]
+}

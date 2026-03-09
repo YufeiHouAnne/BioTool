@@ -1,0 +1,132 @@
+{
+    "Command": [
+        {
+            "Parameter": "-preprocess_only",
+            "Description": "Flag indicating to filter reads for %ID, length, and depth of coverage and stop."
+        },
+        {
+            "Parameter": "-micro_only",
+            "Description": "Flag indicating to perform only macrodiversity calculations. Assumes preprocess has been done."
+        },
+        {
+            "Parameter": "-macro_only",
+            "Description": "Flag indicating to perform only microdiversity calculations. Assumes preprocess has been done."
+        },
+        {
+            "Parameter": "-viz_only",
+            "Description": "Flag indicating to only produce visualizations. Assumes preprocess has been done."
+        },
+        {
+            "Parameter": "-no_micro",
+            "Description": "Flag indicating to skip microdiversity and only perform preprocess and macrodiversity"
+        },
+        {
+            "Parameter": "-no_macro",
+            "Description": "Flag indicating to skip macrodiversity and only perform preprocess and microdiversity"
+        },
+        {
+            "Parameter": "-no_viz",
+            "Description": "Flag indicating to not attempt to visualize results."
+        },
+        {
+            "Parameter": "-dir",
+            "Description": "Directory containing mapped read files in BAM format"
+        },
+        {
+            "Parameter": "-assem",
+            "Description": "Absolute path to assembled contigs"
+        },
+        {
+            "Parameter": "-ct",
+            "Description": "Absolute path to counnts normalization file (only mandatory if performing macrodiversity calculations)"
+        },
+        {
+            "Parameter": "-sam",
+            "Description": "absolute path to samtools - optional if samtools is in PATH"
+        },
+        {
+            "Parameter": "-bcf",
+            "Description": "absolute path to bcftools - optional if samtools is in PATH"
+        },
+        {
+            "Parameter": "-prodigal",
+            "Description": "absolute path to prodigal gene prediction tool - optional if prodigal is in PATH or if -genes specified with existing prodigal FASTA format gene calls"
+        },
+        {
+            "Parameter": "-genes",
+            "Description": "absolute path to prodigal FASTA format gene file for assembled contiigs. May be left absent if you want metapop to generate this file."
+        },
+        {
+            "Parameter": "-id",
+            "Description": "reads below this percent identity (mismatch/alignment length) are removed. Use -global to calculate as (mismatch/read length). Default 95"
+        },
+        {
+            "Parameter": "-min",
+            "Description": "reads shorter than this are removed. Default 30."
+        },
+        {
+            "Parameter": "-cov",
+            "Description": "contigs with breadth of coverage (#bases covered/contig length) less than this are removed from microdiversity. Default 70"
+        },
+        {
+            "Parameter": "-dep",
+            "Description": "contigs with truncated average depth of coverage (mean of the 10th - 90th percentile depths of coverage) less than this are removed from microdiversity. Default 10."
+        },
+        {
+            "Parameter": "-trunc",
+            "Description": "sets the percentiles at which depths of coverage will be truncated for depth. Default 10."
+        },
+        {
+            "Parameter": "-threads",
+            "Description": "Number of threads to parallelize processes for. Default 4."
+        },
+        {
+            "Parameter": "-global",
+            "Description": "Flag indicating to calculate percent identity using read length instead of alignment length."
+        },
+        {
+            "Parameter": "-force_genes",
+            "Description": "Flag indicating that the file specified with -genes doesn't exist, and requests a file with this name be generated using prodigal."
+        },
+        {
+            "Parameter": "-first",
+            "Description": "prefix of sample to be used as the SNP reference point for all other samples. A prefix is the set of characters before .bam extension in a sample, e.g. a_file.bam has prefix a_file."
+        },
+        {
+            "Parameter": "-obs",
+            "Description": "Minimum number of observations of a variant allele at a particular locus for it to be called a SNP. Default 4"
+        },
+        {
+            "Parameter": "-rep",
+            "Description": "Minimum percent of the population a variant allele at a particular locus must represent for it to be called a SNP. Default 1"
+        },
+        {
+            "Parameter": "-var_qual",
+            "Description": "Minimum PHRED score for a base to be used in initial variant calling. Default 20."
+        },
+        {
+            "Parameter": "-subsamp",
+            "Description": "SNP loci will be subsampled proportionallydown to this depth of coverage for microdiversity calculations. Default 10."
+        },
+        {
+            "Parameter": "-complete_bact",
+            "Description": "Assumes that each contig supplied is a complete bacterial genome. Lowers the threshold of detection from 70% coverage to 20% coverage."
+        },
+        {
+            "Parameter": "-min_det",
+            "Description": "Minimum percent of bases covered for a contig to be considered detected. Default 70; will change if -cov is set to a different value of -complete_bact is used."
+        },
+        {
+            "Parameter": "-min_bp",
+            "Description": "Minimum number of positions required to be covered for a contig to be considered detected. Default 5000."
+        },
+        {
+            "Parameter": "-all",
+            "Description": "Metapop will print all contigs from microdiversity results. This will likely take a long time. Default prints top 3 genomes by highest % of genes under positive selection in each sample."
+        },
+        {
+            "Parameter": "-snp_scale",
+            "Description": "Metapop will print microdiversity results using SNPs assessed at the local (per sample) or global (across all samples) levels, or both. Defaults to local."
+        }
+    ]
+}

@@ -1,0 +1,40 @@
+{
+    "Command": [
+        {
+            "Parameter": "-c,--check",
+            "Description": "Example: -c /path/to/file.mztab. Check and validate the provided a mzTab file."
+        },
+        {
+            "Parameter": "--fromJson",
+            "Description": "Example: --fromJson. Will parse inFile as JSON and write mzTab representation to disk. Requires validation to be successful!"
+        },
+        {
+            "Parameter": "-h,--help",
+            "Description": "Print help message."
+        },
+        {
+            "Parameter": "-l,--level",
+            "Description": "Choose validation level (Info, Warn, Error), default level is Info!"
+        },
+        {
+            "Parameter": "-m,--message",
+            "Description": "Example: -m 1002. Print validation message detail information based on error code."
+        },
+        {
+            "Parameter": "-o,--outFile",
+            "Description": "Example: -o \"output.txt\". Record validation messages into outfile. If not set, print validation messages to stdout/stderr."
+        },
+        {
+            "Parameter": "-s,--checkSemantic",
+            "Description": "Example: -s /path/to/mappingFile.xml. Use the provided mapping file for semantic validation. If no mapping file is provided, the default one will be used. Requires an active internet connection!"
+        },
+        {
+            "Parameter": "--toJson",
+            "Description": "Example: --toJson. Will write a json representation of inFile to disk. Requires validation to be successful!"
+        },
+        {
+            "Parameter": "-v,--version",
+            "Description": "Print version information."
+        }
+    ]
+}

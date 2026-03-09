@@ -1,0 +1,36 @@
+{
+    "Command": [
+        {
+            "Parameter": "--version",
+            "Description": "Show the version and exit."
+        },
+        {
+            "Parameter": "--help",
+            "Description": "Show this message and exit."
+        },
+        {
+            "Parameter": "count-orfs",
+            "Description": "Count reads for detected ORFs at gene level"
+        },
+        {
+            "Parameter": "count-orfs-codon",
+            "Description": "Count reads for detected ORFs at codon level"
+        },
+        {
+            "Parameter": "detect-orfs",
+            "Description": "Detect translating ORFs from BAM file"
+        },
+        {
+            "Parameter": "learn-cutoff",
+            "Description": "Learn phase score cutoff from BAM/TSV file"
+        },
+        {
+            "Parameter": "orfs-seq",
+            "Description": "Generate sequence for ORFs in ribotricer's index"
+        },
+        {
+            "Parameter": "prepare-orfs",
+            "Description": "Extract candidate ORFS based on GTF and FASTA files"
+        }
+    ]
+}

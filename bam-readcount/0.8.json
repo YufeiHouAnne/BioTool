@@ -1,0 +1,48 @@
+{
+    "Command": [
+        {
+            "Parameter": "-h [ --help ]",
+            "Description": "produce this message"
+        },
+        {
+            "Parameter": "-v [ --version ]",
+            "Description": "output the version number"
+        },
+        {
+            "Parameter": "-q [ --min-mapping-quality ] arg (=0)",
+            "Description": "minimum mapping quality of reads used for counting."
+        },
+        {
+            "Parameter": "-b [ --min-base-quality ] arg (=0)",
+            "Description": "minimum base quality at a position to use the read for counting."
+        },
+        {
+            "Parameter": "-d [ --max-count ] arg (=10000000)",
+            "Description": "max depth to avoid excessive memory usage."
+        },
+        {
+            "Parameter": "-l [ --site-list ] arg",
+            "Description": "file containing a list of regions to report readcounts within."
+        },
+        {
+            "Parameter": "-f [ --reference-fasta ] arg",
+            "Description": "reference sequence in the fasta format."
+        },
+        {
+            "Parameter": "-D [ --print-individual-mapq ] arg",
+            "Description": "report the mapping qualities as a comma separated list."
+        },
+        {
+            "Parameter": "-p [ --per-library ]",
+            "Description": "report results by library."
+        },
+        {
+            "Parameter": "-w [ --max-warnings ] arg",
+            "Description": "maximum number of warnings of each type to emit. -1 gives an unlimited number."
+        },
+        {
+            "Parameter": "-i [ --insertion-centric ]",
+            "Description": "generate indel centric readcounts. Reads containing insertions will not be included in per-base counts"
+        }
+    ]
+}

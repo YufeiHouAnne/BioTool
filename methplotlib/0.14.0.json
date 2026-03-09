@@ -1,0 +1,96 @@
+{
+    "Command": [
+        {
+            "Parameter": "-h",
+            "Description": "show this help message and exit"
+        },
+        {
+            "Parameter": "-v",
+            "Description": "Print version and exit."
+        },
+        {
+            "Parameter": "-m METHYLATION [METHYLATION ...]",
+            "Description": "methylation data in nanopolish, nanocompore or ont-cram format"
+        },
+        {
+            "Parameter": "--methylation METHYLATION [METHYLATION ...]",
+            "Description": "methylation data in nanopolish, nanocompore or ont-cram format"
+        },
+        {
+            "Parameter": "-n NAMES [NAMES ...]",
+            "Description": "names of datasets in --methylation"
+        },
+        {
+            "Parameter": "--names NAMES [NAMES ...]",
+            "Description": "names of datasets in --methylation"
+        },
+        {
+            "Parameter": "-w WINDOW",
+            "Description": "window (region) to which the visualisation has to be restricted"
+        },
+        {
+            "Parameter": "--window WINDOW",
+            "Description": "window (region) to which the visualisation has to be restricted"
+        },
+        {
+            "Parameter": "-g GTF",
+            "Description": "add annotation based on a gtf file matching to your reference genome"
+        },
+        {
+            "Parameter": "--gtf GTF",
+            "Description": "add annotation based on a gtf file matching to your reference genome"
+        },
+        {
+            "Parameter": "-b BED",
+            "Description": "add annotation based on a bed file matching to your reference genome"
+        },
+        {
+            "Parameter": "--bed BED",
+            "Description": "add annotation based on a bed file matching to your reference genome"
+        },
+        {
+            "Parameter": "-f FASTA",
+            "Description": "required when --window is an entire chromosome, contig or transcript"
+        },
+        {
+            "Parameter": "--fasta FASTA",
+            "Description": "required when --window is an entire chromosome, contig or transcript"
+        },
+        {
+            "Parameter": "--simplify",
+            "Description": "simplify annotation track to show genes rather than transcripts"
+        },
+        {
+            "Parameter": "--split",
+            "Description": "split, rather than overlay the methylation tracks"
+        },
+        {
+            "Parameter": "--smooth SMOOTH",
+            "Description": "When plotting frequencies points are averaged using a rolling window"
+        },
+        {
+            "Parameter": "--dotsize DOTSIZE",
+            "Description": "Control the size of dots in the per read plots"
+        },
+        {
+            "Parameter": "--example",
+            "Description": "Show example command and exit."
+        },
+        {
+            "Parameter": "-o OUTFILE",
+            "Description": "File to write results to. Default: methylation_browser_{chr}_{start}_{end}.html. Use {region} as a shorthand for {chr}_{start}_{end} in the filename. Missing paths will be created."
+        },
+        {
+            "Parameter": "--outfile OUTFILE",
+            "Description": "File to write results to. Default: methylation_browser_{chr}_{start}_{end}.html. Use {region} as a shorthand for {chr}_{start}_{end} in the filename. Missing paths will be created."
+        },
+        {
+            "Parameter": "-q QCFILE",
+            "Description": "File to write the qc report to. Default: The path in outfile prefixed with qc_, default is qc_report_methylation_browser_{chr}_{start}_{end}.html. Use {region} as a shorthand for {chr}_{start}_{end} in the filename. Missing paths will be created."
+        },
+        {
+            "Parameter": "--qcfile QCFILE",
+            "Description": "File to write the qc report to. Default: The path in outfile prefixed with qc_, default is qc_report_methylation_browser_{chr}_{start}_{end}.html. Use {region} as a shorthand for {chr}_{start}_{end} in the filename. Missing paths will be created."
+        }
+    ]
+}

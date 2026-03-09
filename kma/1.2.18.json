@@ -1,0 +1,240 @@
+{
+    "Command": [
+        {
+            "Parameter": "-o",
+            "Description": "Output file"
+        },
+        {
+            "Parameter": "-t_db",
+            "Description": "Template DB"
+        },
+        {
+            "Parameter": "-i",
+            "Description": "Input file name(s)"
+        },
+        {
+            "Parameter": "-ipe",
+            "Description": "Input paired end file name(s)"
+        },
+        {
+            "Parameter": "-int",
+            "Description": "Input interleaved file name(s)"
+        },
+        {
+            "Parameter": "-k",
+            "Description": "Kmersize"
+        },
+        {
+            "Parameter": "-p",
+            "Description": "p-value"
+        },
+        {
+            "Parameter": "-ConClave",
+            "Description": "ConClave version"
+        },
+        {
+            "Parameter": "-mem_mode",
+            "Description": "Use kmers to choose best template, and save memory"
+        },
+        {
+            "Parameter": "-proxi",
+            "Description": "Use proximity scoring under template mapping"
+        },
+        {
+            "Parameter": "-ex_mode",
+            "Description": "Searh kmers exhaustively"
+        },
+        {
+            "Parameter": "-ef",
+            "Description": "Print additional features"
+        },
+        {
+            "Parameter": "-vcf",
+            "Description": "Make vcf file, 2 to apply FT"
+        },
+        {
+            "Parameter": "-sam",
+            "Description": "Output sam to stdout, 4 to only output mapped reads, 2096 for aligned"
+        },
+        {
+            "Parameter": "-nc",
+            "Description": "No consensus file"
+        },
+        {
+            "Parameter": "-nf",
+            "Description": "No frag file"
+        },
+        {
+            "Parameter": "-deCon",
+            "Description": "Remove contamination"
+        },
+        {
+            "Parameter": "-dense",
+            "Description": "Do not allow insertions in assembly"
+        },
+        {
+            "Parameter": "-sasm",
+            "Description": "Skip assembly"
+        },
+        {
+            "Parameter": "-ref_fsa",
+            "Description": "Consensus sequnce will have \"n\" instead of gaps"
+        },
+        {
+            "Parameter": "-matrix",
+            "Description": "Print assembly matrix"
+        },
+        {
+            "Parameter": "-a",
+            "Description": "Print all best mappings"
+        },
+        {
+            "Parameter": "-mp",
+            "Description": "Minimum phred score"
+        },
+        {
+            "Parameter": "-5p",
+            "Description": "Cut a constant number of nucleotides from the 5 prime."
+        },
+        {
+            "Parameter": "-Sparse",
+            "Description": "Only count kmers"
+        },
+        {
+            "Parameter": "-Mt1",
+            "Description": "Map only to \"num\" template."
+        },
+        {
+            "Parameter": "-ID",
+            "Description": "Minimum ID"
+        },
+        {
+            "Parameter": "-ss",
+            "Description": "Sparse sorting (q,c,d)"
+        },
+        {
+            "Parameter": "-pm",
+            "Description": "Pairing method (p,u,f)"
+        },
+        {
+            "Parameter": "-fpm",
+            "Description": "Fine Pairing method (p,u,f)"
+        },
+        {
+            "Parameter": "-apm",
+            "Description": "Sets both pm and fpm"
+        },
+        {
+            "Parameter": "-shm",
+            "Description": "Use shared DB made by kma_shm"
+        },
+        {
+            "Parameter": "-mmap",
+            "Description": "Memory map *.comp.by"
+        },
+        {
+            "Parameter": "-tmp",
+            "Description": "Set directory for temporary files."
+        },
+        {
+            "Parameter": "-1t1",
+            "Description": "Force end to end mapping"
+        },
+        {
+            "Parameter": "-ck",
+            "Description": "Count kmers instead of pseudo alignment"
+        },
+        {
+            "Parameter": "-ca",
+            "Description": "Make circular alignments"
+        },
+        {
+            "Parameter": "-boot",
+            "Description": "Bootstrap sequence"
+        },
+        {
+            "Parameter": "-bc",
+            "Description": "Base calls should be significantly overrepresented."
+        },
+        {
+            "Parameter": "-bc90",
+            "Description": "Base calls should be both significantly overrepresented, and have 90% agreement."
+        },
+        {
+            "Parameter": "-bcNano",
+            "Description": "Call bases at suspicious deletions, made for nanopore."
+        },
+        {
+            "Parameter": "-bcd",
+            "Description": "Minimum depth at base"
+        },
+        {
+            "Parameter": "-bcg",
+            "Description": "Maintain insignificant gaps"
+        },
+        {
+            "Parameter": "-and",
+            "Description": "Both mrs and p_value thresholds has to reached to in order to report a template hit."
+        },
+        {
+            "Parameter": "-mq",
+            "Description": "Minimum mapping quality"
+        },
+        {
+            "Parameter": "-mrs",
+            "Description": "Minimum alignment score, normalized to alignment length"
+        },
+        {
+            "Parameter": "-reward",
+            "Description": "Score for match"
+        },
+        {
+            "Parameter": "-penalty",
+            "Description": "Penalty for mismatch"
+        },
+        {
+            "Parameter": "-gapopen",
+            "Description": "Penalty for gap opening"
+        },
+        {
+            "Parameter": "-gapextend",
+            "Description": "Penalty for gap extension"
+        },
+        {
+            "Parameter": "-per",
+            "Description": "Reward for pairing reads"
+        },
+        {
+            "Parameter": "-Npenalty",
+            "Description": "Penalty matching N"
+        },
+        {
+            "Parameter": "-transition",
+            "Description": "Penalty for transition"
+        },
+        {
+            "Parameter": "-transversion",
+            "Description": "Penalty for transversion"
+        },
+        {
+            "Parameter": "-cge",
+            "Description": "Set CGE penalties and rewards"
+        },
+        {
+            "Parameter": "-t",
+            "Description": "Number of threads"
+        },
+        {
+            "Parameter": "-c",
+            "Description": "Citation"
+        },
+        {
+            "Parameter": "-v",
+            "Description": "Version"
+        },
+        {
+            "Parameter": "-h",
+            "Description": "Shows this help message"
+        }
+    ]
+}

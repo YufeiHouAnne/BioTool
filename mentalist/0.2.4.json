@@ -1,0 +1,44 @@
+{
+    "Command": [
+        {
+            "Parameter": "call",
+            "Description": "MLST caller, given a sample and a k-mer database."
+        },
+        {
+            "Parameter": "build_db",
+            "Description": "Build a MLST k-mer database, given a list of FASTA files."
+        },
+        {
+            "Parameter": "db_info",
+            "Description": "Extract information from an existing MentaLiST k-mer database"
+        },
+        {
+            "Parameter": "list_pubmlst",
+            "Description": "List all available MLST schemes from www.pubmlst.org."
+        },
+        {
+            "Parameter": "download_pubmlst",
+            "Description": "Dowload a MLST scheme from pubmlst and build a MLST k-mer database."
+        },
+        {
+            "Parameter": "list_cgmlst",
+            "Description": "List all available cgMLST schemes from www.cgmlst.org."
+        },
+        {
+            "Parameter": "download_cgmlst",
+            "Description": "Dowload a MLST scheme from cgmlst.org and build a MLST k-mer database."
+        },
+        {
+            "Parameter": "download_enterobase",
+            "Description": "Dowload a MLST scheme from Enterobase (enterobase.warwick.ac.uk) and build a MLST k-mer database."
+        },
+        {
+            "Parameter": "-v, --version",
+            "Description": "show version information and exit"
+        },
+        {
+            "Parameter": "-h, --help",
+            "Description": "show this help message and exit"
+        }
+    ]
+}

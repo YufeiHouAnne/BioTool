@@ -1,0 +1,68 @@
+{
+    "Command": [
+        {
+            "Parameter": "-i, --query <file>",
+            "Description": "(required) input fasta database query file"
+        },
+        {
+            "Parameter": "-j, --target <file>",
+            "Description": "(required) input fasta database target file"
+        },
+        {
+            "Parameter": "-g, --gap-open <int>",
+            "Description": "default: 10 gap opening penalty, must be given as a positive integer"
+        },
+        {
+            "Parameter": "-e, --gap-extend <int>",
+            "Description": "default: 1 gap extension penalty, must be given as a positive integer and must be less or equal to gap opening penalty"
+        },
+        {
+            "Parameter": "-m, --matrix <string>",
+            "Description": "default: BLOSUM_62 similarity matrix, can be one of the following: BLOSUM_45 BLOSUM_50 BLOSUM_62 BLOSUM_80 BLOSUM_90 PAM_30 PAM_70 PAM_250"
+        },
+        {
+            "Parameter": "-o, --out <string>",
+            "Description": "default: stdout output file for the alignment"
+        },
+        {
+            "Parameter": "-f, --outfmt <string>",
+            "Description": "default: bm9 out format for the output file, must be one of the following: bm0      - blast m0 output format bm8      - blast m8 tabular output format bm9      - blast m9 commented tabular output format"
+        },
+        {
+            "Parameter": "-v, --evalue <float>",
+            "Description": "default: 10.0 evalue threshold, alignments with higher evalue are filtered, must be given as a positive float"
+        },
+        {
+            "Parameter": "-a, --max-aligns <int>",
+            "Description": "default: 10 maximum number of alignments to be outputted"
+        },
+        {
+            "Parameter": "-A, --algorithm <string>",
+            "Description": "default: SW algorithm used for alignment, must be one of the following: SW - Smith-Waterman local alignment NW - Needleman-Wunsch global alignment HW - semiglobal alignment OV - overlap alignment"
+        },
+        {
+            "Parameter": "-k, --kmer-length <int>",
+            "Description": "default: 3 length of kmers used for database search possible values: 3, 4, 5"
+        },
+        {
+            "Parameter": "-c, --max-candidates <int>",
+            "Description": "default: 30000 number of target sequences (per query sequence) passed to the alignment part"
+        },
+        {
+            "Parameter": "-T, --threshold <int>",
+            "Description": "default: 13 minimum score for two kmers to trigger a hit if 0 given, only exact matching kmers are checked"
+        },
+        {
+            "Parameter": "-t, --threads <int>",
+            "Description": "default: hardware concurrency / 2 number of threads used in thread pool"
+        },
+        {
+            "Parameter": "--version",
+            "Description": "prints the version number"
+        },
+        {
+            "Parameter": "-h, --help",
+            "Description": "prints out the help"
+        }
+    ]
+}

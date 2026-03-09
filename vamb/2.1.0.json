@@ -1,0 +1,120 @@
+{
+    "Command": [
+        {
+            "Parameter": "-h, --help",
+            "Description": "print help and exit"
+        },
+        {
+            "Parameter": "--outdir",
+            "Description": "output directory to create"
+        },
+        {
+            "Parameter": "--fasta",
+            "Description": "path to fasta file"
+        },
+        {
+            "Parameter": "--tnfs",
+            "Description": "path to .npz of TNF"
+        },
+        {
+            "Parameter": "--names",
+            "Description": "path to .npz of names of sequences"
+        },
+        {
+            "Parameter": "--lengths",
+            "Description": "path to .npz of seq lengths"
+        },
+        {
+            "Parameter": "--bamfiles",
+            "Description": "paths to (multiple) BAM files"
+        },
+        {
+            "Parameter": "--rpkm",
+            "Description": "path to .npz of RPKM"
+        },
+        {
+            "Parameter": "--jgi",
+            "Description": "path to output of jgi_summarize_bam_contig_depths"
+        },
+        {
+            "Parameter": "-m",
+            "Description": "ignore contigs shorter than this [100]"
+        },
+        {
+            "Parameter": "-s",
+            "Description": "ignore reads with alignment score below this [None]"
+        },
+        {
+            "Parameter": "-z",
+            "Description": "ignore reads with nucleotide identity below this [None]"
+        },
+        {
+            "Parameter": "-p",
+            "Description": "number of subprocesses to spawn [min(8, nbamfiles)]"
+        },
+        {
+            "Parameter": "--norefcheck",
+            "Description": "skip reference name hashing check [False]"
+        },
+        {
+            "Parameter": "-n",
+            "Description": "hidden neurons [Auto]"
+        },
+        {
+            "Parameter": "-l",
+            "Description": "latent neurons [32]"
+        },
+        {
+            "Parameter": "-a",
+            "Description": "alpha, weight of TNF versus depth loss [Auto]"
+        },
+        {
+            "Parameter": "-b",
+            "Description": "beta, capacity to learn [200.0]"
+        },
+        {
+            "Parameter": "-d",
+            "Description": "dropout [Auto]"
+        },
+        {
+            "Parameter": "--cuda",
+            "Description": "use GPU to train & cluster [False]"
+        },
+        {
+            "Parameter": "-e",
+            "Description": "epochs [500]"
+        },
+        {
+            "Parameter": "-t",
+            "Description": "starting batch size [64]"
+        },
+        {
+            "Parameter": "-q",
+            "Description": "double batch size at epochs [25 75 150 300]"
+        },
+        {
+            "Parameter": "-r",
+            "Description": "learning rate [0.001]"
+        },
+        {
+            "Parameter": "-w",
+            "Description": "size of window to count successes [200]"
+        },
+        {
+            "Parameter": "-u",
+            "Description": "minimum success in window [20]"
+        },
+        {
+            "Parameter": "-i",
+            "Description": "minimum cluster size [1]"
+        },
+        {
+            "Parameter": "-c",
+            "Description": "stop after c clusters [None = infinite]"
+        },
+        {
+            "Parameter": "-o",
+            "Description": "binsplit separator [None = no split]"
+        }
+    ]
+}

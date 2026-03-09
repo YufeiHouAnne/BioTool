@@ -1,0 +1,12 @@
+{
+    "Command": [
+        {
+            "Parameter": "quasiindex",
+            "Description": "builds a quasi-mapping index on the reference"
+        },
+        {
+            "Parameter": "quasimap",
+            "Description": "maps reads to a quasi-mapping index"
+        }
+    ]
+}

@@ -1,0 +1,32 @@
+{
+    "Command": [
+        {
+            "Parameter": "trim",
+            "Description": "Trim reads in aligned BAM file"
+        },
+        {
+            "Parameter": "variants",
+            "Description": "Call variants from aligned BAM file"
+        },
+        {
+            "Parameter": "filtervariants",
+            "Description": "Filter variants across replicates"
+        },
+        {
+            "Parameter": "consensus",
+            "Description": "Call consensus from aligned BAM file"
+        },
+        {
+            "Parameter": "getmasked",
+            "Description": "Detect primer mismatches and get primer indices for the amplicon to be masked"
+        },
+        {
+            "Parameter": "removereads",
+            "Description": "Remove reads from trimmed BAM file"
+        },
+        {
+            "Parameter": "version",
+            "Description": "Show version information"
+        }
+    ]
+}

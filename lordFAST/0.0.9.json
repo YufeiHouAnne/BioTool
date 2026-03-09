@@ -1,0 +1,36 @@
+{
+    "Command": [
+        {
+            "Parameter": "--index",
+            "Description": "Path to the reference genome file in FASTA format which is supposed to be indexed. [required]"
+        },
+        {
+            "Parameter": "--search",
+            "Description": "Path to the reference genome file in FASTA format. [required]"
+        },
+        {
+            "Parameter": "--minAnchorLen",
+            "Description": "Minimum required length of anchors to be considered. [14]"
+        },
+        {
+            "Parameter": "--out",
+            "Description": "Write output to _STR file rather than standard output. [stdout]"
+        },
+        {
+            "Parameter": "--maxRefHit",
+            "Description": "Ignore anchoring positions with more than _INT reference hits. [1000]"
+        },
+        {
+            "Parameter": "--threads",
+            "Description": "The number of cores for mapping the sequences. Pass 0 to use all the available cores in the system. [1]"
+        },
+        {
+            "Parameter": "--help",
+            "Description": "Prints this help file."
+        },
+        {
+            "Parameter": "--version",
+            "Description": "Prints the version of software."
+        }
+    ]
+}

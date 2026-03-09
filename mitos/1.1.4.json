@@ -1,0 +1,112 @@
+{
+    "Command": [
+        {
+            "Parameter": "-h",
+            "Description": "show this help message and exit"
+        },
+        {
+            "Parameter": "--help",
+            "Description": "show this help message and exit"
+        },
+        {
+            "Parameter": "-i",
+            "Description": "the input file"
+        },
+        {
+            "Parameter": "--input",
+            "Description": "the input file"
+        },
+        {
+            "Parameter": "--fasta",
+            "Description": "input fasta sequence"
+        },
+        {
+            "Parameter": "-c",
+            "Description": "the genetic code"
+        },
+        {
+            "Parameter": "--code",
+            "Description": "the genetic code"
+        },
+        {
+            "Parameter": "-o",
+            "Description": "the directory where the output is written (default: current working dir)"
+        },
+        {
+            "Parameter": "--outdir",
+            "Description": "the directory where the output is written (default: current working dir)"
+        },
+        {
+            "Parameter": "-r",
+            "Description": "the directory where the reference data is found"
+        },
+        {
+            "Parameter": "--refdir",
+            "Description": "the directory where the reference data is found"
+        },
+        {
+            "Parameter": "--noprot",
+            "Description": "skip protein prediction"
+        },
+        {
+            "Parameter": "--notrna",
+            "Description": "skip tRNA prediction"
+        },
+        {
+            "Parameter": "--norrna",
+            "Description": "skip rRNA prediction"
+        },
+        {
+            "Parameter": "--cr",
+            "Description": "predict CR based on blastn"
+        },
+        {
+            "Parameter": "--finovl",
+            "Description": "final overlap <= NRNT nucleotides"
+        },
+        {
+            "Parameter": "--evalue",
+            "Description": "discard BLAST hits with -1*log(e-value)<EVL (EVL < 1 has no effect)"
+        },
+        {
+            "Parameter": "--cutoff",
+            "Description": "discard positions with quality <PERCENT% below max"
+        },
+        {
+            "Parameter": "--maxovl",
+            "Description": "allow overlap up to a fraction of FRACTION"
+        },
+        {
+            "Parameter": "--clipfac",
+            "Description": "overlapping features of the same name differing by at most a factor of FACTOR are clipped"
+        },
+        {
+            "Parameter": "--fragovl",
+            "Description": "allow query range overlaps up for FRACTION for fragments"
+        },
+        {
+            "Parameter": "--fragfac",
+            "Description": "allow fragments to differ in score by at most a factor FACTOR"
+        },
+        {
+            "Parameter": "--ststrange",
+            "Description": "search the perimeter of start and stop positions by NRAA aminocids for better values"
+        },
+        {
+            "Parameter": "--zip",
+            "Description": "create zip"
+        },
+        {
+            "Parameter": "--debug",
+            "Description": "print debug output"
+        },
+        {
+            "Parameter": "--json",
+            "Description": "a JSON file with parameters. then outdir is the only other argument needed."
+        },
+        {
+            "Parameter": "--version",
+            "Description": "show program's version number and exit"
+        }
+    ]
+}

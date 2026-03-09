@@ -1,0 +1,40 @@
+{
+    "Command": [
+        {
+            "Parameter": "--fofn",
+            "Description": "File of filenames to process"
+        },
+        {
+            "Parameter": "--help",
+            "Description": "Show this help"
+        },
+        {
+            "Parameter": "--kmer",
+            "Description": "k-mer length [25]"
+        },
+        {
+            "Parameter": "--minfreq",
+            "Description": "Min k-mer frequency (FASTQ only) [3]"
+        },
+        {
+            "Parameter": "--out",
+            "Description": "Output matrix file"
+        },
+        {
+            "Parameter": "--ram",
+            "Description": "RAM in gigabytes to use [4]"
+        },
+        {
+            "Parameter": "--tempdir",
+            "Description": "Fast working directory [auto]"
+        },
+        {
+            "Parameter": "--threads",
+            "Description": "Threads to use [1]"
+        },
+        {
+            "Parameter": "--version",
+            "Description": "Print version and exit"
+        }
+    ]
+}

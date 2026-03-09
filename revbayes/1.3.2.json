@@ -1,0 +1,36 @@
+{
+    "Command": [
+        {
+            "Parameter": "-h, --help",
+            "Description": "Print this help message and exit"
+        },
+        {
+            "Parameter": "-v, --version",
+            "Description": "Show version and exit"
+        },
+        {
+            "Parameter": "-j, --jupyter",
+            "Description": "Run in jupyter mode"
+        },
+        {
+            "Parameter": "-q, --quiet",
+            "Description": "Hide startup message (if no file or -e expr)"
+        },
+        {
+            "Parameter": "-i, --interactive",
+            "Description": "Force interactive (with file or -e expr)"
+        },
+        {
+            "Parameter": "-c, --continue",
+            "Description": "Continue after error (with file or -e expr)"
+        },
+        {
+            "Parameter": "-s, --seed UINT",
+            "Description": "Random seed (unsigned integer)"
+        },
+        {
+            "Parameter": "-o, --setOption TEXT ...",
+            "Description": "Set an option key=value (See ?setOption for the list of available keys and their associated values)"
+        }
+    ]
+}

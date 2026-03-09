@@ -1,0 +1,12 @@
+{
+    "Command": [
+        {
+            "Parameter": "--config <config file>",
+            "Description": "provide options in a config file"
+        },
+        {
+            "Parameter": "-h, --help",
+            "Description": "show this help message and exit"
+        }
+    ]
+}

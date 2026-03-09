@@ -1,0 +1,180 @@
+{
+    "Command": [
+        {
+            "Parameter": "command",
+            "Description": "Command to execute. Valid commands include: ------------------------------------------- create:-\tInitialise database. build:-\t\tStart building database. print:-\t\tPrint current database parameters. run:-\t\tRun reads against database. add:-\t\tAdd sequence to the database. remove:-\tRemove sequence from database (only impacts future db builds). set:-\t\tSet database build parameters. to_taxonomy:-\t\tConvert results to taxonomic setting. phylotree:-\t\tDraw results on phylotree. draw_tree:-\t\tDraw the reference tree. download_taxonomy:-\t\tDownload taxonomic information for reference seqeunces. cutoff:-\t\tApply cutoff to some set of already processed classifications. THIS WILL OVERWRITE OLD RESULTS! mashtree:-\tCreate mashtree from current sequences and add to database. quickrun:-\tInitialise, set parameters and start building db (assumes \t\t\tsequences all lie in the same folder). make_reads:-\tUniformly sample reads of length l from some input sequence. \t\tThis is for testing purposes only, and is not a replacement \t\tfor actual read generating software."
+        },
+        {
+            "Parameter": "-h",
+            "Description": "show this help message and exit"
+        },
+        {
+            "Parameter": "--help",
+            "Description": "show this help message and exit"
+        },
+        {
+            "Parameter": "--version",
+            "Description": "show program's version number and exit"
+        },
+        {
+            "Parameter": "-db",
+            "Description": "Name of database."
+        },
+        {
+            "Parameter": "--db_name",
+            "Description": "Name of database."
+        },
+        {
+            "Parameter": "-k",
+            "Description": "Length of mer used for analysis."
+        },
+        {
+            "Parameter": "--kmer",
+            "Description": "Length of mer used for analysis."
+        },
+        {
+            "Parameter": "-n",
+            "Description": "Number of CPUs to use for processing."
+        },
+        {
+            "Parameter": "--n-processes",
+            "Description": "Number of CPUs to use for processing."
+        },
+        {
+            "Parameter": "-s",
+            "Description": "Sketch size for mash."
+        },
+        {
+            "Parameter": "--sketch",
+            "Description": "Sketch size for mash."
+        },
+        {
+            "Parameter": "-p",
+            "Description": "URL of Newick file containing phylogeny."
+        },
+        {
+            "Parameter": "--phylogeny",
+            "Description": "URL of Newick file containing phylogeny."
+        },
+        {
+            "Parameter": "-d",
+            "Description": "File URL, context depending on command supplied."
+        },
+        {
+            "Parameter": "--directory",
+            "Description": "File URL, context depending on command supplied."
+        },
+        {
+            "Parameter": "-l",
+            "Description": "Length of simulated reads."
+        },
+        {
+            "Parameter": "--length",
+            "Description": "Length of simulated reads."
+        },
+        {
+            "Parameter": "-o",
+            "Description": "Where to save classification results."
+        },
+        {
+            "Parameter": "--out",
+            "Description": "Where to save classification results."
+        },
+        {
+            "Parameter": "-y",
+            "Description": "Number of genomes to pile at a time (or inf)."
+        },
+        {
+            "Parameter": "--pile",
+            "Description": "Number of genomes to pile at a time (or inf)."
+        },
+        {
+            "Parameter": "-e",
+            "Description": "Generate error in reads (error ~ reads with errors / reads)."
+        },
+        {
+            "Parameter": "--error-rate",
+            "Description": "Generate error in reads (error ~ reads with errors / reads)."
+        },
+        {
+            "Parameter": "-t",
+            "Description": "Location of truth dataset."
+        },
+        {
+            "Parameter": "--truth",
+            "Description": "Location of truth dataset."
+        },
+        {
+            "Parameter": "--plot",
+            "Description": "Plot timing data of database build."
+        },
+        {
+            "Parameter": "--first",
+            "Description": "Add first n genomes in folder."
+        },
+        {
+            "Parameter": "--cutoff",
+            "Description": "Ignore organisms with less than `cutoff` reads in results."
+        },
+        {
+            "Parameter": "--cpm",
+            "Description": "Counts/million cutoff for read-count to be non-negligible."
+        },
+        {
+            "Parameter": "--taxonomy",
+            "Description": "Convert phylogenetic results to taxonomic results."
+        },
+        {
+            "Parameter": "--phyla",
+            "Description": "Colour phylotree results by phyla."
+        },
+        {
+            "Parameter": "--rank",
+            "Description": "Rank at which to sort results."
+        },
+        {
+            "Parameter": "--keep-zeros",
+            "Description": "Keep nodes of output where no reads have been assigned."
+        },
+        {
+            "Parameter": "--ignore-names",
+            "Description": ""
+        },
+        {
+            "Parameter": "--group",
+            "Description": "Space-separated list of sample files to be treated as a single group in phylotree."
+        },
+        {
+            "Parameter": "--colour-list",
+            "Description": "List of colours to use when plotting groups in phylotree."
+        },
+        {
+            "Parameter": "--sourmash",
+            "Description": "Use sourmash for distance estimation."
+        },
+        {
+            "Parameter": "--rapidnj",
+            "Description": "Use RapidNJ for Neighbour-Joining algorithm."
+        },
+        {
+            "Parameter": "--quicktree",
+            "Description": "Use QuickTree for Neighbour-Joining algorithm."
+        },
+        {
+            "Parameter": "--paired",
+            "Description": "Treat reads as paired-end."
+        },
+        {
+            "Parameter": "--alpha",
+            "Description": "Percentage requirement for classification subtrees (see Tutorials 1 & 2)."
+        },
+        {
+            "Parameter": "--log-scores",
+            "Description": "Log transformation to opacity scores on phylotree (think uneven distributions)."
+        },
+        {
+            "Parameter": "--itol",
+            "Description": "Output plotting data in ITOL format."
+        }
+    ]
+}

@@ -1,0 +1,188 @@
+{
+    "Command": [
+        {
+            "Parameter": "-h",
+            "Description": "show this help message and exit"
+        },
+        {
+            "Parameter": "--help",
+            "Description": "show this help message and exit"
+        },
+        {
+            "Parameter": "-c",
+            "Description": "Classification confidence threshold (default: 0.8)"
+        },
+        {
+            "Parameter": "--conf",
+            "Description": "Classification confidence threshold (default: 0.8)"
+        },
+        {
+            "Parameter": "-n",
+            "Description": "directory to for output files (default: 1)"
+        },
+        {
+            "Parameter": "--num_threads",
+            "Description": "directory to for output files (default: 1)"
+        },
+        {
+            "Parameter": "-m",
+            "Description": "Maximum number of BLAST hits to use, for use with -b option (default: 10)"
+        },
+        {
+            "Parameter": "--mhits",
+            "Description": "Maximum number of BLAST hits to use, for use with -b option (default: 10)"
+        },
+        {
+            "Parameter": "-e",
+            "Description": "Maximum expect value of BLAST hits to use, for use with -b option (default: 1.0)"
+        },
+        {
+            "Parameter": "--evalue",
+            "Description": "Maximum expect value of BLAST hits to use, for use with -b option (default: 1.0)"
+        },
+        {
+            "Parameter": "-p",
+            "Description": "Minimum proportion identity of BLAST hits to use, for use with -b option (default: 0.0)"
+        },
+        {
+            "Parameter": "--p_iden",
+            "Description": "Minimum proportion identity of BLAST hits to use, for use with -b option (default: 0.0)"
+        },
+        {
+            "Parameter": "-d",
+            "Description": "Database to train classifiers, in FASTA format (default: )"
+        },
+        {
+            "Parameter": "--db",
+            "Description": "Database to train classifiers, in FASTA format (default: )"
+        },
+        {
+            "Parameter": "-f",
+            "Description": "Path to which training files will be written (default: ./training_files)"
+        },
+        {
+            "Parameter": "--trainfile",
+            "Description": "Path to which training files will be written (default: ./training_files)"
+        },
+        {
+            "Parameter": "-i",
+            "Description": "Input file in FASTA format containing sequence records to classify (default: otus.fasta)"
+        },
+        {
+            "Parameter": "--input",
+            "Description": "Input file in FASTA format containing sequence records to classify (default: otus.fasta)"
+        },
+        {
+            "Parameter": "-o",
+            "Description": "Output directory for classifications (default: ./outputs)"
+        },
+        {
+            "Parameter": "--output",
+            "Description": "Output directory for classifications (default: ./outputs)"
+        },
+        {
+            "Parameter": "-x",
+            "Description": "Directory for taxonomy assignments (default: ./taxonomy_assignments)"
+        },
+        {
+            "Parameter": "--tax",
+            "Description": "Directory for taxonomy assignments (default: ./taxonomy_assignments)"
+        },
+        {
+            "Parameter": "-t",
+            "Description": "Complete training if specified (default: False)"
+        },
+        {
+            "Parameter": "--train",
+            "Description": "Complete training if specified (default: False)"
+        },
+        {
+            "Parameter": "-b",
+            "Description": "Use BLAST instead of UTAX if specified (default: False)"
+        },
+        {
+            "Parameter": "--blast",
+            "Description": "Use BLAST instead of UTAX if specified (default: False)"
+        },
+        {
+            "Parameter": "--select_by_keyword",
+            "Description": "Takes a keyword argument and --input FASTA file to produce a filtered database with headers containing the keyword with name --output (default: False)"
+        },
+        {
+            "Parameter": "--msu_hpcc",
+            "Description": "If specified, use executable paths on Michigan State University HPCC. Overrides other path arguments (default: False)"
+        },
+        {
+            "Parameter": "-s",
+            "Description": "If specified, use conservative consensus rule (2 False = False winner) (default: False)"
+        },
+        {
+            "Parameter": "--conservative",
+            "Description": "If specified, use conservative consensus rule (2 False = False winner) (default: False)"
+        },
+        {
+            "Parameter": "--make_plot",
+            "Description": "If specified, run R script to make plot of classified taxa (default: False)"
+        },
+        {
+            "Parameter": "--check",
+            "Description": "If specified, runs checks but stops before training or classifying (default: False)"
+        },
+        {
+            "Parameter": "--mem",
+            "Description": "Memory available to use for RDP, in MB. 32000MB recommended for UNITE, 128000MB for SILVA (default: 32000)"
+        },
+        {
+            "Parameter": "--sintax_path",
+            "Description": "Path to USEARCH/VSEARCH executable for SINTAX classification (default: False)"
+        },
+        {
+            "Parameter": "--utax_path",
+            "Description": "Path to USEARCH executable for UTAX classification (default: False)"
+        },
+        {
+            "Parameter": "--rdp_path",
+            "Description": "Path to RDP classifier.jar file (default: False)"
+        },
+        {
+            "Parameter": "--constax_path",
+            "Description": "Path to CONSTAX scripts (default: False)"
+        },
+        {
+            "Parameter": "--pathfile",
+            "Description": "File with paths to SINTAX, UTAX, RDP, and CONSTAX executables (default: pathfile.txt)"
+        },
+        {
+            "Parameter": "--isolates",
+            "Description": "FASTA formatted file of isolates to use BLAST against (default: False)"
+        },
+        {
+            "Parameter": "--isolates_query_coverage",
+            "Description": "Threshold of sequence query coverage to report isolate matches (default: 75)"
+        },
+        {
+            "Parameter": "--isolates_percent_identity",
+            "Description": "Threshold of aligned sequence percent identity to report isolate matches (default: 1)"
+        },
+        {
+            "Parameter": "--high_level_db",
+            "Description": "FASTA database file of representative sequences for assignment of high level taxonomy (default: False)"
+        },
+        {
+            "Parameter": "--high_level_query_coverage",
+            "Description": "Threshold of sequence query coverage to report high-level taxonomy matches (default: 75)"
+        },
+        {
+            "Parameter": "--high_level_percent_identity",
+            "Description": "Threshold of aligned sequence percent identity to report high-level taxonomy matches (default: 1)"
+        },
+        {
+            "Parameter": "-v",
+            "Description": "Display version and exit (default: False)"
+        },
+        {
+            "Parameter": "--version",
+            "Description": "Display version and exit (default: False)"
+        }
+    ]
+}

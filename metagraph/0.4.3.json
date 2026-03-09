@@ -1,0 +1,56 @@
+{
+    "Command": [
+        {
+            "Parameter": "build",
+            "Description": "construct a graph object from input sequence files in fast[a|q] formats into a given graph"
+        },
+        {
+            "Parameter": "clean",
+            "Description": "clean an existing graph and extract sequences from it in fast[a|q] formats"
+        },
+        {
+            "Parameter": "transform",
+            "Description": "given a graph, transform it to other formats"
+        },
+        {
+            "Parameter": "align",
+            "Description": "align sequences provided in fast[a|q] files to graph"
+        },
+        {
+            "Parameter": "annotate",
+            "Description": "given a graph and a fast[a|q] file, annotate the respective kmers"
+        },
+        {
+            "Parameter": "relax_brwt",
+            "Description": "optimize the tree structure in brwt annotator"
+        },
+        {
+            "Parameter": "transform_anno",
+            "Description": "change representation of the graph annotation"
+        },
+        {
+            "Parameter": "assemble",
+            "Description": "given a graph, extract sequences from it"
+        },
+        {
+            "Parameter": "query",
+            "Description": "annotate sequences from fast[a|q] files"
+        },
+        {
+            "Parameter": "server_query",
+            "Description": "annotate received sequences and send annotations back"
+        },
+        {
+            "Parameter": "stats",
+            "Description": "print graph statistics for given graph(s) or annotation"
+        },
+        {
+            "Parameter": "--advanced",
+            "Description": "show other advanced and legacy options [off]"
+        },
+        {
+            "Parameter": "--version",
+            "Description": "print version"
+        }
+    ]
+}

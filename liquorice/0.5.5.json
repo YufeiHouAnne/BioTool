@@ -1,0 +1,108 @@
+{
+    "Command": [
+        {
+            "Parameter": "-h",
+            "Description": "show this help message and exit"
+        },
+        {
+            "Parameter": "--help",
+            "Description": "show this help message and exit"
+        },
+        {
+            "Parameter": "--bamfile",
+            "Description": ".bam file containing the mapped reads of the sample. Used to infer coverage, fragment size, and read length. (default: None)"
+        },
+        {
+            "Parameter": "--refgenome_fasta",
+            "Description": "Path to a .fa file of the reference genome. Must have a .fa.fai index in the same directory. (default: None)"
+        },
+        {
+            "Parameter": "--mappability_bigwig",
+            "Description": "Path to a bigWig file that contains (forward) mappability values for every base in the reference genome. Can be calculated with gem-mappability for the appropriate read length. (default: None)"
+        },
+        {
+            "Parameter": "--bedpathlist",
+            "Description": "List of paths to BED files, one for each region-set of interest. If unspecified, only the biasmodel will be trained (if indicated by the --bedpath_biasmodel, --detect_exisiting_biasmodel, and --use_this_biasmodel settings). (default: [])"
+        },
+        {
+            "Parameter": "--bedpath_biasmodel",
+            "Description": ".bed file containing regions that are used for generating the bias model for the sample. E.g. random regions should work well. Incompatible with use_provided_biasmodel. If '10k_random' is specified, a set of 10k random regions for hg38 shipped with the package is used for training unless an existing biasmodel can be used. If not specified / None (default), and if --use_this_biasmodel is also not specified, train a seperate biasmodel for each region-set that is specified in --bedpathlist, using the flanking regions (+- extend_to) for each region in the set. (default: None)"
+        },
+        {
+            "Parameter": "--binsize",
+            "Description": "Bin size is important for the resolution of the output plots & data, and for the bias model itself. Smaller bin sizes give higher resolution, but take longer to calculate and may result in more noise (default: 500)"
+        },
+        {
+            "Parameter": "--extend_to",
+            "Description": "Size of the flanking region, in bp. Must be devidable by --binsize and must be a multiple of 2. The regions will be extended by this value in both directions. The most upstream bin starts <extend_to> bp upstream of the core region start, and the most downstream bin ends <extend_to> bp downstream of the core region end. If --all_bins_same_size is set, insteadthe outmost bins will have their center at <center of the region>+-<extend_to>. (default: 20000)"
+        },
+        {
+            "Parameter": "--blacklist",
+            "Description": "Exclude regions if they overlap with the regions in this .bed file (after extension by --extend_to). Default: None. Set to 'hg38' to use the Boyle lab's hg38-blacklist.v2 that is shipped with LIQUORICE. (default: None)"
+        },
+        {
+            "Parameter": "--cna_seg_file",
+            "Description": "If specified, use this .seg file to correct the coverage by the values specified in this file prior to model training or bias correction. Use this if you want to normalize out the effects of copy number aberrations (CNAs) on the coverage. File must be tab-separated, with column names as first line. The second,third,and fourth column must be chromosome, start, and end of the segment, and the last column must be the log2-ratio of observed / expected read depth. This file can be generated e.g. by running ichorCNA on the sample first. (default: None)"
+        },
+        {
+            "Parameter": "--detect_existing_biasmodel",
+            "Description": "Check if a bias-model has already been built and saved under ./<samplename>/biasmodel/trained_biasmodel.joblib. If so, use it, otherwise build one using --on a new biasmodel, overwriting files with the same name. (default: False)"
+        },
+        {
+            "Parameter": "--use_this_biasmodel",
+            "Description": "Use this bias model instead of training a model. IMPORTANT: This model has to come from the same sample/patient as the current one, otherwise the bias correction makes no sense. (default: None)"
+        },
+        {
+            "Parameter": "--extend_to_biasmodel",
+            "Description": "Ignored unless --bedpath_biasmodel is set. Size of the flanking region, in bp, to be used for the bias-model. Must be devidable by --binsize and must be a multiple of 2. The regions will be extended by this value in both directions. Outmost bins will have their center at <center of the region>+-<extend_to>. Default 0: Only place a single bin at the center of each provided region to speed up the training process. (default: 0)"
+        },
+        {
+            "Parameter": "--no_chr_prefix",
+            "Description": "Specify this if the reference genome your .bam files are aligned to uses a chromosome naming scheme such as \"1,2,3,..,X,Y\" instead of \"chr1,chr2,chr3,..,chrX,chrY\", which is the default. Note that if your chromosomes are not named like the default, you must not use the \"10k_random\" setting for --bedpath_biasmodel or the \"hg38\" setting for --blacklist. Also, all other input files (refgenome_fasta, mappability_bigwig, bedpathlist, and cna_seg_file must follow the same notation. (default: False)"
+        },
+        {
+            "Parameter": "--use_this_roi_biasfactortable",
+            "Description": "If set, use the specified biasfactor table and only train/apply the biasmodel, skipping the calculation of coverage and bias factors. (default: None)"
+        },
+        {
+            "Parameter": "--speed_mode",
+            "Description": "Only perform GC correction, don't correct using mappability or di/trinucleotides. Setting this flag makes LIQUORICE considerably faster, but may lead to less accurate results. Currently respected only if --bedpath_biasmodel is not specified. (default: False)"
+        },
+        {
+            "Parameter": "--all_bins_same_size",
+            "Description": "If set, use always the same bin size (for both the core region provided with --bedpath_list and the flanking regions defined by --extend_to), instead of splitting the core region into bins with sizes corresponding to 10,15,25,15,and 10% of the core region's length. (default: False)"
+        },
+        {
+            "Parameter": "--dont_crossvalidate_if_train_on_rois",
+            "Description": "Unless set, if --train_on_rois is specified, train two seperate bias models, each on half of the dataset, and use the trainedmodel to predict the other half. (default: False)"
+        },
+        {
+            "Parameter": "--n_cpus",
+            "Description": "Number of processors to be used whereever multiprocessing/multithreading is used. (default: 1)"
+        },
+        {
+            "Parameter": "--tmpdir",
+            "Description": "Use this directory as a temporary directory. Default None: search environment variables $TMPDIR,$TEMP,$TMP, and paths /tmp,/var/tmp and /usr/tmp, as well as the current working directory (in this order) until a suitable directory is found. (default: None)"
+        },
+        {
+            "Parameter": "--samplename",
+            "Description": "Name of the sample that is being processed. This will be used for output plots and the names of directories. Default None: Infer from --bamfile by removing .bam extension (default: None)"
+        },
+        {
+            "Parameter": "--quiet",
+            "Description": "If set, the log level is set to \"warning\", making LIQUORICE less chatty. (default: False)"
+        },
+        {
+            "Parameter": "--save_training_table",
+            "Description": "If set, save the training DataFrame of the bias model under ./<samplename>/biasmodel/training_table.csv (or ./<samplename>/<region-set name>/training_table.csv if --bedpath_biasmodel is not specified) (default: False)"
+        },
+        {
+            "Parameter": "--save_biasfactor_table",
+            "Description": "If set, for each region-set, save a table of bin coordinates, bin number, coverage, corrected coverage and biasfactor values per bin under ./<samplename>/<region-set name>/coverage_and_biasfactors_per_bin.csv. (Filesize can get quite large) (default: False)"
+        },
+        {
+            "Parameter": "--save_corrected_coverage_table",
+            "Description": "If set, for each region-set, save a table of bin coordinates, bin number, coverage, and corrected coverage per bin under ./<samplename>/<region-set name>/coverage_per_bin.csv (default: False)"
+        }
+    ]
+}

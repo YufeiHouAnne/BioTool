@@ -1,0 +1,48 @@
+{
+    "Command": [
+        {
+            "Parameter": "-b",
+            "Description": "Do not use BLAST search to locate anchors"
+        },
+        {
+            "Parameter": "-c <number>",
+            "Description": "The maximum number of candidates in each sequence. Default 40. No bigger than 100."
+        },
+        {
+            "Parameter": "-m <number>",
+            "Description": "The minimum length of candidates. Default 30"
+        },
+        {
+            "Parameter": "-M <number>",
+            "Description": "The maximum length of candidates. Default 100"
+        },
+        {
+            "Parameter": "-f <number>",
+            "Description": "The fraction of the sequences expected to contain the motif. Default 0.80"
+        },
+        {
+            "Parameter": "-s1 <number>",
+            "Description": "The max number of output single stem-loop motifs"
+        },
+        {
+            "Parameter": "-s2 <number>",
+            "Description": "The max number of output double stem-loop motifs"
+        },
+        {
+            "Parameter": "-combine",
+            "Description": "Combine the output motifs. Default False"
+        },
+        {
+            "Parameter": "-hmm",
+            "Description": "Apply HMM filter for speed up. Default false."
+        },
+        {
+            "Parameter": "-anchor [FASTA|BLAST|NONE]",
+            "Description": "Methods to compute the anchors"
+        },
+        {
+            "Parameter": "-h",
+            "Description": "Show this list"
+        }
+    ]
+}

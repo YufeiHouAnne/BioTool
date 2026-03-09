@@ -1,0 +1,96 @@
+{
+    "Command": [
+        {
+            "Parameter": "bases",
+            "Description": "count bases in FASTA/FASTQ files"
+        },
+        {
+            "Parameter": "check",
+            "Description": "check FASTQ file for errors"
+        },
+        {
+            "Parameter": "count [cnt]",
+            "Description": "count FASTA/FASTQ reads, pair-end aware"
+        },
+        {
+            "Parameter": "deinterleave [dei]",
+            "Description": "deinterleave FASTQ"
+        },
+        {
+            "Parameter": "derep [der]",
+            "Description": "feature-rich dereplication of FASTA/FASTQ files"
+        },
+        {
+            "Parameter": "interleave [ilv]",
+            "Description": "interleave FASTQ pair ends"
+        },
+        {
+            "Parameter": "lanes [mrl]",
+            "Description": "merge Illumina lanes"
+        },
+        {
+            "Parameter": "list [lst]",
+            "Description": "print sequences from a list of names"
+        },
+        {
+            "Parameter": "metadata [met]",
+            "Description": "print a table of FASTQ reads (mapping files)"
+        },
+        {
+            "Parameter": "rotate [rot]",
+            "Description": "rotate a sequence with a new start position"
+        },
+        {
+            "Parameter": "sort [srt]",
+            "Description": "sort sequences by size (uniques)"
+        },
+        {
+            "Parameter": "stats [st]",
+            "Description": "statistics on sequence lengths"
+        },
+        {
+            "Parameter": "tofasta",
+            "Description": "convert multiple formats to FASTA"
+        },
+        {
+            "Parameter": "cat",
+            "Description": "concatenate FASTA/FASTQ files"
+        },
+        {
+            "Parameter": "grep",
+            "Description": "select sequences with patterns"
+        },
+        {
+            "Parameter": "head",
+            "Description": "print first sequences"
+        },
+        {
+            "Parameter": "rc",
+            "Description": "reverse complement strings or files"
+        },
+        {
+            "Parameter": "tab",
+            "Description": "tabulate reads to TSV (and viceversa)"
+        },
+        {
+            "Parameter": "tail",
+            "Description": "view last sequences"
+        },
+        {
+            "Parameter": "view",
+            "Description": "view sequences with colored quality and oligo matches"
+        },
+        {
+            "Parameter": "version",
+            "Description": "print the version"
+        },
+        {
+            "Parameter": "cite",
+            "Description": "print the paper"
+        },
+        {
+            "Parameter": "--help",
+            "Description": "print its usage"
+        }
+    ]
+}

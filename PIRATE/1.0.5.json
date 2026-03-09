@@ -1,0 +1,80 @@
+{
+    "Command": [
+        {
+            "Parameter": "-i|--input",
+            "Description": "input directory containing gffs [mandatory]"
+        },
+        {
+            "Parameter": "-o|--output",
+            "Description": "output directory in which to create PIRATE folder [default: input_dir/PIRATE]"
+        },
+        {
+            "Parameter": "-s|--steps",
+            "Description": "% identity thresholds to use for pangenome construction [default: 50,60,70,80,90,95,98]"
+        },
+        {
+            "Parameter": "-f|--features",
+            "Description": "choose features to use for pangenome construction. Multiple may be entered, seperated by a comma [default: CDS]"
+        },
+        {
+            "Parameter": "-n|--nucl",
+            "Description": "CDS are not translated to AA sequence [default: off]"
+        },
+        {
+            "Parameter": "--pan-opt",
+            "Description": "additional arguments to pass to pangenome_contruction"
+        },
+        {
+            "Parameter": "--pan-off",
+            "Description": "don't run pangenome tool [assumes PIRATE has been previously run and resulting files are present in output folder]"
+        },
+        {
+            "Parameter": "--min-len",
+            "Description": "minimum length for feature extraction [default: 120]"
+        },
+        {
+            "Parameter": "--para-off",
+            "Description": "switch off paralog identification [default: on]"
+        },
+        {
+            "Parameter": "--para-args",
+            "Description": "options to pass to paralog splitting algorithm [default: none]"
+        },
+        {
+            "Parameter": "--classify-off",
+            "Description": "do not classify paralogs, assumes this has been run previously [default: on]"
+        },
+        {
+            "Parameter": "-a|--align",
+            "Description": "align all genes and produce core/pangenome alignments [default: off]"
+        },
+        {
+            "Parameter": "-r|--rplots",
+            "Description": "plot summaries using R [requires dependencies]"
+        },
+        {
+            "Parameter": "-t|--threads",
+            "Description": "number of threads/cores used by PIRATE [default: 2]"
+        },
+        {
+            "Parameter": "-q|--quiet",
+            "Description": "switch off verbose"
+        },
+        {
+            "Parameter": "-z",
+            "Description": "retain intermediate files [0 = none, 1 = retain pangenome files (default - re-run using --pan-off), 2 = all]"
+        },
+        {
+            "Parameter": "-c|--check",
+            "Description": "check installation and run on example files"
+        },
+        {
+            "Parameter": "--check-n",
+            "Description": "check installation and run on example files using --nucl"
+        },
+        {
+            "Parameter": "-h|--help",
+            "Description": "usage information"
+        }
+    ]
+}

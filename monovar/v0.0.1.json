@@ -1,0 +1,8 @@
+{
+    "Command": [
+        {
+            "Parameter": "-f",
+            "Description": "Reference genome file."
+        }
+    ]
+}

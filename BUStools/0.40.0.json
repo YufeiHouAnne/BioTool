@@ -1,0 +1,56 @@
+{
+    "Command": [
+        {
+            "Parameter": "sort",
+            "Description": "Sort a BUS file by barcodes and UMIs"
+        },
+        {
+            "Parameter": "correct",
+            "Description": "Error correct a BUS file"
+        },
+        {
+            "Parameter": "count",
+            "Description": "Generate count matrices from a BUS file"
+        },
+        {
+            "Parameter": "inspect",
+            "Description": "Produce a report summarizing a BUS file"
+        },
+        {
+            "Parameter": "whitelist",
+            "Description": "Generate a whitelist from a BUS file"
+        },
+        {
+            "Parameter": "project",
+            "Description": "Project a BUS file to gene sets"
+        },
+        {
+            "Parameter": "capture",
+            "Description": "Capture records from a BUS file"
+        },
+        {
+            "Parameter": "merge",
+            "Description": "Merge bus files from same experiment"
+        },
+        {
+            "Parameter": "text",
+            "Description": "Convert a binary BUS file to a tab-delimited text file"
+        },
+        {
+            "Parameter": "extract",
+            "Description": "Extract FASTQ reads correspnding to reads in BUS file"
+        },
+        {
+            "Parameter": "linker",
+            "Description": "Remove section of barcodes in BUS files"
+        },
+        {
+            "Parameter": "version",
+            "Description": "Prints version number"
+        },
+        {
+            "Parameter": "cite",
+            "Description": "Prints citation information"
+        }
+    ]
+}

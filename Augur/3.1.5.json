@@ -1,0 +1,88 @@
+{
+    "Command": [
+        {
+            "Parameter": "parse",
+            "Description": "Parse delimited fields from FASTA sequence names into a TSV and FASTA file."
+        },
+        {
+            "Parameter": "filter",
+            "Description": "Filter and subsample a sequence set."
+        },
+        {
+            "Parameter": "mask",
+            "Description": "Mask specified sites from a VCF file."
+        },
+        {
+            "Parameter": "align",
+            "Description": "Align multiple sequences from FASTA or VCF."
+        },
+        {
+            "Parameter": "tree",
+            "Description": "Build a tree using a variety of methods."
+        },
+        {
+            "Parameter": "refine",
+            "Description": "Refine an initial tree using sequence metadata."
+        },
+        {
+            "Parameter": "ancestral",
+            "Description": "Infer ancestral sequences based on a tree."
+        },
+        {
+            "Parameter": "translate",
+            "Description": "Translate gene regions from nucleotides to amino acids."
+        },
+        {
+            "Parameter": "reconstruct-sequences",
+            "Description": "Reconstruct alignments from mutations inferred on the tree"
+        },
+        {
+            "Parameter": "clades",
+            "Description": "Assign clades to nodes in a tree based on amino-acid or nucleotide signatures."
+        },
+        {
+            "Parameter": "traits",
+            "Description": "Infer ancestral traits based on a tree."
+        },
+        {
+            "Parameter": "sequence-traits",
+            "Description": "Annotate sequences based on amino-acid or nucleotide signatures."
+        },
+        {
+            "Parameter": "lbi",
+            "Description": "Calculate LBI for a given tree and one or more sets of parameters."
+        },
+        {
+            "Parameter": "distance",
+            "Description": "Calculate the distance between amino acid sequences across entire genes or at a predefined subset of sites."
+        },
+        {
+            "Parameter": "titers",
+            "Description": "Annotate a tree with actual and inferred titer measurements."
+        },
+        {
+            "Parameter": "frequencies",
+            "Description": "infer frequencies of mutations or clades"
+        },
+        {
+            "Parameter": "export",
+            "Description": "Export JSON files suitable for visualization with auspice."
+        },
+        {
+            "Parameter": "validate",
+            "Description": "Validate a set of JSON files intended for visualization in auspice."
+        },
+        {
+            "Parameter": "version",
+            "Description": "Print the version of augur."
+        },
+        {
+            "Parameter": "-h",
+            "Description": "show this help message and exit"
+        },
+        {
+            "Parameter": "--help",
+            "Description": "show this help message and exit"
+        }
+    ]
+}

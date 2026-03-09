@@ -1,0 +1,84 @@
+{
+    "Command": [
+        {
+            "Parameter": "-h --help",
+            "Description": "Show this screen."
+        },
+        {
+            "Parameter": "--version",
+            "Description": "Show version."
+        },
+        {
+            "Parameter": "-v, --verbose",
+            "Description": "Increase verbosity"
+        },
+        {
+            "Parameter": "-q, --quiet",
+            "Description": "Suppress all console output"
+        },
+        {
+            "Parameter": "-d, --debug",
+            "Description": "Increase verbosity and prefix output with Unix timestamps."
+        },
+        {
+            "Parameter": "-i, --interactive",
+            "Description": "Load dataset into iPython for interactive fun."
+        },
+        {
+            "Parameter": "-n --name=name",
+            "Description": "Set a name for this dataset. [default: meta.runID]"
+        },
+        {
+            "Parameter": "--all",
+            "Description": "Parse and print (or dump) everything"
+        },
+        {
+            "Parameter": "--meta",
+            "Description": "Print flowcell_layout and read_config"
+        },
+        {
+            "Parameter": "--tile",
+            "Description": "Parse tile metrics"
+        },
+        {
+            "Parameter": "--quality",
+            "Description": "Parse quality metrics"
+        },
+        {
+            "Parameter": "--index",
+            "Description": "Parse index metrics"
+        },
+        {
+            "Parameter": "--error",
+            "Description": "Parse error metrics"
+        },
+        {
+            "Parameter": "--corint",
+            "Description": "Parse corrected intensity metrics"
+        },
+        {
+            "Parameter": "--extraction",
+            "Description": "Parse extraction metrics"
+        },
+        {
+            "Parameter": "--control",
+            "Description": "Parse control metrics"
+        },
+        {
+            "Parameter": "--csv",
+            "Description": "Output raw data from parser as CSV"
+        },
+        {
+            "Parameter": "--json",
+            "Description": "Output raw data from parser as JSON"
+        },
+        {
+            "Parameter": "-o, --outpath=<outpath>",
+            "Description": "Output parser results to directory"
+        },
+        {
+            "Parameter": "-t, --timestamp",
+            "Description": "Generate filename(s) containing Unix timestamps (format: timestamp.metric.format)"
+        }
+    ]
+}

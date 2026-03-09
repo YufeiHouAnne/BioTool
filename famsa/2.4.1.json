@@ -1,0 +1,76 @@
+{
+    "Command": [
+        {
+            "Parameter": "input_file",
+            "Description": "input files in FASTA format; action depends on the number of input files: * one input - multiple sequence alignment (input gaps, if present, are removed prior the alignment), * two inputs - profile-profile aligment (input gaps are preserved). First input can be replaced with STDIN string to read from standard input."
+        },
+        {
+            "Parameter": "input_file_2",
+            "Description": "input files in FASTA format; action depends on the number of input files: * one input - multiple sequence alignment (input gaps, if present, are removed prior the alignment), * two inputs - profile-profile aligment (input gaps are preserved). First input can be replaced with STDIN string to read from standard input."
+        },
+        {
+            "Parameter": "output_file",
+            "Description": "output file (pass STDOUT when writing to standard output); available outputs: * alignment in FASTA format, * guide tree in Newick format (-gt_export option specified), * distance matrix in CSV format (-dist_export option specified),"
+        },
+        {
+            "Parameter": "-help",
+            "Description": "print this message"
+        },
+        {
+            "Parameter": "-t <value>",
+            "Description": "no. of threads, NOTE: exceeding number of physical (not logical) cores decreases performance, 0 indicates half of all the logical cores (default: 0)"
+        },
+        {
+            "Parameter": "-v",
+            "Description": "verbose mode, show timing information (default: disabled)"
+        },
+        {
+            "Parameter": "-gt <sl | upgma | nj | import <file>>",
+            "Description": "guide tree method (default: sl): * sl - single linkage * upgma - UPGMA * nj - neighbour joining * import <file> - imported from a Newick file"
+        },
+        {
+            "Parameter": "-medoidtree",
+            "Description": "use MedoidTree heuristic for speeding up tree construction (default: disabled)"
+        },
+        {
+            "Parameter": "-medoid_threshold <n_seqs>",
+            "Description": "if specified, medoid trees are used only for sets with <n_seqs> or more"
+        },
+        {
+            "Parameter": "-gt_export",
+            "Description": "export a guide tree to output file in Newick format"
+        },
+        {
+            "Parameter": "-dist_export",
+            "Description": "export a distance matrix to output file in CSV format"
+        },
+        {
+            "Parameter": "-square_matrix",
+            "Description": "generate a square distance matrix instead of a default triangle"
+        },
+        {
+            "Parameter": "-pid",
+            "Description": "generate pairwise identity (the number of matching residues divided by the shorter sequence length) instead of distance"
+        },
+        {
+            "Parameter": "-keep-duplicates",
+            "Description": "keep duplicated sequences during alignment (default: disabled - duplicates are removed prior and restored after the alignment)."
+        },
+        {
+            "Parameter": "-gz",
+            "Description": "enable gzipped output (default: disabled)"
+        },
+        {
+            "Parameter": "-gz-lev <value>",
+            "Description": "gzip compression level [0-9] (default: 7)"
+        },
+        {
+            "Parameter": "-remove-rare-columns <value>",
+            "Description": "remove columns with less than <rare_column_threshold> fraction of non-gap characters"
+        },
+        {
+            "Parameter": "-refine_mode <on | off | auto>",
+            "Description": "refinement mode (default: auto - the refinement is enabled for sets <= 1000 seq.)"
+        }
+    ]
+}

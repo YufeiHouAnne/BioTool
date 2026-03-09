@@ -1,0 +1,40 @@
+{
+    "Command": [
+        {
+            "Parameter": "<blank>",
+            "Description": "Launch the Bandage GUI"
+        },
+        {
+            "Parameter": "load",
+            "Description": "Launch the Bandage GUI and load a graph file"
+        },
+        {
+            "Parameter": "info",
+            "Description": "Display information about a graph"
+        },
+        {
+            "Parameter": "image",
+            "Description": "Generate an image file of a graph"
+        },
+        {
+            "Parameter": "querypaths",
+            "Description": "Output graph paths for BLAST queries"
+        },
+        {
+            "Parameter": "reduce",
+            "Description": "Save a subgraph of a larger graph"
+        },
+        {
+            "Parameter": "--help",
+            "Description": "View this help message"
+        },
+        {
+            "Parameter": "--helpall",
+            "Description": "View all command line settings"
+        },
+        {
+            "Parameter": "--version",
+            "Description": "View Bandage version number"
+        }
+    ]
+}

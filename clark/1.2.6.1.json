@@ -1,0 +1,80 @@
+{
+    "Command": [
+        {
+            "Parameter": "-k <kmerSize>",
+            "Description": "k-mer length: integer, >= 2 and <= 32 (for CLARK only). The default value is 31."
+        },
+        {
+            "Parameter": "-t <minFreqTarget>",
+            "Description": "minimum of k-mer frequency in targets (for CLARK only): integer, >=0."
+        },
+        {
+            "Parameter": "-o <minFreqtObject>",
+            "Description": "minimum of k-mer frequency in objects (for CLARK only): integer, >=0."
+        },
+        {
+            "Parameter": "-T <fileTargets>",
+            "Description": "filename of the targets definition: text."
+        },
+        {
+            "Parameter": "-D <directoryDB/>",
+            "Description": "directory name for the database (to load/save database files): text."
+        },
+        {
+            "Parameter": "-O <fileObjects>",
+            "Description": "filename of objects (or list of objects): text."
+        },
+        {
+            "Parameter": "-P <file1> <file2>",
+            "Description": "filenames of paired-end reads: texts."
+        },
+        {
+            "Parameter": "-R <fileResults>",
+            "Description": "filename to store results (or corresponding list of results file): text."
+        },
+        {
+            "Parameter": "-m <mode>",
+            "Description": "mode of execution: 0 (full), 1 (default), 2 (express) and 3 (spectrum). For CLARK-S, the full and default mode are the same."
+        },
+        {
+            "Parameter": "-n <numberofthreads>",
+            "Description": "number of threads: integer >= 1."
+        },
+        {
+            "Parameter": "--long",
+            "Description": "to indicate that the objects files contains very long/large sequences (e.g., long contigs from genome assembly, long sequencing reads from Nanopore or Pacbio, etc.) and allocate more memory accordingly. This option is only for running the full mode or running CLARK-S, in the case of sequences up to 50 Mbp."
+        },
+        {
+            "Parameter": "--tsk",
+            "Description": "to request a detailed creation of the database (target specific k-mers files). This option is no more supported."
+        },
+        {
+            "Parameter": "--ldm",
+            "Description": "to request the loading of the database by memory mapped-file (in multithreaded mode, multiple parallel threads are requested)."
+        },
+        {
+            "Parameter": "--kso",
+            "Description": "to request a preliminary k-spectrum analysis of each object (for mode 3 only)."
+        },
+        {
+            "Parameter": "--extended",
+            "Description": "to request an extended output of the full mode (for CLARK only)."
+        },
+        {
+            "Parameter": "-g <iteration>",
+            "Description": "gap or number of non-overlapping k-mers to pass for the database creation (for CLARK-l only). The default value is 4."
+        },
+        {
+            "Parameter": "-s <factor>",
+            "Description": "sampling factor value in the default mode (for CLARK/CLARK-S only)."
+        },
+        {
+            "Parameter": "--help",
+            "Description": "to print help/options."
+        },
+        {
+            "Parameter": "--version",
+            "Description": "to print the version info."
+        }
+    ]
+}

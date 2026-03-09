@@ -1,0 +1,68 @@
+{
+    "Command": [
+        {
+            "Parameter": "-h",
+            "Description": "show this help message and exit"
+        },
+        {
+            "Parameter": "-v",
+            "Description": "Print version and exit."
+        },
+        {
+            "Parameter": "-m METHYLATION [METHYLATION ...]",
+            "Description": "nanopolish methylation calls or frequency output"
+        },
+        {
+            "Parameter": "--methylation METHYLATION [METHYLATION ...]",
+            "Description": "nanopolish methylation calls or frequency output"
+        },
+        {
+            "Parameter": "-n NAMES [NAMES ...]",
+            "Description": "names of datasets in --methylation"
+        },
+        {
+            "Parameter": "--names NAMES [NAMES ...]",
+            "Description": "names of datasets in --methylation"
+        },
+        {
+            "Parameter": "-w WINDOW",
+            "Description": "window (region) to which the visualisation has to be restricted"
+        },
+        {
+            "Parameter": "--window WINDOW",
+            "Description": "window (region) to which the visualisation has to be restricted"
+        },
+        {
+            "Parameter": "-g GTF",
+            "Description": "add annotation based on a gtf file matching to your reference genome"
+        },
+        {
+            "Parameter": "--gtf GTF",
+            "Description": "add annotation based on a gtf file matching to your reference genome"
+        },
+        {
+            "Parameter": "-b BED",
+            "Description": "add annotation based on a bed file matching to your reference genome"
+        },
+        {
+            "Parameter": "--bed BED",
+            "Description": "add annotation based on a bed file matching to your reference genome"
+        },
+        {
+            "Parameter": "--simplify",
+            "Description": "simplify annotation track to show genes rather than transcripts"
+        },
+        {
+            "Parameter": "--split",
+            "Description": "split, rather than overlay the methylation tracks"
+        },
+        {
+            "Parameter": "--smooth SMOOTH",
+            "Description": "When plotting frequencies points are averaged using a rolling window"
+        },
+        {
+            "Parameter": "--example",
+            "Description": "Show example command and exit."
+        }
+    ]
+}

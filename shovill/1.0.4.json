@@ -1,0 +1,96 @@
+{
+    "Command": [
+        {
+            "Parameter": "--help",
+            "Description": "This help"
+        },
+        {
+            "Parameter": "--version",
+            "Description": "Print version and exit"
+        },
+        {
+            "Parameter": "--check",
+            "Description": "Check dependencies are installed"
+        },
+        {
+            "Parameter": "--R1",
+            "Description": "Read 1 FASTQ (default: '')"
+        },
+        {
+            "Parameter": "--R2",
+            "Description": "Read 2 FASTQ (default: '')"
+        },
+        {
+            "Parameter": "--depth",
+            "Description": "Sub-sample --R1/--R2 to this depth. Disable with --depth 0 (default: 100)"
+        },
+        {
+            "Parameter": "--gsize",
+            "Description": "Estimated genome size eg. 3.2M <blank=AUTODETECT> (default: '')"
+        },
+        {
+            "Parameter": "--outdir",
+            "Description": "Output folder (default: '')"
+        },
+        {
+            "Parameter": "--force",
+            "Description": "Force overwite of existing output folder (default: OFF)"
+        },
+        {
+            "Parameter": "--minlen",
+            "Description": "Minimum contig length <0=AUTO> (default: 0)"
+        },
+        {
+            "Parameter": "--mincov",
+            "Description": "Minimum contig coverage <0=AUTO> (default: 2)"
+        },
+        {
+            "Parameter": "--namefmt",
+            "Description": "Format of contig FASTA IDs in 'printf' style (default: 'contig%05d')"
+        },
+        {
+            "Parameter": "--keepfiles",
+            "Description": "Keep intermediate files (default: OFF)"
+        },
+        {
+            "Parameter": "--tmpdir",
+            "Description": "Fast temporary directory (default: '')"
+        },
+        {
+            "Parameter": "--cpus",
+            "Description": "Number of CPUs to use (0=ALL) (default: 16)"
+        },
+        {
+            "Parameter": "--ram",
+            "Description": "Try to keep RAM usage below this many GB (default: 32)"
+        },
+        {
+            "Parameter": "--assembler",
+            "Description": "Assembler: spades megahit skesa velvet (default: 'spades')"
+        },
+        {
+            "Parameter": "--opts",
+            "Description": "Extra assembler options in quotes eg. spades: \"--untrusted-contigs locus.fna\" ... (default: '')"
+        },
+        {
+            "Parameter": "--kmers",
+            "Description": "K-mers to use <blank=AUTO> (default: '')"
+        },
+        {
+            "Parameter": "--trim",
+            "Description": "Enable adaptor trimming (default: OFF)"
+        },
+        {
+            "Parameter": "--noreadcorr",
+            "Description": "Disable read error correction (default: OFF)"
+        },
+        {
+            "Parameter": "--nostitch",
+            "Description": "Disable read stitching (default: OFF)"
+        },
+        {
+            "Parameter": "--nocorr",
+            "Description": "Disable post-assembly correction (default: OFF)"
+        }
+    ]
+}

@@ -1,0 +1,36 @@
+{
+    "Command": [
+        {
+            "Parameter": "--config KEY=VALUE [KEY2=VALUE]...",
+            "Description": "Pass a parameter to the snakemake pipeline, where the following keys are available, defaults are stated as standard. (Longer explanation in paranthesis).\n      - input_genomes=\"*.fna *.fa *.fasta *.fas\" (Path to input genomes. As the default value indicates, all fasta type files in the present directory will be analyzed.)\n      - fofn=\"fofn.txt\" (Deactivated by default. When set to a path it overrides key input_genomes.)\n      - output_directory=\"results_comparem2\" (All results are written here.)\n      - annotator=\"prokka\" (Choice of annotation tool. Alternatively \"bakta\".)\n      There are also a series of parameters inside specific tools that can be tweaked directly from the command line interface. Please consult the individual documentation of the relevant tool for more info. Examples of possible values are given in parenthesis:\n        - mlst_scheme=\"automatic\"\n        - prokka_rfam=true (true or false)\n        - prokka_compliant=true (true or false)\n        - treecluster_threshold=0.045 (interpreted as float)\n        - iqtree_bootstraps=100 (interpreted as int)"
+        },
+        {
+            "Parameter": "--until RULE [RULE2]...",
+            "Description": "Select to run up until and including a specific rule in the rule graph. Available rules:\nabricate annotate antismash assembly_stats bakta busco checkm2 copy dbcan eggnog fasttree gapseq gapseq_find gtdbtk interproscan iqtree kegg_pathway mashtree mlst prokka sequence_lengths snp_dists treecluster antismash_download bakta_download busco_download checkm2_download dbcan_download eggnog_download gtdb_download panaroo\n    There are also a number of pseudo rules, effectively \"shortcuts\" to a list of rules.\n      - downloads   (Run rules that download and setup up necessary databases.)\n      - fast        (Only rules that complete within a few seconds. Useful for testing.)\n      - isolate     (Only rules that are relevant for genomes of isolate origin.)\n      - meta        (Only rules that are relevant for genomes \"MAGs\" of metagenomic origin.)\n      - report      (Re-renders the report.)"
+        },
+        {
+            "Parameter": "--forcerun RULE [RULE2]...",
+            "Description": "Force rerunning of one or more rules that already have been completed. This is generally necessary when changing running parameters in the config (see \"--config\" above)."
+        },
+        {
+            "Parameter": "--dry-run",
+            "Description": "Run a \"dry run\": Shows what will run without doing it."
+        },
+        {
+            "Parameter": "--version",
+            "Description": "Show current version."
+        },
+        {
+            "Parameter": "-v",
+            "Description": "Show current version."
+        },
+        {
+            "Parameter": "--help",
+            "Description": "Show this help and exit."
+        },
+        {
+            "Parameter": "-h",
+            "Description": "Show this help and exit."
+        }
+    ]
+}

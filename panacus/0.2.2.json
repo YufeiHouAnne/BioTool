@@ -1,0 +1,36 @@
+{
+    "Command": [
+        {
+            "Parameter": "histgrowth",
+            "Description": "Run in default mode, i.e., run hist and growth successively and output the results of the latter"
+        },
+        {
+            "Parameter": "hist",
+            "Description": "Calculate coverage histogram from GFA file"
+        },
+        {
+            "Parameter": "growth",
+            "Description": "Construct growth table from coverage histogram"
+        },
+        {
+            "Parameter": "ordered-histgrowth",
+            "Description": "Compute growth table for order specified in grouping file (or, if non specified, the order of paths in the GFA file)"
+        },
+        {
+            "Parameter": "table",
+            "Description": "Compute coverage table for count type"
+        },
+        {
+            "Parameter": "help",
+            "Description": "Print this message or the help of the given subcommand(s)"
+        },
+        {
+            "Parameter": "-h, --help",
+            "Description": "Print help"
+        },
+        {
+            "Parameter": "-V, --version",
+            "Description": "Print version"
+        }
+    ]
+}

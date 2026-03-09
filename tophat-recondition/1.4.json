@@ -1,0 +1,36 @@
+{
+    "Command": [
+        {
+            "Parameter": "tophat_result_dir",
+            "Description": "directory containing TopHat mapped and unmapped read files."
+        },
+        {
+            "Parameter": "-h, --help",
+            "Description": "show this help message and exit"
+        },
+        {
+            "Parameter": "-l, --logfile LOGFILE",
+            "Description": "log file (optional, (default: result_dir/tophat-recondition.log)"
+        },
+        {
+            "Parameter": "-m, --mapped-file MAPPED_FILE",
+            "Description": "Name of the file containing mapped reads (default: accepted_hits.bam)"
+        },
+        {
+            "Parameter": "-q, --quiet",
+            "Description": "quiet mode, no console output"
+        },
+        {
+            "Parameter": "-r, --result_dir RESULT_DIR",
+            "Description": "directory to write unmapped_fixup.bam to (default: tophat_output_dir)"
+        },
+        {
+            "Parameter": "-u, --unmapped-file UNMAPPED_FILE",
+            "Description": "Name of the file containing unmapped reads (default: unmapped.bam)"
+        },
+        {
+            "Parameter": "-v, --version",
+            "Description": "show program's version number and exit"
+        }
+    ]
+}

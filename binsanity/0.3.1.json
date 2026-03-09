@@ -1,0 +1,56 @@
+{
+    "Command": [
+        {
+            "Parameter": "-h, --help",
+            "Description": "show this help message and exit"
+        },
+        {
+            "Parameter": "-c INPUTCOVFILE",
+            "Description": "Specify a Coverage File"
+        },
+        {
+            "Parameter": "-f INPUTCONTIGFILES",
+            "Description": "Specify directory containing your contigs"
+        },
+        {
+            "Parameter": "-p PREFERENCE",
+            "Description": "Specify a preference (default is -3)\n                           Note: decreasing the preference leads to more lumping,\n                           increasing will lead to more splitting. If your range\n                           of coverages are low you will want to decrease the preference,\n                           if you have 10 or less replicates increasing the preference could\n                           benefit you."
+        },
+        {
+            "Parameter": "-m MAXITER",
+            "Description": "Specify a max number of iterations [default is 2000]"
+        },
+        {
+            "Parameter": "-v CONVITER",
+            "Description": "Specify the convergence iteration number (default is 200)\n                           e.g Number of iterations with no change in the number\n                           of estimated clusters that stops the convergence."
+        },
+        {
+            "Parameter": "-d DAMP",
+            "Description": "Specify a damping factor between 0.5 and 1, default is 0.9"
+        },
+        {
+            "Parameter": "-l FASTAFILE",
+            "Description": "Specify the fasta file containing contigs you want to cluster"
+        },
+        {
+            "Parameter": "-x CONTIGSIZE",
+            "Description": "Specify the contig size cut-off [Default 1000 bp]"
+        },
+        {
+            "Parameter": "-o OUTPUTDIR",
+            "Description": "Give a name to the directory BinSanity results will be output in\n                           [Default is 'BINSANITY-RESULTS']"
+        },
+        {
+            "Parameter": "--outPrefix OUTNAME",
+            "Description": "Sepcify what prefix you want appended to final Bins {optional}"
+        },
+        {
+            "Parameter": "--log LOGFILE",
+            "Description": "specify a name for the log file [Default is 'binsanity-logfile.txt']"
+        },
+        {
+            "Parameter": "--version",
+            "Description": "show program's version number and exit"
+        }
+    ]
+}

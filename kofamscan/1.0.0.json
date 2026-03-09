@@ -1,0 +1,52 @@
+{
+    "Command": [
+        {
+            "Parameter": "<query>",
+            "Description": "FASTA formatted query sequence file"
+        },
+        {
+            "Parameter": "-o <file>",
+            "Description": "File to output the result  [stdout]"
+        },
+        {
+            "Parameter": "-p, --profile <path>",
+            "Description": "Profile HMM database"
+        },
+        {
+            "Parameter": "-k, --ko-list <file>",
+            "Description": "KO information file"
+        },
+        {
+            "Parameter": "--cpu <num>",
+            "Description": "Number of CPU to use  [1]"
+        },
+        {
+            "Parameter": "-c <file>",
+            "Description": "Config file"
+        },
+        {
+            "Parameter": "--tmp-dir <dir>",
+            "Description": "Temporary directory  [./tmp]"
+        },
+        {
+            "Parameter": "-f, --format <format>",
+            "Description": "Format of the output [detail]\ndetail:          Detail for each hits (including hits below threshold)\nmapper:          KEGG Mapper compatible format\nmapper-one-line: Similar to mapper, but all hit KOs are listed in one line"
+        },
+        {
+            "Parameter": "--[no-]report-unannotated",
+            "Description": "Sequence name will be shown even if no KOs are assigned\nDefault is true when format=mapper or mapper-all,\nfalse when format=detail"
+        },
+        {
+            "Parameter": "--create-alignment",
+            "Description": "Create domain annotation files for each sequence\nThey will be located in the tmp directory\nIncompatible with -r"
+        },
+        {
+            "Parameter": "-r, --reannotate",
+            "Description": "Skip hmmsearch\nIncompatible with --create-alignment"
+        },
+        {
+            "Parameter": "-h, --help",
+            "Description": "Show this message and exit"
+        }
+    ]
+}

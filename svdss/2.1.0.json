@@ -1,0 +1,60 @@
+{
+    "Command": [
+        {
+            "Parameter": "-w",
+            "Description": "output directory (default: .)"
+        },
+        {
+            "Parameter": "-i",
+            "Description": "use this FMD index/store it here (default: build FMD index and store to <reference.fa.fmd>)"
+        },
+        {
+            "Parameter": "-q",
+            "Description": "mapping quality (default: 20)"
+        },
+        {
+            "Parameter": "-p",
+            "Description": "accuracy percentile (default: 0.98)"
+        },
+        {
+            "Parameter": "-s",
+            "Description": "minimum support for calling (default: 2)"
+        },
+        {
+            "Parameter": "-l",
+            "Description": "minimum length for SV (default: 50)"
+        },
+        {
+            "Parameter": "-t",
+            "Description": "do not consider haplotagging information (default: consider it)"
+        },
+        {
+            "Parameter": "-@",
+            "Description": "number of threads (default: 4)"
+        },
+        {
+            "Parameter": "-x",
+            "Description": "path to SVDSS binary (default: SVDSS)"
+        },
+        {
+            "Parameter": "-k",
+            "Description": "path to kanpig binary (default: kanpig)"
+        },
+        {
+            "Parameter": "-v",
+            "Description": "print version"
+        },
+        {
+            "Parameter": "-h",
+            "Description": "print this help and exit"
+        },
+        {
+            "Parameter": "<reference.fa>",
+            "Description": "reference file in FASTA format"
+        },
+        {
+            "Parameter": "<alignments.bam>",
+            "Description": "alignments in BAM format"
+        }
+    ]
+}

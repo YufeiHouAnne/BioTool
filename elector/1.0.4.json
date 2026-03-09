@@ -1,0 +1,68 @@
+{
+    "Command": [
+        {
+            "Parameter": "-h",
+            "Description": "show this help message and exit"
+        },
+        {
+            "Parameter": "--help",
+            "Description": "show this help message and exit"
+        },
+        {
+            "Parameter": "-threads",
+            "Description": "Number of threads"
+        },
+        {
+            "Parameter": "-corrected",
+            "Description": "Fasta file with corrected reads (each read sequence on one line)"
+        },
+        {
+            "Parameter": "-split",
+            "Description": "Corrected reads are split"
+        },
+        {
+            "Parameter": "-uncorrected",
+            "Description": "Prefix of the reads simulation files"
+        },
+        {
+            "Parameter": "-perfect",
+            "Description": "Fasta file with reference read sequences (each read sequence on one line)"
+        },
+        {
+            "Parameter": "-reference",
+            "Description": "Fasta file with reference genome sequences (each sequence on one line)"
+        },
+        {
+            "Parameter": "-simulator",
+            "Description": "Tool used for the simulation of the long reads (either nanosim, simlord, or real). Value real should be used if assessing real data."
+        },
+        {
+            "Parameter": "-corrector",
+            "Description": "Corrector used (lowercase, in this list: canu, colormap, consent, daccord, ectools, flas, fmlrc, halc, hercules, hg-color, jabba, lsc, lordec, lorma, mecat, nas, nanocorr, pbdagcon, proovread). If no corrector name is provided, make sure the read's headers are correctly formatted (i.e. they correspond to those of uncorrected and reference files)"
+        },
+        {
+            "Parameter": "-dazzDb",
+            "Description": "Reads database used for the correction, if the reads were corrected with Daccord or PBDagCon"
+        },
+        {
+            "Parameter": "-output",
+            "Description": "Name for output directory"
+        },
+        {
+            "Parameter": "-remap",
+            "Description": "Perform remapping of the corrected reads to the reference"
+        },
+        {
+            "Parameter": "-assemble",
+            "Description": "Perform assembly of the corrected reads"
+        },
+        {
+            "Parameter": "-minsize",
+            "Description": "Do not assess reads/fragments chose length is <= MINSIZE % of the original read"
+        },
+        {
+            "Parameter": "-noplot",
+            "Description": "Do not output plots and PDF report with R/LaTeX"
+        }
+    ]
+}

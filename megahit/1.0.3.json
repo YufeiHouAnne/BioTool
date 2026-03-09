@@ -1,0 +1,132 @@
+{
+    "Command": [
+        {
+            "Parameter": "-1",
+            "Description": "comma-separated list of fasta/q paired-end #1 files, paired with files in <pe2>"
+        },
+        {
+            "Parameter": "-2",
+            "Description": "comma-separated list of fasta/q paired-end #2 files, paired with files in <pe1>"
+        },
+        {
+            "Parameter": "--12",
+            "Description": "comma-separated list of interleaved fasta/q paired-end files"
+        },
+        {
+            "Parameter": "-r/--read",
+            "Description": "comma-separated list of fasta/q single-end files"
+        },
+        {
+            "Parameter": "--input-cmd",
+            "Description": "command that outputs fasta/q reads to stdout; taken by MEGAHIT as SE reads"
+        },
+        {
+            "Parameter": "--min-count",
+            "Description": "minimum multiplicity for filtering (k_min+1)-mers, default 2"
+        },
+        {
+            "Parameter": "--k-min",
+            "Description": "minimum kmer size (<= 127), must be odd number, default 21"
+        },
+        {
+            "Parameter": "--k-max",
+            "Description": "maximum kmer size (<= 127), must be odd number, default 99"
+        },
+        {
+            "Parameter": "--k-step",
+            "Description": "increment of kmer size of each iteration (<= 28), must be even number, default 10"
+        },
+        {
+            "Parameter": "--k-list",
+            "Description": "comma-separated list of kmer size (all must be odd, in the range 15-127, increment <= 28); override `--k-min', `--k-max' and `--k-step'"
+        },
+        {
+            "Parameter": "--no-mercy",
+            "Description": "do not add mercy kmers"
+        },
+        {
+            "Parameter": "--no-bubble",
+            "Description": "do not merge bubbles"
+        },
+        {
+            "Parameter": "--merge-level",
+            "Description": "merge complex bubbles of length <= l*kmer_size and similarity >= s, default 20,0.98"
+        },
+        {
+            "Parameter": "--prune-level",
+            "Description": "strength of local low depth pruning (0-2), default 2"
+        },
+        {
+            "Parameter": "--low-local-ratio",
+            "Description": "ratio threshold to define low local coverage contigs, default 0.2"
+        },
+        {
+            "Parameter": "--max-tip-len",
+            "Description": "remove tips less than this value; default 2*k for iteration of kmer_size=k"
+        },
+        {
+            "Parameter": "--no-local",
+            "Description": "disable local assembly"
+        },
+        {
+            "Parameter": "--kmin-1pass",
+            "Description": "use 1pass mode to build SdBG of k_min"
+        },
+        {
+            "Parameter": "--presets",
+            "Description": "override a group of parameters; possible values: meta            '--min-count 2 --k-list 21,41,61,81,99'             (generic metagenomes, default) meta-sensitive  '--min-count 2 --k-list 21,31,41,51,61,71,81,91,99' (more sensitive but slower) meta-large      '--min-count 2 --k-list 27,37,47,57,67,77,87'       (large & complex metagenomes, like soil) bulk            '--min-count 3 --k-list 31,51,71,91,99 --no-mercy'  (experimental, standard bulk sequencing with >= 30x depth) single-cell     '--min-count 3 --k-list 21,33,55,77,99,121 --merge_level 20,0.96' (experimental, single cell data)"
+        },
+        {
+            "Parameter": "-m/--memory",
+            "Description": "max memory in byte to be used in SdBG construction; default 0.9 (if set between 0-1, fraction of the machine's total memory)"
+        },
+        {
+            "Parameter": "--mem-flag",
+            "Description": "SdBG builder memory mode, default 1 0: minimum; 1: moderate; others: use all memory specified by '-m/--memory'."
+        },
+        {
+            "Parameter": "--use-gpu",
+            "Description": "use GPU"
+        },
+        {
+            "Parameter": "--gpu-mem",
+            "Description": "GPU memory in byte to be used. Default: auto detect to use up all free GPU memory."
+        },
+        {
+            "Parameter": "-t/--num-cpu-threads",
+            "Description": "number of CPU threads, at least 2. Default: auto detect to use all CPU threads."
+        },
+        {
+            "Parameter": "-o/--out-dir",
+            "Description": "output directory, default ./megahit_out"
+        },
+        {
+            "Parameter": "--out-prefix",
+            "Description": "output prefix (the contig file will be OUT_DIR/OUT_PREFIX.contigs.fa)"
+        },
+        {
+            "Parameter": "--min-contig-len",
+            "Description": "minimum length of contigs to output, default 200"
+        },
+        {
+            "Parameter": "--keep-tmp-files",
+            "Description": "keep all temporary files"
+        },
+        {
+            "Parameter": "--continue",
+            "Description": "continue a MEGAHIT run from its last available check point. please set the output directory correctly when using this option."
+        },
+        {
+            "Parameter": "-h/--help",
+            "Description": "print the usage message"
+        },
+        {
+            "Parameter": "-v/--version",
+            "Description": "print version"
+        },
+        {
+            "Parameter": "--verbose",
+            "Description": "verbose mode"
+        }
+    ]
+}

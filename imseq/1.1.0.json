@@ -1,0 +1,176 @@
+{
+    "Command": [
+        {
+            "Parameter": "-h, --help",
+            "Description": "Display the help message."
+        },
+        {
+            "Parameter": "--version",
+            "Description": "Display version information."
+        },
+        {
+            "Parameter": "-ref, --reference FILE",
+            "Description": "FASTA file with gene segment reference sequences."
+        },
+        {
+            "Parameter": "-oa, --out-amino STR",
+            "Description": "Output file path for translated clonotypes."
+        },
+        {
+            "Parameter": "-on, --out-nuc STR",
+            "Description": "Output file path for untranslated clonotypes."
+        },
+        {
+            "Parameter": "-o, --out STR",
+            "Description": "Output file path for verbose output per analyzed read."
+        },
+        {
+            "Parameter": "-r, --reverse",
+            "Description": "By default, V-reads are read as they are and V(D)J-reads are reverse complemented. Use this switch for the opposite behaviour."
+        },
+        {
+            "Parameter": "-tr, --truncate-reads NUM",
+            "Description": "Truncate reads to the specified length. 0 leaves them at their original lengths. Default: 0."
+        },
+        {
+            "Parameter": "-rlog, --reject-log FILE",
+            "Description": "Log file for rejected reads. If empty, no log file is written."
+        },
+        {
+            "Parameter": "-al, --with-alleles",
+            "Description": "Keep allele information in detailed output file specified with -o."
+        },
+        {
+            "Parameter": "-ev, --v-err-rate NUM",
+            "Description": "Maximum error rate allowed within the V segment alignment In range [0..inf]. Default: 0.05."
+        },
+        {
+            "Parameter": "-ej, --j-err-rate NUM",
+            "Description": "Maximum error rate allowed within the J segment alignment In range [0..inf]. Default: 0.15."
+        },
+        {
+            "Parameter": "-pve, --paired-v-error NUM",
+            "Description": "Maximum error rate in the alignment between the forward-read identified V segment and the reverse read. Default: Use value from -ev. In range [0..1]."
+        },
+        {
+            "Parameter": "-vcr, --v-read-crop NUM",
+            "Description": "Crop NUM bases from the beginning of the V read before processing it In range [0..inf]. Default: 0."
+        },
+        {
+            "Parameter": "-jcl, --j-core-length NUM",
+            "Description": "Length of the J core fragment. In range [5..20]. Default: 12."
+        },
+        {
+            "Parameter": "-jco, --j-core-offset NUM",
+            "Description": "Offset of the V core fragment. Default: -6."
+        },
+        {
+            "Parameter": "-vcl, --v-core-length NUM",
+            "Description": "Length of the V core fragment. Default: Automatically select value between 10 and 20 based on minimum observed read length. In range [5..inf]."
+        },
+        {
+            "Parameter": "-vco, --v-core-offset NUM",
+            "Description": "Offset of the V core fragment. Default: 0."
+        },
+        {
+            "Parameter": "-vce, --v-core-errors NUM",
+            "Description": "Maximum number of errors when matching the V core fragments. In range [0..inf]. Default: 1."
+        },
+        {
+            "Parameter": "-jce, --j-core-errors NUM",
+            "Description": "Maximum number of errors when matching the J core fragments. In range [0..inf]. Default: 2."
+        },
+        {
+            "Parameter": "-mq, --min-qual NUM",
+            "Description": "Minimum average read phred score. In paired end mode, this is applied to both reads. See '-sfb'. In range [0..60]. Default: 30."
+        },
+        {
+            "Parameter": "-mcq, --min-clust-qual NUM",
+            "Description": "Minimum average cluster phred score. In range [0..60]. Default: 30."
+        },
+        {
+            "Parameter": "-mrl, --min-read-length NUM",
+            "Description": "Minimum read length. In paired end mode, this is applied to both reads. See '-sfb'. In range [0..inf]. Default: 75."
+        },
+        {
+            "Parameter": "-mcl, --min-cdr3-length NUM",
+            "Description": "Minimum CDR3 length in amino acids. In range [0..inf]. Default: 5."
+        },
+        {
+            "Parameter": "-sfb, --single-end-fallback",
+            "Description": "Fall back to single end analysis based on VDJ read if V read fails -mq or -mrl."
+        },
+        {
+            "Parameter": "-bvdj, --barcode-vdj",
+            "Description": "In paired end mode: Read the barcode from the VDJ read instead of the V read."
+        },
+        {
+            "Parameter": "-bse, --bcseq-max-err NUM",
+            "Description": "Maximum number of errors allowed in the barcode sequence In range [0..inf]. Default: 1."
+        },
+        {
+            "Parameter": "-bmq, --bc-min-qual NUM",
+            "Description": "Minimum per base quality in molecular barcode region In range [0..60]. Default: 30."
+        },
+        {
+            "Parameter": "-bcl, --barcode-length NUM",
+            "Description": "Length of random barcode at the beginning of the read. A value of '0' disables barcode based correction. In range [0..inf]. Default: 0."
+        },
+        {
+            "Parameter": "-ber, --barcode-err-rate NUM",
+            "Description": "Maximum error rate between reads in order to be merged based on barcode sequence In range [0..1]. Default: 0.05."
+        },
+        {
+            "Parameter": "-bfr, --barcode-freq-rate NUM",
+            "Description": "Inclusive maximum frequency ratio between smaller and larger cluster during barcode clustering In range [0..1]. Default: 0.2."
+        },
+        {
+            "Parameter": "-bst, --barcode-stats FILE",
+            "Description": "Path to barcode stats output file. If empty, no file is written. Ignored if -bcl is 0."
+        },
+        {
+            "Parameter": "-oab, --out-amino-bc FILE",
+            "Description": "Output file path for translated clonotypes with barcode corrected counts. Ignored if -bcl is 0."
+        },
+        {
+            "Parameter": "-onb, --out-nuc-bc FILE",
+            "Description": "Output file path for untranslated clonotypes with barcode corrected counts. Ignored if -bcl is 0."
+        },
+        {
+            "Parameter": "-ma, --merge-ambiguous-seg",
+            "Description": "Merge clonotypes with identical CDR3 sequences separated by ambiguous segment identification"
+        },
+        {
+            "Parameter": "-qc, --qual-clust",
+            "Description": "Enable quality score based clustering."
+        },
+        {
+            "Parameter": "-sc, --simple-clust",
+            "Description": "Enable simple distance-based clustering"
+        },
+        {
+            "Parameter": "-qcme, --max-err-hq NUM",
+            "Description": "Maximum edit-distance for two clusters to be clustered without low quality correlation In range [0..inf]. Default: 4."
+        },
+        {
+            "Parameter": "-qcsd, --min-sd-diff NUM",
+            "Description": "How many standard deviations must an error positions quality value be below the mean to be considered for clustering. Default: 1."
+        },
+        {
+            "Parameter": "-scme, --max-err-lq NUM",
+            "Description": "Maximum edit-distance for two clusters to be potentially clustered without low quality correlation In range [0..inf]. Default: 2."
+        },
+        {
+            "Parameter": "-mcr, --max-clust-ratio NUM",
+            "Description": "Maximum abundance ratio for two clonotypes to be clustered In range [0..1]. Default: 1."
+        },
+        {
+            "Parameter": "-j, --jobs NUM",
+            "Description": "Number of parallel jobs (threads). Default: 1."
+        },
+        {
+            "Parameter": "-pa, --print-alignments",
+            "Description": "Print the V/J alignments for each read. Implies -j 1."
+        }
+    ]
+}

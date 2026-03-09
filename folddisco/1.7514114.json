@@ -1,0 +1,24 @@
+{
+    "Command": [
+        {
+            "Parameter": "index",
+            "Description": "Create a new index table from multiple protein structures"
+        },
+        {
+            "Parameter": "query",
+            "Description": "Query a motif from an index table"
+        },
+        {
+            "Parameter": "benchmark",
+            "Description": "Benchmark the performance of folddisco"
+        },
+        {
+            "Parameter": "version",
+            "Description": "Print version information"
+        },
+        {
+            "Parameter": "-h, --help",
+            "Description": "Print this help menu"
+        }
+    ]
+}

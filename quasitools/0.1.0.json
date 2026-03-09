@@ -1,0 +1,32 @@
+{
+    "Command": [
+        {
+            "Parameter": "-v, --verbose",
+            "Description": "Enables verbose mode."
+        },
+        {
+            "Parameter": "--help",
+            "Description": "Show this message and exit."
+        },
+        {
+            "Parameter": "aacensus",
+            "Description": "Builds an amino acid census and returns its coverage."
+        },
+        {
+            "Parameter": "aavariants",
+            "Description": "Identifies amino acid mutations."
+        },
+        {
+            "Parameter": "callntvar",
+            "Description": "Call nucleotide variants from a BAM file."
+        },
+        {
+            "Parameter": "consensus",
+            "Description": "Generate a consensus sequence from a BAM file."
+        },
+        {
+            "Parameter": "drmutations",
+            "Description": "Identifies amino acid mutations."
+        }
+    ]
+}

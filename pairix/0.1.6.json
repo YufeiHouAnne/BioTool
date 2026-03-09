@@ -1,0 +1,76 @@
+{
+    "Command": [
+        {
+            "Parameter": "-p",
+            "Description": "preset: pairs, merged_nodups, old_merged_nodups, gff, bed, sam, vcf, psltbl [gff]"
+        },
+        {
+            "Parameter": "-s",
+            "Description": "sequence name column [1]"
+        },
+        {
+            "Parameter": "-d",
+            "Description": "second sequence name column [null]"
+        },
+        {
+            "Parameter": "-b",
+            "Description": "start1 column [4]"
+        },
+        {
+            "Parameter": "-e",
+            "Description": "end1 column; can be identical to '-b' [5]"
+        },
+        {
+            "Parameter": "-u",
+            "Description": "start2 column [null]"
+        },
+        {
+            "Parameter": "-v",
+            "Description": "end2 column; can be identical to '-u' [null or identical to the start2 specified by -u]"
+        },
+        {
+            "Parameter": "-T",
+            "Description": "delimiter is space instead of tab."
+        },
+        {
+            "Parameter": "-L",
+            "Description": "query region is not a string but a file listing query regions"
+        },
+        {
+            "Parameter": "-S",
+            "Description": "skip first INT lines [0]"
+        },
+        {
+            "Parameter": "-c",
+            "Description": "symbol for comment/meta lines [#]"
+        },
+        {
+            "Parameter": "-r",
+            "Description": "replace the header with the content of FILE [null]"
+        },
+        {
+            "Parameter": "-0",
+            "Description": "zero-based coordinate"
+        },
+        {
+            "Parameter": "-h",
+            "Description": "print also the header lines"
+        },
+        {
+            "Parameter": "-H",
+            "Description": "print only the header lines"
+        },
+        {
+            "Parameter": "-l",
+            "Description": "list chromosome names"
+        },
+        {
+            "Parameter": "-f",
+            "Description": "force to overwrite the index"
+        },
+        {
+            "Parameter": "--help",
+            "Description": "print usage with exit 0"
+        }
+    ]
+}

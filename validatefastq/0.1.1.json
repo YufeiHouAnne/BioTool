@@ -1,0 +1,24 @@
+{
+    "Command": [
+        {
+            "Parameter": "-l, --log_level <value>",
+            "Description": "Level of log information printed. Possible levels: 'debug', 'info', 'warn', 'error'"
+        },
+        {
+            "Parameter": "-h, --help",
+            "Description": "Print usage"
+        },
+        {
+            "Parameter": "-v, --version",
+            "Description": "Print version"
+        },
+        {
+            "Parameter": "-i, --fastq1 <file>",
+            "Description": "FASTQ file to be validated. (Required)"
+        },
+        {
+            "Parameter": "-j, --fastq2 <file>",
+            "Description": "Second FASTQ to be validated if FASTQs are paired. (Optional)"
+        }
+    ]
+}

@@ -1,0 +1,88 @@
+{
+    "Command": [
+        {
+            "Parameter": "-0, --zero-based",
+            "Description": "coordinates are zero-based"
+        },
+        {
+            "Parameter": "-b, --begin INT",
+            "Description": "column number for region start [4]"
+        },
+        {
+            "Parameter": "-c, --comment CHAR",
+            "Description": "skip comment lines starting with CHAR [null]"
+        },
+        {
+            "Parameter": "-C, --csi",
+            "Description": "generate CSI index for VCF (default is TBI)"
+        },
+        {
+            "Parameter": "-e, --end INT",
+            "Description": "column number for region end (if no end, set INT to -b) [5]"
+        },
+        {
+            "Parameter": "-f, --force",
+            "Description": "overwrite existing index without asking"
+        },
+        {
+            "Parameter": "-m, --min-shift INT",
+            "Description": "set minimal interval size for CSI indices to 2^INT [14]"
+        },
+        {
+            "Parameter": "-p, --preset STR",
+            "Description": "gff, bed, sam, vcf, gaf"
+        },
+        {
+            "Parameter": "-s, --sequence INT",
+            "Description": "column number for sequence names (suppressed by -p) [1]"
+        },
+        {
+            "Parameter": "-S, --skip-lines INT",
+            "Description": "skip first INT lines [0]"
+        },
+        {
+            "Parameter": "-h, --print-header",
+            "Description": "print also the header lines"
+        },
+        {
+            "Parameter": "-H, --only-header",
+            "Description": "print only the header lines"
+        },
+        {
+            "Parameter": "-l, --list-chroms",
+            "Description": "list chromosome names"
+        },
+        {
+            "Parameter": "-r, --reheader FILE",
+            "Description": "replace the header with the content of FILE"
+        },
+        {
+            "Parameter": "-R, --regions FILE",
+            "Description": "restrict to regions listed in the file"
+        },
+        {
+            "Parameter": "-T, --targets FILE",
+            "Description": "similar to -R but streams rather than index-jumps"
+        },
+        {
+            "Parameter": "-D",
+            "Description": "do not download the index file"
+        },
+        {
+            "Parameter": "--cache INT",
+            "Description": "set cache size to INT megabytes (0 disables) [10]"
+        },
+        {
+            "Parameter": "--separate-regions",
+            "Description": "separate the output by corresponding regions"
+        },
+        {
+            "Parameter": "--verbosity INT",
+            "Description": "set verbosity [3]"
+        },
+        {
+            "Parameter": "-@, --threads INT",
+            "Description": "number of additional threads to use [0]"
+        }
+    ]
+}

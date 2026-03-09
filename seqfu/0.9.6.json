@@ -1,0 +1,52 @@
+{
+    "Command": [
+        {
+            "Parameter": "count [cnt]",
+            "Description": "count FASTA/FASTQ reads, pair-end aware"
+        },
+        {
+            "Parameter": "deinterleave [dei]",
+            "Description": "deinterleave FASTQ"
+        },
+        {
+            "Parameter": "derep [der]",
+            "Description": "feature-rich dereplication of FASTA/FASTQ files"
+        },
+        {
+            "Parameter": "interleave [ilv]",
+            "Description": "interleave FASTQ pair ends"
+        },
+        {
+            "Parameter": "lanes [mrl]",
+            "Description": "merge Illumina lanes"
+        },
+        {
+            "Parameter": "sort [srt]",
+            "Description": "sort sequences by size (uniques)"
+        },
+        {
+            "Parameter": "stats [st]",
+            "Description": "statistics on sequence lengths"
+        },
+        {
+            "Parameter": "grep",
+            "Description": "select sequences with patterns"
+        },
+        {
+            "Parameter": "head",
+            "Description": "print first sequences"
+        },
+        {
+            "Parameter": "rc",
+            "Description": "reverse complement strings or files"
+        },
+        {
+            "Parameter": "tail",
+            "Description": "view last sequences"
+        },
+        {
+            "Parameter": "view",
+            "Description": "view sequences with colored quality and oligo matches"
+        }
+    ]
+}

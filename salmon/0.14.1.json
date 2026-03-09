@@ -1,0 +1,52 @@
+{
+    "Command": [
+        {
+            "Parameter": "-h",
+            "Description": "Print help message."
+        },
+        {
+            "Parameter": "--help",
+            "Description": "Print help message."
+        },
+        {
+            "Parameter": "-v",
+            "Description": "Print version information."
+        },
+        {
+            "Parameter": "--version",
+            "Description": "Print version information."
+        },
+        {
+            "Parameter": "-c",
+            "Description": "Print citation information."
+        },
+        {
+            "Parameter": "--cite",
+            "Description": "Print citation information."
+        },
+        {
+            "Parameter": "--no-version-check",
+            "Description": "Disable the version check."
+        },
+        {
+            "Parameter": "index",
+            "Description": "Create a salmon index."
+        },
+        {
+            "Parameter": "quant",
+            "Description": "Quantify a sample."
+        },
+        {
+            "Parameter": "alevin",
+            "Description": "Single cell analysis."
+        },
+        {
+            "Parameter": "swim",
+            "Description": "Perform super-secret operation."
+        },
+        {
+            "Parameter": "quantmerge",
+            "Description": "Merge multiple quantifications into a single file."
+        }
+    ]
+}

@@ -1,0 +1,236 @@
+{
+    "Command": [
+        {
+            "Parameter": "-1",
+            "Description": "the first-read quality profile"
+        },
+        {
+            "Parameter": "--qprof1",
+            "Description": "the first-read quality profile"
+        },
+        {
+            "Parameter": "-2",
+            "Description": "the second-read quality profile"
+        },
+        {
+            "Parameter": "--qprof2",
+            "Description": "the second-read quality profile"
+        },
+        {
+            "Parameter": "-amp",
+            "Description": "amplicon sequencing simulation"
+        },
+        {
+            "Parameter": "--amplicon",
+            "Description": "amplicon sequencing simulation"
+        },
+        {
+            "Parameter": "-c",
+            "Description": "total number of reads/read pairs to be generated [per amplicon if for amplicon simulation](not be used together with -f/--fcov)"
+        },
+        {
+            "Parameter": "--rcount",
+            "Description": "total number of reads/read pairs to be generated [per amplicon if for amplicon simulation](not be used together with -f/--fcov)"
+        },
+        {
+            "Parameter": "-d",
+            "Description": "the prefix identification tag for read ID"
+        },
+        {
+            "Parameter": "--id",
+            "Description": "the prefix identification tag for read ID"
+        },
+        {
+            "Parameter": "-ef",
+            "Description": "indicate to generate the zero sequencing errors SAM file as well the regular one\n                  NOTE: the reads in the zero-error SAM file have the same alignment positions\n                  as those in the regular SAM file, but have no sequencing errors"
+        },
+        {
+            "Parameter": "--errfree",
+            "Description": "indicate to generate the zero sequencing errors SAM file as well the regular one\n                  NOTE: the reads in the zero-error SAM file have the same alignment positions\n                  as those in the regular SAM file, but have no sequencing errors"
+        },
+        {
+            "Parameter": "-f",
+            "Description": "the fold of read coverage to be simulated or number of reads/read pairs generated for each amplicon"
+        },
+        {
+            "Parameter": "--fcov",
+            "Description": "the fold of read coverage to be simulated or number of reads/read pairs generated for each amplicon"
+        },
+        {
+            "Parameter": "-h",
+            "Description": "print out usage information"
+        },
+        {
+            "Parameter": "--help",
+            "Description": "print out usage information"
+        },
+        {
+            "Parameter": "-i",
+            "Description": "the filename of input DNA/RNA reference"
+        },
+        {
+            "Parameter": "--in",
+            "Description": "the filename of input DNA/RNA reference"
+        },
+        {
+            "Parameter": "-ir",
+            "Description": "the first-read insertion rate (default: 0.00009)"
+        },
+        {
+            "Parameter": "--insRate",
+            "Description": "the first-read insertion rate (default: 0.00009)"
+        },
+        {
+            "Parameter": "-ir2",
+            "Description": "the second-read insertion rate (default: 0.00015)"
+        },
+        {
+            "Parameter": "--insRate2",
+            "Description": "the second-read insertion rate (default: 0.00015)"
+        },
+        {
+            "Parameter": "-dr",
+            "Description": "the first-read deletion rate (default:  0.00011)"
+        },
+        {
+            "Parameter": "--delRate",
+            "Description": "the first-read deletion rate (default:  0.00011)"
+        },
+        {
+            "Parameter": "-dr2",
+            "Description": "the second-read deletion rate (default: 0.00023)"
+        },
+        {
+            "Parameter": "--delRate2",
+            "Description": "the second-read deletion rate (default: 0.00023)"
+        },
+        {
+            "Parameter": "-l",
+            "Description": "the length of reads to be simulated"
+        },
+        {
+            "Parameter": "--len",
+            "Description": "the length of reads to be simulated"
+        },
+        {
+            "Parameter": "-m",
+            "Description": "the mean size of DNA/RNA fragments for paired-end simulations"
+        },
+        {
+            "Parameter": "--mflen",
+            "Description": "the mean size of DNA/RNA fragments for paired-end simulations"
+        },
+        {
+            "Parameter": "-mp",
+            "Description": "indicate a mate-pair read simulation"
+        },
+        {
+            "Parameter": "--matepair",
+            "Description": "indicate a mate-pair read simulation"
+        },
+        {
+            "Parameter": "-nf",
+            "Description": "the cutoff frequency of 'N' in a window size of the read length for masking genomic regions\n                  NOTE: default: '-nf 1' to mask all regions with 'N'. Use '-nf 0' to turn off masking"
+        },
+        {
+            "Parameter": "--maskN",
+            "Description": "the cutoff frequency of 'N' in a window size of the read length for masking genomic regions\n                  NOTE: default: '-nf 1' to mask all regions with 'N'. Use '-nf 0' to turn off masking"
+        },
+        {
+            "Parameter": "-na",
+            "Description": "do not output ALN alignment file"
+        },
+        {
+            "Parameter": "--noALN",
+            "Description": "do not output ALN alignment file"
+        },
+        {
+            "Parameter": "-o",
+            "Description": "the prefix of output filename"
+        },
+        {
+            "Parameter": "--out",
+            "Description": "the prefix of output filename"
+        },
+        {
+            "Parameter": "-p",
+            "Description": "indicate a paired-end read simulation or to generate reads from both ends of amplicons\n                  NOTE: art will automatically switch to a mate-pair simulation if the given mean fragment size >= 2000"
+        },
+        {
+            "Parameter": "--paired",
+            "Description": "indicate a paired-end read simulation or to generate reads from both ends of amplicons\n                  NOTE: art will automatically switch to a mate-pair simulation if the given mean fragment size >= 2000"
+        },
+        {
+            "Parameter": "-q",
+            "Description": "turn off end of run summary"
+        },
+        {
+            "Parameter": "--quiet",
+            "Description": "turn off end of run summary"
+        },
+        {
+            "Parameter": "-qs",
+            "Description": "the amount to shift every first-read quality score by"
+        },
+        {
+            "Parameter": "--qShift",
+            "Description": "the amount to shift every first-read quality score by"
+        },
+        {
+            "Parameter": "-qs2",
+            "Description": "the amount to shift every second-read quality score by"
+        },
+        {
+            "Parameter": "--qShift2",
+            "Description": "the amount to shift every second-read quality score by\n                  NOTE: For -qs/-qs2 option, a positive number will shift up quality scores (the max is 93) \n                  that reduce substitution sequencing errors and a negative number will shift down \n                  quality scores that increase sequencing errors. If shifting scores by x, the error\n                  rate will be 1/(10^(x/10)) of the default profile."
+        },
+        {
+            "Parameter": "-rs",
+            "Description": "the seed for random number generator (default: system time in second)\n                  NOTE: using a fixed seed to generate two identical datasets from different runs"
+        },
+        {
+            "Parameter": "--rndSeed",
+            "Description": "the seed for random number generator (default: system time in second)\n                  NOTE: using a fixed seed to generate two identical datasets from different runs"
+        },
+        {
+            "Parameter": "-s",
+            "Description": "the standard deviation of DNA/RNA fragment size for paired-end simulations."
+        },
+        {
+            "Parameter": "--sdev",
+            "Description": "the standard deviation of DNA/RNA fragment size for paired-end simulations."
+        },
+        {
+            "Parameter": "-sam",
+            "Description": "indicate to generate SAM alignment file"
+        },
+        {
+            "Parameter": "--samout",
+            "Description": "indicate to generate SAM alignment file"
+        },
+        {
+            "Parameter": "-sp",
+            "Description": "indicate to use separate quality profiles for different bases (ATGC)"
+        },
+        {
+            "Parameter": "--sepProf",
+            "Description": "indicate to use separate quality profiles for different bases (ATGC)"
+        },
+        {
+            "Parameter": "-ss",
+            "Description": "The name of Illumina sequencing system of the built-in profile used for simulation\n                  NOTE: sequencing system id names are:\n                        GA1 - Genome Analyzer I, GA2 - Genome Analyzer II\n                  \t HS10 - HiSeq 1000, HS20 - HiSeq 2000, HS25 - HiSeq 2500, MS - MiSeq"
+        },
+        {
+            "Parameter": "--seqSys",
+            "Description": "The name of Illumina sequencing system of the built-in profile used for simulation\n                  NOTE: sequencing system id names are:\n                        GA1 - Genome Analyzer I, GA2 - Genome Analyzer II\n                  \t HS10 - HiSeq 1000, HS20 - HiSeq 2000, HS25 - HiSeq 2500, MS - MiSeq"
+        },
+        {
+            "Parameter": "-M",
+            "Description": "indicate to use CIGAR 'M' instead of '=/X' for alignment match/mismatch"
+        },
+        {
+            "Parameter": "--cigarM",
+            "Description": "indicate to use CIGAR 'M' instead of '=/X' for alignment match/mismatch"
+        }
+    ]
+}

@@ -1,0 +1,24 @@
+{
+    "Command": [
+        {
+            "Parameter": "-a",
+            "Description": "AGP file (for rescaffolding) [none]"
+        },
+        {
+            "Parameter": "-r",
+            "Description": "list of resolutions in ascending order [automate]"
+        },
+        {
+            "Parameter": "-o",
+            "Description": "prefix of output files [yahs.out]"
+        },
+        {
+            "Parameter": "-v",
+            "Description": "verbose level [0]"
+        },
+        {
+            "Parameter": "--version",
+            "Description": "show version number"
+        }
+    ]
+}

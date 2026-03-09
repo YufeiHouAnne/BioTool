@@ -1,0 +1,40 @@
+{
+    "Command": [
+        {
+            "Parameter": "-p",
+            "Description": "parameter_filename"
+        },
+        {
+            "Parameter": "-l",
+            "Description": "log_filename"
+        },
+        {
+            "Parameter": "-k",
+            "Description": "(Keep original residue numbers)"
+        },
+        {
+            "Parameter": "-i",
+            "Description": "(Ignore header-checking)"
+        },
+        {
+            "Parameter": "-t",
+            "Description": "(Parse the PDBQT file to check torsions, then stop.)"
+        },
+        {
+            "Parameter": "-d",
+            "Description": "(Increment debug level)"
+        },
+        {
+            "Parameter": "-C",
+            "Description": "(Print copyright notice)"
+        },
+        {
+            "Parameter": "--version",
+            "Description": "(Print autodock version)"
+        },
+        {
+            "Parameter": "--help",
+            "Description": "(Display this message)"
+        }
+    ]
+}

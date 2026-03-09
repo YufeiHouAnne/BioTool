@@ -1,0 +1,40 @@
+{
+    "Command": [
+        {
+            "Parameter": "--version",
+            "Description": "Show the version and exit."
+        },
+        {
+            "Parameter": "--help",
+            "Description": "Show this message and exit."
+        },
+        {
+            "Parameter": "clump",
+            "Description": "Clump summary stat files."
+        },
+        {
+            "Parameter": "index",
+            "Description": "Sort and index .hap files"
+        },
+        {
+            "Parameter": "karyogram",
+            "Description": "Visualize a karyogram of local ancestry tracks"
+        },
+        {
+            "Parameter": "ld",
+            "Description": "Compute pair-wise LD"
+        },
+        {
+            "Parameter": "simgenotype",
+            "Description": "Simulate admixed genomes under a pre-defined model."
+        },
+        {
+            "Parameter": "simphenotype",
+            "Description": "Haplotype-aware phenotype simulation."
+        },
+        {
+            "Parameter": "transform",
+            "Description": "Transform a genotypes matrix via a set of haplotypes"
+        }
+    ]
+}

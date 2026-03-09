@@ -1,0 +1,76 @@
+{
+    "Command": [
+        {
+            "Parameter": "-i, --input",
+            "Description": "path to assembly_finder input table or list of entries  [required]"
+        },
+        {
+            "Parameter": "-o, --output",
+            "Description": "Output directory"
+        },
+        {
+            "Parameter": "-n, --dryrun_status",
+            "Description": "Snakemake dryrun to see the scheduling plan"
+        },
+        {
+            "Parameter": "-t, --threads",
+            "Description": "number of threads to allow for the workflow [default: 2]"
+        },
+        {
+            "Parameter": "-nk, --ncbi_key",
+            "Description": "ncbi key for Entrez"
+        },
+        {
+            "Parameter": "-ne, --ncbi_email",
+            "Description": "ncbi email for Entrez"
+        },
+        {
+            "Parameter": "-db, --database",
+            "Description": "download from refseq or genbank  [default: refseq]"
+        },
+        {
+            "Parameter": "-id, --uid",
+            "Description": "are inputs UIDs"
+        },
+        {
+            "Parameter": "-rc, --refseq_category",
+            "Description": "select reference and/or representative genomes [default: all]"
+        },
+        {
+            "Parameter": "-al, --assembly_level",
+            "Description": "select complete, chromosome, scaffold or contig level assemblies  [default: complete]"
+        },
+        {
+            "Parameter": "-an, --annotation",
+            "Description": "select assemblies with annotation"
+        },
+        {
+            "Parameter": "-ex, --exclude",
+            "Description": "exclude genomes  [default: metagenome]"
+        },
+        {
+            "Parameter": "-r, --filter_rank",
+            "Description": "Rank to filter by (example: species)  [default: none]"
+        },
+        {
+            "Parameter": "-nr, --n_by_rank",
+            "Description": "Max number of genome by target rank (example: 1 per species)  [default: none]"
+        },
+        {
+            "Parameter": "-nb, --n_by_entry",
+            "Description": "Number of genomes per entry  [default: all]"
+        },
+        {
+            "Parameter": "-et, --ete_db",
+            "Description": "path where to save/find ete taxa.sqlite file"
+        },
+        {
+            "Parameter": "-v, --version",
+            "Description": "Show the version and exit."
+        },
+        {
+            "Parameter": "-h, --help",
+            "Description": "Show this message and exit."
+        }
+    ]
+}

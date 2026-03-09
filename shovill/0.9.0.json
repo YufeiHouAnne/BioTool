@@ -1,0 +1,96 @@
+{
+    "Command": [
+        {
+            "Parameter": "--help",
+            "Description": "This help"
+        },
+        {
+            "Parameter": "--version",
+            "Description": "Print version and exit"
+        },
+        {
+            "Parameter": "--check",
+            "Description": "Check dependencies are installed"
+        },
+        {
+            "Parameter": "--debug",
+            "Description": "Debug info (default: OFF)"
+        },
+        {
+            "Parameter": "--cpus N",
+            "Description": "Number of CPUs to use (default: 16)"
+        },
+        {
+            "Parameter": "--outdir XXX",
+            "Description": "Output folder (default: '')"
+        },
+        {
+            "Parameter": "--namefmt XXX",
+            "Description": "Format of contig FASTA IDs in 'printf' style (default: 'contig%05d')"
+        },
+        {
+            "Parameter": "--force",
+            "Description": "Force overwite of existing output folder (default: OFF)"
+        },
+        {
+            "Parameter": "--R1 XXX",
+            "Description": "Read 1 FASTQ (default: '')"
+        },
+        {
+            "Parameter": "--R2 XXX",
+            "Description": "Read 2 FASTQ (default: '')"
+        },
+        {
+            "Parameter": "--depth N",
+            "Description": "Sub-sample --R1/--R2 to this depth. Disable with --depth 0 (default: 100)"
+        },
+        {
+            "Parameter": "--gsize XXX",
+            "Description": "Estimated genome size <blank=AUTODETECT> (default: '')"
+        },
+        {
+            "Parameter": "--kmers XXX",
+            "Description": "K-mers to use <blank=AUTO> (default: '')"
+        },
+        {
+            "Parameter": "--opts XXX",
+            "Description": "Extra SPAdes options eg. --plasmid --sc ... (default: '')"
+        },
+        {
+            "Parameter": "--nocorr",
+            "Description": "Disable post-assembly correction (default: OFF)"
+        },
+        {
+            "Parameter": "--trim",
+            "Description": "Use Trimmomatic to remove common adaptors first (default: OFF)"
+        },
+        {
+            "Parameter": "--trimopt XXX",
+            "Description": "Trimmomatic options (default: 'ILLUMINACLIP:/home/houyufei/miniconda3/envs/tmp_shovill_8c1cf317/bin/../db/trimmomatic.fa:1:30:11 LEADING:3 TRAILING:3 MINLEN:30 TOPHRED33')"
+        },
+        {
+            "Parameter": "--minlen N",
+            "Description": "Minimum contig length <0=AUTO> (default: 1)"
+        },
+        {
+            "Parameter": "--mincov n.nn",
+            "Description": "Minimum contig coverage <0=AUTO> (default: 2)"
+        },
+        {
+            "Parameter": "--asm XXX",
+            "Description": "Spades result to correct: before_rr contigs scaffolds (default: 'contigs')"
+        },
+        {
+            "Parameter": "--tmpdir XXX",
+            "Description": "Fast temporary directory (default: '/tmp')"
+        },
+        {
+            "Parameter": "--ram n.nn",
+            "Description": "Try to keep RAM usage below this many GB (default: 8)"
+        },
+        {
+            "Parameter": "--keepfiles",
+            "Description": "Keep intermediate files (default: OFF)"
+        }
+    ]
+}

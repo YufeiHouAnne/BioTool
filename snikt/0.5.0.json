@@ -1,0 +1,80 @@
+{
+    "Command": [
+        {
+            "Parameter": "<fastq>",
+            "Description": "Sequence file in fastQ format with exts: .fq, .fq.gz, .fastq, .fastq.gz"
+        },
+        {
+            "Parameter": "--illumina",
+            "Description": "This presets options that are better for short-read Illumina datasets. Sets: -f 0 -Z 50 -z 50 --hide=0 Defaults are configured for long-read Nanopore fastq."
+        },
+        {
+            "Parameter": "--hide=<frac>",
+            "Description": "Hide the composition tail by a fraction of total bases. Significantly improves speed, removes end-tail (3') distortion for variable length read sets. [range: 0..1] [default:0.01]"
+        },
+        {
+            "Parameter": "-s, --skim=<num>",
+            "Description": "Use top num reads for pre- or no-trim graphs. This improves speed. No effect on post-trim graphs. Use 0 to disable skimming and utilize all reads. [range: 0..maxFastqReads] [default: 10000]"
+        },
+        {
+            "Parameter": "-x, --xbreaks=<num>",
+            "Description": "Suggest number of ticks/breaks on x-axis in all graphs. Can be set if the breaks or gridlines are too sparse or dense to determine appropriate trimming. Internal algorithm adjusts ticks. [range: 1..10] [default: 6]"
+        },
+        {
+            "Parameter": "-Z, --zoom5=<nt>",
+            "Description": "Zoom-in from aligned 5' beginning to nt bases. [range: 1..maxSeqLen] [default:300]"
+        },
+        {
+            "Parameter": "-z, --zoom3=<nt>",
+            "Description": "Zoom-in from aligned 3' ending to nt bases. [range: 1..maxSeqLen] [default:100]"
+        },
+        {
+            "Parameter": "-f, --filter=<nt>",
+            "Description": "Filter (drop) reads with length < nt after any trimming. [range: 0..maxSeqLen] [default:500]"
+        },
+        {
+            "Parameter": "-n, --notrim",
+            "Description": "Disable positional trimming; useful for short-read data Takes precedence over and sets: -T 0 -t 0"
+        },
+        {
+            "Parameter": "-T, --trim5=<nt>",
+            "Description": "Trim nt bases from aligned 5' side. [range: 0..(maxSeqLen-trim3)] [default: interactive]"
+        },
+        {
+            "Parameter": "-t, --trim3=<nt>",
+            "Description": "Trim nt bases from aligned 3' side. [range: 0..(maxSeqLen-trim5)] [default: interactive]"
+        },
+        {
+            "Parameter": "-o, --out=<prefix>",
+            "Description": "Prefix for output files [default: fastqNoExtension]"
+        },
+        {
+            "Parameter": "-w, --workdir=<path>",
+            "Description": "Path to generate QC file and report. [default: ./]"
+        },
+        {
+            "Parameter": "--gzip",
+            "Description": "If fastq file is gzipped. Autodetected normally using the file extension. For large datasets, prior decompression of fastq may be faster. Only gzip is supported within; prior decompression needed for any other method."
+        },
+        {
+            "Parameter": "-k, --keep",
+            "Description": "Keep intermediate (temporary) directory."
+        },
+        {
+            "Parameter": "-h, --help",
+            "Description": "Show help and exit 0."
+        },
+        {
+            "Parameter": "-v, --verbose",
+            "Description": "Enable status messages."
+        },
+        {
+            "Parameter": "--debug",
+            "Description": "Debug with traceback; enables -v."
+        },
+        {
+            "Parameter": "--version",
+            "Description": "Show version and exit 0."
+        }
+    ]
+}

@@ -1,0 +1,28 @@
+{
+    "Command": [
+        {
+            "Parameter": "specification_path",
+            "Description": "Path to specification YAML file. Always used to define the analysis."
+        },
+        {
+            "Parameter": "result_path",
+            "Description": "Output directory path."
+        },
+        {
+            "Parameter": "-h",
+            "Description": "show this help message and exit"
+        },
+        {
+            "Parameter": "--help",
+            "Description": "show this help message and exit"
+        },
+        {
+            "Parameter": "--tool",
+            "Description": "Name of the tool which calls immuneML. This name will be used to invoke appropriate API call, which will then do additional work in tool-dependent way before running standard immuneML."
+        },
+        {
+            "Parameter": "--version",
+            "Description": "show program's version number and exit"
+        }
+    ]
+}

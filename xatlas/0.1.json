@@ -1,0 +1,76 @@
+{
+    "Command": [
+        {
+            "Parameter": "-r, --ref",
+            "Description": "Reference genome in FASTA format"
+        },
+        {
+            "Parameter": "-i, --in",
+            "Description": "Sorted and indexed input BAM or CRAM file"
+        },
+        {
+            "Parameter": "-s, --sample-name",
+            "Description": "Sample name to use in the output VCF file"
+        },
+        {
+            "Parameter": "-p, --prefix",
+            "Description": "Output VCF file prefix"
+        },
+        {
+            "Parameter": "-P, --multithread",
+            "Description": "Read alignment file and process records in separate threads"
+        },
+        {
+            "Parameter": "-t, --num-hts-threads",
+            "Description": "Number of HTSlib decompression threads to spawn"
+        },
+        {
+            "Parameter": "-c, --capture-bed",
+            "Description": "BED file of regions to process"
+        },
+        {
+            "Parameter": "-v, --min-p-value",
+            "Description": "Minimum logit P-value to report variants"
+        },
+        {
+            "Parameter": "-m, --min-snp-mapq",
+            "Description": "Minimum read mapping quality for calling SNPs"
+        },
+        {
+            "Parameter": "-n, --min-indel-mapq",
+            "Description": "Minimum read mapping quality for calling indels"
+        },
+        {
+            "Parameter": "-M, --max-coverage",
+            "Description": "Maximum coverage for calling variants normally"
+        },
+        {
+            "Parameter": "-A, --block-abs-lim",
+            "Description": "gVCF non-variant block absolute range limit"
+        },
+        {
+            "Parameter": "-R, --block-rel-lim",
+            "Description": "gVCF non-variant block relative range limit coefficient"
+        },
+        {
+            "Parameter": "-g, --gvcf",
+            "Description": "Include non-variant gVCF blocks in output VCF file"
+        },
+        {
+            "Parameter": "-z, --bgzf",
+            "Description": "Write output in bgzip-compressed VCF format"
+        },
+        {
+            "Parameter": "-S, --snp-logit-params",
+            "Description": "File with intercept and coefficients for SNP logit model"
+        },
+        {
+            "Parameter": "-I, --indel-logit-params",
+            "Description": "File with intercept and coefficients for indel logit model"
+        },
+        {
+            "Parameter": "-h, --help",
+            "Description": "Show this help"
+        }
+    ]
+}

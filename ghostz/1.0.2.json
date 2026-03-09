@@ -1,0 +1,80 @@
+{
+    "Command": [
+        {
+            "Parameter": "db",
+            "Description": "convert a FASTA file to GHOSTX format database files"
+        },
+        {
+            "Parameter": "-i",
+            "Description": "Protein sequences in FASTA format for a database"
+        },
+        {
+            "Parameter": "-o",
+            "Description": "The name of the database"
+        },
+        {
+            "Parameter": "-C",
+            "Description": "Clustering, T (enable) or F (disable) [T]"
+        },
+        {
+            "Parameter": "-l",
+            "Description": "Chunk size of the database (bytes) [1073741824 (=1GB)]"
+        },
+        {
+            "Parameter": "-L",
+            "Description": "Length of a subsequence for clustering [10]"
+        },
+        {
+            "Parameter": "-s",
+            "Description": "The seed threshold [39]"
+        },
+        {
+            "Parameter": "aln",
+            "Description": "Search homologues of queries from database"
+        },
+        {
+            "Parameter": "-i",
+            "Description": "Sequences in FASTA format"
+        },
+        {
+            "Parameter": "-o",
+            "Description": "Output file"
+        },
+        {
+            "Parameter": "-d",
+            "Description": "database name (must be formatted)"
+        },
+        {
+            "Parameter": "-v",
+            "Description": "Maximum number of alignments for each subject [1]"
+        },
+        {
+            "Parameter": "-b",
+            "Description": "Maximum number of the output for a query [10]"
+        },
+        {
+            "Parameter": "-l",
+            "Description": "Chunk size of the queries (bytes) [134217728 (=128MB)]"
+        },
+        {
+            "Parameter": "-q",
+            "Description": "Query sequence type, p (protein) or d (dna) [p]"
+        },
+        {
+            "Parameter": "-t",
+            "Description": "Database sequence type, p (protein) or d (dna) [p]"
+        },
+        {
+            "Parameter": "-F",
+            "Description": "Filter query sequence, T (enable) or F (disable) [T]"
+        },
+        {
+            "Parameter": "-a",
+            "Description": "The number of threads [1]"
+        },
+        {
+            "Parameter": "-n",
+            "Description": "Minimum length of query[12]"
+        }
+    ]
+}

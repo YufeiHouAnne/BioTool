@@ -1,0 +1,120 @@
+{
+    "Command": [
+        {
+            "Parameter": "-h",
+            "Description": "show this help message and exit"
+        },
+        {
+            "Parameter": "--help",
+            "Description": "show this help message and exit"
+        },
+        {
+            "Parameter": "parse",
+            "Description": "Parse delimited fields from FASTA sequence names into a TSV and FASTA file."
+        },
+        {
+            "Parameter": "curate",
+            "Description": "A suite of commands to help with data curation."
+        },
+        {
+            "Parameter": "merge",
+            "Description": "Merge two or more datasets into one."
+        },
+        {
+            "Parameter": "index",
+            "Description": "Count occurrence of bases in a set of sequences."
+        },
+        {
+            "Parameter": "filter",
+            "Description": "Filter and subsample a sequence set. SeqKit is used behind the scenes to handle FASTA files, but this should be considered an implementation detail that may change in the future. The CLI program seqkit must be available. If it's not on PATH (or you want to use a version different from what's on PATH), set the SEQKIT environment variable to path of the desired seqkit executable. VCFtools is used behind the scenes to handle VCF files, but this should be considered an implementation detail that may change in the future. The CLI program vcftools must be available on PATH."
+        },
+        {
+            "Parameter": "subsample",
+            "Description": "Subsample sequences from an input dataset. The input dataset can consist of a metadata file, a sequences file, or both. See documentation page for details on configuration."
+        },
+        {
+            "Parameter": "mask",
+            "Description": "Mask specified sites from a VCF or FASTA file."
+        },
+        {
+            "Parameter": "align",
+            "Description": "Align multiple nucleotide sequences from FASTA. The \"N\" character is treated as missing or ambiguous sites, so aligning amino acid sequences is not supported."
+        },
+        {
+            "Parameter": "tree",
+            "Description": "Build a tree using a variety of methods. IQ-TREE specific: Strain names with spaces are modified to remove all characters after (and including) the first space."
+        },
+        {
+            "Parameter": "refine",
+            "Description": "Refine an initial tree using sequence metadata."
+        },
+        {
+            "Parameter": "ancestral",
+            "Description": "Infer ancestral sequences based on a tree. The ancestral sequences are inferred using `TreeTime <http s://academic.oup.com/ve/article/4/1/vex042/4794731>`_. Each internal node gets assigned a nucleotide sequence that maximizes a likelihood on the tree given its descendants and its parent node. Each node then gets assigned a list of nucleotide mutations for any position that has a mismatch between its own sequence and its parent's sequence. The node sequences and mutations are output to a node-data JSON file. If amino acid options are provided, the ancestral amino acid sequences for each requested gene are inferred with the same method as the nucleotide sequences described above. The inferred amino acid mutations will be included in the output node-data JSON file, with the format equivalent to the output of `augur translate`. The nucleotide and amino acid sequences are inferred separately in this command, which can potentially result in mismatches between the nucleotide and amino acid mutations. If you want amino acid mutations based on the inferred nucleotide sequences, please use `augur translate`. .. note:: The mutation positions in the node-data JSON are one- based."
+        },
+        {
+            "Parameter": "translate",
+            "Description": "Translate gene regions from nucleotides to amino acids. Translates nucleotide sequences of nodes in a tree to amino acids for gene regions of the annotated features of the provided reference sequence. Each node then gets assigned a list of amino acid mutations for any position that has a mismatch between its own amino acid sequence and its parent's sequence. The reference amino acid sequences, genome annotations, and node amino acid mutations are output to a node-data JSON file. .. note:: The mutation positions in the node- data JSON are one-based."
+        },
+        {
+            "Parameter": "reconstruct-sequences",
+            "Description": "Reconstruct alignments from mutations inferred on the tree"
+        },
+        {
+            "Parameter": "clades",
+            "Description": "Assign clades to nodes in a tree based on amino-acid or nucleotide signatures. Nodes which are members of a clade are stored via <OUTPUT_NODE_DATA> \u2192 nodes \u2192 <node_name> \u2192 clade_membership and if this file is used in `augur export v2` these will automatically become a coloring. The basal nodes of each clade are also given a branch label which is stored via <OUTPUT_NODE_DATA> \u2192 branches \u2192 <node_name> \u2192 labels \u2192 clade. The keys \"clade_membership\" and \"clade\" are customisable via command line arguments."
+        },
+        {
+            "Parameter": "traits",
+            "Description": "Infer ancestral traits based on a tree."
+        },
+        {
+            "Parameter": "sequence-traits",
+            "Description": "Annotate sequences based on amino-acid or nucleotide signatures."
+        },
+        {
+            "Parameter": "lbi",
+            "Description": "Calculate LBI for a given tree and one or more sets of parameters."
+        },
+        {
+            "Parameter": "distance",
+            "Description": "Calculate the distance between sequences across entire genes or at a predefined subset of sites."
+        },
+        {
+            "Parameter": "titers",
+            "Description": "Annotate a tree with actual and inferred titer measurements."
+        },
+        {
+            "Parameter": "frequencies",
+            "Description": "infer frequencies of mutations or clades"
+        },
+        {
+            "Parameter": "export",
+            "Description": "Export JSON files suitable for visualization with auspice."
+        },
+        {
+            "Parameter": "validate",
+            "Description": "Validate files related to augur consumption or export."
+        },
+        {
+            "Parameter": "version",
+            "Description": "Print the version of augur."
+        },
+        {
+            "Parameter": "import",
+            "Description": "Import analyses into augur pipeline from other systems"
+        },
+        {
+            "Parameter": "measurements",
+            "Description": "Create JSON files suitable for visualization within the measurements panel of Auspice."
+        },
+        {
+            "Parameter": "read-file",
+            "Description": "Read one or more files like Augur, with transparent optimized decompression and"
+        },
+        {
+            "Parameter": "write-file",
+            "Description": "Write a file like Augur, with transparent optimized compression and universal newlines."
+        }
+    ]
+}

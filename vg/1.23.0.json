@@ -1,0 +1,248 @@
+{
+    "Command": [
+        {
+            "Parameter": "-- construct",
+            "Description": "graph construction"
+        },
+        {
+            "Parameter": "-- index",
+            "Description": "index graphs or alignments for random access or mapping"
+        },
+        {
+            "Parameter": "-- map",
+            "Description": "MEM-based read alignment"
+        },
+        {
+            "Parameter": "-- augment",
+            "Description": "augment a graph from an alignment"
+        },
+        {
+            "Parameter": "-- pack",
+            "Description": "convert alignments to a compact coverage index"
+        },
+        {
+            "Parameter": "-- call",
+            "Description": "call or genotype VCF variants"
+        },
+        {
+            "Parameter": "-- help",
+            "Description": "show all subcommands"
+        },
+        {
+            "Parameter": "-- deconstruct",
+            "Description": "create a VCF from variation in the graph"
+        },
+        {
+            "Parameter": "-- find",
+            "Description": "use an index to find nodes, edges, kmers, paths, or positions"
+        },
+        {
+            "Parameter": "-- ids",
+            "Description": "manipulate node ids"
+        },
+        {
+            "Parameter": "-- mod",
+            "Description": "filter, transform, and edit the graph"
+        },
+        {
+            "Parameter": "-- prune",
+            "Description": "prune the graph for GCSA2 indexing"
+        },
+        {
+            "Parameter": "-- sim",
+            "Description": "simulate reads from a graph"
+        },
+        {
+            "Parameter": "-- snarls",
+            "Description": "compute snarls and their traversals"
+        },
+        {
+            "Parameter": "-- stats",
+            "Description": "metrics describing graph and alignment properties"
+        },
+        {
+            "Parameter": "-- view",
+            "Description": "format conversions for graphs and alignments"
+        },
+        {
+            "Parameter": "-- add",
+            "Description": "add variants from a VCF to a graph"
+        },
+        {
+            "Parameter": "-- align",
+            "Description": "local alignment"
+        },
+        {
+            "Parameter": "-- annotate",
+            "Description": "annotate alignments with graphs and graphs with alignments"
+        },
+        {
+            "Parameter": "-- chunk",
+            "Description": "split graph or alignment into chunks"
+        },
+        {
+            "Parameter": "-- circularize",
+            "Description": "circularize a path within a graph"
+        },
+        {
+            "Parameter": "-- combine",
+            "Description": "merge multiple graph files together"
+        },
+        {
+            "Parameter": "-- compare",
+            "Description": "compare the kmer space of two graphs"
+        },
+        {
+            "Parameter": "-- concat",
+            "Description": "concatenate graphs tail-to-head"
+        },
+        {
+            "Parameter": "-- convert",
+            "Description": "convert graphs between handle-graph compiant formats"
+        },
+        {
+            "Parameter": "-- depth",
+            "Description": "estimate sequencing depth"
+        },
+        {
+            "Parameter": "-- dotplot",
+            "Description": "generate the dotplot matrix from the embedded paths in an xg index"
+        },
+        {
+            "Parameter": "-- explode",
+            "Description": "split graph into connected components"
+        },
+        {
+            "Parameter": "-- filter",
+            "Description": "filter reads"
+        },
+        {
+            "Parameter": "-- gamcompare",
+            "Description": "compare alignment positions"
+        },
+        {
+            "Parameter": "-- gamsort",
+            "Description": "Sort a GAM file or index a sorted GAM file."
+        },
+        {
+            "Parameter": "-- gbwt",
+            "Description": "Manipulate GBWTs"
+        },
+        {
+            "Parameter": "-- genotype",
+            "Description": "Genotype (or type) graphs, GAMS, and VCFs."
+        },
+        {
+            "Parameter": "-- inject",
+            "Description": "lift over alignments for the graph"
+        },
+        {
+            "Parameter": "-- join",
+            "Description": "combine graphs via a new head"
+        },
+        {
+            "Parameter": "-- kmers",
+            "Description": "enumerate kmers of the graph"
+        },
+        {
+            "Parameter": "-- locify",
+            "Description": "find loci"
+        },
+        {
+            "Parameter": "-- mpmap",
+            "Description": "multipath alignments of reads to a graph"
+        },
+        {
+            "Parameter": "-- msga",
+            "Description": "multiple sequence graph alignment"
+        },
+        {
+            "Parameter": "-- paths",
+            "Description": "traverse paths in the graph"
+        },
+        {
+            "Parameter": "-- recalibrate",
+            "Description": "recalibrate mapping qualities"
+        },
+        {
+            "Parameter": "-- rna",
+            "Description": "construct spliced variation graphs and transcript paths"
+        },
+        {
+            "Parameter": "-- sift",
+            "Description": "Filter Alignments by various metrics related to variant calling."
+        },
+        {
+            "Parameter": "-- simplify",
+            "Description": "graph simplification"
+        },
+        {
+            "Parameter": "-- sort",
+            "Description": "sort variant graph by various algorithms"
+        },
+        {
+            "Parameter": "-- srpe",
+            "Description": "graph-external SV detection"
+        },
+        {
+            "Parameter": "-- surject",
+            "Description": "map alignments onto specific paths"
+        },
+        {
+            "Parameter": "-- trace",
+            "Description": "trace haplotypes"
+        },
+        {
+            "Parameter": "-- translate",
+            "Description": "project alignments and paths through a graph translation"
+        },
+        {
+            "Parameter": "-- vectorize",
+            "Description": "transform alignments to simple ML-compatible vectors"
+        },
+        {
+            "Parameter": "-- viz",
+            "Description": "render visualizations of indexed graphs and read sets"
+        },
+        {
+            "Parameter": "-- benchmark",
+            "Description": "run and report on performance benchmarks"
+        },
+        {
+            "Parameter": "-- bugs",
+            "Description": "show or create bugs"
+        },
+        {
+            "Parameter": "-- cluster",
+            "Description": "find and cluster mapping seeds"
+        },
+        {
+            "Parameter": "-- crash",
+            "Description": "throw an error"
+        },
+        {
+            "Parameter": "-- gaffe",
+            "Description": "Graph Alignment Format Fast Emitter"
+        },
+        {
+            "Parameter": "-- mcmc",
+            "Description": "Finds haplotypes based on reads using MCMC methods"
+        },
+        {
+            "Parameter": "-- minimizer",
+            "Description": "build a minimizer index"
+        },
+        {
+            "Parameter": "-- test",
+            "Description": "run unit tests"
+        },
+        {
+            "Parameter": "-- validate",
+            "Description": "validate the semantics of a graph or gam"
+        },
+        {
+            "Parameter": "-- version",
+            "Description": "version information"
+        }
+    ]
+}

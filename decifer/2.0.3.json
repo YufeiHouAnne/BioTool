@@ -1,0 +1,76 @@
+{
+    "Command": [
+        {
+            "Parameter": "INPUT",
+            "Description": "Input file in DeCiFer format."
+        },
+        {
+            "Parameter": "-h, --help",
+            "Description": "show this help message and exit"
+        },
+        {
+            "Parameter": "-p PURITYFILE, --purityfile PURITYFILE",
+            "Description": "File with purity of each sample (TSV file in two columns`SAMPLE PURITY`)"
+        },
+        {
+            "Parameter": "-b BETABINOMIAL, --betabinomial BETABINOMIAL",
+            "Description": "File with precisions for betabinomial fit (default: binomial likelihood)"
+        },
+        {
+            "Parameter": "--ccf",
+            "Description": "Run with CCF instead of DCF (default: False)"
+        },
+        {
+            "Parameter": "-k MINK, --mink MINK",
+            "Description": "Minimum number of clusters, which must be at least 2 (default: 2)"
+        },
+        {
+            "Parameter": "-K MAXK, --maxk MAXK",
+            "Description": "Maximum number of clusters (default: 12)"
+        },
+        {
+            "Parameter": "-r RESTARTS, --restarts RESTARTS",
+            "Description": "Number of restarts (default: 100)"
+        },
+        {
+            "Parameter": "-t MAXIT, --maxit MAXIT",
+            "Description": "Maximum number of iterations per restart (default: 200)"
+        },
+        {
+            "Parameter": "-e ELBOW, --elbow ELBOW",
+            "Description": "Elbow sensitivity, lower values increase sensitivity (default: 0.06)"
+        },
+        {
+            "Parameter": "--binarysearch",
+            "Description": "Use binary-search model selection (default: False, iterative is used; use binary search when considering large numbers of clusters"
+        },
+        {
+            "Parameter": "--record",
+            "Description": "Record objectives (default: False)"
+        },
+        {
+            "Parameter": "-j JOBS, --jobs JOBS",
+            "Description": "Number of parallele jobs to use (default: equal to number of available processors)"
+        },
+        {
+            "Parameter": "-o OUTPUT, --output OUTPUT",
+            "Description": "Output prefix (default: ./decifer)"
+        },
+        {
+            "Parameter": "--statetrees STATETREES",
+            "Description": "Filename of state-trees file (default: use state_trees.txt in the package)"
+        },
+        {
+            "Parameter": "--seed SEED",
+            "Description": "Random-generator seed (default: None)"
+        },
+        {
+            "Parameter": "--debug",
+            "Description": "single-threaded mode for development/debugging"
+        },
+        {
+            "Parameter": "--printallk",
+            "Description": "Print all results for each value of K explored by DeCiFer"
+        }
+    ]
+}

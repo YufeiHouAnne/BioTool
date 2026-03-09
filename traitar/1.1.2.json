@@ -1,0 +1,48 @@
+{
+    "Command": [
+        {
+            "Parameter": "phenotype",
+            "Description": "run annotation and prediction"
+        },
+        {
+            "Parameter": "pfam",
+            "Description": "download or set Pfam HMMs"
+        },
+        {
+            "Parameter": "annotate",
+            "Description": "run annotation"
+        },
+        {
+            "Parameter": "show",
+            "Description": "show features important for classification"
+        },
+        {
+            "Parameter": "new",
+            "Description": "create a new phenotype model archive"
+        },
+        {
+            "Parameter": "remove",
+            "Description": "remove phenotypes from a given phenotype archive"
+        },
+        {
+            "Parameter": "evaluate",
+            "Description": "compare Traitar predictions against a given standard of truth"
+        },
+        {
+            "Parameter": "-h",
+            "Description": "show this help message and exit"
+        },
+        {
+            "Parameter": "--help",
+            "Description": "show this help message and exit"
+        },
+        {
+            "Parameter": "-v",
+            "Description": "show program's version number and exit"
+        },
+        {
+            "Parameter": "--version",
+            "Description": "show program's version number and exit"
+        }
+    ]
+}

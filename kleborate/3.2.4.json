@@ -1,0 +1,44 @@
+{
+    "Command": [
+        {
+            "Parameter": "-a, --assemblies",
+            "Description": "FASTA file(s) for assemblies"
+        },
+        {
+            "Parameter": "-o, --outdir",
+            "Description": "Directory for storing output files"
+        },
+        {
+            "Parameter": "-r, --resume",
+            "Description": "append the output files (default: False)"
+        },
+        {
+            "Parameter": "--trim_headers",
+            "Description": "Trim headers in the output files (default: False)"
+        },
+        {
+            "Parameter": "--list_modules",
+            "Description": "Print a list of all available modules and then quit (default: False)"
+        },
+        {
+            "Parameter": "-p, --preset",
+            "Description": "Module presets, choose from: kpsc, kosc, escherichia"
+        },
+        {
+            "Parameter": "-m, --modules",
+            "Description": "Comma-delimited list of Kleborate modules to use"
+        },
+        {
+            "Parameter": "-h, --help",
+            "Description": "Show this help message and exit"
+        },
+        {
+            "Parameter": "--help_all",
+            "Description": "Show a help message with all module options"
+        },
+        {
+            "Parameter": "--version",
+            "Description": "Show program's version number and exit"
+        }
+    ]
+}

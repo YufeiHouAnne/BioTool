@@ -1,0 +1,36 @@
+{
+    "Command": [
+        {
+            "Parameter": "<mode>",
+            "Description": "For rarefaction: mode can be either swap or memory. Swap mode creates temporary files but uses less memory. The speed of both modes is comparable."
+        },
+        {
+            "Parameter": "-i",
+            "Description": "path to an .csv file to rarefy"
+        },
+        {
+            "Parameter": "-o",
+            "Description": "path to a output directory"
+        },
+        {
+            "Parameter": "-d",
+            "Description": "Depth or multiple comma seperated depths to rarefy to. Default is 0.95 times the minimal column sum."
+        },
+        {
+            "Parameter": "-r",
+            "Description": "Number of times to create diversity measures. Default is 10."
+        },
+        {
+            "Parameter": "-w",
+            "Description": "Number of rarefied tables to write."
+        },
+        {
+            "Parameter": "-t",
+            "Description": "Number of threads to use. Default: 1"
+        },
+        {
+            "Parameter": "-ns",
+            "Description": "If set, no temporary files will be used when writing rarefaction tables to disk."
+        }
+    ]
+}

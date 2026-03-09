@@ -1,0 +1,68 @@
+{
+    "Command": [
+        {
+            "Parameter": "--input",
+            "Description": "Input file in fasta nucleotide format (Required)"
+        },
+        {
+            "Parameter": "--output",
+            "Description": "Output directory (default: current working directory)"
+        },
+        {
+            "Parameter": "--strain",
+            "Description": "Strain name (default: input file prefix)"
+        },
+        {
+            "Parameter": "--bakta_arguments",
+            "Description": "Additional arguments and database options specific to Bakta"
+        },
+        {
+            "Parameter": "--antismash_arguments",
+            "Description": "Additional arguments and database options specific to antiSMASH (Default: \"\")"
+        },
+        {
+            "Parameter": "--tiger_blast_database",
+            "Description": "Path to a reference genome blast database for TIGER2 ICE analysis (Required unless --skip_tiger is used)"
+        },
+        {
+            "Parameter": "--agrobacterium",
+            "Description": "Agrobacterium specific tools that identify biovar/species group, Ti/Ri plasmid, T-DNA borders, virboxes and traboxes"
+        },
+        {
+            "Parameter": "--skip_macsyfinder",
+            "Description": "Skip detection and annotation of secretion systems"
+        },
+        {
+            "Parameter": "--skip_integronfinder",
+            "Description": "Skip detection and annotation of integrons"
+        },
+        {
+            "Parameter": "--skip_defensefinder",
+            "Description": "Skip detection and annotation of anti-phage defense systems"
+        },
+        {
+            "Parameter": "--skip_tiger",
+            "Description": "Skip detection and annotation of integrative conjugative elements (ICEs)"
+        },
+        {
+            "Parameter": "--skip_gapmind",
+            "Description": "Skip detection of amino acid biosynthesis and carbon metabolism pathways"
+        },
+        {
+            "Parameter": "--skip_dbscan-swa",
+            "Description": "Skip detection and annotation of prophage"
+        },
+        {
+            "Parameter": "--skip_antismash",
+            "Description": "Skip detection and annotation of biosynthetic gene clusters"
+        },
+        {
+            "Parameter": "--help",
+            "Description": "Show BEAV help message"
+        },
+        {
+            "Parameter": "--threads",
+            "Description": "Number of CPU threads"
+        }
+    ]
+}

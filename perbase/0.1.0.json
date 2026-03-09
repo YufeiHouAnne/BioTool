@@ -1,0 +1,12 @@
+{
+    "Command": [
+        {
+            "Parameter": "--help",
+            "Description": "display usage information"
+        },
+        {
+            "Parameter": "simple-depth",
+            "Description": "Calculate the depth at each base, per-base. Use samtools to prefilter and pipe into this command."
+        }
+    ]
+}

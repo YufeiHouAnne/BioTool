@@ -1,0 +1,300 @@
+{
+    "Command": [
+        {
+            "Parameter": "-h --help",
+            "Description": "Prints this help dialog."
+        },
+        {
+            "Parameter": "--version",
+            "Description": "Prints the release number and the git commit id."
+        },
+        {
+            "Parameter": "-b --bam FILE",
+            "Description": "Add FILE to the set of BAM files to be analyzed."
+        },
+        {
+            "Parameter": "-L --bam-list FILE",
+            "Description": "A file containing a list of BAM files to be analyzed."
+        },
+        {
+            "Parameter": "-c --stdin",
+            "Description": "Read BAM input on stdin."
+        },
+        {
+            "Parameter": "-v --vcf FILE",
+            "Description": "Output VCF-format results to FILE."
+        },
+        {
+            "Parameter": "-f --fasta-reference FILE",
+            "Description": "Use FILE as the reference sequence for analysis.\nAn index file (FILE.fai) will be created if none exists.\nIf neither --targets nor --region are specified, FreeBayes\nwill analyze every position in this reference."
+        },
+        {
+            "Parameter": "-t --targets FILE",
+            "Description": "Limit analysis to targets listed in the BED-format FILE."
+        },
+        {
+            "Parameter": "-r --region <chrom>:<start_position>-<end_position>",
+            "Description": "Limit analysis to the specified region, 0-base coordinates,\nend_position not included (same as BED format).\nEither '-' or '..' maybe used as a separator."
+        },
+        {
+            "Parameter": "-s --samples FILE",
+            "Description": "Limit analysis to samples listed (one per line) in the FILE.\nBy default FreeBayes will analyze all samples in its input\nBAM files."
+        },
+        {
+            "Parameter": "--populations FILE",
+            "Description": "Each line of FILE should list a sample and a population which\nit is part of.  The population-based bayesian inference model\nwill then be partitioned on the basis of the populations."
+        },
+        {
+            "Parameter": "-A --cnv-map FILE",
+            "Description": "Read a copy number map from the BED file FILE, which has\nthe format:\nreference sequence, start, end, sample name, copy number\n... for each region in each sample which does not have the\ndefault copy number as set by --ploidy."
+        },
+        {
+            "Parameter": "--trace FILE",
+            "Description": "Output an algorithmic trace to FILE."
+        },
+        {
+            "Parameter": "--failed-alleles FILE",
+            "Description": "Write a BED file of the analyzed positions which do not\npass --pvar to FILE."
+        },
+        {
+            "Parameter": "-@ --variant-input VCF",
+            "Description": "Use variants reported in VCF file as input to the algorithm.\nVariants in this file will included in the output even if\nthere is not enough support in the data to pass input filters."
+        },
+        {
+            "Parameter": "-l --only-use-input-alleles",
+            "Description": "Only provide variant calls and genotype likelihoods for sites\nand alleles which are provided in the VCF input, and provide\noutput in the VCF for all input alleles, not just those which\nhave support in the data."
+        },
+        {
+            "Parameter": "--haplotype-basis-alleles VCF",
+            "Description": "When specified, only variant alleles provided in this input\nVCF will be used for the construction of complex or haplotype\nalleles."
+        },
+        {
+            "Parameter": "--report-all-haplotype-alleles",
+            "Description": "At sites where genotypes are made over haplotype alleles,\nprovide information about all alleles in output, not only\nthose which are called."
+        },
+        {
+            "Parameter": "--report-monomorphic",
+            "Description": "Report even loci which appear to be monomorphic, and report all\nconsidered alleles, even those which are not in called genotypes.\nLoci which do not have any potential alternates have '.' for ALT."
+        },
+        {
+            "Parameter": "-P --pvar N",
+            "Description": "Report sites if the probability that there is a polymorphism\nat the site is greater than N.  default: 0.0.  Note that post-\nfiltering is generally recommended over the use of this parameter."
+        },
+        {
+            "Parameter": "-T --theta N",
+            "Description": "The expected mutation rate or pairwise nucleotide diversity\namong the population under analysis.  This serves as the\nsingle parameter to the Ewens Sampling Formula prior model\ndefault: 0.001"
+        },
+        {
+            "Parameter": "-p --ploidy N",
+            "Description": "Sets the default ploidy for the analysis to N.  default: 2"
+        },
+        {
+            "Parameter": "-J --pooled-discrete",
+            "Description": "Assume that samples result from pooled sequencing.\nModel pooled samples using discrete genotypes across pools.\nWhen using this flag, set --ploidy to the number of\nalleles in each sample or use the --cnv-map to define\nper-sample ploidy."
+        },
+        {
+            "Parameter": "-K --pooled-continuous",
+            "Description": "Output all alleles which pass input filters, regardles of\ngenotyping outcome or model."
+        },
+        {
+            "Parameter": "-Z --use-reference-allele",
+            "Description": "This flag includes the reference allele in the analysis as\nif it is another sample from the same population."
+        },
+        {
+            "Parameter": "--reference-quality MQ,BQ",
+            "Description": "Assign mapping quality of MQ to the reference allele at each\nsite and base quality of BQ.  default: 100,60"
+        },
+        {
+            "Parameter": "-I --no-snps",
+            "Description": "Ignore SNP alleles."
+        },
+        {
+            "Parameter": "-i --no-indels",
+            "Description": "Ignore insertion and deletion alleles."
+        },
+        {
+            "Parameter": "-X --no-mnps",
+            "Description": "Ignore multi-nuceotide polymorphisms, MNPs."
+        },
+        {
+            "Parameter": "-u --no-complex",
+            "Description": "Ignore complex events (composites of other classes)."
+        },
+        {
+            "Parameter": "-n --use-best-n-alleles N",
+            "Description": "Evaluate only the best N SNP alleles, ranked by sum of\nsupporting quality scores.  (Set to 0 to use all; default: all)"
+        },
+        {
+            "Parameter": "-E --max-complex-gap N",
+            "Description": "Allow haplotype calls with contiguous embedded matches of up\nto this length.  (default: 3)"
+        },
+        {
+            "Parameter": "--haplotype-length N",
+            "Description": "Allow haplotype calls with contiguous embedded matches of up\nto this length.  (default: 3)"
+        },
+        {
+            "Parameter": "--min-repeat-size N",
+            "Description": "When assembling observations across repeats, require the total repeat\nlength at least this many bp.  (default: 5)"
+        },
+        {
+            "Parameter": "--min-repeat-entropy N",
+            "Description": "To detect interrupted repeats, build across sequence until it has\nentropy > N bits per bp.  (default: 0, off)"
+        },
+        {
+            "Parameter": "--no-partial-observations",
+            "Description": "Exclude observations which do not fully span the dynamically-determined\ndetection window.  (default, use all observations, dividing partial\nsupport across matching haplotypes when generating haplotypes.)"
+        },
+        {
+            "Parameter": "-O --dont-left-align-indels",
+            "Description": "Turn off left-alignment of indels, which is enabled by default."
+        },
+        {
+            "Parameter": "-4 --use-duplicate-reads",
+            "Description": "Include duplicate-marked alignments in the analysis.\ndefault: exclude duplicates marked as such in alignments"
+        },
+        {
+            "Parameter": "-m --min-mapping-quality Q",
+            "Description": "Exclude alignments from analysis if they have a mapping\nquality less than Q.  default: 1"
+        },
+        {
+            "Parameter": "-q --min-base-quality Q",
+            "Description": "Exclude alleles from analysis if their supporting base\nquality is less than Q.  default: 0"
+        },
+        {
+            "Parameter": "-R --min-supporting-allele-qsum Q",
+            "Description": "Consider any allele in which the sum of qualities of supporting\nobservations is at least Q.  default: 0"
+        },
+        {
+            "Parameter": "-Y --min-supporting-mapping-qsum Q",
+            "Description": "Consider any allele in which and the sum of mapping qualities of\nsupporting reads is at least Q.  default: 0"
+        },
+        {
+            "Parameter": "-Q --mismatch-base-quality-threshold Q",
+            "Description": "Count mismatches toward --read-mismatch-limit if the base\nquality of the mismatch is >= Q.  default: 10"
+        },
+        {
+            "Parameter": "-U --read-mismatch-limit N",
+            "Description": "Exclude reads with more than N mismatches where each mismatch\nhas base quality >= mismatch-base-quality-threshold.\ndefault: ~unbounded"
+        },
+        {
+            "Parameter": "-z --read-max-mismatch-fraction N",
+            "Description": "Exclude reads with more than N [0,1] fraction of mismatches where\neach mismatch has base quality >= mismatch-base-quality-threshold\ndefault: 1.0"
+        },
+        {
+            "Parameter": "-$ --read-snp-limit N",
+            "Description": "Exclude reads with more than N base mismatches, ignoring gaps\nwith quality >= mismatch-base-quality-threshold.\ndefault: ~unbounded"
+        },
+        {
+            "Parameter": "-e --read-indel-limit N",
+            "Description": "Exclude reads with more than N separate gaps.\ndefault: ~unbounded"
+        },
+        {
+            "Parameter": "-0 --standard-filters",
+            "Description": "Use stringent input base and mapping quality filters\nEquivalent to -m 30 -q 20 -R 0 -S 0"
+        },
+        {
+            "Parameter": "-F --min-alternate-fraction N",
+            "Description": "Require at least this fraction of observations supporting\nan alternate allele within a single individual in the\nin order to evaluate the position.  default: 0.2"
+        },
+        {
+            "Parameter": "-C --min-alternate-count N",
+            "Description": "Require at least this count of observations supporting\nan alternate allele within a single individual in order\nto evaluate the position.  default: 2"
+        },
+        {
+            "Parameter": "-3 --min-alternate-qsum N",
+            "Description": "Require at least this sum of quality of observations supporting\nan alternate allele within a single individual in order\nto evaluate the position.  default: 0"
+        },
+        {
+            "Parameter": "-G --min-alternate-total N",
+            "Description": "Require at least this count of observations supporting\nan alternate allele within the total population in order\nto use the allele in analysis.  default: 1"
+        },
+        {
+            "Parameter": "-! --min-coverage N",
+            "Description": "Require at least this coverage to process a site.  default: 0"
+        },
+        {
+            "Parameter": "-k --no-population-priors",
+            "Description": "Equivalent to --pooled-discrete --hwe-priors-off and removal of\nEwens Sampling Formula component of priors."
+        },
+        {
+            "Parameter": "-w --hwe-priors-off",
+            "Description": "Disable estimation of the probability of the combination\narising under HWE given the allele frequency as estimated\nby observation frequency."
+        },
+        {
+            "Parameter": "-V --binomial-obs-priors-off",
+            "Description": "Disable incorporation of prior expectations about observations.\nUses read placement probability, strand balance probability,\nand read position (5'-3') probability."
+        },
+        {
+            "Parameter": "-a --allele-balance-priors-off",
+            "Description": "Disable use of aggregate probability of observation balance between alleles\nas a component of the priors."
+        },
+        {
+            "Parameter": "--observation-bias FILE",
+            "Description": "Read length-dependent allele observation biases from FILE.\nThe format is [length] [alignment efficiency relative to reference]\nwhere the efficiency is 1 if there is no relative observation bias."
+        },
+        {
+            "Parameter": "--base-quality-cap Q",
+            "Description": "Limit estimated observation quality by capping base quality at Q."
+        },
+        {
+            "Parameter": "--prob-contamination F",
+            "Description": "An estimate of contamination to use for all samples.  default: 10e-9"
+        },
+        {
+            "Parameter": "--legacy-gls",
+            "Description": "Use legacy (polybayes equivalent) genotype likelihood calculations"
+        },
+        {
+            "Parameter": "--contamination-estimates FILE",
+            "Description": "A file containing per-sample estimates of contamination, such as\nthose generated by VerifyBamID.  The format should be:\nsample p(read=R|genotype=AR) p(read=A|genotype=AA)\nSample '*' can be used to set default contamination estimates."
+        },
+        {
+            "Parameter": "--report-genotype-likelihood-max",
+            "Description": "Report genotypes using the maximum-likelihood estimate provided\nfrom genotype likelihoods."
+        },
+        {
+            "Parameter": "-B --genotyping-max-iterations N",
+            "Description": "Iterate no more than N times during genotyping step. default: 1000."
+        },
+        {
+            "Parameter": "--genotyping-max-banddepth N",
+            "Description": "Integrate no deeper than the Nth best genotype by likelihood when\ngenotyping. default: 6."
+        },
+        {
+            "Parameter": "-W --posterior-integration-limits N,M",
+            "Description": "Integrate all genotype combinations in our posterior space\nwhich include no more than N samples with their Mth best\ndata likelihood. default: 1,3."
+        },
+        {
+            "Parameter": "-N --exclude-unobserved-genotypes",
+            "Description": "Skip sample genotypings for which the sample has no supporting reads."
+        },
+        {
+            "Parameter": "-S --genotype-variant-threshold N",
+            "Description": "Limit posterior integration to samples where the second-best\ngenotype likelihood is no more than log(N) from the highest\ngenotype likelihood for the sample.  default: ~unbounded"
+        },
+        {
+            "Parameter": "-j --use-mapping-quality",
+            "Description": "Use mapping quality of alleles when calculating data likelihoods."
+        },
+        {
+            "Parameter": "-H --harmonic-indel-quality",
+            "Description": "Use a weighted sum of base qualities around an indel, scaled by the\ndistance from the indel.  By default use a minimum BQ in flanking sequence."
+        },
+        {
+            "Parameter": "-D --read-dependence-factor N",
+            "Description": "Incorporate non-independence of reads by scaling successive\nobservations by this factor during data likelihood\ncalculations.  default: 0.9"
+        },
+        {
+            "Parameter": "-= --genotype-qualities",
+            "Description": "Calculate the marginal probability of genotypes and report as GQ in\neach sample field in the VCF output."
+        },
+        {
+            "Parameter": "-d --debug",
+            "Description": "Print debugging output."
+        },
+        {
+            "Parameter": "-dd",
+            "Description": "Print more verbose debugging output (requires \"make DEBUG\")"
+        }
+    ]
+}

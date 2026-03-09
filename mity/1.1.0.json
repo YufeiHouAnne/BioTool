@@ -1,0 +1,36 @@
+{
+    "Command": [
+        {
+            "Parameter": "{call,normalise,report,merge,runall,version}",
+            "Description": "mity sub-commands (use with -h for more info)"
+        },
+        {
+            "Parameter": "call",
+            "Description": "Call mitochondrial variants"
+        },
+        {
+            "Parameter": "normalise",
+            "Description": "Normalise & FILTER mitochondrial variants"
+        },
+        {
+            "Parameter": "report",
+            "Description": "Generate mity report"
+        },
+        {
+            "Parameter": "merge",
+            "Description": "Merging mity VCF with nuclear VCF"
+        },
+        {
+            "Parameter": "runall",
+            "Description": "Run MITY call, normalise and report all in one go."
+        },
+        {
+            "Parameter": "version",
+            "Description": "Display this program's version."
+        },
+        {
+            "Parameter": "-h, --help",
+            "Description": "show this help message and exit"
+        }
+    ]
+}

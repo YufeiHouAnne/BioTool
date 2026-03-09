@@ -1,0 +1,148 @@
+{
+    "Command": [
+        {
+            "Parameter": "-h",
+            "Description": "show this help message and exit"
+        },
+        {
+            "Parameter": "--help",
+            "Description": "show this help message and exit"
+        },
+        {
+            "Parameter": "-p",
+            "Description": "in: tabular file of vadr annotations, with pass status"
+        },
+        {
+            "Parameter": "--pass_tbl_f",
+            "Description": "in: tabular file of vadr annotations, with pass status"
+        },
+        {
+            "Parameter": "-f",
+            "Description": "in: tabular file of vadr annotations, with fail status"
+        },
+        {
+            "Parameter": "--fail_tbl_f",
+            "Description": "in: tabular file of vadr annotations, with fail status"
+        },
+        {
+            "Parameter": "-s",
+            "Description": "in: seq stat file of vadr annotator"
+        },
+        {
+            "Parameter": "--seq_stat_f",
+            "Description": "in: seq stat file of vadr annotator"
+        },
+        {
+            "Parameter": "-n",
+            "Description": "in: vcf variant file provided by vardict"
+        },
+        {
+            "Parameter": "--vcf_f",
+            "Description": "in: vcf variant file provided by vardict"
+        },
+        {
+            "Parameter": "-r",
+            "Description": "out: png file with variant proportions and annotations"
+        },
+        {
+            "Parameter": "--png_var_f",
+            "Description": "out: png file with variant proportions and annotations"
+        },
+        {
+            "Parameter": "-t",
+            "Description": "[optional] out: variant description for relevant positions, txt file (if not provided, file name deduced from png name)"
+        },
+        {
+            "Parameter": "--snp_loc_f",
+            "Description": "[optional] out: variant description for relevant positions, txt file (if not provided, file name deduced from png name)"
+        },
+        {
+            "Parameter": "-u",
+            "Description": "[optional] out: variant description for relevant positions, txt file (if not provided, file name deduced from png name)"
+        },
+        {
+            "Parameter": "--snp_loc_summary_f",
+            "Description": "[optional] out: variant description for relevant positions, txt file (if not provided, file name deduced from png name)"
+        },
+        {
+            "Parameter": "-j",
+            "Description": "[Optional] out (tmp out file for galaxy compatibility, no need in other cases): vadr annotation converted to json"
+        },
+        {
+            "Parameter": "--json_f",
+            "Description": "[Optional] out (tmp out file for galaxy compatibility, no need in other cases): vadr annotation converted to json"
+        },
+        {
+            "Parameter": "-k",
+            "Description": "[Optional] out (tmp out file for galaxy compatibility, no need in other cases): vardict variants adapted to annotation, in bed format"
+        },
+        {
+            "Parameter": "--bed_f",
+            "Description": "[Optional] out (tmp out file for galaxy compatibility, no need in other cases): vardict variants adapted to annotation, in bed format"
+        },
+        {
+            "Parameter": "-l",
+            "Description": "[Optional] out (tmp out file for galaxy compatibility, no need in other cases): vardict variants corrected for positions when several contigs, in vcf format"
+        },
+        {
+            "Parameter": "--cvcf_f",
+            "Description": "[Optional] out (tmp out file for galaxy compatibility, no need in other cases): vardict variants corrected for positions when several contigs, in vcf format"
+        },
+        {
+            "Parameter": "-m",
+            "Description": "[Optional] out (tmp out file for galaxy compatibility, no need in other cases): txt file of contig limits"
+        },
+        {
+            "Parameter": "--contig_limits_f",
+            "Description": "[Optional] out (tmp out file for galaxy compatibility, no need in other cases): txt file of contig limits"
+        },
+        {
+            "Parameter": "-z",
+            "Description": "[Optional] run all tests"
+        },
+        {
+            "Parameter": "--test_vvv2_display",
+            "Description": "[Optional] run all tests"
+        },
+        {
+            "Parameter": "-a",
+            "Description": "[Optional] run test on tbl2json conversion"
+        },
+        {
+            "Parameter": "--test_convert_tbl2json",
+            "Description": "[Optional] run test on tbl2json conversion"
+        },
+        {
+            "Parameter": "-b",
+            "Description": "[Optional] run test on vcf correction of vardict vcf file"
+        },
+        {
+            "Parameter": "--test_correct_multicontig_vardict_vcf",
+            "Description": "[Optional] run test on vcf correction of vardict vcf file"
+        },
+        {
+            "Parameter": "-c",
+            "Description": "[Optional] run test on vcf to readable txt file conversion"
+        },
+        {
+            "Parameter": "--test_convert_vcffile_to_readable",
+            "Description": "[Optional] run test on vcf to readable txt file conversion"
+        },
+        {
+            "Parameter": "-d",
+            "Description": "[Optional] run test to visualize snp in a png"
+        },
+        {
+            "Parameter": "--test_visualize_snp_v4",
+            "Description": "[Optional] run test to visualize snp in a png"
+        },
+        {
+            "Parameter": "-v",
+            "Description": "[Optional] To have details on records when running"
+        },
+        {
+            "Parameter": "--verbose",
+            "Description": "[Optional] To have details on records when running"
+        }
+    ]
+}

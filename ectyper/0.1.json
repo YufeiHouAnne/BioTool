@@ -1,0 +1,60 @@
+{
+    "Command": [
+        {
+            "Parameter": "-h",
+            "Description": "show this help message and exit"
+        },
+        {
+            "Parameter": "--help",
+            "Description": "show this help message and exit"
+        },
+        {
+            "Parameter": "-i INPUT",
+            "Description": "Location of new file(s). Can be a single file or a directory"
+        },
+        {
+            "Parameter": "--input INPUT",
+            "Description": "Location of new file(s). Can be a single file or a directory"
+        },
+        {
+            "Parameter": "-d PERCENTIDENTITY",
+            "Description": "Percentage of identity wanted to use against the database. From 0 to 100, default is 90%."
+        },
+        {
+            "Parameter": "--percentIdentity PERCENTIDENTITY",
+            "Description": "Percentage of identity wanted to use against the database. From 0 to 100, default is 90%."
+        },
+        {
+            "Parameter": "-l PERCENTLENGTH",
+            "Description": "Percentage of length wanted to use against the database. From 0 to 100, default is 50%."
+        },
+        {
+            "Parameter": "--percentLength PERCENTLENGTH",
+            "Description": "Percentage of length wanted to use against the database. From 0 to 100, default is 50%."
+        },
+        {
+            "Parameter": "--verify",
+            "Description": "Enable E. Coli. verification"
+        },
+        {
+            "Parameter": "-s",
+            "Description": "Enable species identification when non-ecoli genome is found Note: refseq downloading is required when running this option for the first time."
+        },
+        {
+            "Parameter": "--species",
+            "Description": "Enable species identification when non-ecoli genome is found Note: refseq downloading is required when running this option for the first time."
+        },
+        {
+            "Parameter": "--detailed",
+            "Description": "Enable detailed output"
+        },
+        {
+            "Parameter": "-o OUTPUT",
+            "Description": "Directory location of output files."
+        },
+        {
+            "Parameter": "--output OUTPUT",
+            "Description": "Directory location of output files."
+        }
+    ]
+}

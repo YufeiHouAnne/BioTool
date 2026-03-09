@@ -1,0 +1,60 @@
+{
+    "Command": [
+        {
+            "Parameter": "input_file",
+            "Description": "input file in FASTA format (pass STDIN when reading from standard input)"
+        },
+        {
+            "Parameter": "output_file",
+            "Description": "output file (pass STDOUT when writing to standard output); available outputs:\n      * alignment in FASTA format,\n      * guide tree in Newick format (-gt_export option specified),\n      * distance matrix in CSV format (-dist_export option specified),"
+        },
+        {
+            "Parameter": "-help",
+            "Description": "print this message"
+        },
+        {
+            "Parameter": "-t",
+            "Description": "no. of threads, 0 means all available (default: 0)"
+        },
+        {
+            "Parameter": "-v",
+            "Description": "verbose mode, show timing information (default: disabled)"
+        },
+        {
+            "Parameter": "-gt",
+            "Description": "guide tree method (default: sl):\n      * sl - single linkage \n      * upgma - UPGMA\n      * nj - neighbour joining\n      * import <file> - imported from a Newick file"
+        },
+        {
+            "Parameter": "-medoidtree",
+            "Description": "use MedoidTree heuristic for speeding up tree construction (default: disabled)"
+        },
+        {
+            "Parameter": "-medoid_threshold",
+            "Description": "if specified, medoid trees are used only for sets with <n_seqs> or more"
+        },
+        {
+            "Parameter": "-gt_export",
+            "Description": "export a guide tree to output file in Newick format"
+        },
+        {
+            "Parameter": "-dist_export",
+            "Description": "export a distance matrix to output file in CSV format"
+        },
+        {
+            "Parameter": "-square_matrix",
+            "Description": "generate a square distance matrix instead of a default triangle"
+        },
+        {
+            "Parameter": "-pid",
+            "Description": "generate percent identity instead of distance"
+        },
+        {
+            "Parameter": "-gz",
+            "Description": "enable gzipped output (default: disabled)"
+        },
+        {
+            "Parameter": "-gz-lev",
+            "Description": "gzip compression level [0-9] (default: 7)"
+        }
+    ]
+}

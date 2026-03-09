@@ -1,0 +1,108 @@
+{
+    "Command": [
+        {
+            "Parameter": "-i",
+            "Description": "input filename in fasta format, required"
+        },
+        {
+            "Parameter": "-o",
+            "Description": "output filename, required"
+        },
+        {
+            "Parameter": "-c",
+            "Description": "sequence identity threshold, default 0.9\n \tthis is the default cd-hit's \"global sequence identity\" calculated as:\n \tnumber of identical amino acids in alignment\n \tdivided by the full length of the shorter sequence"
+        },
+        {
+            "Parameter": "-G",
+            "Description": "use global sequence identity, default 1\n \tif set to 0, then use local sequence identity, calculated as :\n \tnumber of identical amino acids in alignment\n \tdivided by the length of the alignment\n \tNOTE!!! don't use -G 0 unless you use alignment coverage controls\n \tsee options -aL, -AL, -aS, -AS"
+        },
+        {
+            "Parameter": "-b",
+            "Description": "band_width of alignment, default 20"
+        },
+        {
+            "Parameter": "-M",
+            "Description": "memory limit (in MB) for the program, default 800; 0 for unlimitted;"
+        },
+        {
+            "Parameter": "-T",
+            "Description": "number of threads, default 1; with 0, all CPUs will be used"
+        },
+        {
+            "Parameter": "-n",
+            "Description": "word_length, default 5, see user's guide for choosing it"
+        },
+        {
+            "Parameter": "-l",
+            "Description": "length of throw_away_sequences, default 10"
+        },
+        {
+            "Parameter": "-t",
+            "Description": "tolerance for redundance, default 2"
+        },
+        {
+            "Parameter": "-d",
+            "Description": "length of description in .clstr file, default 20\n \tif set to 0, it takes the fasta defline and stops at first space"
+        },
+        {
+            "Parameter": "-s",
+            "Description": "length difference cutoff, default 0.0\n \tif set to 0.9, the shorter sequences need to be\n \tat least 90% length of the representative of the cluster"
+        },
+        {
+            "Parameter": "-S",
+            "Description": "length difference cutoff in amino acid, default 999999\n \tif set to 60, the length difference between the shorter sequences\n \tand the representative of the cluster can not be bigger than 60"
+        },
+        {
+            "Parameter": "-aL",
+            "Description": "alignment coverage for the longer sequence, default 0.0\n \tif set to 0.9, the alignment must covers 90% of the sequence"
+        },
+        {
+            "Parameter": "-AL",
+            "Description": "alignment coverage control for the longer sequence, default 99999999\n \tif set to 60, and the length of the sequence is 400,\n \tthen the alignment must be >= 340 (400-60) residues"
+        },
+        {
+            "Parameter": "-aS",
+            "Description": "alignment coverage for the shorter sequence, default 0.0\n \tif set to 0.9, the alignment must covers 90% of the sequence"
+        },
+        {
+            "Parameter": "-AS",
+            "Description": "alignment coverage control for the shorter sequence, default 99999999\n \tif set to 60, and the length of the sequence is 400,\n \tthen the alignment must be >= 340 (400-60) residues"
+        },
+        {
+            "Parameter": "-A",
+            "Description": "minimal alignment coverage control for the both sequences, default 0\n \talignment must cover >= this value for both sequences"
+        },
+        {
+            "Parameter": "-uL",
+            "Description": "maximum unmatched percentage for the longer sequence, default 1.0\n \tif set to 0.1, the unmatched region (excluding leading and tailing gaps)\n \tmust not be more than 10% of the sequence"
+        },
+        {
+            "Parameter": "-uS",
+            "Description": "maximum unmatched percentage for the shorter sequence, default 1.0\n \tif set to 0.1, the unmatched region (excluding leading and tailing gaps)\n \tmust not be more than 10% of the sequence"
+        },
+        {
+            "Parameter": "-U",
+            "Description": "maximum unmatched length, default 99999999\n \tif set to 10, the unmatched region (excluding leading and tailing gaps)\n \tmust not be more than 10 bases"
+        },
+        {
+            "Parameter": "-B",
+            "Description": "1 or 0, default 0, by default, sequences are stored in RAM\n \tif set to 1, sequence are stored on hard drive\n \tit is recommended to use -B 1 for huge databases"
+        },
+        {
+            "Parameter": "-p",
+            "Description": "1 or 0, default 0\n \tif set to 1, print alignment overlap in .clstr file"
+        },
+        {
+            "Parameter": "-g",
+            "Description": "1 or 0, default 0\n \tby cd-hit's default algorithm, a sequence is clustered to the first \n \tcluster that meet the threshold (fast cluster). If set to 1, the program\n \twill cluster it into the most similar cluster that meet the threshold\n \t(accurate but slow mode)\n \tbut either 1 or 0 won't change the representatives of final clusters"
+        },
+        {
+            "Parameter": "-bak",
+            "Description": "write backup cluster file (1 or 0, default 0)"
+        },
+        {
+            "Parameter": "-h",
+            "Description": "print this help"
+        }
+    ]
+}

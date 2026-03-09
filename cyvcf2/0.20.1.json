@@ -1,0 +1,44 @@
+{
+    "Command": [
+        {
+            "Parameter": "-c, --chrom TEXT",
+            "Description": "Specify what chromosome to include."
+        },
+        {
+            "Parameter": "-s, --start INTEGER",
+            "Description": "Specify the start of region."
+        },
+        {
+            "Parameter": "-e, --end INTEGER",
+            "Description": "Specify the end of the region."
+        },
+        {
+            "Parameter": "--include TEXT",
+            "Description": "Specify what info field to include."
+        },
+        {
+            "Parameter": "--exclude TEXT",
+            "Description": "Specify what info field to exclude."
+        },
+        {
+            "Parameter": "-i, --individual TEXT",
+            "Description": "Only print genotype call for individual."
+        },
+        {
+            "Parameter": "--no-inds",
+            "Description": "Do not print genotypes."
+        },
+        {
+            "Parameter": "--loglevel [DEBUG|INFO|WARNING|ERROR|CRITICAL]",
+            "Description": "Set the level of log output.  [default: INFO]"
+        },
+        {
+            "Parameter": "--silent",
+            "Description": "Skip printing of vcf."
+        },
+        {
+            "Parameter": "--help",
+            "Description": "Show this message and exit."
+        }
+    ]
+}

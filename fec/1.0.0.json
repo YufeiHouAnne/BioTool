@@ -1,0 +1,76 @@
+{
+    "Command": [
+        {
+            "Parameter": "-x",
+            "Description": "data type: 0 = PacBio, 1 = Nanopore"
+        },
+        {
+            "Parameter": "-t",
+            "Description": "number of threads (CPUs)"
+        },
+        {
+            "Parameter": "-p",
+            "Description": "batch size that the reads will be partitioned"
+        },
+        {
+            "Parameter": "-r",
+            "Description": "minimum mapping ratio"
+        },
+        {
+            "Parameter": "-a",
+            "Description": "minimum overlap size"
+        },
+        {
+            "Parameter": "-c",
+            "Description": "minimum coverage under consideration"
+        },
+        {
+            "Parameter": "-l",
+            "Description": "minimum length of corrected sequence"
+        },
+        {
+            "Parameter": "-k",
+            "Description": "number of partition files to open at one time (if < 0, then it will be set to system limit value)"
+        },
+        {
+            "Parameter": "-e",
+            "Description": "use cache or not: 0 = not use, 1 = use"
+        },
+        {
+            "Parameter": "-s",
+            "Description": "perform second-round overlapping or not: 0 = not perform, 1 = perform"
+        },
+        {
+            "Parameter": "-m",
+            "Description": "filter out top fraction repetitive minimizers of the second-round overlapping"
+        },
+        {
+            "Parameter": "-f",
+            "Description": "minimum overlap ratio used for the second-round overlapping filtering"
+        },
+        {
+            "Parameter": "-K",
+            "Description": "k-mer size or the second-round overlapping"
+        },
+        {
+            "Parameter": "-w",
+            "Description": "minimizer window size for the second-round overlapping"
+        },
+        {
+            "Parameter": "-H",
+            "Description": "use homopolymer-compressed k-mer for the second-round overlapping"
+        },
+        {
+            "Parameter": "-R",
+            "Description": "resuse long indel"
+        },
+        {
+            "Parameter": "-F",
+            "Description": "full consensus"
+        },
+        {
+            "Parameter": "-h",
+            "Description": "print usage info."
+        }
+    ]
+}

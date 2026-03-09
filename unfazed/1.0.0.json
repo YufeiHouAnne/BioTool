@@ -1,0 +1,124 @@
+{
+    "Command": [
+        {
+            "Parameter": "-h, --help",
+            "Description": "show this help message and exit"
+        },
+        {
+            "Parameter": "-v, --version",
+            "Description": "Installed version (1.0.0)"
+        },
+        {
+            "Parameter": "-d DNMS, --dnms DNMS",
+            "Description": "valid VCF OR BED file of the DNMs of interest> If BED, must contain chrom, start, end, kid_id, var_type columns (default: None)"
+        },
+        {
+            "Parameter": "-s SITES, --sites SITES",
+            "Description": "sorted/bgzipped/indexed VCF/BCF file of SNVs to identify informative sites. Must contain each kid and both parents (default: None)"
+        },
+        {
+            "Parameter": "-p PED, --ped PED",
+            "Description": "ped file including the kid and both parent IDs (default: None)"
+        },
+        {
+            "Parameter": "-b BAM_DIR, --bam-dir BAM_DIR",
+            "Description": "directory where bam/cram files (named {sample_id}.bam or {sample_id}.cram) are stored for offspring. If not included, --bam-pairs must be set (default: None)"
+        },
+        {
+            "Parameter": "--bam-pairs [BAM_PAIRS ...]",
+            "Description": "space-delimited list of pairs in the format {sample_id}:{bam_path} where {sample_id} matches an offspring id from the dnm file. Can be used with --bam-dir arg, must be used in its absence (default: None)"
+        },
+        {
+            "Parameter": "-t THREADS, --threads THREADS",
+            "Description": "number of threads to use (default: 2)"
+        },
+        {
+            "Parameter": "-o {vcf,bed}, --output-type {vcf,bed}",
+            "Description": "choose output type. If --dnms is not a VCF/BCF, output must be to BED format. Defaults to match --dnms input file (default: None)"
+        },
+        {
+            "Parameter": "--include-ambiguous",
+            "Description": "include ambiguous phasing results (default: False)"
+        },
+        {
+            "Parameter": "--verbose",
+            "Description": "print verbose output including sites and reads used for phasing. Only applies to BED output (default: False)"
+        },
+        {
+            "Parameter": "--outfile OUTFILE",
+            "Description": "name for output file. Defaults to stdout (default: /dev/stdout)"
+        },
+        {
+            "Parameter": "-r REFERENCE, --reference REFERENCE",
+            "Description": "reference fasta file (required for crams) (default: None)"
+        },
+        {
+            "Parameter": "--build {37,38,na}",
+            "Description": "human genome build, used to determine sex chromosome pseudoautosomal regions. If `na` option is chosen, sex chromosomes will not be auto-phased (default: 38)"
+        },
+        {
+            "Parameter": "--no-extended",
+            "Description": "do not perform extended read-based phasing (default True) (default: False)"
+        },
+        {
+            "Parameter": "--multiread-proc-min MULTIREAD_PROC_MIN",
+            "Description": "min number of variants perform multiple parallel reads of the sites file (default: 1000)"
+        },
+        {
+            "Parameter": "-q, --quiet",
+            "Description": "no logging of variant processing data (default: False)"
+        },
+        {
+            "Parameter": "--min-gt-qual MIN_GT_QUAL",
+            "Description": "min genotype and base quality for informative sites (default: 20)"
+        },
+        {
+            "Parameter": "--min-depth MIN_DEPTH",
+            "Description": "min coverage for informative sites (default: 10)"
+        },
+        {
+            "Parameter": "--ab-homref AB_HOMREF",
+            "Description": "allele balance range for homozygous reference informative sites (default: 0.0:0.2)"
+        },
+        {
+            "Parameter": "--ab-homalt AB_HOMALT",
+            "Description": "allele balance range for homozygous alternate informative sites (default: 0.8:1.0)"
+        },
+        {
+            "Parameter": "--ab-het AB_HET",
+            "Description": "allele balance range for heterozygous informative sites (default: 0.2:0.8)"
+        },
+        {
+            "Parameter": "--evidence-min-ratio EVIDENCE_MIN_RATIO",
+            "Description": "minimum ratio of evidence for a parent to provide an unambiguous call. Default 10:1 (default: 10)"
+        },
+        {
+            "Parameter": "--search-dist SEARCH_DIST",
+            "Description": "maximum search distance from variant for informative sites (in bases) (default: 5000)"
+        },
+        {
+            "Parameter": "--insert-size-max-sample INSERT_SIZE_MAX_SAMPLE",
+            "Description": "maximum number of read inserts to sample in order to estimate concordant read insert size (default: 1000000)"
+        },
+        {
+            "Parameter": "--min-map-qual MIN_MAP_QUAL",
+            "Description": "minimum map quality for reads (default: 1)"
+        },
+        {
+            "Parameter": "--stdevs STDEVS",
+            "Description": "number of standard deviations from the mean insert length to define a discordant read (default: 3)"
+        },
+        {
+            "Parameter": "--readlen READLEN",
+            "Description": "expected length of input reads (default: 151)"
+        },
+        {
+            "Parameter": "--split-error-margin SPLIT_ERROR_MARGIN",
+            "Description": "margin of error for the location of split read clipping in bases (default: 5)"
+        },
+        {
+            "Parameter": "--max-reads MAX_READS",
+            "Description": "maximum number of reads to collect for phasing a single variant (default: 100)"
+        }
+    ]
+}

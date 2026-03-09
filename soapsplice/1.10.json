@@ -1,0 +1,80 @@
+{
+    "Command": [
+        {
+            "Parameter": "-d",
+            "Description": "Prefix of reference index files"
+        },
+        {
+            "Parameter": "-1",
+            "Description": "Reads file 1, FASTA/FASTQ format"
+        },
+        {
+            "Parameter": "-2",
+            "Description": "Reads file 2, FASTA/FASTQ format"
+        },
+        {
+            "Parameter": "-o",
+            "Description": "Prefix of output files, (can be with file directory)"
+        },
+        {
+            "Parameter": "-p",
+            "Description": "Number of threads, <= 20, 1 (default)"
+        },
+        {
+            "Parameter": "-S",
+            "Description": "1: Forward, 2: Reverse, 3: Both (default)"
+        },
+        {
+            "Parameter": "-m",
+            "Description": "Maximum mismatch for one-segment alignment, <= 5, 3 (default)"
+        },
+        {
+            "Parameter": "-g",
+            "Description": "Maximum indel for one-segment alignment, <= 2, 2 (default)"
+        },
+        {
+            "Parameter": "-i",
+            "Description": "Length of tail that can be ignored in one-segment alignment, 7 (default)"
+        },
+        {
+            "Parameter": "-t",
+            "Description": "Longest gap between two segments in two-segment alignment, 500000 (default)"
+        },
+        {
+            "Parameter": "-a",
+            "Description": "Shortest length of a segment in two-segment alignment, 8 (default)"
+        },
+        {
+            "Parameter": "-c",
+            "Description": "1: Output read and its quality in one-segment alignment output file (default)\n0: Don't output such information to save disk space"
+        },
+        {
+            "Parameter": "-f",
+            "Description": "Format of output files, 0: original (default), 1: SOAP, 2: SAM"
+        },
+        {
+            "Parameter": "-s",
+            "Description": "Set the MAPQ (mapping quality) field to this value, just valid in SAM format, 255 (default)"
+        },
+        {
+            "Parameter": "-q",
+            "Description": "Input quality type in FASTQ file\n0: quality = Phred + 64, used in Illumina/Solexa format, (default)\n1: quality = Phred + 33, used in Sanger format"
+        },
+        {
+            "Parameter": "-L",
+            "Description": "The maximum distance between paired-end reads, 500000 (default)"
+        },
+        {
+            "Parameter": "-l",
+            "Description": "The minimum distance between paired-end reads, 50 (default)"
+        },
+        {
+            "Parameter": "-I",
+            "Description": "The insert length of paired-end reads"
+        },
+        {
+            "Parameter": "-j",
+            "Description": "1: Output junction information (default)\n0: Don't output junction information"
+        }
+    ]
+}

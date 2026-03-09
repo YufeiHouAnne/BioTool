@@ -1,0 +1,136 @@
+{
+    "Command": [
+        {
+            "Parameter": "--genome",
+            "Description": "The input genome we are trying to improve, which must be the reference used for the bam alignments. At least one of --frags or --jumps must also be given."
+        },
+        {
+            "Parameter": "--frags",
+            "Description": "A bam file consisting of fragment paired-end alignments, aligned to the --genome argument using bwa or bowtie2. This argument may be specifed more than once."
+        },
+        {
+            "Parameter": "--jumps",
+            "Description": "A bam file consisting of jump (mate pair) paired-end alignments, aligned to the --genome argument using bwa or bowtie2. This argument may be specifed more than once."
+        },
+        {
+            "Parameter": "--unpaired",
+            "Description": "A bam file consisting of unpaired alignments, aligned to the --genome argument using bwa or bowtie2. This argument may be specifed more than once."
+        },
+        {
+            "Parameter": "--bam",
+            "Description": "A bam file of unknown type; Pilon will scan it and attempt to classify it as one of the above bam types."
+        },
+        {
+            "Parameter": "--output",
+            "Description": "Prefix for output files"
+        },
+        {
+            "Parameter": "--outdir",
+            "Description": "Use this directory for all output files."
+        },
+        {
+            "Parameter": "--changes",
+            "Description": "If specified, a file listing changes in the <output>.fasta will be generated."
+        },
+        {
+            "Parameter": "--vcf",
+            "Description": "If specified, a vcf file will be generated"
+        },
+        {
+            "Parameter": "--vcfqe",
+            "Description": "If specified, the VCF will contain a QE (quality-weighted evidence) field rather than the default QP (quality-weighted percentage of evidence) field."
+        },
+        {
+            "Parameter": "--tracks",
+            "Description": "This options will cause many track files (*.bed, *.wig) suitable for viewing in a genome browser to be written."
+        },
+        {
+            "Parameter": "--variant",
+            "Description": "Sets up heuristics for variant calling, as opposed to assembly improvement; equivalent to \"--vcf --fix all,breaks\"."
+        },
+        {
+            "Parameter": "--chunksize",
+            "Description": "Input FASTA elements larger than this will be processed in smaller pieces not to exceed this size (default 10000000)."
+        },
+        {
+            "Parameter": "--diploid",
+            "Description": "Sample is from diploid organism; will eventually affect calling of heterozygous SNPs"
+        },
+        {
+            "Parameter": "--fix",
+            "Description": "A comma-separated list of categories of issues to try to fix:\n\"bases\": try to fix individual bases and small indels;\n\"gaps\": try to fill gaps;\n\"local\": try to detect and fix local misassemblies;\n\"all\": all of the above (default);\n\"none\": none of the above; new fasta file will not be written.\nThe following are experimental fix types:\n\"amb\": fix ambiguous bases in fasta output (to most likely alternative).\n\"breaks\": allow local reassembly to open new gaps (with \"local\").\n\"novel\": assemble novel sequence from unaligned non-jump reads."
+        },
+        {
+            "Parameter": "--dumpreads",
+            "Description": "Dump reads for local re-assemblies."
+        },
+        {
+            "Parameter": "--duplicates",
+            "Description": "Use reads marked as duplicates in the input BAMs (ignored by default)."
+        },
+        {
+            "Parameter": "--iupac",
+            "Description": "Output IUPAC ambiguous base codes in the output FASTA file when appropriate."
+        },
+        {
+            "Parameter": "--nonpf",
+            "Description": "Use reads which failed sequencer quality filtering (ignored by default)."
+        },
+        {
+            "Parameter": "--targets",
+            "Description": "Only process the specified target(s). Targets are comma-separated, and each target is a fasta element name optionally followed by a base range.\nExample: \"scaffold00001,scaffold00002:10000-20000\" would result in processing all of scaffold00001 and coordinates 10000-20000 of scaffold00002.\nIf \"targetlist\" is the name of a file, each line will be treated as a target specification."
+        },
+        {
+            "Parameter": "--threads",
+            "Description": "Degree of parallelism to use for certain processing (default 1). Experimental."
+        },
+        {
+            "Parameter": "--verbose",
+            "Description": "More verbose output."
+        },
+        {
+            "Parameter": "--debug",
+            "Description": "Debugging output (implies verbose)."
+        },
+        {
+            "Parameter": "--version",
+            "Description": "Print version string and exit."
+        },
+        {
+            "Parameter": "--defaultqual",
+            "Description": "Assumes bases are of this quality if quals are no present in input BAMs (default 15)."
+        },
+        {
+            "Parameter": "--flank",
+            "Description": "Controls how much of the well-aligned reads will be used; this many bases at each end of the good reads will be ignored (default 10)."
+        },
+        {
+            "Parameter": "--gapmargin",
+            "Description": "Closed gaps must be within this number of bases of true size to be closed (100000)"
+        },
+        {
+            "Parameter": "--K",
+            "Description": "Kmer size used by internal assembler (default 47)."
+        },
+        {
+            "Parameter": "--mindepth",
+            "Description": "Variants (snps and indels) will only be called if there is coverage of good pairs at this depth or more; if this value is >= 1, it is an absolute depth, if it is a fraction < 1, then minimum depth is computed by multiplying this value by the mean coverage for the region, with a minumum value of 5 (default 0.1: min depth to call is 10% of mean coverage or 5, whichever is greater)."
+        },
+        {
+            "Parameter": "--mingap",
+            "Description": "Minimum size for unclosed gaps (default 10)"
+        },
+        {
+            "Parameter": "--minmq",
+            "Description": "Minimum alignment mapping quality for a read to count in pileups (default 0)"
+        },
+        {
+            "Parameter": "--minqual",
+            "Description": "Minimum base quality to consider for pileups (default 0)"
+        },
+        {
+            "Parameter": "--nostrays",
+            "Description": "Skip making a pass through the input BAM files to identify stray pairs, that is, those pairs in which both reads are aligned but not marked valid because they have inconsistent orientation or separation. Identifying stray pairs can help fill gaps and assemble larger insertions, especially of repeat content. However, doing so sometimes consumes considerable memory."
+        }
+    ]
+}

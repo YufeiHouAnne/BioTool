@@ -1,0 +1,64 @@
+{
+    "Command": [
+        {
+            "Parameter": "-i",
+            "Description": "BWT_Index_Prefix"
+        },
+        {
+            "Parameter": "-f",
+            "Description": "files with #1 mates reads (format:fa, fq, fq.gz)"
+        },
+        {
+            "Parameter": "-f2",
+            "Description": "files with #2 mates reads (format:fa, fq, fq.gz)"
+        },
+        {
+            "Parameter": "-t",
+            "Description": "number of threads [16]"
+        },
+        {
+            "Parameter": "-size",
+            "Description": "Sequncing fragment size [500]"
+        },
+        {
+            "Parameter": "-ad",
+            "Description": "Minimal ALT allele count [10]"
+        },
+        {
+            "Parameter": "-sam",
+            "Description": "SAM output filename [NULL]"
+        },
+        {
+            "Parameter": "-bam",
+            "Description": "BAM output filename [NULL]"
+        },
+        {
+            "Parameter": "-vcf",
+            "Description": "VCF output filename [output.vcf]"
+        },
+        {
+            "Parameter": "-m",
+            "Description": "output multiple alignments"
+        },
+        {
+            "Parameter": "-somatic",
+            "Description": "detect somatic mutations [false]"
+        },
+        {
+            "Parameter": "-no_vcf",
+            "Description": "No VCF output [false]"
+        },
+        {
+            "Parameter": "-p",
+            "Description": "paired-end reads are interlaced in the same file"
+        },
+        {
+            "Parameter": "-filter",
+            "Description": "apply variant filters (under test) [false]"
+        },
+        {
+            "Parameter": "-v",
+            "Description": "version"
+        }
+    ]
+}

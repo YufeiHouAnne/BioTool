@@ -1,0 +1,56 @@
+{
+    "Command": [
+        {
+            "Parameter": "input",
+            "Description": "Input FASTQ file"
+        },
+        {
+            "Parameter": "-h",
+            "Description": "show this help message and exit"
+        },
+        {
+            "Parameter": "--help",
+            "Description": "show this help message and exit"
+        },
+        {
+            "Parameter": "--json",
+            "Description": "JSON output file. default: '<input>.json'"
+        },
+        {
+            "Parameter": "--html",
+            "Description": "HTML output file. default: '<input>.html'"
+        },
+        {
+            "Parameter": "--dir",
+            "Description": "Output directory. default: current working directory"
+        },
+        {
+            "Parameter": "--overrepresentation-threshold-fraction",
+            "Description": "At what fraction a sequence is determined to be overrepresented. Default: 0.0001 (1 in 100 000)."
+        },
+        {
+            "Parameter": "--overrepresentation-min-threshold",
+            "Description": "The minimum amount of sequences that need to be present to be considered overrepresented even if the threshold fraction is surpassed. Useful for smaller files. Default: 100"
+        },
+        {
+            "Parameter": "--overrepresentation-max-threshold",
+            "Description": "The threshold above which a sequence is considered overrepresented even if the threshold fraction is not surpassed. Useful for very large files. Default: unlimited."
+        },
+        {
+            "Parameter": "--max-unique-sequences",
+            "Description": "The maximum amount of unique fragments to gather. Larger amounts increase the sensitivity of finding overrepresented sequences at the cost of increasing memory usage. Default: 5,000,000"
+        },
+        {
+            "Parameter": "--overrepresentation-fragment-length",
+            "Description": "The length of the fragments to sample. The maximum is 31. Default: 31."
+        },
+        {
+            "Parameter": "--overrepresentation-sample-every",
+            "Description": "How often a read should be sampled. Default: 1 in 8. More samples leads to better precision, lower speed, and also towards more bias towards the beginning of the file as the fragment store gets filled up with more sequences from the beginning."
+        },
+        {
+            "Parameter": "--deduplication-estimate-bits",
+            "Description": "Determines how many sequences are maximally stored to estimate the deduplication rate. Maximum stored sequences: 2 ** bits * 7 // 10. Memory required: 2 ** bits * 24. Default: 21."
+        }
+    ]
+}

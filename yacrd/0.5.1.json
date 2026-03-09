@@ -1,0 +1,24 @@
+{
+    "Command": [
+        {
+            "Parameter": "-h, --help",
+            "Description": "Prints help information"
+        },
+        {
+            "Parameter": "-V, --version",
+            "Description": "Prints version information"
+        },
+        {
+            "Parameter": "chimeric",
+            "Description": "In chimeric mode yacrd detect chimera if coverage gap are in middle of read"
+        },
+        {
+            "Parameter": "help",
+            "Description": "Prints this message or the help of the given subcommand(s)"
+        },
+        {
+            "Parameter": "scrubbing",
+            "Description": "In scrubbing mode yacrd remove all part of read not covered"
+        }
+    ]
+}

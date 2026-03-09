@@ -1,0 +1,36 @@
+{
+    "Command": [
+        {
+            "Parameter": "classify",
+            "Description": "Assigning taxonomy label to query reads"
+        },
+        {
+            "Parameter": "extract",
+            "Description": "It extracts reads classified into a certain taxon. It should be used after classification."
+        },
+        {
+            "Parameter": "databases",
+            "Description": "List and download databases"
+        },
+        {
+            "Parameter": "build",
+            "Description": "Build database based on the list of FASTA files."
+        },
+        {
+            "Parameter": "updateDB",
+            "Description": "Add new sequences to the database"
+        },
+        {
+            "Parameter": "binning2report",
+            "Description": "It generates Kraken style report file from binning results"
+        },
+        {
+            "Parameter": "taxdump",
+            "Description": "Generates taxonomy dump files (*.dmp) from a prebuilt taxonomyDB file"
+        },
+        {
+            "Parameter": "database-report",
+            "Description": "It generates a report of taxa in a database."
+        }
+    ]
+}

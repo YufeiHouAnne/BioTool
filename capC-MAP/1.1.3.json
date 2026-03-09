@@ -1,0 +1,28 @@
+{
+    "Command": [
+        {
+            "Parameter": "-h, --help",
+            "Description": "show this help message and exit"
+        },
+        {
+            "Parameter": "genomedigest",
+            "Description": "Generate list of restriction enzyme fragments from a fasta file for the reference geneome. Required inputs are a fasta file."
+        },
+        {
+            "Parameter": "run",
+            "Description": "Run full capture c processing pipeline. Required inputs are a config file, and a name for a new directory for the output."
+        },
+        {
+            "Parameter": "postprocess",
+            "Description": "Run binning, smoothing or normalization on capture c profiles. Required inputs are a config file (only lines relating to binning are read), and a name for the directory containing raw pile-ups or validpairs files."
+        },
+        {
+            "Parameter": "combinereps",
+            "Description": "Combine multiple replicates into a single data set, and run binning, smoothing or normalization. A single configuration file, and multiple processed data directories are required."
+        },
+        {
+            "Parameter": "getchromsizes",
+            "Description": "Generate a chrom.sizes files from a list of restriction enzyme fragments."
+        }
+    ]
+}

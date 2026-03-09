@@ -1,0 +1,44 @@
+{
+    "Command": [
+        {
+            "Parameter": "dpos",
+            "Description": "analyze each protein-binding position (~100 to ~200bp wide) across the whole genome, e.g. nucleosome positions."
+        },
+        {
+            "Parameter": "dpeak",
+            "Description": "analyze each protein-binding peak (~1 to ~1kb wide) across the whole genome, e.g. protein that binds accruately to some specific motifs."
+        },
+        {
+            "Parameter": "dregion",
+            "Description": "analyze each protein-binding region (~1 to ~10kb wide) across the whole genome, e.g. some histone modifications."
+        },
+        {
+            "Parameter": "dtriple",
+            "Description": "Do analysis at all three levels including each region, peak, and position. Would be useful when little is known about the potential binding pattern."
+        },
+        {
+            "Parameter": "profile",
+            "Description": "analyze wiggle format occupancy or differential signal profile relative to gene structures or bed format genomic regions."
+        },
+        {
+            "Parameter": "wiq",
+            "Description": "normalize wiggle files to have the same quantiles (Quantile normalization)."
+        },
+        {
+            "Parameter": "wig2wiq",
+            "Description": "convert wiggle format file to wiq format."
+        },
+        {
+            "Parameter": "stat",
+            "Description": "some statistics for positions, peaks, or regions."
+        },
+        {
+            "Parameter": "selector",
+            "Description": "select a subset of positions, peaks, or regions by value ranges or gene structures neighboring."
+        },
+        {
+            "Parameter": "valuesAtRanks",
+            "Description": "retrieve position, peak, or region values by ranks."
+        }
+    ]
+}

@@ -1,0 +1,108 @@
+{
+    "Command": [
+        {
+            "Parameter": "--h",
+            "Description": "Prints this help file."
+        },
+        {
+            "Parameter": "--v, --version",
+            "Description": "Prints the version of software."
+        },
+        {
+            "Parameter": "--ws _window_size",
+            "Description": "Index the reference genome with sliding a window of size _window_size (default: 12)."
+        },
+        {
+            "Parameter": "--mem _m",
+            "Description": "Use maximum _m GB of memory (default: 4)."
+        },
+        {
+            "Parameter": "--threads _t",
+            "Description": "Use _t number of cores for mapping the sequences (default: 1). Use _0 to use all the available cores in the system."
+        },
+        {
+            "Parameter": "--seq _file",
+            "Description": "Set the input sequence to _file. In paired-end mode, _file should be used if the read sequences are interleaved."
+        },
+        {
+            "Parameter": "--seq1 _file",
+            "Description": "Set the input sequence (left mate) to _file. Paired-end option only."
+        },
+        {
+            "Parameter": "--seq2 _file",
+            "Description": "Set the input sequence (right mate) to _file. Paired-end option only."
+        },
+        {
+            "Parameter": "--seqcomp",
+            "Description": "Input file is compressed through gzip."
+        },
+        {
+            "Parameter": "-o _file",
+            "Description": "Output the mapping record into _file (default: output.sam)"
+        },
+        {
+            "Parameter": "--disable-sam-header",
+            "Description": "Do not generate SAM header."
+        },
+        {
+            "Parameter": "-u _file",
+            "Description": "Output unmapped reads in _file (default: output.nohit). This file will be generated in all mapping mode."
+        },
+        {
+            "Parameter": "--disable-nohits",
+            "Description": "Do not output unmapped reads."
+        },
+        {
+            "Parameter": "--outcomp",
+            "Description": "Compress the output _file by gzip."
+        },
+        {
+            "Parameter": "-n _cut_off",
+            "Description": "Output the mapping for the read sequences that have less than _cut_off number of mappings. Cannot be used with --best or --discordant-vh options."
+        },
+        {
+            "Parameter": "--crop _n",
+            "Description": "Trim the reads to _n base pairs from begining of the read."
+        },
+        {
+            "Parameter": "--tail-crop _n",
+            "Description": "Trim the reads to _n base pairs from end of the read."
+        },
+        {
+            "Parameter": "-e _error_threshold",
+            "Description": "Allow up to _error_threshold mismatches in the mappings."
+        },
+        {
+            "Parameter": "--best",
+            "Description": "Find the best mapping location of given reads."
+        },
+        {
+            "Parameter": "--pe",
+            "Description": "Map the reads in Paired-End mode. min and max of template length will be calculated if not provided by corresponding options."
+        },
+        {
+            "Parameter": "--min _min_discordant_length",
+            "Description": "Use _min_discordant_length for minimum length of concordant mapping. Paired-end option only."
+        },
+        {
+            "Parameter": "--max _max_discordant_length",
+            "Description": "Use _max_discordant_length for maximum length of concordant mapping. Paired-end option only."
+        },
+        {
+            "Parameter": "--discordant-vh",
+            "Description": "Map the reads in discordant fashion that can be processed by Variation Hunter / Common Law. Output will be generate in DIVET format."
+        },
+        {
+            "Parameter": "--max-discordant-cutoff _m",
+            "Description": "Allow _m discordant mappings per read. Should be only used with --discordant-vh option."
+        },
+        {
+            "Parameter": "--snp _snp_file",
+            "Description": "Map the reads in SNP aware mode. In this mode mrsFAST-Ultra tolerates the mismatches in known SNP locations reported by the provided SNP database. The SNP index _snp_file should be created from the dbSNP (.vcf) file using the snp_indexer binary."
+        },
+        {
+            "Parameter": "--snp-qual _quality_threshold",
+            "Description": "In SNP-aware mode, a mismatch at a reported SNP location will be ignored only if the corresponding read location has a quality higher than or equal to the _quality_threshold _quality_threshold is a Phred-Value base 33. The default is 53 (base call error 0.01)."
+        }
+    ]
+}

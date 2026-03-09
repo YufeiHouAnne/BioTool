@@ -1,0 +1,44 @@
+{
+    "Command": [
+        {
+            "Parameter": "pep.aln",
+            "Description": "protein alignment either in CLUSTAL or FASTA format"
+        },
+        {
+            "Parameter": "nuc.fasta",
+            "Description": "DNA sequences (single multi-fasta or separated files)"
+        },
+        {
+            "Parameter": "-h",
+            "Description": "Show help"
+        },
+        {
+            "Parameter": "-output",
+            "Description": "Output format; default = clustal"
+        },
+        {
+            "Parameter": "-blockonly",
+            "Description": "Show only user specified blocks '#' under CLUSTAL alignment (see example)"
+        },
+        {
+            "Parameter": "-nogap",
+            "Description": "remove columns with gaps and inframe stop codons"
+        },
+        {
+            "Parameter": "-nomismatch",
+            "Description": "remove mismatched codons (mismatch between pep and cDNA) from the output"
+        },
+        {
+            "Parameter": "-codontable",
+            "Description": "Codon table to use. 1: Universal code (default), 2: Vertebrate mitochondrial code, 3: Yeast mitochondrial code, 4: Mold, Protozoan, and Coelenterate Mitochondrial code and Mycoplasma/Spiroplasma code, 5: Invertebrate mitochondrial, 6: Ciliate, Dasycladacean and Hexamita nuclear code, 9: Echinoderm and Flatworm mitochondrial code, 10: Euplotid nuclear code, 11: Bacterial, archaeal and plant plastid code, 12: Alternative yeast nuclear code, 13: Ascidian mitochondrial code, 14: Alternative flatworm mitochondrial code, 15: Blepharisma nuclear code, 16: Chlorophycean mitochondrial code, 21: Trematode mitochondrial code, 22: Scenedesmus obliquus mitochondrial code, 23: Thraustochytrium mitochondrial code."
+        },
+        {
+            "Parameter": "-html",
+            "Description": "HTML output (only for the web server)"
+        },
+        {
+            "Parameter": "-nostderr",
+            "Description": "No STDERR messages (only for the web server)"
+        }
+    ]
+}

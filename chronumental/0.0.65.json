@@ -1,0 +1,104 @@
+{
+    "Command": [
+        {
+            "Parameter": "-h, --help",
+            "Description": "show this help message and exit"
+        },
+        {
+            "Parameter": "--tree TREE",
+            "Description": "an input newick tree, potentially gzipped, with branch lengths reflecting genetic distance in integer number of mutations"
+        },
+        {
+            "Parameter": "--dates DATES",
+            "Description": "A metadata file with columns strain and date (in \"2020-01-02\" format, or less precisely, \"2021-01\", \"2021\")"
+        },
+        {
+            "Parameter": "--dates_out DATES_OUT",
+            "Description": "Output for date tsv (otherwise will use default)"
+        },
+        {
+            "Parameter": "--tree_out TREE_OUT",
+            "Description": "Output for tree (otherwise will use default)"
+        },
+        {
+            "Parameter": "--treat_mutation_units_as_normalised_to_genome_size TREAT_MUTATION_UNITS_AS_NORMALISED_TO_GENOME_SIZE",
+            "Description": "If your branch sizes, and mutation rate, are normalised to per-site values, then enter the genome size here."
+        },
+        {
+            "Parameter": "--clock CLOCK",
+            "Description": "Molecular clock rate. This should be in units of something per year, where the \"something\" is the units on the tree. If not given we will attempt to estimate this by RTT. This is only used as a starting point, unless you supply --enforce_exact_clock."
+        },
+        {
+            "Parameter": "--variance_dates VARIANCE_DATES",
+            "Description": "Scale factor for date distribution. Essentially a measure of how uncertain we think the measured dates are."
+        },
+        {
+            "Parameter": "--initial_tau INITIAL_TAU",
+            "Description": "Initial value for the tau parameter in the model. Only applies to Horseshoe."
+        },
+        {
+            "Parameter": "--hs_scale HS_SCALE",
+            "Description": "hs scale parameter in the model. Only applies to Horseshoe."
+        },
+        {
+            "Parameter": "--steps STEPS",
+            "Description": "Number of steps to use for the SVI. Increasing this number will make runtime increase, but yield more accurate results."
+        },
+        {
+            "Parameter": "--lr LR",
+            "Description": "Adam learning rate"
+        },
+        {
+            "Parameter": "--name_all_nodes",
+            "Description": "Should we name all nodes in the output tree?"
+        },
+        {
+            "Parameter": "--expected_min_between_transmissions EXPECTED_MIN_BETWEEN_TRANSMISSIONS",
+            "Description": "For forming the prior, an expected minimum time between transmissions in days"
+        },
+        {
+            "Parameter": "--only_use_full_dates",
+            "Description": "Only use full dates, given to the precision of a day"
+        },
+        {
+            "Parameter": "--model MODEL",
+            "Description": "Model type to use"
+        },
+        {
+            "Parameter": "--output_unit {days,years}",
+            "Description": "Unit for the output branch lengths on the time tree."
+        },
+        {
+            "Parameter": "--variance_on_clock_rate",
+            "Description": "Will cause the clock rate to be drawn from a random distribution with a learnt variance."
+        },
+        {
+            "Parameter": "--enforce_exact_clock",
+            "Description": "Will cause the clock rate to be exactly fixed at the value specified in clock, rather than learnt"
+        },
+        {
+            "Parameter": "--use_gpu",
+            "Description": "Will attempt to use the GPU. You will need a version of CUDA installed to suit Numpyro."
+        },
+        {
+            "Parameter": "--use_wandb",
+            "Description": "This flag will trigger the use of Weights and Biases to log the fitting process. This must be installed with 'pip install wandb'"
+        },
+        {
+            "Parameter": "--wandb_project_name WANDB_PROJECT_NAME",
+            "Description": "Wandb project name"
+        },
+        {
+            "Parameter": "--clipped_adam",
+            "Description": "Will use the clipped version of Adam"
+        },
+        {
+            "Parameter": "--reference_node REFERENCE_NODE",
+            "Description": "A reference node to use for computing dates. This should be early in the tree, and have a correct date. If not specified it will be picked as the oldest node, but often these can be metadata errors."
+        },
+        {
+            "Parameter": "--always_use_final_params",
+            "Description": "Will force the model to always use the final parameters, rather than simply using those that gave the lowest loss"
+        }
+    ]
+}

@@ -1,0 +1,28 @@
+{
+    "Command": [
+        {
+            "Parameter": "--version",
+            "Description": ""
+        },
+        {
+            "Parameter": "-h, --help",
+            "Description": "Show this message and exit."
+        },
+        {
+            "Parameter": "cluster",
+            "Description": "BiG-SCAPE - CLUSTER"
+        },
+        {
+            "Parameter": "query",
+            "Description": "BiG-SCAPE - QUERY"
+        },
+        {
+            "Parameter": "dereplicate",
+            "Description": "BiG-SCAPE - DEREPLICATE"
+        },
+        {
+            "Parameter": "benchmark",
+            "Description": "BiG-SCAPE - BENCHMARK"
+        }
+    ]
+}

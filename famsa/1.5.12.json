@@ -1,0 +1,84 @@
+{
+    "Command": [
+        {
+            "Parameter": "input_file_name",
+            "Description": "input file in FASTA format (pass STDIN when reading from standard input)"
+        },
+        {
+            "Parameter": "output_file_name",
+            "Description": "output file (pass STDOUT when writing to standard output); available outputs:\n      * alignment in FASTA format,\n      * guide tree in Newick format (-gt_export option specified),\n      * distance matrix in CSV format (-dist_export option specified),"
+        },
+        {
+            "Parameter": "-go <value>",
+            "Description": "gap open cost (default: 14.85)"
+        },
+        {
+            "Parameter": "-ge <value>",
+            "Description": "gap extension cost (default: 1.25)"
+        },
+        {
+            "Parameter": "-tgo <value>",
+            "Description": "terminal gap open cost (default: 0.66)"
+        },
+        {
+            "Parameter": "-tge <value>",
+            "Description": "terminal gap extenstion cost (default: 0.66)"
+        },
+        {
+            "Parameter": "-gsd <value>",
+            "Description": "gap cost scaller div-term (default: 7)"
+        },
+        {
+            "Parameter": "-gsl <value>",
+            "Description": "gap cost scaller log-term (default: 45)"
+        },
+        {
+            "Parameter": "-dgr",
+            "Description": "disable gap cost rescaling (default: enabled)"
+        },
+        {
+            "Parameter": "-dgo",
+            "Description": "disable gap optimization (default: enabled)"
+        },
+        {
+            "Parameter": "-dsp",
+            "Description": "disable sum of pairs optimization during refinement (default: enabled)"
+        },
+        {
+            "Parameter": "-r <value>",
+            "Description": "no. of refinement iterations (default: 100)"
+        },
+        {
+            "Parameter": "-fr",
+            "Description": "force refinement (by default the refinement is disabled for sets larger than 1000 seq.)"
+        },
+        {
+            "Parameter": "-t <value>",
+            "Description": "no. of threads, 0 means all available (default: 0)"
+        },
+        {
+            "Parameter": "-v",
+            "Description": "verbose mode, show timing information (default: disabled)"
+        },
+        {
+            "Parameter": "-gt <sl | upgma | import <file>>",
+            "Description": "guide tree method (default: sl):\n      * sl - single linkage\n      * upgma - UPGMA\n      * import <file> - imported from a Newick file"
+        },
+        {
+            "Parameter": "-medoidtree",
+            "Description": "use MedoidTree heuristic for speeding up tree construction (default: disabled)"
+        },
+        {
+            "Parameter": "-parttree",
+            "Description": "use PartTree heuristic for speeding up tree construction (default: disabled)"
+        },
+        {
+            "Parameter": "-gt_export",
+            "Description": "export a guide tree to output file in Newick format"
+        },
+        {
+            "Parameter": "-dist_export",
+            "Description": "export a distance matrix to output file in CSV format"
+        }
+    ]
+}

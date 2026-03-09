@@ -1,0 +1,56 @@
+{
+    "Command": [
+        {
+            "Parameter": "--version",
+            "Description": "show program's version number and exit"
+        },
+        {
+            "Parameter": "--logging",
+            "Description": "set logging level {DEBUG,INFO,WARNING,ERROR,CRITICAL}"
+        },
+        {
+            "Parameter": "profile",
+            "Description": "Run the TB-Profiler pipeline"
+        },
+        {
+            "Parameter": "lineage",
+            "Description": "Predict lineage from a VCF file"
+        },
+        {
+            "Parameter": "spoligotype",
+            "Description": "Predict spoligotype from a VCF file"
+        },
+        {
+            "Parameter": "collate",
+            "Description": "Collate results from a run"
+        },
+        {
+            "Parameter": "reformat",
+            "Description": "Reformat a TB-Profiler JSON output file"
+        },
+        {
+            "Parameter": "create_db",
+            "Description": "Create a new TB-Profiler database"
+        },
+        {
+            "Parameter": "load_library",
+            "Description": "Load a library into the TB-Profiler database"
+        },
+        {
+            "Parameter": "update_tbdb",
+            "Description": "Update the TB-Profiler database"
+        },
+        {
+            "Parameter": "batch",
+            "Description": "Run TB-Profiler in batch mode"
+        },
+        {
+            "Parameter": "list_db",
+            "Description": "List contents of the TB-Profiler database"
+        },
+        {
+            "Parameter": "version",
+            "Description": "Show TB-Profiler version"
+        }
+    ]
+}

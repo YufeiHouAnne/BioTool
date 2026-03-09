@@ -1,0 +1,64 @@
+{
+    "Command": [
+        {
+            "Parameter": "--help",
+            "Description": "Print program help and exit"
+        },
+        {
+            "Parameter": "-h",
+            "Description": "Print program help and exit"
+        },
+        {
+            "Parameter": "--subset",
+            "Description": "Don't use the whole sequence file, but create a temporary dataset of this specified number of reads. The dataset created will be of approximately (within a factor of 2) of this size. If the real dataset is smaller than twice the specified size then the whole dataset will be used. Subsets will be taken evenly from throughout the whole original dataset. Default is 100000, but to process all the data set --subset to 0."
+        },
+        {
+            "Parameter": "--outdir",
+            "Description": "Specify a directory in which to save output files. If no directory is specified then output files are saved into the same directory as the input file."
+        },
+        {
+            "Parameter": "--illumina1_3",
+            "Description": "Assume that the quality values are in encoded in Illumina v1.3 format. Defaults to Sanger format if this flag is not specified"
+        },
+        {
+            "Parameter": "--quiet",
+            "Description": "Supress all progress reports on stderr and only report errors"
+        },
+        {
+            "Parameter": "--version",
+            "Description": "Print the program version and exit"
+        },
+        {
+            "Parameter": "--threads",
+            "Description": "Specify across how many threads bowtie will be allowed to run. Overrides the default value set in the conf file"
+        },
+        {
+            "Parameter": "--conf",
+            "Description": "Manually specify a location for the configuration file to be used for this run. If not specified then the file will be taken from the same directory as the fastq_screen program"
+        },
+        {
+            "Parameter": "--color",
+            "Description": "FastQ files are in colorspace. This requires that the reference genomes in the config file are colorspace indices."
+        },
+        {
+            "Parameter": "--bowtie",
+            "Description": "Specify extra parameters to be passed to bowtie. These parameters should be quoted to clearly delimit bowtie parameters from fastq_screen parameters. You should not try to use this option to override the normal search or reporting options for bowtie which are set automatically but it might be useful to allow reads to be trimmed before alignment etc."
+        },
+        {
+            "Parameter": "--bowtie2",
+            "Description": "Specify extra parameters to be passed to bowtie 2. These parameters should be quoted to clearly delimit bowtie2 parameters from fastq_screen parameters. You should not try to use this option to override the normal search or reporting options for bowtie which are set automatically but it might be useful to allow reads to be trimmed before alignment etc."
+        },
+        {
+            "Parameter": "--nohits",
+            "Description": "Writes to a file the sequences that did not map to any of the specified genomes. If the subset option is also specified, only reads from the temporary dataset that failed to align to the reference genomes will be written to the output file."
+        },
+        {
+            "Parameter": "--aligner",
+            "Description": "Specify the aligner to use for the mapping. Valid arguments are 'bowtie' or 'bowtie2'."
+        },
+        {
+            "Parameter": "--force",
+            "Description": "Do not terminate if output files already exist, instead overwrite the files."
+        }
+    ]
+}

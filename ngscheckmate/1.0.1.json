@@ -1,0 +1,48 @@
+{
+    "Command": [
+        {
+            "Parameter": "-h, --help",
+            "Description": "show this help message and exit"
+        },
+        {
+            "Parameter": "-B, --BAM",
+            "Description": "BAM files to do NGS Checkmate"
+        },
+        {
+            "Parameter": "-V, --VCF",
+            "Description": "VCF files to do NGS Checkmate"
+        },
+        {
+            "Parameter": "-f, --family_cutoff",
+            "Description": "apply strict correlation threshold to remove family cases"
+        },
+        {
+            "Parameter": "-l data_list, --list data_list",
+            "Description": "data list"
+        },
+        {
+            "Parameter": "-d data_dir, --dir data_dir",
+            "Description": "data directory"
+        },
+        {
+            "Parameter": "-bed BED file, --bedfile BED file",
+            "Description": "A bed file containing SNP polymorphisms"
+        },
+        {
+            "Parameter": "-t test_samplename, --testsamplename test_samplename",
+            "Description": "file including test sample namses  with \":\" delimeter (default : all combinations of samples), -t filename"
+        },
+        {
+            "Parameter": "-O output_dir, --outdir output_dir",
+            "Description": "directory name for temp and output files"
+        },
+        {
+            "Parameter": "-N output_filename, --outfilename output_filename",
+            "Description": "OutputFileName ( default : output ), -N filename"
+        },
+        {
+            "Parameter": "-nz, --nonzero",
+            "Description": "Use non-zero mean depth of target loci as reference correlation. (default: Use mean depth of all target loci)"
+        }
+    ]
+}

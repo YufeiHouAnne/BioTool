@@ -1,0 +1,32 @@
+{
+    "Command": [
+        {
+            "Parameter": "-h, --help",
+            "Description": "Show this message and exit."
+        },
+        {
+            "Parameter": "-V, --version",
+            "Description": "Show the version and exit."
+        },
+        {
+            "Parameter": "assembled",
+            "Description": "Runs assembled mode"
+        },
+        {
+            "Parameter": "citation",
+            "Description": "Print the citation(s) for this tool"
+        },
+        {
+            "Parameter": "download",
+            "Description": "Downloads Plassembler DB"
+        },
+        {
+            "Parameter": "long",
+            "Description": "Plassembler with long reads only"
+        },
+        {
+            "Parameter": "run",
+            "Description": "Runs Plassembler"
+        }
+    ]
+}

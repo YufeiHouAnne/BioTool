@@ -1,0 +1,76 @@
+{
+    "Command": [
+        {
+            "Parameter": "-np",
+            "Description": "number of parallel processes (should be at least 2)"
+        },
+        {
+            "Parameter": "-d",
+            "Description": "datafile for creating a new chain"
+        },
+        {
+            "Parameter": "-cat -dp",
+            "Description": "infinite mixture (Dirichlet process) of equilibrium frequency profiles"
+        },
+        {
+            "Parameter": "-ncat",
+            "Description": "finite mixture of equilibrium frequency profiles"
+        },
+        {
+            "Parameter": "-catfix",
+            "Description": "specifying a fixed pre-defined mixture of profiles"
+        },
+        {
+            "Parameter": "-lg",
+            "Description": "Le and Gascuel 2008 model"
+        },
+        {
+            "Parameter": "-wag",
+            "Description": "Whelan and Goldman 2001 model"
+        },
+        {
+            "Parameter": "-jtt",
+            "Description": "Jones, Taylor, Thornton 1992 model"
+        },
+        {
+            "Parameter": "-gtr",
+            "Description": "general time reversible model"
+        },
+        {
+            "Parameter": "-poisson",
+            "Description": "Poisson matrix, all relative exchangeabilities equal to 1 (Felsenstein 1981)"
+        },
+        {
+            "Parameter": "-dgam",
+            "Description": "discrete gamma. ncat = number of categories (4 by default, 1 = uniform rates model)"
+        },
+        {
+            "Parameter": "-dc",
+            "Description": "excludes constant columns"
+        },
+        {
+            "Parameter": "-t",
+            "Description": "starts from specified tree"
+        },
+        {
+            "Parameter": "-T",
+            "Description": "chain run under fixed, specified tree"
+        },
+        {
+            "Parameter": "-x",
+            "Description": "saving frequency, and chain length (until = -1 : forever)"
+        },
+        {
+            "Parameter": "-f",
+            "Description": "forcing checks"
+        },
+        {
+            "Parameter": "-s",
+            "Description": "save all"
+        },
+        {
+            "Parameter": "-S",
+            "Description": "save only the trees"
+        }
+    ]
+}

@@ -1,0 +1,140 @@
+{
+    "Command": [
+        {
+            "Parameter": "-b, -m",
+            "Description": "Ignored for compatibility."
+        },
+        {
+            "Parameter": "-B, --always-make",
+            "Description": "Unconditionally make all targets."
+        },
+        {
+            "Parameter": "-C DIRECTORY, --directory=DIRECTORY",
+            "Description": "Change to DIRECTORY before doing anything."
+        },
+        {
+            "Parameter": "-d",
+            "Description": "Print lots of debugging information."
+        },
+        {
+            "Parameter": "--debug[=FLAGS]",
+            "Description": "Print various types of debugging information."
+        },
+        {
+            "Parameter": "-e, --environment-overrides",
+            "Description": "Environment variables override makefiles."
+        },
+        {
+            "Parameter": "-E STRING, --eval=STRING",
+            "Description": "Evaluate STRING as a makefile statement."
+        },
+        {
+            "Parameter": "-f FILE, --file=FILE, --makefile=FILE",
+            "Description": "Read FILE as a makefile."
+        },
+        {
+            "Parameter": "-h, --help",
+            "Description": "Print this message and exit."
+        },
+        {
+            "Parameter": "-i, --ignore-errors",
+            "Description": "Ignore errors from recipes."
+        },
+        {
+            "Parameter": "-I DIRECTORY, --include-dir=DIRECTORY",
+            "Description": "Search DIRECTORY for included makefiles."
+        },
+        {
+            "Parameter": "-j [N], --jobs[=N]",
+            "Description": "Allow N jobs at once; infinite jobs with no arg."
+        },
+        {
+            "Parameter": "--jobserver-style=STYLE",
+            "Description": "Select the style of jobserver to use."
+        },
+        {
+            "Parameter": "-k, --keep-going",
+            "Description": "Keep going when some targets can't be made."
+        },
+        {
+            "Parameter": "-l [N], --load-average[=N], --max-load[=N]",
+            "Description": "Don't start multiple jobs unless load is below N."
+        },
+        {
+            "Parameter": "-L, --check-symlink-times",
+            "Description": "Use the latest mtime between symlinks and target."
+        },
+        {
+            "Parameter": "-n, --just-print, --dry-run, --recon",
+            "Description": "Don't actually run any recipe; just print them."
+        },
+        {
+            "Parameter": "-o FILE, --old-file=FILE, --assume-old=FILE",
+            "Description": "Consider FILE to be very old and don't remake it."
+        },
+        {
+            "Parameter": "-O[TYPE], --output-sync[=TYPE]",
+            "Description": "Synchronize output of parallel jobs by TYPE."
+        },
+        {
+            "Parameter": "-p, --print-data-base",
+            "Description": "Print make's internal database."
+        },
+        {
+            "Parameter": "-q, --question",
+            "Description": "Run no recipe; exit status says if up to date."
+        },
+        {
+            "Parameter": "-r, --no-builtin-rules",
+            "Description": "Disable the built-in implicit rules."
+        },
+        {
+            "Parameter": "-R, --no-builtin-variables",
+            "Description": "Disable the built-in variable settings."
+        },
+        {
+            "Parameter": "--shuffle[={SEED|random|reverse|none}]",
+            "Description": "Perform shuffle of prerequisites and goals."
+        },
+        {
+            "Parameter": "-s, --silent, --quiet",
+            "Description": "Don't echo recipes."
+        },
+        {
+            "Parameter": "--no-silent",
+            "Description": "Echo recipes (disable --silent mode)."
+        },
+        {
+            "Parameter": "-S, --no-keep-going, --stop",
+            "Description": "Turns off -k."
+        },
+        {
+            "Parameter": "-t, --touch",
+            "Description": "Touch targets instead of remaking them."
+        },
+        {
+            "Parameter": "--trace",
+            "Description": "Print tracing information."
+        },
+        {
+            "Parameter": "-v, --version",
+            "Description": "Print the version number of make and exit."
+        },
+        {
+            "Parameter": "-w, --print-directory",
+            "Description": "Print the current directory."
+        },
+        {
+            "Parameter": "--no-print-directory",
+            "Description": "Turn off -w, even if it was turned on implicitly."
+        },
+        {
+            "Parameter": "-W FILE, --what-if=FILE, --new-file=FILE, --assume-new=FILE",
+            "Description": "Consider FILE to be infinitely new."
+        },
+        {
+            "Parameter": "--warn-undefined-variables",
+            "Description": "Warn when an undefined variable is referenced."
+        }
+    ]
+}

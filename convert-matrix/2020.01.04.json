@@ -1,0 +1,180 @@
+{
+    "Command": [
+        {
+            "Parameter": "-h",
+            "Description": "display full help message"
+        },
+        {
+            "Parameter": "-help",
+            "Description": "display options"
+        },
+        {
+            "Parameter": "-v",
+            "Description": "verbose"
+        },
+        {
+            "Parameter": "-i inputfile",
+            "Description": "if not specified, the standard input is used. This allows to place the command within a pipe."
+        },
+        {
+            "Parameter": "-residue_type residue type",
+            "Description": "Supported: dna (default), cytomod\n\nThe cytomod alphabet was introduced in 2017 by Coby Viner and coworker to represent cytosine modifications.\n\nReference:\n\nCoby Viner, James Johnson, Nicolas Walker, Hui Shi, Marcela Sjberg, David J. Adams, Anne C. Ferguson-Smith, Timothy L. Bailey,Michael M. Hoffman (2017).  Modeling methyl-sensitive transcription factor motifs with an expanded epigenetic alphabet.\n\ndoi: https://doi.org/10.1101/043794 http://www.biorxiv.org/content/early/2016/03/15/043794\n\nDNA with covalent modifications\nA \"Adenine\" 8510A8 ~ T \"Thymine\" A89610\nC \"Cytosine\" A50026 ~ G \"Guanine\" 313695\nh \"5-Hydroxymethylcytosine\" F46D43 ~ 2 \"Guanine:5-Hydroxymethylcytosine\" 74ADD1\nm \"5-Methylcytosine\" D73027 ~ 1 \"Guanine:5-Methylcytosine\" 4575B4\n? = ACGThm12\nN = ACGT\nX = ACGT\nV = ACG\nH = ACT\nD = AGT\nB = CGT\nz = Chm\n9 = G12\nM = AC\nR = AG\nW = AT\nS = CG\nY = CT\nK = GT\nx = hm\n7 = 12"
+        },
+        {
+            "Parameter": "-mlist matrix_list",
+            "Description": "Indicate a file containing a list of matrices to be used for scanning the region. This facilitates the scanning of a sequence with a library of matrices (e.g. all the matrices from RegulonDB, or TRANSFAC).\n\nFormat: the matrix list file is a text file. The first word of each row is suppose to indicate a file name. Any further information on the same row is ignored."
+        },
+        {
+            "Parameter": "-mlist_name input file in -mlist  with tf name in second column",
+            "Description": "File containing a list of matrices has in the second column the name of the TF or ID"
+        },
+        {
+            "Parameter": "-matrix_id_file",
+            "Description": "Indicate a file containing a list of IDs which will be returned from the input file."
+        },
+        {
+            "Parameter": "-o outputfile",
+            "Description": "if not specified, the standard output is used. This allows to place the command within a pipe."
+        },
+        {
+            "Parameter": "-split",
+            "Description": "Split a single multi-matrices input file in a set of separate files. The output file names start with the prefix specificed by the option -o, followed by a suffix indicating the order of the matrix in the input file (m1, m2, ...)."
+        },
+        {
+            "Parameter": "-prior [deprecated, use -bgfile] prior frequency file",
+            "Description": "Prior frequency file"
+        },
+        {
+            "Parameter": "-bgfile [deprecated] prior frequency file",
+            "Description": "File indicating prior residue frequencies If no prior frequency file is specified, prior frequencies are read from the input file. In case this file does not contain any indication of prior frequencies, equal priors are assumed."
+        },
+        {
+            "Parameter": "-bg_format bg_format",
+            "Description": "Format for the background model (prior) files. Supported formats: all the input formats supported by convert-background-model."
+        },
+        {
+            "Parameter": "-bg_pseudo #",
+            "Description": "Pseudo frequency for the background models. Value must be a real between 0 and 1 (default: 0.01)"
+        },
+        {
+            "Parameter": "-from",
+            "Description": "input matrix format Supported: alignace,assembly,cb,cis-bp,clustal,cluster-buster,consensus,encode,feature,footprintdb,gibbs,homer,info-gibbs,infogibbs,jaspar,meme,meme_block,motifsampler,mscan,sequences,stamp,stamp-transfac,tab,tf,transfac,uniprobe,yeastract"
+        },
+        {
+            "Parameter": "-to",
+            "Description": "output matrix format. Supported: cb,cluster-buster,consensus,infogibbs,jaspar,param_table,patser,stamp,tab,tf,tomtom,transfac\n\nThe option -out_format allows to export the matrix in different formats in order to use it as input for various pattern matching programs (e.g. patser, MotifScanner, ...).\n\nThe option -return allows to specify the matrix content, the option -out_format its format.\n\nBeware: each of these programs expectes to find a specific type of information in the matrix. For instance, patser uses a matrix of counts (or optionnally weights), whereas MotifScanner uses a frequency matrix.\n\nIn order to use a matrix as input for another program, the verbosity should be set to 0, in order to avoid comment lines (which would be misinterpreted by other programs).\n\nRecommended combinations of parameters\n\nInput for patser\n      -return counts -out_format patser -v 0\n\nInput for MotifScanner\n      -return frequencies -out_format MotifScanner -v 0"
+        },
+        {
+            "Parameter": "-return\treturn type",
+            "Description": "Supported: consensus,counts,frequencies,header,info,information,links,logo,logo_matrix,logo_table,margins,parameters,profile,sites,wdistrib,weights\n\nconvert-matrix allows to perform various conversions, starting from an input occurrence matrix, in order to obtain various statistics such as frequencies, weights, information contents, .... The supported return types are described in detail below."
+        },
+        {
+            "Parameter": "-sort desc|asc|alpha key",
+            "Description": "Sort matrices according to the specified attribute (sort_key). The sorting can be done on numerical values, either in descending (desc) or ascending (asc) order. It can also be done in alphabetical order (alpha).\n\nThe key mst be one of the numeric parameters of the matrices (e.g. information.content, E-value, ...).\n\nThis option is convenient, for example, to sort matrices from MotifSampler according to their information content:\n\t\t-sort desc MS.ic\n\nThe option -sort rand returns the matrices in random order. It can be combined with the option -top N in order to select N matrices from the input file."
+        },
+        {
+            "Parameter": "-sort rand",
+            "Description": "Sort matrices according to the specified attribute (sort_key). The sorting can be done on numerical values, either in descending (desc) or ascending (asc) order. It can also be done in alphabetical order (alpha).\n\nThe key mst be one of the numeric parameters of the matrices (e.g. information.content, E-value, ...).\n\nThis option is convenient, for example, to sort matrices from MotifSampler according to their information content:\n\t\t-sort desc MS.ic\n\nThe option -sort rand returns the matrices in random order. It can be combined with the option -top N in order to select N matrices from the input file."
+        },
+        {
+            "Parameter": "-top N",
+            "Description": "Maximal number of matrices to return.\n\nSome of the input formats can contain several matrices in a single file (e.g. consensus, meme, MotifSampler). By default, all the matrices are parsed and exported. The option -top allows to restrict the number of matrices to be exported.\n\nThis option can be useful for quick tests. It can also be combined with the option -skip to split a large matrix file in smaller subsets.\n\nThe option -top N can also be combined with -sort rand in order to perform a random sampling (without replacement) of N matrices of a collection."
+        },
+        {
+            "Parameter": "-skip N",
+            "Description": "Skip the first N matrices. See -top for details."
+        },
+        {
+            "Parameter": "-pseudo",
+            "Description": "pseudo-weight used for the calculation of the weight matrix (default: 1)"
+        },
+        {
+            "Parameter": "-equi_pseudo",
+            "Description": "If this option is called, the pseudo-weight is distributed in an equiprobable way between residues. By default, the pseudo-weight is distributed proportionally to residue priors."
+        },
+        {
+            "Parameter": "-multiply #",
+            "Description": "Multiply all the values of the input matrices by the number #. This option allows to convert frequency matrices into count matrices. It is somewhat tricky, but can be useful for converting matrices for which the actual counts are not provided but which only provide relative frequencies."
+        },
+        {
+            "Parameter": "-rescale #",
+            "Description": "Scale the matrix to a fixed value for the sums per columns. If columns have unequal counts, the scaling factor is adapted to the maximal count of residues per column."
+        },
+        {
+            "Parameter": "-insert_col_left #",
+            "Description": "Insert columns on the left, right, or both flanks of the count matrix. The inserted columns are filled with zeros."
+        },
+        {
+            "Parameter": "-insert_col_right #",
+            "Description": "Insert columns on the left, right, or both flanks of the count matrix. The inserted columns are filled with zeros."
+        },
+        {
+            "Parameter": "-insert_col #",
+            "Description": "Insert columns on the left, right, or both flanks of the count matrix. The inserted columns are filled with zeros."
+        },
+        {
+            "Parameter": "-trim_col_left #",
+            "Description": "Remove columns on the left, right, or both flanks of the count matrix."
+        },
+        {
+            "Parameter": "-trim_col_right #",
+            "Description": "Remove columns on the left, right, or both flanks of the count matrix."
+        },
+        {
+            "Parameter": "-trim_col #",
+            "Description": "Remove columns on the left, right, or both flanks of the count matrix."
+        },
+        {
+            "Parameter": "-base #",
+            "Description": "Base for the logarithms used in the scores involving a log-likelihood (weight and information content). Default: exp(1) (natural logarithms).\n\nA common alternative to natural logarithms is to use logarithms in base 2, in which case the information content is computed in bits."
+        },
+        {
+            "Parameter": "-decimals",
+            "Description": "Number of decimals to print for real matrices (frequencies, weights, information) or to compute score distributions.\n\nWarning: for the computation of score distributions, the computing time increases exponentially with the number of decimals. We recommend to restrict the precision to 2 decimals for the weight, this is generally more than sufficient."
+        },
+        {
+            "Parameter": "-prefix",
+            "Description": "Prefix to be added before identifier(s) and name(s) of the input matrix/matrices. This can be convenient for converting formats where matrices have no associated name (e.g. tab) to formats with names (e.g. transfac)."
+        },
+        {
+            "Parameter": "-attr key value",
+            "Description": "Force an attribute of the matrix (matrices) to have a given value. This can be convenient for converting poorly documented formats (e.g. tab-delimited) into formats with specific requirements for attributes (e.g. TRANSFAC).\n\nExample:\n    convert-matrix -from tab -to transfac\n        -i my_matrix.ta -o my_matrix.tf\n\t\t\t-attr AC MC0027\n\t\t\t-attr id KNkB_278"
+        },
+        {
+            "Parameter": "-perm #",
+            "Description": "Number of permuted matrices to return. Matrix columns are permuted so that the total information content remains identical to the original matrix. Note that the output format for permuted matrix is tab."
+        },
+        {
+            "Parameter": "-max_profile",
+            "Description": "Maximal width of the profile histogram (units = number of characters)."
+        },
+        {
+            "Parameter": "-rc",
+            "Description": "Convert the matrix to its reverse complement."
+        },
+        {
+            "Parameter": "-logo_program weblogo|seqlogo",
+            "Description": "External program used to generate logo drawings.\n\nUntil 2015 we used seqlogo, which was not very convenient because it was taking fasta sequences as input, rather than the actual matrices.\n\nSince Feb 2015, we adapted the tools to use weblogo 3 instead. Since the results are slightly different (e.g. error bars are larger), the seqlogo option is maintained for backward compatibility and consistency checking."
+        },
+        {
+            "Parameter": "-logo_format",
+            "Description": "Format for logo image file. supported :\neps,jpeg,logodata,pdf,png,png_print,svg (default:png).  Beware: the logo file will be created in current directory by default, unless the -logo_dir option is specified or the -o option. In the last case the logo will be in the same directory than the output file (-o ).\nSeveral formats can be sepcified at the same time by using comma as separator (eg. -logo_format png,pdf)"
+        },
+        {
+            "Parameter": "-logo_dir",
+            "Description": "Specifies a directory for the output of the logo file. By default, the logos are exported in the directory from which is called the convert-matrix command."
+        },
+        {
+            "Parameter": "-logo_file",
+            "Description": "Specifies the name of the logo file. The extension is appended automatically, depending on the image file format. If the matix file contains several matrices, the matrix number is appended to the file name."
+        },
+        {
+            "Parameter": "-logo_no_title",
+            "Description": "By default, a logo title is automatically composed ased on the matrix name and ID. This option inactivates the display of the logo title."
+        },
+        {
+            "Parameter": "-logo_opt",
+            "Description": "Any other option to be passed to weblogo for generating the logo. This option can be used iteratively to specify multiple options.\n\nFor instance\n     -logo_opt '-t \"CRP matrix\" '\nwill add the following options to the command weblogo:\n     -t \"CRP matrix\"\n\nTo obtain the list of options supported by weblogo, type\n\t\t\tweblogo"
+        }
+    ]
+}

@@ -1,0 +1,72 @@
+{
+    "Command": [
+        {
+            "Parameter": "build",
+            "Description": "construct a graph object from input sequence files in fast[a|q] formats into a given graph"
+        },
+        {
+            "Parameter": "clean",
+            "Description": "clean an existing graph and extract sequences from it in fast[a|q] formats"
+        },
+        {
+            "Parameter": "extend",
+            "Description": "extend an existing graph with new sequences from files in fast[a|q] formats"
+        },
+        {
+            "Parameter": "merge",
+            "Description": "integrate a given set of graph structures and output a new graph structure"
+        },
+        {
+            "Parameter": "concatenate",
+            "Description": "combine the results of the external merge or construction and output the resulting graph structure"
+        },
+        {
+            "Parameter": "compare",
+            "Description": "check whether two given graphs are identical"
+        },
+        {
+            "Parameter": "align",
+            "Description": "align sequences provided in fast[a|q] files to graph"
+        },
+        {
+            "Parameter": "stats",
+            "Description": "print graph statistics for given graph(s)"
+        },
+        {
+            "Parameter": "annotate",
+            "Description": "given a graph and a fast[a|q] file, annotate the respective kmers"
+        },
+        {
+            "Parameter": "coordinate",
+            "Description": "given a graph and a fast[a|q] file, annotate kmers with their respective coordinates in genomes"
+        },
+        {
+            "Parameter": "merge_anno",
+            "Description": "merge annotation columns"
+        },
+        {
+            "Parameter": "transform",
+            "Description": "given a graph, transform it to other formats"
+        },
+        {
+            "Parameter": "transform_anno",
+            "Description": "change representation of the graph annotation"
+        },
+        {
+            "Parameter": "assemble",
+            "Description": "given a graph, extract sequences from it"
+        },
+        {
+            "Parameter": "relax_brwt",
+            "Description": "optimize the tree structure in brwt annotator"
+        },
+        {
+            "Parameter": "query",
+            "Description": "annotate sequences from fast[a|q] files"
+        },
+        {
+            "Parameter": "server_query",
+            "Description": "annotate received sequences and send annotations back"
+        }
+    ]
+}

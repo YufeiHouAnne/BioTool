@@ -1,0 +1,132 @@
+{
+    "Command": [
+        {
+            "Parameter": "-1 --qprof1",
+            "Description": "the first-read quality profile"
+        },
+        {
+            "Parameter": "-2 --qprof2",
+            "Description": "the second-read quality profile"
+        },
+        {
+            "Parameter": "-amp --amplicon",
+            "Description": "amplicon sequencing simulation"
+        },
+        {
+            "Parameter": "-c --rcount",
+            "Description": "number of reads/read pairs to be generated per sequence/amplicon (not be used together with -f/--fcov)"
+        },
+        {
+            "Parameter": "-d --id",
+            "Description": "the prefix identification tag for read ID"
+        },
+        {
+            "Parameter": "-ef --errfree",
+            "Description": "indicate to generate the zero sequencing errors SAM file as well the regular one\n                  NOTE: the reads in the zero-error SAM file have the same alignment positions\n                  as those in the regular SAM file, but have no sequencing errors"
+        },
+        {
+            "Parameter": "-f --fcov",
+            "Description": "the fold of read coverage to be simulated or number of reads/read pairs generated for each amplicon"
+        },
+        {
+            "Parameter": "-h --help",
+            "Description": "print out usage information"
+        },
+        {
+            "Parameter": "-i --in",
+            "Description": "the filename of input DNA/RNA reference"
+        },
+        {
+            "Parameter": "-ir --insRate",
+            "Description": "the first-read insertion rate (default: 0.00009)"
+        },
+        {
+            "Parameter": "-ir2 --insRate2",
+            "Description": "the second-read insertion rate (default: 0.00015)"
+        },
+        {
+            "Parameter": "-dr --delRate",
+            "Description": "the first-read deletion rate (default:  0.00011)"
+        },
+        {
+            "Parameter": "-dr2 --delRate2",
+            "Description": "the second-read deletion rate (default: 0.00023)"
+        },
+        {
+            "Parameter": "-k --maxIndel",
+            "Description": "the maximum total number of insertion and deletion per read (default: up to read length)"
+        },
+        {
+            "Parameter": "-l --len",
+            "Description": "the length of reads to be simulated"
+        },
+        {
+            "Parameter": "-m --mflen",
+            "Description": "the mean size of DNA/RNA fragments for paired-end simulations"
+        },
+        {
+            "Parameter": "-mp --matepair",
+            "Description": "indicate a mate-pair read simulation"
+        },
+        {
+            "Parameter": "-M --cigarM",
+            "Description": "indicate to use CIGAR 'M' instead of '=/X' for alignment match/mismatch"
+        },
+        {
+            "Parameter": "-nf --maskN",
+            "Description": "the cutoff frequency of 'N' in a window size of the read length for masking genomic regions\n                  NOTE: default: '-nf 1' to mask all regions with 'N'. Use '-nf 0' to turn off masking"
+        },
+        {
+            "Parameter": "-na --noALN",
+            "Description": "do not output ALN alignment file"
+        },
+        {
+            "Parameter": "-o --out",
+            "Description": "the prefix of output filename"
+        },
+        {
+            "Parameter": "-p --paired",
+            "Description": "indicate a paired-end read simulation or to generate reads from both ends of amplicons\n                  NOTE: art will automatically switch to a mate-pair simulation if the given mean fragment size >= 2000"
+        },
+        {
+            "Parameter": "-q --quiet",
+            "Description": "turn off end of run summary"
+        },
+        {
+            "Parameter": "-qL --minQ",
+            "Description": "the minimum base quality score"
+        },
+        {
+            "Parameter": "-qU --maxQ",
+            "Description": "the maxiumum base quality score"
+        },
+        {
+            "Parameter": "-qs --qShift",
+            "Description": "the amount to shift every first-read quality score by"
+        },
+        {
+            "Parameter": "-qs2 --qShift2",
+            "Description": "the amount to shift every second-read quality score by\n                  NOTE: For -qs/-qs2 option, a positive number will shift up quality scores (the max is 93) \n                  that reduce substitution sequencing errors and a negative number will shift down \n                  quality scores that increase sequencing errors. If shifting scores by x, the error\n                  rate will be 1/(10^(x/10)) of the default profile."
+        },
+        {
+            "Parameter": "-rs --rndSeed",
+            "Description": "the seed for random number generator (default: system time in second)\n                  NOTE: using a fixed seed to generate two identical datasets from different runs"
+        },
+        {
+            "Parameter": "-s --sdev",
+            "Description": "the standard deviation of DNA/RNA fragment size for paired-end simulations."
+        },
+        {
+            "Parameter": "-sam --samout",
+            "Description": "indicate to generate SAM alignment file"
+        },
+        {
+            "Parameter": "-sp --sepProf",
+            "Description": "indicate to use separate quality profiles for different bases (ATGC)"
+        },
+        {
+            "Parameter": "-ss --seqSys",
+            "Description": "The name of Illumina sequencing system of the built-in profile used for simulation\n       NOTE: sequencing system ID names are:\n            GA1 - GenomeAnalyzer I (36bp,44bp), GA2 - GenomeAnalyzer II (50bp, 75bp)\n           HS10 - HiSeq 1000 (100bp),          HS20 - HiSeq 2000 (100bp),      HS25 - HiSeq 2500 (125bp, 150bp)\n           HSXn - HiSeqX PCR free (150bp),     HSXt - HiSeqX TruSeq (150bp),   MinS - MiniSeq TruSeq (50bp)\n           MSv1 - MiSeq v1 (250bp),            MSv3 - MiSeq v3 (250bp),        NS50 - NextSeq500 v2 (75bp)"
+        }
+    ]
+}

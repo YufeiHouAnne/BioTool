@@ -1,0 +1,76 @@
+{
+    "Command": [
+        {
+            "Parameter": "-- build",
+            "Description": "build dynamic succinct variation graph"
+        },
+        {
+            "Parameter": "-- stats",
+            "Description": "extract statistics and properties of the graph"
+        },
+        {
+            "Parameter": "-- sort",
+            "Description": "topologically order the graph"
+        },
+        {
+            "Parameter": "-- view",
+            "Description": "projection of graphs into other formats"
+        },
+        {
+            "Parameter": "-- kmers",
+            "Description": "process and dump the kmers of the graph"
+        },
+        {
+            "Parameter": "-- unitig",
+            "Description": "emit the unitigs of the graph"
+        },
+        {
+            "Parameter": "-- viz",
+            "Description": "visualize the graph"
+        },
+        {
+            "Parameter": "-- paths",
+            "Description": "interrogation and manipulation of paths"
+        },
+        {
+            "Parameter": "-- prune",
+            "Description": "prune the graph based on coverage or topological complexity"
+        },
+        {
+            "Parameter": "-- simplify",
+            "Description": "merge unbranching linear components into single nodes"
+        },
+        {
+            "Parameter": "-- subset",
+            "Description": "merge unbranching linear components into single nodes"
+        },
+        {
+            "Parameter": "-- bin",
+            "Description": "bin path information across the graph"
+        },
+        {
+            "Parameter": "-- matrix",
+            "Description": "graph topology in sparse matrix form"
+        },
+        {
+            "Parameter": "-- chop",
+            "Description": "chop long nodes into short ones while preserving topology"
+        },
+        {
+            "Parameter": "-- layout",
+            "Description": "use SGD to make 2D layouts of the graph"
+        },
+        {
+            "Parameter": "-- flatten",
+            "Description": "project the graph sequence and paths into FASTA and BED"
+        },
+        {
+            "Parameter": "-- break",
+            "Description": "break cycles in the graph"
+        },
+        {
+            "Parameter": "-- test",
+            "Description": "run unit tests"
+        }
+    ]
+}

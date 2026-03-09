@@ -1,0 +1,184 @@
+{
+    "Command": [
+        {
+            "Parameter": "-h",
+            "Description": "show this help message and exit"
+        },
+        {
+            "Parameter": "--help",
+            "Description": "show this help message and exit"
+        },
+        {
+            "Parameter": "-i INPUT",
+            "Description": "Input filename - can be: 1. a file containing a list of IDs (comma-separated values, no spaces) 2. a BLAST TSV result file (requires to be specified with the --blast parameter 3. a protein FASTA file to be annotated (requires the -db parameter) 4. nothing! If so, will read input from command line, and parse as CSV (id1,id2,...)"
+        },
+        {
+            "Parameter": "--input INPUT",
+            "Description": "Input filename - can be: 1. a file containing a list of IDs (comma-separated values, no spaces) 2. a BLAST TSV result file (requires to be specified with the --blast parameter 3. a protein FASTA file to be annotated (requires the -db parameter) 4. nothing! If so, will read input from command line, and parse as CSV (id1,id2,...)"
+        },
+        {
+            "Parameter": "-o OUTPUT",
+            "Description": "Folder to store outputs"
+        },
+        {
+            "Parameter": "--output OUTPUT",
+            "Description": "Folder to store outputs"
+        },
+        {
+            "Parameter": "-ot OUTPUT_TABLE",
+            "Description": "Filename of table output, where UniProt info is stored. If set, will override 'output' parameter just for that specific file"
+        },
+        {
+            "Parameter": "--output-table OUTPUT_TABLE",
+            "Description": "Filename of table output, where UniProt info is stored. If set, will override 'output' parameter just for that specific file"
+        },
+        {
+            "Parameter": "-rd RESOURCES_DIRECTORY",
+            "Description": "Directory to store resources of UPIMAPI [~/upimapi_resources]"
+        },
+        {
+            "Parameter": "--resources-directory RESOURCES_DIRECTORY",
+            "Description": "Directory to store resources of UPIMAPI [~/upimapi_resources]"
+        },
+        {
+            "Parameter": "-cols COLUMNS",
+            "Description": "List of UniProt columns to obtain information from (separated by &)"
+        },
+        {
+            "Parameter": "--columns COLUMNS",
+            "Description": "List of UniProt columns to obtain information from (separated by &)"
+        },
+        {
+            "Parameter": "--from-db {UniProtKB AC/ID,UniParc,UniRef50,UniRef90,UniRef100,Gene Name,CRC64,CCDS,EMBL/GenBank/DDBJ,EMBL/GenBank/DDBJ CDS,GI number,PIR,RefSeq Nucleotide,RefSeq Protein,PDB,BioGRID,ComplexPortal,DIP,STRING,ChEMBL,DrugBank,GuidetoPHARMACOLOGY,SwissLipids,Allergome,ESTHER,MEROPS,PeroxiBase,REBASE,TCDB,GlyConnect,BioMuta,DMDM,CPTAC,ProteomicsDB,DNASU,Ensembl,Ensembl Genomes,Ensembl Genomes Protein,Ensembl Genomes Transcript,Ensembl Protein,Ensembl Transcript,GeneID,KEGG,PATRIC,UCSC,WBParaSite,WBParaSite Transcript/Protein,ArachnoServer,Araport,CGD,ClinPGx,ConoServer,dictyBase,EchoBASE,euHCVdb,FlyBase,GeneCards,GeneReviews,HGNC,LegioList,Leproma,MaizeGDB,MGI,MIM,OpenTargets,Orphanet,PomBase,PseudoCAP,RGD,SGD,TubercuList,VEuPathDB,VGNC,WormBase,WormBase Protein,WormBase Transcript,Xenbase,ZFIN,eggNOG,GeneTree,HOGENOM,OMA,OrthoDB,BioCyc,PlantReactome,Reactome,UniPathway,ChiTaRS,GeneWiki,GenomeRNAi,PHI-base,CollecTF,DisProt,IDEAL}",
+            "Description": "Which database are the IDs from. If from UniProt, default is fine [UniProtKB AC/ID]"
+        },
+        {
+            "Parameter": "--to-db {UniProtKB,UniProtKB/Swiss-Prot,UniParc,UniRef50,UniRef90,UniRef100,Gene Name,CRC64,CCDS,EMBL/GenBank/DDBJ,EMBL/GenBank/DDBJ CDS,GI number,PIR,RefSeq Nucleotide,RefSeq Protein,PDB,BioGRID,ComplexPortal,DIP,STRING,ChEMBL,DrugBank,GuidetoPHARMACOLOGY,SwissLipids,Allergome,ESTHER,MEROPS,PeroxiBase,REBASE,TCDB,GlyConnect,BioMuta,DMDM,CPTAC,ProteomicsDB,DNASU,Ensembl,Ensembl Genomes,Ensembl Genomes Protein,Ensembl Genomes Transcript,Ensembl Protein,Ensembl Transcript,GeneID,KEGG,PATRIC,UCSC,WBParaSite,WBParaSite Transcript/Protein,ArachnoServer,Araport,CGD,ClinPGx,ConoServer,dictyBase,EchoBASE,euHCVdb,FlyBase,GeneCards,GeneReviews,HGNC,LegioList,Leproma,MaizeGDB,MGI,MIM,OpenTargets,Orphanet,PomBase,PseudoCAP,RGD,SGD,TubercuList,VEuPathDB,VGNC,WormBase,WormBase Protein,WormBase Transcript,Xenbase,ZFIN,eggNOG,GeneTree,HOGENOM,OMA,OrthoDB,BioCyc,PlantReactome,Reactome,UniPathway,ChiTaRS,GeneWiki,GenomeRNAi,PHI-base,CollecTF,DisProt,IDEAL}",
+            "Description": "To which database the IDs should be mapped. If only interested in columns information (which include cross-references), default is fine [UniProtKB]"
+        },
+        {
+            "Parameter": "--blast",
+            "Description": "If input file is in BLAST TSV format (will consider one ID per line if not set) [false]"
+        },
+        {
+            "Parameter": "--full-id FULL_ID",
+            "Description": "If IDs in database are in 'full' format: tr|XXX|XXX [auto]"
+        },
+        {
+            "Parameter": "--fasta",
+            "Description": "Output will be generated in FASTA format [false]"
+        },
+        {
+            "Parameter": "--step STEP",
+            "Description": "How many IDs to submit per request to the API [1000]"
+        },
+        {
+            "Parameter": "--max-tries MAX_TRIES",
+            "Description": "How many times to try obtaining information from UniProt before giving up [3]"
+        },
+        {
+            "Parameter": "--sleep SLEEP",
+            "Description": "Time between requests (in seconds) [3]"
+        },
+        {
+            "Parameter": "--no-annotation",
+            "Description": "Do not perform annotation - input must be in one of BLAST result or TXT IDs file or STDIN [false]"
+        },
+        {
+            "Parameter": "--local-id-mapping",
+            "Description": "Perform local ID mapping of SwissProt IDs. Advisable if many IDs of SwissProt are present [false]"
+        },
+        {
+            "Parameter": "--skip-id-mapping",
+            "Description": "If true, UPIMAPI will not perform ID mapping [false]"
+        },
+        {
+            "Parameter": "--skip-id-checking",
+            "Description": "If true, UPIMAPI will not check if IDs are valid before mapping [false]"
+        },
+        {
+            "Parameter": "--skip-db-check",
+            "Description": "So UPIMAPI doesn't check for (FASTA) database existence [false]"
+        },
+        {
+            "Parameter": "--mirror {expasy,uniprot,ebi}",
+            "Description": "From where to download UniProt database [expasy]"
+        },
+        {
+            "Parameter": "-v",
+            "Description": "show program's version number and exit"
+        },
+        {
+            "Parameter": "--version",
+            "Description": "show program's version number and exit"
+        },
+        {
+            "Parameter": "-db DATABASE",
+            "Description": "How the reference database is inputted to UPIMAPI. 1. uniprot - UPIMAPI will download the entire UniProt and use it as reference 2. swissprot - UPIMAPI will download SwissProt and use it as reference 3. taxids - Reference proteomes will be downloaded for the taxa specified with the --taxids, and those will be used as reference 4. a custom database - Input will be considered as the database, and will be used as reference"
+        },
+        {
+            "Parameter": "--database DATABASE",
+            "Description": "How the reference database is inputted to UPIMAPI. 1. uniprot - UPIMAPI will download the entire UniProt and use it as reference 2. swissprot - UPIMAPI will download SwissProt and use it as reference 3. taxids - Reference proteomes will be downloaded for the taxa specified with the --taxids, and those will be used as reference 4. a custom database - Input will be considered as the database, and will be used as reference"
+        },
+        {
+            "Parameter": "-t THREADS",
+            "Description": "Number of threads to use in annotation steps [all available]"
+        },
+        {
+            "Parameter": "--threads THREADS",
+            "Description": "Number of threads to use in annotation steps [all available]"
+        },
+        {
+            "Parameter": "--evalue EVALUE",
+            "Description": "Maximum e-value to report annotations for [1e-3]"
+        },
+        {
+            "Parameter": "--pident PIDENT",
+            "Description": "Minimum pident to report annotations for."
+        },
+        {
+            "Parameter": "--bitscore BITSCORE",
+            "Description": "Minimum bit score to report annotations for (overrides e-value)."
+        },
+        {
+            "Parameter": "-mts MAX_TARGET_SEQS",
+            "Description": "Number of annotations to output per sequence inputed [1]"
+        },
+        {
+            "Parameter": "--max-target-seqs MAX_TARGET_SEQS",
+            "Description": "Number of annotations to output per sequence inputed [1]"
+        },
+        {
+            "Parameter": "-b BLOCK_SIZE",
+            "Description": "Billions of sequence letters to be processed at a time [memory / 20]"
+        },
+        {
+            "Parameter": "--block-size BLOCK_SIZE",
+            "Description": "Billions of sequence letters to be processed at a time [memory / 20]"
+        },
+        {
+            "Parameter": "-c INDEX_CHUNKS",
+            "Description": "Number of chunks for processing the seed index [dependant on block size]"
+        },
+        {
+            "Parameter": "--index-chunks INDEX_CHUNKS",
+            "Description": "Number of chunks for processing the seed index [dependant on block size]"
+        },
+        {
+            "Parameter": "--max-memory MAX_MEMORY",
+            "Description": "Maximum memory to use (in Gb) [all available]"
+        },
+        {
+            "Parameter": "--taxids TAXIDS",
+            "Description": "Tax IDs to obtain protein sequences of for building a reference database."
+        },
+        {
+            "Parameter": "--diamond-mode {fast,mid_sensitive,sensitive,more_sensitive,very_sensitive,ultra_sensitive}",
+            "Description": "Mode to run DIAMOND with [fast]"
+        },
+        {
+            "Parameter": "--show-available-fields",
+            "Description": "Outputs the fields available from the API."
+        }
+    ]
+}

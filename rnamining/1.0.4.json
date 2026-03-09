@@ -1,0 +1,44 @@
+{
+    "Command": [
+        {
+            "Parameter": "-h",
+            "Description": "show this help message and exit"
+        },
+        {
+            "Parameter": "--help",
+            "Description": "show this help message and exit"
+        },
+        {
+            "Parameter": "-f FILENAME",
+            "Description": "The filename with a sequence to predict"
+        },
+        {
+            "Parameter": "--filename FILENAME",
+            "Description": "The filename with a sequence to predict"
+        },
+        {
+            "Parameter": "-organism_name ORGANISM_NAME",
+            "Description": "The name of the organism you want to predict/train. Currently, the following organism names are suported in this tool: escherichia_coli, arabidopsis_thaliana, drosophila_melanogaster, homo_sapiens, mus_musculus, saccharomyces_cerevisiae"
+        },
+        {
+            "Parameter": "--organism_name ORGANISM_NAME",
+            "Description": "The name of the organism you want to predict/train. Currently, the following organism names are suported in this tool: escherichia_coli, arabidopsis_thaliana, drosophila_melanogaster, homo_sapiens, mus_musculus, saccharomyces_cerevisiae"
+        },
+        {
+            "Parameter": "-prediction_type PREDICTION_TYPE",
+            "Description": "The type of the sequence (coding_prediction, ncRNA_functional_assignation)"
+        },
+        {
+            "Parameter": "--prediction_type PREDICTION_TYPE",
+            "Description": "The type of the sequence (coding_prediction, ncRNA_functional_assignation)"
+        },
+        {
+            "Parameter": "-output_folder OUTPUT_FOLDER",
+            "Description": "The output folder"
+        },
+        {
+            "Parameter": "--output_folder OUTPUT_FOLDER",
+            "Description": "The output folder"
+        }
+    ]
+}

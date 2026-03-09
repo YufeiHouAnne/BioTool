@@ -1,0 +1,228 @@
+{
+    "Command": [
+        {
+            "Parameter": "-H|-?",
+            "Description": "Print this help page"
+        },
+        {
+            "Parameter": "-h|--header",
+            "Description": "Print a header row decribing columns"
+        },
+        {
+            "Parameter": "-v",
+            "Description": "VCF format output"
+        },
+        {
+            "Parameter": "-i|--splice",
+            "Description": "Output splicing read counts"
+        },
+        {
+            "Parameter": "-p",
+            "Description": "Do pileup regarless the frequency"
+        },
+        {
+            "Parameter": "-C",
+            "Description": "Indicate the chromosome names are just numbers, such as 1, 2, not chr1, chr2 (deprecated)"
+        },
+        {
+            "Parameter": "-D|--debug",
+            "Description": "Debug mode. Will print some error messages and append full genotype at the end."
+        },
+        {
+            "Parameter": "-y|verbose",
+            "Description": "Verbose mode. Will output variant calling process."
+        },
+        {
+            "Parameter": "-M",
+            "Description": "Similar to -D, but will append individual quality and position data instead of mean"
+        },
+        {
+            "Parameter": "-t|--dedup",
+            "Description": "Indicate to remove duplicated reads. Only one pair with same start positions will be kept"
+        },
+        {
+            "Parameter": "-3",
+            "Description": "Indicate to move indels to 3-prime if alternative alignment can be achieved."
+        },
+        {
+            "Parameter": "-U|--nosv",
+            "Description": "Turn off structural variant calling"
+        },
+        {
+            "Parameter": "-u",
+            "Description": "Indicate unique mode, which when mate pairs overlap, the overlapping part will be counted only once using forward read only."
+        },
+        {
+            "Parameter": "-F bit",
+            "Description": "The hexical to filter reads using samtools. Default: 0x500 (filter 2nd alignments and duplicates). Use -F 0 to turn it off."
+        },
+        {
+            "Parameter": "-z 0/1",
+            "Description": "Indicate wehther is zero-based cooridates, as IGV does. Default: 1 for BED file or amplicon BED file. Use 0 to turn it off. When use -R option, it is set to 0"
+        },
+        {
+            "Parameter": "-a|--amplicon int:float",
+            "Description": "Indicate it is amplicon based calling. Reads do not map to the amplicon will be skipped. A read pair is considered belonging the amplicon if the edges are less than int bp to the amplicon, and overlap fraction is at least float. Default: 10:0.95"
+        },
+        {
+            "Parameter": "-k 0/1",
+            "Description": "Indicate whether to perform local realignment. Default: 1 or yes. Set to 0 to disable it. For Ion or PacBio, 0 is recommended."
+        },
+        {
+            "Parameter": "-G Genome fasta",
+            "Description": "The the reference fasta. Should be indexed (.fai). Default to: /ngs/reference_data/genomes/Hsapiens/hg19/seq/hg19.fa"
+        },
+        {
+            "Parameter": "-R Region",
+            "Description": "The region of interest. In the format of chr:start-end. If end is omitted, then a single position. No BED is needed."
+        },
+        {
+            "Parameter": "-d delimiter",
+            "Description": "The delimiter for split region_info, default to tab \"\t\""
+        },
+        {
+            "Parameter": "-n regular_expression",
+            "Description": "The regular expression to extract sample name from bam filenames. Default to: /([^/._]+?)_[^/]*.bam/"
+        },
+        {
+            "Parameter": "-N string",
+            "Description": "The sample name to be used directly. Will overwrite -n option"
+        },
+        {
+            "Parameter": "-b string",
+            "Description": "The indexed BAM file"
+        },
+        {
+            "Parameter": "-c INT",
+            "Description": "The column for chromosome"
+        },
+        {
+            "Parameter": "-S INT",
+            "Description": "The column for region start, e.g. gene start"
+        },
+        {
+            "Parameter": "-E INT",
+            "Description": "The column for region end, e.g. gene end"
+        },
+        {
+            "Parameter": "-s INT",
+            "Description": "The column for segment starts in the region, e.g. exon starts"
+        },
+        {
+            "Parameter": "-e INT",
+            "Description": "The column for segment ends in the region, e.g. exon ends"
+        },
+        {
+            "Parameter": "-g INT",
+            "Description": "The column for gene name, or segment annotation"
+        },
+        {
+            "Parameter": "-x INT",
+            "Description": "The number of nucleotide to extend for each segment, default: 0"
+        },
+        {
+            "Parameter": "-f double",
+            "Description": "The threshold for allele frequency, default: 0.01 or 1%"
+        },
+        {
+            "Parameter": "-r minimum reads",
+            "Description": "The minimum # of variance reads, default 2"
+        },
+        {
+            "Parameter": "-B INT",
+            "Description": "The minimum # of reads to determine strand bias, default 2"
+        },
+        {
+            "Parameter": "-Q INT",
+            "Description": "If set, reads with mapping quality less than INT will be filtered and ignored"
+        },
+        {
+            "Parameter": "-q INT",
+            "Description": "The phred score for a base to be considered a good call. Default: 22.5 (for Illumina) For PGM, set it to ~15, as PGM tends to under estimate base quality."
+        },
+        {
+            "Parameter": "-m INT",
+            "Description": "If set, reads with mismatches more than INT will be filtered and ignored. Gaps are not counted as mismatches. Valid only for bowtie2/TopHat or BWA aln followed by sampe. BWA mem is calculated as NM - Indels. For STAR you have to increase default if nM tag (for \"paired\" alignment) is presented in reads. Default: 8, or reads with more than 8 mismatches will not be used."
+        },
+        {
+            "Parameter": "-T|--trim INT",
+            "Description": "Trim bases after [INT] bases in the reads"
+        },
+        {
+            "Parameter": "-X INT",
+            "Description": "Extension of bp to look for mismatches after insersion or deletion. Default to 3 bp, or only calls when they are within 3 bp."
+        },
+        {
+            "Parameter": "-Y|--ref-extension INT",
+            "Description": "Extension of bp of reference to build lookup table. Default to 1200 bp. Increase the number will slowdown the program. The main purpose is to call large indels within 1000 bp that can be missed by discordant mate pairs."
+        },
+        {
+            "Parameter": "-P number",
+            "Description": "The read position filter. If the mean variants position is less that specified, it is considered false positive. Default: 5"
+        },
+        {
+            "Parameter": "-Z|--downsample double",
+            "Description": "For downsampling fraction. e.g. 0.7 means roughly 70% downsampling. Default: No downsampling. Use with caution. The downsampling will be random and non-reproducible."
+        },
+        {
+            "Parameter": "-o Qratio",
+            "Description": "The Qratio of (good_quality_reads)/(bad_quality_reads+0.5). The quality is defined by -q option. Default: 1.5"
+        },
+        {
+            "Parameter": "-O MapQ",
+            "Description": "The reads should have at least mean MapQ to be considered a valid variant. Default: no filtering"
+        },
+        {
+            "Parameter": "-V freq",
+            "Description": "The lowest frequency in normal sample allowed for a putative somatic mutations. Default to 0.05"
+        },
+        {
+            "Parameter": "-I INT",
+            "Description": "The indel size. Default: 50bp"
+        },
+        {
+            "Parameter": "-M INT",
+            "Description": "The minimum matches for a read to be considered. If, after soft-clipping, the matched bp is less than INT, then the read is discarded. It is meant for PCR based targeted sequencing where there is no insert and the matching is only the primers. Default: 25, or reads with matches less than 25bp will be filtered"
+        },
+        {
+            "Parameter": "-L INT",
+            "Description": "The minimum structural variant length to be presented using <DEL> <DUP> <INV> <INS>, etc. Default: 500. Any indel, complex variants less than this will be spelled out with exact nucleotides"
+        },
+        {
+            "Parameter": "-w|--insert-size INSERT_SIZE",
+            "Description": "The insert size. Used for SV calling. Default: 300"
+        },
+        {
+            "Parameter": "-W|--insert-std INSERT_STD",
+            "Description": "The insert size STD. Used for SV calling. Default: 100"
+        },
+        {
+            "Parameter": "-A INSERT_STD_AMT",
+            "Description": "The number of STD. A pair will be considered for DEL if INSERT > INSERT_SIZE + INSERT_STD_AMT * INSERT_STD. Default: 4"
+        },
+        {
+            "Parameter": "-J|--crispr CRISPR_cutting_site",
+            "Description": "The genomic position that CRISPR/Cas9 suppose to cut, typically 3bp from the PAM NGG site and within the guide. For CRISPR mode only. It will adjust the variants (mostly In-Del) start and end sites to as close to this location as possible, if there are alternatives. The option should only be used for CRISPR mode."
+        },
+        {
+            "Parameter": "-j CRISPR_filtering_bp",
+            "Description": "In CRISPR mode, the minimum amount in bp that a read needs to overlap with cutting site. If a read does not meet the criteria, it will not be used for variant calling, since it is likely just a partially amplified PCR. Default: not set, or no filtering"
+        },
+        {
+            "Parameter": "--adaptor adaptor_seq",
+            "Description": "Filter adaptor sequences so that they are not used in realignment. Multiple adaptors can be supplied by multiple of this option."
+        },
+        {
+            "Parameter": "--chimeric",
+            "Description": "Indicate to turn off chimeric reads filtering. Chimeric reads are artifacts from library construction, where a read can be split into two segments, each will be aligned within 1-2 read length distance, but in opposite direction."
+        },
+        {
+            "Parameter": "--nmfreq",
+            "Description": "The variant frequency threshold to determine variant as good in case of non-monomer MSI. Default: 0.1"
+        },
+        {
+            "Parameter": "--mfreq",
+            "Description": "The variant frequency threshold to determine variant as good in case of monomer MSI. Default: 0.25"
+        }
+    ]
+}

@@ -1,0 +1,72 @@
+{
+    "Command": [
+        {
+            "Parameter": "--db",
+            "Description": "Name for Kraken DB (default: none)"
+        },
+        {
+            "Parameter": "--threads",
+            "Description": "Number of threads (default: 1)"
+        },
+        {
+            "Parameter": "--hll-precision",
+            "Description": "Precision for HyperLogLog k-mer cardinality estimation, between 10 and 18 (default: 12)"
+        },
+        {
+            "Parameter": "--exact",
+            "Description": "Compute exact cardinality instead of estimate (slower, requires memory proportional to cardinality!)"
+        },
+        {
+            "Parameter": "--quick",
+            "Description": "Quick operation (use first hit or hits)"
+        },
+        {
+            "Parameter": "--min-hits",
+            "Description": "In quick op., number of hits req'd for classification\n                          NOTE: this is ignored if --quick is not specified"
+        },
+        {
+            "Parameter": "--unclassified-out",
+            "Description": "Print unclassified sequences to filename"
+        },
+        {
+            "Parameter": "--classified-out",
+            "Description": "Print classified sequences to filename"
+        },
+        {
+            "Parameter": "--output",
+            "Description": "Print output to filename (default: stdout); \"off\" will\n                          suppress normal output"
+        },
+        {
+            "Parameter": "--only-classified-output",
+            "Description": "Print no Kraken output for unclassified sequences"
+        },
+        {
+            "Parameter": "--preload",
+            "Description": "Loads the entire DB into memory before classification"
+        },
+        {
+            "Parameter": "--preload-size",
+            "Description": "Loads DB into memory in chunks of SIZE, e.g. 500M or 7G (if RAM is small), overrides --preload flag"
+        },
+        {
+            "Parameter": "--paired",
+            "Description": "The two filenames provided are paired-end reads"
+        },
+        {
+            "Parameter": "--check-names",
+            "Description": "Ensure each pair of reads have names that agree\n                          with each other; ignored if --paired is not specified"
+        },
+        {
+            "Parameter": "--help",
+            "Description": "Print this message"
+        },
+        {
+            "Parameter": "--version",
+            "Description": "Print version information"
+        },
+        {
+            "Parameter": "--uid-mapping",
+            "Description": "Map using UID database"
+        }
+    ]
+}

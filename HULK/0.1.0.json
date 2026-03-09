@@ -1,0 +1,48 @@
+{
+    "Command": [
+        {
+            "Parameter": "distance",
+            "Description": "Distance will compare two sketches and a distance metric"
+        },
+        {
+            "Parameter": "help",
+            "Description": "Help about any command"
+        },
+        {
+            "Parameter": "index",
+            "Description": "Index will create, add to, or search an LSH Forest index of HULK sketches"
+        },
+        {
+            "Parameter": "print",
+            "Description": "Print will print a hulk sketch to screen in csv format"
+        },
+        {
+            "Parameter": "sketch",
+            "Description": "Create a histosketch from a set of reads"
+        },
+        {
+            "Parameter": "smash",
+            "Description": "Smash a bunch of sketches and return a similarity matrix"
+        },
+        {
+            "Parameter": "version",
+            "Description": "Prints current version number and exits"
+        },
+        {
+            "Parameter": "-h, --help",
+            "Description": "help for hulk"
+        },
+        {
+            "Parameter": "-o, --outFile string",
+            "Description": "directory and basename for saving the outfile(s) (default \"./hulk-20260220150502\")"
+        },
+        {
+            "Parameter": "-p, --processors int",
+            "Description": "number of processors to use (default 1)"
+        },
+        {
+            "Parameter": "--profiling",
+            "Description": "create the files needed to profile HULK using the go tool pprof"
+        }
+    ]
+}

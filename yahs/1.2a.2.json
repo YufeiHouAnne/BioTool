@@ -1,0 +1,48 @@
+{
+    "Command": [
+        {
+            "Parameter": "-a",
+            "Description": "AGP file (for rescaffolding) [none]"
+        },
+        {
+            "Parameter": "-r",
+            "Description": "list of resolutions in ascending order [automate]"
+        },
+        {
+            "Parameter": "-e",
+            "Description": "restriction enzyme cutting sites [none]"
+        },
+        {
+            "Parameter": "-l",
+            "Description": "minimum length of a contig to scaffold [0]"
+        },
+        {
+            "Parameter": "-q",
+            "Description": "minimum mapping quality [10]"
+        },
+        {
+            "Parameter": "--no-contig-ec",
+            "Description": "do not do contig error correction"
+        },
+        {
+            "Parameter": "--no-scaffold-ec",
+            "Description": "do not do scaffold error correction"
+        },
+        {
+            "Parameter": "--no-mem-check",
+            "Description": "do not do memory check at runtime"
+        },
+        {
+            "Parameter": "-o",
+            "Description": "prefix of output files [yahs.out]"
+        },
+        {
+            "Parameter": "-v",
+            "Description": "verbose level [0]"
+        },
+        {
+            "Parameter": "--version",
+            "Description": "show version number"
+        }
+    ]
+}

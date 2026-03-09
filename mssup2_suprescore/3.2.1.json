@@ -1,0 +1,96 @@
+{
+    "Command": [
+        {
+            "Parameter": "-h",
+            "Description": "show this help message and exit"
+        },
+        {
+            "Parameter": "--help",
+            "Description": "show this help message and exit"
+        },
+        {
+            "Parameter": "-v",
+            "Description": "show program's version number and exit"
+        },
+        {
+            "Parameter": "--version",
+            "Description": "show program's version number and exit"
+        },
+        {
+            "Parameter": "-p [FILE ...]",
+            "Description": "path to PSM file (PIN, mzIdentML, MaxQuant msms, X!Tandem XML...)"
+        },
+        {
+            "Parameter": "--psm-file [FILE ...]",
+            "Description": "path to PSM file (PIN, mzIdentML, MaxQuant msms, X!Tandem XML...)"
+        },
+        {
+            "Parameter": "-t STR",
+            "Description": "PSM file type (default: 'infer')"
+        },
+        {
+            "Parameter": "--psm-file-type STR",
+            "Description": "PSM file type (default: 'infer')"
+        },
+        {
+            "Parameter": "-s FILE/DIR",
+            "Description": "path to MGF/mzML spectrum file or directory with spectrum files (default: derived from identification file)"
+        },
+        {
+            "Parameter": "--spectrum-path FILE/DIR",
+            "Description": "path to MGF/mzML spectrum file or directory with spectrum files (default: derived from identification file)"
+        },
+        {
+            "Parameter": "-c FILE",
+            "Description": "path to MS\u00b2Rescore configuration file (see README.md)"
+        },
+        {
+            "Parameter": "--config-file FILE",
+            "Description": "path to MS\u00b2Rescore configuration file (see README.md)"
+        },
+        {
+            "Parameter": "-o FILE",
+            "Description": "Path and stem for output file names (default: derive from identification file)"
+        },
+        {
+            "Parameter": "--output-path FILE",
+            "Description": "Path and stem for output file names (default: derive from identification file)"
+        },
+        {
+            "Parameter": "-l STR",
+            "Description": "logging level (default: `info`)"
+        },
+        {
+            "Parameter": "--log-level STR",
+            "Description": "logging level (default: `info`)"
+        },
+        {
+            "Parameter": "-n INT",
+            "Description": "number of parallel processes available to MS\u00b2Rescore"
+        },
+        {
+            "Parameter": "--processes INT",
+            "Description": "number of parallel processes available to MS\u00b2Rescore"
+        },
+        {
+            "Parameter": "-f FILE",
+            "Description": "path to FASTA file"
+        },
+        {
+            "Parameter": "--fasta-file FILE",
+            "Description": "path to FASTA file"
+        },
+        {
+            "Parameter": "--write-report",
+            "Description": "boolean whether to write an HTML report (default: True)"
+        },
+        {
+            "Parameter": "--disable-update-check",
+            "Description": "Disable automatic check for software updates (default: False)"
+        },
+        {
+            "Parameter": "--profile",
+            "Description": "Enable profiling with cProfile"
+        }
+    ]
+}

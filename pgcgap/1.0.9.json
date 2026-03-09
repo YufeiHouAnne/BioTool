@@ -1,0 +1,288 @@
+{
+    "Command": [
+        {
+            "Parameter": "--All",
+            "Description": "Perform Assemble, Annotate, CoreTree, Pan, OrthoF, ANI and pCOG functions with one command"
+        },
+        {
+            "Parameter": "--platform",
+            "Description": "Sequencing Platform, \"illumina\", \"pacbio\" and \"oxford\" available ( Default illumina )"
+        },
+        {
+            "Parameter": "--ReadsPath",
+            "Description": "[Required by \"--All\", \"--Assemble\" and \"--VAR\"] Reads of all strains as file paths ( Default ./Reads/Illumina )"
+        },
+        {
+            "Parameter": "--reads1",
+            "Description": "[Required by \"--All\", \"--Assemble\" and \"--VAR\"] The suffix name of reads 1 ( for example: if the name of reads 1 is \"YBT-1520_L1_I050.R1.clean.fastq.gz\", \"YBT-1520\" is the strain same, so the suffix name should be \".R1.clean.fastq.gz\" )"
+        },
+        {
+            "Parameter": "--reads2",
+            "Description": "[Required by \"--All\", \"--Assemble\" and \"--VAR\"] The suffix name of reads 2( for example: if the name of reads 2 is \"YBT-1520_2.fq\", the suffix name should be _2.fq\" )"
+        },
+        {
+            "Parameter": "--suffix_len",
+            "Description": "[Required by \"--All\", \"--Assemble\" and \"--VAR\"] (Strongly recommended) The suffix length of the reads file, that is the length of the reads name minus the length of the strain name. For example the --suffix_len of \"YBT-1520_L1_I050.R1.clean.fastq.gz\" is 26 ( \"YBT-1520\" is the strain name ) ( Default 0 )"
+        },
+        {
+            "Parameter": "--kmmer",
+            "Description": "[Required] k-mer size for genome assembly of Illumina data ( Default 81 )"
+        },
+        {
+            "Parameter": "--genus",
+            "Description": "Genus name of the strain ( Default \"NA\" )"
+        },
+        {
+            "Parameter": "--species",
+            "Description": "Species name of the strain ( Default \"NA\" )"
+        },
+        {
+            "Parameter": "--codon",
+            "Description": "[Required by \"--All\", \"--Annotate\", \"--CoreTree\" and \"--Pan\"] Translation table ( Default 11 )"
+        },
+        {
+            "Parameter": "--strain_num",
+            "Description": "[Required by \"--All\", \"--CoreTree\", \"--Pan\", \"--VAR\" and \"--pCOG\"] The total number of strains used for analysis, not including the reference genome"
+        },
+        {
+            "Parameter": "--threads",
+            "Description": "Number of threads to be used ( Default 4 )"
+        },
+        {
+            "Parameter": "--VAR",
+            "Description": "Rapid haploid variant calling and core genome alignment"
+        },
+        {
+            "Parameter": "--refgbk",
+            "Description": "[Required] The full path and name of reference genome in GENBANK format ( recommended ), fasta format is also OK. For example: \"/mnt/g/test/ref.gbk\""
+        },
+        {
+            "Parameter": "--qualtype",
+            "Description": "[Required] Type of quality values (solexa (CASAVA < 1.3), illumina (CASAVA 1.3 to 1.7), sanger (which is CASAVA >= 1.8)). ( Default sanger )"
+        },
+        {
+            "Parameter": "--Assemble",
+            "Description": "Assemble reads into contigs"
+        },
+        {
+            "Parameter": "--genomeSize",
+            "Description": "[Required] An estimate of the size of the genome. Common suffices are allowed, for example, 3.7m or 2.8g. Needed by PacBio data and Oxford data ( Default Unset )"
+        },
+        {
+            "Parameter": "--Annotate",
+            "Description": "Genome annotation"
+        },
+        {
+            "Parameter": "--scafPath",
+            "Description": "[Required by \"--All\", \"--Annotate\" and \"--MASH\"] Path for contigs/scaffolds ( Default \"Results/Assembles/Scaf/Illumina\" )"
+        },
+        {
+            "Parameter": "--Scaf_suffix",
+            "Description": "The suffix of scaffolds or genomes [Required by \"--All\", \"--Annotate\" \"MASH\" and \"--ANI\"] Here, \"-8.fa\" for Illumina data, \".contigs.fasta\" for PacBio data and Oxford data. Users can also fill in other suffixes according to the actual situation ( Default -8.fa )"
+        },
+        {
+            "Parameter": "--CoreTree",
+            "Description": "Construct single-copy core proteins tree and core SNPs tree"
+        },
+        {
+            "Parameter": "--CDsPath",
+            "Description": "[Required] CDs of all strains as fasta file paths, ( Default \"./Results/Annotations/CDs\" )"
+        },
+        {
+            "Parameter": "--AAsPath",
+            "Description": "[Required by \"--All\", \"--CoreTree\", \"--OrthoF\" and \"--pCOG\"] Amino acids of all strains as fasta file paths, ( Default \"./Results/Annotations/AAs\" )"
+        },
+        {
+            "Parameter": "--Pan",
+            "Description": "Run \"roary\" pan genome pipeline with gff3 files, and construct a phylogenetic tree with the sing-copy core proteins called by roary"
+        },
+        {
+            "Parameter": "--GffPath",
+            "Description": "[Required] Gff files of all strains as paths ( Default \"./Results/Annotations/GFF\" )"
+        },
+        {
+            "Parameter": "--PanTree",
+            "Description": "Construct a phylogenetic tree of single-copy core proteins called by roary"
+        },
+        {
+            "Parameter": "--OrthoF",
+            "Description": "Identify orthologous protein sequence families"
+        },
+        {
+            "Parameter": "--ANI",
+            "Description": "Compute whole-genome Average Nucleotide Identity ( ANI )"
+        },
+        {
+            "Parameter": "--queryL",
+            "Description": "[Required] The file containing full paths to query genomes, one per line ( Default scaf.list )"
+        },
+        {
+            "Parameter": "--refL",
+            "Description": "[Required] The file containing full paths to reference genomes, one per line. ( Default scaf.list )"
+        },
+        {
+            "Parameter": "--ANIO",
+            "Description": "The name of output file ( Default \"Results/ANI/ANIs\" )"
+        },
+        {
+            "Parameter": "--MASH",
+            "Description": "Genome and metagenome similarity estimation using MinHash"
+        },
+        {
+            "Parameter": "--pCOG",
+            "Description": "Run COG annotation for each strain (*.faa), and generate a table containing the relative abundance of each flag for all strains"
+        },
+        {
+            "Parameter": "--help",
+            "Description": "Print the help message and exit"
+        },
+        {
+            "Parameter": "--version",
+            "Description": "Show version number of PGCGAP and exit"
+        },
+        {
+            "Parameter": "--check-external-programs",
+            "Description": "Check if all of the required external programs can be found and are executable, then exit"
+        },
+        {
+            "Parameter": "--setup-COGdb",
+            "Description": "Setup COG database. Users should execute \"pgcgap --setup-COGdb\" after first installation of pgcgap"
+        },
+        {
+            "Parameter": "--logs",
+            "Description": "Name of the log file ( Default Logs.txt )"
+        },
+        {
+            "Parameter": "-c",
+            "Description": "Sequence identity threshold, ( Default 0.5)"
+        },
+        {
+            "Parameter": "-n",
+            "Description": "Word_length, -n 2 for thresholds 0.4-0.5, -n 3 for thresholds 0.5-0.6, -n 4 for thresholds 0.6-0.7, -n 5 for thresholds 0.7-1.0 ( Default 2 )"
+        },
+        {
+            "Parameter": "-G",
+            "Description": "Use global (set to 1) or local (set to 0) sequence identity, ( Default 0 )"
+        },
+        {
+            "Parameter": "-t",
+            "Description": "Tolerance for redundance ( Default 0 )"
+        },
+        {
+            "Parameter": "-aL",
+            "Description": "Alignment coverage for the longer sequence. If set to 0.9, the alignment must covers 90% of the sequence ( Default 0.5 )"
+        },
+        {
+            "Parameter": "-aS",
+            "Description": "Alignment coverage for the shorter sequence. If set to 0.9, the alignment must covers 90% of the sequence ( Default 0.7 )"
+        },
+        {
+            "Parameter": "-g",
+            "Description": "If set to 0, a sequence is clustered to the first cluster that meet the threshold (fast cluster). If set to 1, the program will cluster it into the most similar cluster that meet the threshold (accurate but slow mode, Default 1)"
+        },
+        {
+            "Parameter": "-d",
+            "Description": "length of description in .clstr file. if set to 0, it takes the fasta defline and stops at first space ( Default 0 )"
+        },
+        {
+            "Parameter": "--Sprogram",
+            "Description": "Sequence search program, Options: blast, mmseqs, blast_gz, diamond ( Default blast )"
+        },
+        {
+            "Parameter": "--qual",
+            "Description": "Threshold for trimming based on average quality in a window. ( Default 20 )"
+        },
+        {
+            "Parameter": "--length",
+            "Description": "Threshold to keep a read based on length after trimming. ( Default 20 )"
+        },
+        {
+            "Parameter": "--mincov",
+            "Description": "The minimum number of reads covering a site to be considered ( Default 10 )"
+        },
+        {
+            "Parameter": "--minfrac",
+            "Description": "The minimum proportion of those reads which must differ from the reference ( Default 0.9 )"
+        },
+        {
+            "Parameter": "--minqual",
+            "Description": "The minimum VCF variant call \"quality\" ( Default 100 )"
+        },
+        {
+            "Parameter": "--ram",
+            "Description": "Try and keep RAM under this many GB ( Default 8 )"
+        },
+        {
+            "Parameter": "--tree_builder",
+            "Description": "Application to use for tree building [raxml|fasttree|hybrid] ( Default fasttree )"
+        },
+        {
+            "Parameter": "--iterations",
+            "Description": "Maximum No. of iterations for gubbins ( Default 5 )"
+        },
+        {
+            "Parameter": "--abyss-bin",
+            "Description": "Path to abyss binary file. Default tries if abyss is in PATH;"
+        },
+        {
+            "Parameter": "--canu-bin",
+            "Description": "Path to canu binary file. Default tries if canu is in PATH;"
+        },
+        {
+            "Parameter": "--prodigal-bin",
+            "Description": "Path to prodigal binary file. Default tries if prodigal is in PATH;"
+        },
+        {
+            "Parameter": "--prokka-bin",
+            "Description": "Path to prokka binary file. Default tries if prokka is in PATH;"
+        },
+        {
+            "Parameter": "--cd-hit-bin",
+            "Description": "Path to cd-hit binary file. Default tries if cd-hit is in PATH;"
+        },
+        {
+            "Parameter": "--mafft-bin",
+            "Description": "Path to mafft binary file. Default tries if mafft is in PATH;"
+        },
+        {
+            "Parameter": "--fasttree-bin",
+            "Description": "Path to the fasttree binary file. Default tries if fasttree is in PATH;"
+        },
+        {
+            "Parameter": "--pal2nal-bin",
+            "Description": "Path to the pal2nal.pl binary file. Default tries if pal2nal.pl is in PATH;"
+        },
+        {
+            "Parameter": "--snp-sites-bin",
+            "Description": "Path to the snp-sites binary file. Default tries if snp-sites is in PATH;"
+        },
+        {
+            "Parameter": "--roary-bin",
+            "Description": "Path to the roary binary file. Default tries if roary is in PATH;"
+        },
+        {
+            "Parameter": "--orthofinder-bin",
+            "Description": "Path to the orthofinder binary file. Default tries if orthofinder is in PATH;"
+        },
+        {
+            "Parameter": "--fastANI-bin",
+            "Description": "Path to the fastANI binary file. Default tries if fastANI is in PATH;"
+        },
+        {
+            "Parameter": "--gubbins-bin",
+            "Description": "Path to the run_gubbins.py binary file. Default tries if run_gubbins.py is in PATH;"
+        },
+        {
+            "Parameter": "--snippy-bin",
+            "Description": "Path to the snippy binary file. Default tries if snippy is in PATH;"
+        },
+        {
+            "Parameter": "--sickle-bin",
+            "Description": "Path to the sickle-trim binary file. Default tries if sickle is in PATH;"
+        },
+        {
+            "Parameter": "--mash-bin",
+            "Description": "Path to mash binary file. Default tries if mash is in PATH;"
+        }
+    ]
+}

@@ -1,0 +1,36 @@
+{
+    "Command": [
+        {
+            "Parameter": "[input_file [output_file]]",
+            "Description": "Input and output files for compression without reference."
+        },
+        {
+            "Parameter": "-r [ref_file [paf_file]]",
+            "Description": "Reference file and optional PAF file for compression with reference."
+        },
+        {
+            "Parameter": "-s [ref_file [paf_file]]",
+            "Description": "Reference file and optional PAF file for compression with reference, making decompression independent of the reference."
+        },
+        {
+            "Parameter": "-k <length>",
+            "Description": "Base call sequence context length. Default is 7 (max 13)."
+        },
+        {
+            "Parameter": "-l <lenght>",
+            "Description": "Length of the DNA neighborhood sequence. Default is 6."
+        },
+        {
+            "Parameter": "-t <num>",
+            "Description": "Maximum number of threads allowed to use by the compressor. Default is 8."
+        },
+        {
+            "Parameter": "-d",
+            "Description": "Decompression mode."
+        },
+        {
+            "Parameter": "-t <num>",
+            "Description": "Maximum number of threads allowed to use by the decompressor. Default is 8."
+        }
+    ]
+}

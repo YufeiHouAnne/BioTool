@@ -1,0 +1,24 @@
+{
+    "Command": [
+        {
+            "Parameter": "--ehh",
+            "Description": "Calculate EHH."
+        },
+        {
+            "Parameter": "--ihs",
+            "Description": "Calculate iHS."
+        },
+        {
+            "Parameter": "--xpehh",
+            "Description": "Calculate XP-EHH."
+        },
+        {
+            "Parameter": "--pi",
+            "Description": "Calculate PI."
+        },
+        {
+            "Parameter": "--nsl",
+            "Description": "Calculate nSL."
+        }
+    ]
+}

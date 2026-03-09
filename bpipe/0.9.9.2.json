@@ -1,0 +1,64 @@
+{
+    "Command": [
+        {
+            "Parameter": "-b,--branch",
+            "Description": "Comma separated list of branches to limit execution to"
+        },
+        {
+            "Parameter": "-d,--dir",
+            "Description": "output directory"
+        },
+        {
+            "Parameter": "-f,--filename",
+            "Description": "output file name of report"
+        },
+        {
+            "Parameter": "-h,--help",
+            "Description": "usage information"
+        },
+        {
+            "Parameter": "-l,--resource",
+            "Description": "place limit on named resource"
+        },
+        {
+            "Parameter": "-L,--interval",
+            "Description": "the default genomic interval to execute pipeline for (samtools format)"
+        },
+        {
+            "Parameter": "-m,--memory",
+            "Description": "maximum memory in MB, or specified as <n>GB or <n>MB"
+        },
+        {
+            "Parameter": "-n,--threads",
+            "Description": "maximum threads"
+        },
+        {
+            "Parameter": "-p,--param",
+            "Description": "defines a pipeline parameter, or file of paramaters via @<file>"
+        },
+        {
+            "Parameter": "-r,--report",
+            "Description": "generate an HTML report / documentation for pipeline"
+        },
+        {
+            "Parameter": "-R,--report",
+            "Description": "generate report using named template"
+        },
+        {
+            "Parameter": "-t,--test",
+            "Description": "test mode"
+        },
+        {
+            "Parameter": "-u,--until",
+            "Description": "run until stage given"
+        },
+        {
+            "Parameter": "-v,--verbose",
+            "Description": "print internal logging to standard error"
+        },
+        {
+            "Parameter": "-y,--yes",
+            "Description": "answer yes to any prompts or questions"
+        }
+    ]
+}

@@ -1,0 +1,56 @@
+{
+    "Command": [
+        {
+            "Parameter": "-h, --help",
+            "Description": "show this help message and exit"
+        },
+        {
+            "Parameter": "--mduqc, -m",
+            "Description": "Set if running on MDU QC data. If set please provide the MDU QC .csv as further input and an additional output suitable for lims input will be provided. (default: False)"
+        },
+        {
+            "Parameter": "--qc QC, -q QC",
+            "Description": "Name of checked MDU QC file. (default: mdu_qc_checked.csv)"
+        },
+        {
+            "Parameter": "--positive_control POSITIVE_CONTROL, -p POSITIVE_CONTROL",
+            "Description": "Path to positive control sequence - must be set if using -m (default: )"
+        },
+        {
+            "Parameter": "--Singularity, -S",
+            "Description": "If using singularity container for AMRfinderplus (default: False)"
+        },
+        {
+            "Parameter": "--singularity_path SINGULARITY_PATH, -s SINGULARITY_PATH",
+            "Description": "Path to the singularity container for AMRfinderplus, if empty will defualt to shub://phgenomics-singularity/amrfinderplus (default: )"
+        },
+        {
+            "Parameter": "--contigs CONTIGS, -c CONTIGS",
+            "Description": "Tab-delimited file with sample ID as column 1 and path to assemblies as column 2 (default: )"
+        },
+        {
+            "Parameter": "--amrfinder_output AMRFINDER_OUTPUT, -o AMRFINDER_OUTPUT",
+            "Description": "Tab-delimited file with sample ID as column 1 and path to amr_finder output files as column 2 (default: )"
+        },
+        {
+            "Parameter": "--workdir WORKDIR, -w WORKDIR",
+            "Description": "Working directory, default is current directory (default: /home/houyufei/yfhou/biotoolbenchmark/benchmarkdata)"
+        },
+        {
+            "Parameter": "--resources RESOURCES, -r RESOURCES",
+            "Description": "Directory where templates are stored (default: /home/houyufei/miniconda3/envs/tmp_abritamr_feeb6589/lib/python3.12/site-packages/abritamr)"
+        },
+        {
+            "Parameter": "--drug_classes DRUG_CLASSES, -d DRUG_CLASSES",
+            "Description": "Path to file (default: /home/houyufei/miniconda3/envs/tmp_abritamr_feeb6589/lib/python3.12/site-packages/abritamr/db/refgenes.csv)"
+        },
+        {
+            "Parameter": "--jobs JOBS, -j JOBS",
+            "Description": "Number of AMR finder jobs to run in parallel. (default: 16)"
+        },
+        {
+            "Parameter": "--keep, -k",
+            "Description": "If you would like to keep intermediate files and snakemake log. Default is to remove (default: False)"
+        }
+    ]
+}

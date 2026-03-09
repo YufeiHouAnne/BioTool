@@ -1,0 +1,40 @@
+{
+    "Command": [
+        {
+            "Parameter": "fasta_file",
+            "Description": "fasta file to predict ORFs"
+        },
+        {
+            "Parameter": "-h, --help",
+            "Description": "show this help message and exit"
+        },
+        {
+            "Parameter": "-o, --output_path OUTPUT_PATH",
+            "Description": "path to write output files. [OUTPUT_PATH].pep and [OUTPUT_PATH].txt (default: input .fa file name)"
+        },
+        {
+            "Parameter": "-s, --strand",
+            "Description": "Predict orfs for both strands"
+        },
+        {
+            "Parameter": "-a, --all_orfs",
+            "Description": "Return all ORFs for each sequence longer than the cutoff"
+        },
+        {
+            "Parameter": "-l, --orf_length ORF_LENGTH",
+            "Description": "Minimum ORF length (AA). (default: 100)"
+        },
+        {
+            "Parameter": "-u, --upstream_incomplete_length UPSTREAM_INCOMPLETE_LENGTH",
+            "Description": "Minimum length (AA) of uninterupted sequence upstream of ORF to be included for incomplete_5prime transcripts (default: 50)"
+        },
+        {
+            "Parameter": "-b, --batch_size BATCH_SIZE",
+            "Description": "Number of fasta records to read in in each batch"
+        },
+        {
+            "Parameter": "-f, --force_overwrite",
+            "Description": "Force overwriting of output files?"
+        }
+    ]
+}

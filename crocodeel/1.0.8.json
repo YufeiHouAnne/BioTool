@@ -1,0 +1,32 @@
+{
+    "Command": [
+        {
+            "Parameter": "-h, --help",
+            "Description": "show this help message and exit"
+        },
+        {
+            "Parameter": "-v, --version",
+            "Description": "show program's version number and exit"
+        },
+        {
+            "Parameter": "easy_wf",
+            "Description": "Run search_conta and plot_conta in one command to detect cross-sample contamination and generate a PDF report"
+        },
+        {
+            "Parameter": "search_conta",
+            "Description": "Search for cross-sample contamination"
+        },
+        {
+            "Parameter": "plot_conta",
+            "Description": "Create a PDF report with scatterplots representing species abundance profiles for each contamination event"
+        },
+        {
+            "Parameter": "test_install",
+            "Description": "Test if CroCoDeEL is correctly installed and generates the expected results"
+        },
+        {
+            "Parameter": "train_model",
+            "Description": "Train the Random Forest model used by CroCoDeEL to classify sample pairs (for advanced users)"
+        }
+    ]
+}

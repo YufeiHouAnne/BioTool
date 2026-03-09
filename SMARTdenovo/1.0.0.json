@@ -1,0 +1,28 @@
+{
+    "Command": [
+        {
+            "Parameter": "-p",
+            "Description": "output prefix [wtasm]"
+        },
+        {
+            "Parameter": "-e",
+            "Description": "engine of overlaper, compressed kmer overlapper(zmo), dot matrix overlapper(dmo), [dmo]"
+        },
+        {
+            "Parameter": "-t",
+            "Description": "number of threads [8]"
+        },
+        {
+            "Parameter": "-k",
+            "Description": "k-mer length for overlapping [16] for large genome as human, please use 17"
+        },
+        {
+            "Parameter": "-J",
+            "Description": "min read length [5000]"
+        },
+        {
+            "Parameter": "-c",
+            "Description": "generate consensus, [0]"
+        }
+    ]
+}

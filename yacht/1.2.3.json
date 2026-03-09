@@ -1,0 +1,44 @@
+{
+    "Command": [
+        {
+            "Parameter": "download demo",
+            "Description": "download YACHT demo files"
+        },
+        {
+            "Parameter": "download default_ref_db",
+            "Description": "download default raw reference databases"
+        },
+        {
+            "Parameter": "download pretrained_ref_db",
+            "Description": "download pretrained databases"
+        },
+        {
+            "Parameter": "sketch ref",
+            "Description": "sketch reference genomes"
+        },
+        {
+            "Parameter": "sketch sample",
+            "Description": "sketch metagenomics samples"
+        },
+        {
+            "Parameter": "train",
+            "Description": "pre-process the reference genomes"
+        },
+        {
+            "Parameter": "run",
+            "Description": "run the YACHT algorithm"
+        },
+        {
+            "Parameter": "convert",
+            "Description": "convert YACHT result to other popular output formats"
+        },
+        {
+            "Parameter": "-h, --help",
+            "Description": "show this help message and exit"
+        },
+        {
+            "Parameter": "-v, --version",
+            "Description": "show program's version number and exit"
+        }
+    ]
+}

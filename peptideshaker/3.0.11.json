@@ -1,0 +1,68 @@
+{
+    "Command": [
+        {
+            "Parameter": "-reference",
+            "Description": "The reference/name for the project."
+        },
+        {
+            "Parameter": "-identification_files",
+            "Description": "Identification files, comma separated list or an entire folder."
+        },
+        {
+            "Parameter": "-spectrum_files",
+            "Description": "Spectrum files, comma separated list or an entire folder."
+        },
+        {
+            "Parameter": "-fasta_file",
+            "Description": "The complete path to the FASTA file."
+        },
+        {
+            "Parameter": "-id_params",
+            "Description": "The identification parameters file to use."
+        },
+        {
+            "Parameter": "-out",
+            "Description": "PeptideShaker output file. Note: if file exists it will be overwritten."
+        },
+        {
+            "Parameter": "-project_type",
+            "Description": "The type of project. 2: Protein level project (default), 1: Peptide level project, 0: PSM level project.."
+        },
+        {
+            "Parameter": "-gui",
+            "Description": "Use a dialog to display the progress (1: true, 0: false, default is '0')."
+        },
+        {
+            "Parameter": "-threads",
+            "Description": "The number of threads to use. Defaults to the number of available CPUs."
+        },
+        {
+            "Parameter": "-percolator_cache",
+            "Description": "Enable the caching of Percolator features (1: true, 0: false, default is '0')."
+        },
+        {
+            "Parameter": "-zip",
+            "Description": "Exports the entire project as a zip file in the file specified."
+        },
+        {
+            "Parameter": "-output_mgf",
+            "Description": "When using zipped output, exports mgf file(s) out of the zip file into the same folder in addition (0: no, 1: yes, default is '0')."
+        },
+        {
+            "Parameter": "-log",
+            "Description": "Folder where the log files are written."
+        },
+        {
+            "Parameter": "-use_log_folder",
+            "Description": "Use the log folder. 0: write to standard output, 1: use the log folder. Default: 1."
+        },
+        {
+            "Parameter": "-temp_folder",
+            "Description": "A folder for temporary file storage. Use only if you encounter problems with the default configuration."
+        },
+        {
+            "Parameter": "-config_folder",
+            "Description": "The complete path to the config folder. Default resources\\conf."
+        }
+    ]
+}

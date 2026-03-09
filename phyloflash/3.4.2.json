@@ -1,0 +1,28 @@
+{
+    "Command": [
+        {
+            "Parameter": "-lib",
+            "Description": "name"
+        },
+        {
+            "Parameter": "-read1",
+            "Description": "<file>"
+        },
+        {
+            "Parameter": "-read2",
+            "Description": "<file>"
+        },
+        {
+            "Parameter": "-help",
+            "Description": "Show help message."
+        },
+        {
+            "Parameter": "-man",
+            "Description": "Show manual page."
+        },
+        {
+            "Parameter": "-check_env",
+            "Description": "Check the environment."
+        }
+    ]
+}

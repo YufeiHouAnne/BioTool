@@ -1,0 +1,28 @@
+{
+    "Command": [
+        {
+            "Parameter": "-h, --help",
+            "Description": "Show this help message and exit. For detailed information on the subcommands, run: `constava SUBCOMMAND -h`"
+        },
+        {
+            "Parameter": "--version",
+            "Description": "Show the program's version number and exit"
+        },
+        {
+            "Parameter": "fit-model",
+            "Description": "Fit a custom conformational state model"
+        },
+        {
+            "Parameter": "analyze",
+            "Description": "Analyze a conformational ensemble using a conformational state model"
+        },
+        {
+            "Parameter": "dihedrals",
+            "Description": "Obtain the phi/psi backbone dihedral angles from a MD simulation"
+        },
+        {
+            "Parameter": "test",
+            "Description": "Run unit tests of the installed package"
+        }
+    ]
+}

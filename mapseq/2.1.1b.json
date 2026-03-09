@@ -1,0 +1,100 @@
+{
+    "Command": [
+        {
+            "Parameter": "input.fa",
+            "Description": "Input FASTA file containing sequence reads."
+        },
+        {
+            "Parameter": "<db>",
+            "Description": "Database to use for classification."
+        },
+        {
+            "Parameter": "<tax1>",
+            "Description": "Taxonomy level 1."
+        },
+        {
+            "Parameter": "<tax2>",
+            "Description": "Taxonomy level 2."
+        },
+        {
+            "Parameter": "-fastq",
+            "Description": "FastQ sequence search."
+        },
+        {
+            "Parameter": "input1.fastq",
+            "Description": "Input FastQ file for sequence search."
+        },
+        {
+            "Parameter": "-paired",
+            "Description": "Paired end sequence search."
+        },
+        {
+            "Parameter": "input1.fa",
+            "Description": "First input FASTA file for paired end search."
+        },
+        {
+            "Parameter": "input2.fa",
+            "Description": "Second input FASTA file for paired end search."
+        },
+        {
+            "Parameter": "-nthreads",
+            "Description": "Number of threads to use [default: 4]."
+        },
+        {
+            "Parameter": "-seed",
+            "Description": "Fix random seed [default: None]."
+        },
+        {
+            "Parameter": "-tophits",
+            "Description": "Number of reference sequences to include in alignment phase [default: 20]."
+        },
+        {
+            "Parameter": "-topotus",
+            "Description": "Number of internal reference otus to include in alignment phase [default: 10]."
+        },
+        {
+            "Parameter": "-minscore",
+            "Description": "Minimum score cutoff to consider for a classification, should be reduced when searching very small sequences, i.e.: primer search [default: 30]."
+        },
+        {
+            "Parameter": "-minid1",
+            "Description": "Minimum number of shared kmers to consider hit in second phase kmer search [default: 1]."
+        },
+        {
+            "Parameter": "-minid2",
+            "Description": "Minimum number of shared kmers to consider hit in alignment phase [default: 1]."
+        },
+        {
+            "Parameter": "-otulim",
+            "Description": "Number of sequences per internal cluster to include in alignment phase [default: 50]."
+        },
+        {
+            "Parameter": "-print_hits",
+            "Description": "Outputs list of top hits for each input sequence."
+        },
+        {
+            "Parameter": "-print_kmerhits",
+            "Description": "Outputs list of top kmer hits for each input sequence."
+        },
+        {
+            "Parameter": "-print_align",
+            "Description": "Outputs alignments."
+        },
+        {
+            "Parameter": "-otucounts",
+            "Description": "Computes summary of classification counts from the classification output file."
+        },
+        {
+            "Parameter": "<sample1.mseq>",
+            "Description": "Classification output file for -otucounts or -otutable."
+        },
+        {
+            "Parameter": "-otutable",
+            "Description": "Generates a tsv file with taxonomic labels as rows and samples as columns from classification output files."
+        },
+        {
+            "Parameter": "[sample2.mseq [...]]",
+            "Description": "Additional classification output files for -otutable."
+        }
+    ]
+}

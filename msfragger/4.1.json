@@ -1,0 +1,8 @@
+{
+    "Command": [
+        {
+            "Parameter": "--key",
+            "Description": "License key for MSFragger. Obtain a key by agreeing to the terms at msfragger-upgrader.nesvilab.org/upgrader/."
+        }
+    ]
+}

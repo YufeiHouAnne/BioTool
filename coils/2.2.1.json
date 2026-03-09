@@ -1,0 +1,36 @@
+{
+    "Command": [
+        {
+            "Parameter": "-f or -fasta",
+            "Description": "[fasta output - coils as 'x', like '-x' in seg]"
+        },
+        {
+            "Parameter": "-c",
+            "Description": "[concise mode - which sequences have any coils (and how many)]"
+        },
+        {
+            "Parameter": "-min_seg <int>",
+            "Description": "[for concise mode - only report sequence if >= min coil segments]"
+        },
+        {
+            "Parameter": "-min_P <float>",
+            "Description": "[minimum P to define coil segment; DEFAULT = 0.5]"
+        },
+        {
+            "Parameter": "-win <int>",
+            "Description": "[window size; DEFAULT = 21]"
+        },
+        {
+            "Parameter": "-w",
+            "Description": "[weight heptad positions a&d the same as b,c,e,f,g]"
+        },
+        {
+            "Parameter": "-v",
+            "Description": "[verbose/debug mode - print extra junk]"
+        },
+        {
+            "Parameter": "-max_seq_len <int>",
+            "Description": "[longest sequence tolerated; DEFAULT = 100 000]"
+        }
+    ]
+}

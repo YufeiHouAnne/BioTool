@@ -1,0 +1,28 @@
+{
+    "Command": [
+        {
+            "Parameter": "-in",
+            "Description": "Input (mldist) file should be specified via -in [filepath.mldist]."
+        },
+        {
+            "Parameter": "-fasta",
+            "Description": "alignment (fasta) file may be specified via -fasta [filepath.fasta]."
+        },
+        {
+            "Parameter": "-phylip",
+            "Description": "alignment (phylip) file, via -phylip [filepath.phy]."
+        },
+        {
+            "Parameter": "-out",
+            "Description": "Ouptut (newick format) filepath should be specified via -out [filepath.newick]."
+        },
+        {
+            "Parameter": "-std-out",
+            "Description": "output can be sent to standard output."
+        },
+        {
+            "Parameter": "-no-out",
+            "Description": "output can be suppressed."
+        }
+    ]
+}

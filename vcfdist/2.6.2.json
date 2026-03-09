@@ -1,0 +1,108 @@
+{
+    "Command": [
+        {
+            "Parameter": "query.vcf",
+            "Description": "phased VCF file containing variant calls to evaluate"
+        },
+        {
+            "Parameter": "truth.vcf",
+            "Description": "phased VCF file containing ground truth variant calls"
+        },
+        {
+            "Parameter": "ref.fasta",
+            "Description": "FASTA file containing draft reference sequence"
+        },
+        {
+            "Parameter": "-b, --bed",
+            "Description": "BED file containing regions to evaluate"
+        },
+        {
+            "Parameter": "-v, --verbosity",
+            "Description": "printing verbosity (0: succinct, 1: default, 2:verbose)"
+        },
+        {
+            "Parameter": "-p, --prefix",
+            "Description": "prefix for output files (directory needs a trailing slash)"
+        },
+        {
+            "Parameter": "-n, --no-output-files",
+            "Description": "skip writing output files, only print summary to console"
+        },
+        {
+            "Parameter": "-f, --filter",
+            "Description": "select just variants passing these FILTERs (OR operation)"
+        },
+        {
+            "Parameter": "-l, --largest-variant",
+            "Description": "maximum variant size, larger variants ignored"
+        },
+        {
+            "Parameter": "-sv, --sv-threshold",
+            "Description": "variants of this size or larger are considered SVs, not INDELs"
+        },
+        {
+            "Parameter": "-mn, --min-qual",
+            "Description": "minimum variant quality, lower qualities ignored"
+        },
+        {
+            "Parameter": "-mx, --max-qual",
+            "Description": "maximum variant quality, higher qualities kept but thresholded"
+        },
+        {
+            "Parameter": "-rq, --realign-query",
+            "Description": "realign query variants using Smith-Waterman parameters"
+        },
+        {
+            "Parameter": "-rt, --realign-truth",
+            "Description": "realign truth variants using Smith-Waterman parameters"
+        },
+        {
+            "Parameter": "-ro, --realign-only",
+            "Description": "standardize truth and query variant representations, then exit"
+        },
+        {
+            "Parameter": "-x, --mismatch-penalty",
+            "Description": "Smith-Waterman mismatch (substitution) penalty"
+        },
+        {
+            "Parameter": "-o, --gap-open-penalty",
+            "Description": "Smith-Waterman gap opening penalty"
+        },
+        {
+            "Parameter": "-e, --gap-extend-penalty",
+            "Description": "Smith-Waterman gap extension penalty"
+        },
+        {
+            "Parameter": "-ct, --credit-threshold",
+            "Description": "minimum partial credit to consider variant a true positive"
+        },
+        {
+            "Parameter": "-d, --distance",
+            "Description": "flag to include alignment distance calculations, skipped by default"
+        },
+        {
+            "Parameter": "-t, --max-threads",
+            "Description": "maximum threads to use for clustering and precision/recall alignment"
+        },
+        {
+            "Parameter": "-r, --max-ram",
+            "Description": "(approximate) maximum RAM to use for precision/recall alignment"
+        },
+        {
+            "Parameter": "-h, --help",
+            "Description": "show this help message"
+        },
+        {
+            "Parameter": "-a, --advanced",
+            "Description": "show advanced options, not recommended for most users"
+        },
+        {
+            "Parameter": "-ci, --citation",
+            "Description": "please cite vcfdist if used in your analyses. Thanks :)"
+        },
+        {
+            "Parameter": "-v, --version",
+            "Description": "print vcfdist version (v2.6.2)"
+        }
+    ]
+}

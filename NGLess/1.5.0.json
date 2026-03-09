@@ -1,0 +1,140 @@
+{
+    "Command": [
+        {
+            "Parameter": "-V,--version",
+            "Description": "print version and exit"
+        },
+        {
+            "Parameter": "--version-short",
+            "Description": "print just version string (useful for scripting)"
+        },
+        {
+            "Parameter": "--version-debug",
+            "Description": "print detailed version information"
+        },
+        {
+            "Parameter": "--date-short",
+            "Description": "print just release date string (useful for scripting)"
+        },
+        {
+            "Parameter": "-h,--help",
+            "Description": "Show this help text"
+        },
+        {
+            "Parameter": "-e,--script ARG",
+            "Description": "inline script to execute"
+        },
+        {
+            "Parameter": "INPUT",
+            "Description": "Filename of script to interpret"
+        },
+        {
+            "Parameter": "-n,--validate-only",
+            "Description": "Only validate input, do not run script"
+        },
+        {
+            "Parameter": "-p,--print-last",
+            "Description": "print value of last line in script"
+        },
+        {
+            "Parameter": "-j,--jobs,--threads ARG",
+            "Description": "Nr of threads to use"
+        },
+        {
+            "Parameter": "--strict-threads",
+            "Description": "strictly respect the --threads option (by default, NGLess will, occasionally, use more threads than specified)"
+        },
+        {
+            "Parameter": "--no-strict-threads",
+            "Description": "opposite of --strict-threads"
+        },
+        {
+            "Parameter": "--create-report",
+            "Description": "create the report directory"
+        },
+        {
+            "Parameter": "--no-create-report",
+            "Description": "opposite of --create-report"
+        },
+        {
+            "Parameter": "-o,--html-report-directory ARG",
+            "Description": "name of output directory"
+        },
+        {
+            "Parameter": "-t,--temporary-directory ARG",
+            "Description": "Directory where to store temporary files"
+        },
+        {
+            "Parameter": "--keep-temporary-files",
+            "Description": "Whether to keep temporary files (default is delete them)"
+        },
+        {
+            "Parameter": "--no-keep-temporary-files",
+            "Description": "opposite of --keep-temporary-files"
+        },
+        {
+            "Parameter": "--config-file ARG",
+            "Description": "Configuration files to parse"
+        },
+        {
+            "Parameter": "--no-header",
+            "Description": "Do not print copyright information"
+        },
+        {
+            "Parameter": "--subsample",
+            "Description": "Subsample mode: quickly test a pipeline by discarding 99% of the input"
+        },
+        {
+            "Parameter": "--experimental-features",
+            "Description": "Whether to allow the use of experimental features"
+        },
+        {
+            "Parameter": "--export-json ARG",
+            "Description": "File to write JSON representation of script to"
+        },
+        {
+            "Parameter": "--export-cwl ARG",
+            "Description": "File to write CWL wrapper of given script"
+        },
+        {
+            "Parameter": "--check-deprecation",
+            "Description": "Check if ngless version or any used modules have been deprecated"
+        },
+        {
+            "Parameter": "--search-dir ARG",
+            "Description": "Deprecated. Use --search-path instead"
+        },
+        {
+            "Parameter": "--search-path ARG",
+            "Description": "Reference search directories (replace <references> in script)"
+        },
+        {
+            "Parameter": "--index-path ARG",
+            "Description": "Index path (directory where indices are stored)"
+        },
+        {
+            "Parameter": "REF",
+            "Description": "Name of reference to install"
+        },
+        {
+            "Parameter": "--check-install",
+            "Description": "Check if ngless is correctly installed"
+        },
+        {
+            "Parameter": "-v,--verbose",
+            "Description": "Print paths"
+        },
+        {
+            "Parameter": "--color ARG",
+            "Description": "Color settings, one of 'auto' (color if writing to a terminal, this is the default), 'force' (always color), 'no' (no color)."
+        },
+        {
+            "Parameter": "--trace",
+            "Description": "Set highest verbosity mode"
+        },
+        {
+            "Parameter": "--no-trace",
+            "Description": "opposite of --trace"
+        }
+    ]
+}

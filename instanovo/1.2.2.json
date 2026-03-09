@@ -1,0 +1,36 @@
+{
+    "Command": [
+        {
+            "Parameter": "--install-completion",
+            "Description": "Install completion for the current shell."
+        },
+        {
+            "Parameter": "--show-completion",
+            "Description": "Show completion for the current shell, to copy it or customize the installation."
+        },
+        {
+            "Parameter": "--help",
+            "Description": "Show this message and exit."
+        },
+        {
+            "Parameter": "predict",
+            "Description": "Run predictions with InstaNovo and optionally refine with InstaNovo+."
+        },
+        {
+            "Parameter": "version",
+            "Description": "Display version information for InstaNovo, Instanovo+ and its dependencies."
+        },
+        {
+            "Parameter": "transformer",
+            "Description": "Run predictions or train with only the transformer-based InstaNovo model."
+        },
+        {
+            "Parameter": "diffusion",
+            "Description": "Run predictions or train with only the diffusion-based InstaNovo+ model."
+        },
+        {
+            "Parameter": "convert",
+            "Description": "Convert data to SpectrumDataFrame and save as *.parquet file(s)."
+        }
+    ]
+}

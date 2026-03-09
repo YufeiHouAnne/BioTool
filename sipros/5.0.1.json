@@ -1,0 +1,32 @@
+{
+    "Command": [
+        {
+            "Parameter": "-w",
+            "Description": "Working directory of MS2 or FT2 files to be processed"
+        },
+        {
+            "Parameter": "-c",
+            "Description": "Configuration file to be used"
+        },
+        {
+            "Parameter": "-o",
+            "Description": "Output directory. If not specified, it is the same as that of the input scan file."
+        },
+        {
+            "Parameter": "-g",
+            "Description": "Configuration file directory"
+        },
+        {
+            "Parameter": "-f",
+            "Description": "A single MS2 or FT2 file to be processed"
+        },
+        {
+            "Parameter": "-fasta",
+            "Description": "To set fasta file out of the configuration file"
+        },
+        {
+            "Parameter": "-s",
+            "Description": "Silence all standard output."
+        }
+    ]
+}

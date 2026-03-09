@@ -1,0 +1,284 @@
+{
+    "Command": [
+        {
+            "Parameter": "-h",
+            "Description": "Print the help message; ignore other arguments."
+        },
+        {
+            "Parameter": "-help",
+            "Description": "Print the help message; ignore other arguments."
+        },
+        {
+            "Parameter": "-version",
+            "Description": "Print program version; ignore other arguments."
+        },
+        {
+            "Parameter": "-man",
+            "Description": "Print the full documentation; ignore other arguments."
+        },
+        {
+            "Parameter": "-verbose",
+            "Description": "Prints status and info messages during processing."
+        },
+        {
+            "Parameter": "-fastq <file>",
+            "Description": "Input file in FASTQ format that contains the sequence and quality data. Use stdin instead of a file name to read from STDIN (-fasta stdin). This can be useful to process compressed files using Unix pipes."
+        },
+        {
+            "Parameter": "-fasta <file>",
+            "Description": "Input file in FASTA format that contains the sequence data. Use stdin instead of a file name to read from STDIN (-fastq stdin). This can be useful to process compressed files using Unix pipes."
+        },
+        {
+            "Parameter": "-qual <file>",
+            "Description": "Input file in QUAL format that contains the quality data."
+        },
+        {
+            "Parameter": "-fastq2 <file>",
+            "Description": "For paired-end data only. Input file in FASTQ format that contains the sequence and quality data. The sequence identifiers for two matching paired-end sequences in separate files can be marked by /1 and /2, or _L and _R, or _left and _right, or must have the exact same identifier in both input files. The input sequences must be sorted by their sequence identifiers. Singletons are allowed in the input files."
+        },
+        {
+            "Parameter": "-fasta2 <file>",
+            "Description": "For paired-end data only. Input file in FASTA format that contains the sequence data. The sequence identifiers for two matching paired-end sequences in separate files can be marked by /1 and /2, or _L and _R, or _left and _right, or must have the exact same identifier in both input files. The input sequences must be sorted by their sequence identifiers. Singletons are allowed in the input files."
+        },
+        {
+            "Parameter": "-min_len <integer>",
+            "Description": "Filter sequence shorter than min_len."
+        },
+        {
+            "Parameter": "-max_len <integer>",
+            "Description": "Filter sequence longer than max_len."
+        },
+        {
+            "Parameter": "-range_len <string>",
+            "Description": "Filter sequence by length range. Multiple range values should be separated by comma without spaces."
+        },
+        {
+            "Parameter": "-min_gc <integer>",
+            "Description": "Filter sequence with GC content below min_gc."
+        },
+        {
+            "Parameter": "-max_gc <integer>",
+            "Description": "Filter sequence with GC content above max_gc."
+        },
+        {
+            "Parameter": "-range_gc <string>",
+            "Description": "Filter sequence by GC content range. Multiple range values should be separated by comma without spaces."
+        },
+        {
+            "Parameter": "-min_qual_score <integer>",
+            "Description": "Filter sequence with at least one quality score below min_qual_score."
+        },
+        {
+            "Parameter": "-max_qual_score <integer>",
+            "Description": "Filter sequence with at least one quality score above max_qual_score."
+        },
+        {
+            "Parameter": "-min_qual_mean <integer>",
+            "Description": "Filter sequence with quality score mean below min_qual_mean."
+        },
+        {
+            "Parameter": "-max_qual_mean <integer>",
+            "Description": "Filter sequence with quality score mean above max_qual_mean."
+        },
+        {
+            "Parameter": "-ns_max_p <integer>",
+            "Description": "Filter sequence with more than ns_max_p percentage of Ns."
+        },
+        {
+            "Parameter": "-ns_max_n <integer>",
+            "Description": "Filter sequence with more than ns_max_n Ns."
+        },
+        {
+            "Parameter": "-noniupac",
+            "Description": "Filter sequence with characters other than A, C, G, T or N."
+        },
+        {
+            "Parameter": "-seq_num <integer>",
+            "Description": "Only keep the first seq_num number of sequences (that pass all other filters)."
+        },
+        {
+            "Parameter": "-derep <integer>",
+            "Description": "Type of duplicates to filter. Allowed values are 1, 2, 3, 4 and 5. Use integers for multiple selections (e.g. 124 to use type 1, 2 and 4). The order does not matter. Option 2 and 3 will set 1 and option 5 will set 4 as these are subsets of the other option."
+        },
+        {
+            "Parameter": "-derep_min <integer>",
+            "Description": "This option specifies the number of allowed duplicates. If you want to remove sequence duplicates that occur more than x times, then you would specify x+1 as the -derep_min values. For examples, to remove sequences that occur more than 5 times, you would specify -derep_min 6. This option can only be used in combination with -derep 1 and/or 4 (forward and/or reverse exact duplicates). [default : 2]"
+        },
+        {
+            "Parameter": "-lc_method <string>",
+            "Description": "Method to filter low complexity sequences. The current options are \"dust\" and \"entropy\". Use \"-lc_method dust\" to calculate the complexity using the dust method."
+        },
+        {
+            "Parameter": "-lc_threshold <integer>",
+            "Description": "The threshold value (between 0 and 100) used to filter sequences by sequence complexity. The dust method uses this as maximum allowed score and the entropy method as minimum allowed value."
+        },
+        {
+            "Parameter": "-trim_to_len <integer>",
+            "Description": "Trim all sequence from the 3'-end to result in sequence with this length."
+        },
+        {
+            "Parameter": "-trim_left <integer>",
+            "Description": "Trim sequence at the 5'-end by trim_left positions."
+        },
+        {
+            "Parameter": "-trim_right <integer>",
+            "Description": "Trim sequence at the 3'-end by trim_right positions."
+        },
+        {
+            "Parameter": "-trim_left_p <integer>",
+            "Description": "Trim sequence at the 5'-end by trim_left_p percentage of read length. The trim length is rounded towards the lower integer (e.g. 143.6 is rounded to 143 positions). Use an integer between 1 and 100 for the percentage value."
+        },
+        {
+            "Parameter": "-trim_right_p <integer>",
+            "Description": "Trim sequence at the 3'-end by trim_right_p percentage of read length. The trim length is rounded towards the lower integer (e.g. 143.6 is rounded to 143 positions). Use an integer between 1 and 100 for the percentage value."
+        },
+        {
+            "Parameter": "-trim_ns_left <integer>",
+            "Description": "Trim poly-N tail with a minimum length of trim_ns_left at the 5'-end."
+        },
+        {
+            "Parameter": "-trim_ns_right <integer>",
+            "Description": "Trim poly-N tail with a minimum length of trim_ns_right at the 3'-end."
+        },
+        {
+            "Parameter": "-trim_tail_left <integer>",
+            "Description": "Trim poly-A/T tail with a minimum length of trim_tail_left at the 5'-end."
+        },
+        {
+            "Parameter": "-trim_tail_right <integer>",
+            "Description": "Trim poly-A/T tail with a minimum length of trim_tail_right at the 3'-end."
+        },
+        {
+            "Parameter": "-trim_qual_left <integer>",
+            "Description": "Trim sequence by quality score from the 5'-end with this threshold score."
+        },
+        {
+            "Parameter": "-trim_qual_right <integer>",
+            "Description": "Trim sequence by quality score from the 3'-end with this threshold score."
+        },
+        {
+            "Parameter": "-trim_qual_type <string>",
+            "Description": "Type of quality score calculation to use. Allowed options are min, mean, max and sum. [default: min]"
+        },
+        {
+            "Parameter": "-trim_qual_rule <string>",
+            "Description": "Rule to use to compare quality score to calculated value. Allowed options are lt (less than), gt (greater than) and et (equal to). [default: lt]"
+        },
+        {
+            "Parameter": "-trim_qual_window <integer>",
+            "Description": "The sliding window size used to calculate quality score by type. To stop at the first base that fails the rule defined, use a window size of 1. [default: 1]"
+        },
+        {
+            "Parameter": "-trim_qual_step <integer>",
+            "Description": "Step size used to move the sliding window. To move the window over all quality scores without missing any, the step size should be less or equal to the window size. [default: 1]"
+        },
+        {
+            "Parameter": "-seq_case <string>",
+            "Description": "Changes sequence character case to upper or lower case. Allowed options are \"upper\" and \"lower\". Use this option to remove soft-masking from your sequences."
+        },
+        {
+            "Parameter": "-dna_rna <string>",
+            "Description": "Convert sequence between DNA and RNA. Allowed options are \"dna\" (convert from RNA to DNA) and \"rna\" (convert from DNA to RNA)."
+        },
+        {
+            "Parameter": "-line_width <integer>",
+            "Description": "Sequence characters per line. Use 0 if you want each sequence in a single line. Use 80 for line breaks every 80 characters. Note that this option only applies to FASTA output files, since FASTQ files store sequences without additional line breaks. [default: 60]"
+        },
+        {
+            "Parameter": "-rm_header",
+            "Description": "Remove the sequence header. This includes everything after the sequence identifier (which is kept unchanged)."
+        },
+        {
+            "Parameter": "-seq_id <string>",
+            "Description": "Rename the sequence identifier. A counter is added to each identifier to assure its uniqueness. Use option -seq_id_mappings to generate a file containing the old and new identifiers for later reference."
+        },
+        {
+            "Parameter": "-out_format <integer>",
+            "Description": "To change the output format, use one of the following options. If not defined, the output format will be the same as the input format."
+        },
+        {
+            "Parameter": "-out_good <string>",
+            "Description": "By default, the output files are created in the same directory as the input file containing the sequence data with an additional \"_prinseq_good_XXXX\" in their name (where XXXX is replaced by random characters to prevent overwriting previous files). To change the output filename and location, specify the filename using this option. The file extension will be added automatically (either .fasta, .qual, or .fastq). For paired-end data, filenames contain additionally \"_1\", \"_1_singletons\", \"_2\", and \"_2_singletons\" before the file extension. Use \"-out_good null\" to prevent the program from generating the output file(s) for data passing all filters. Use \"-out_good stdout\" to write data passing all filters to STDOUT (only for FASTA or FASTQ output files)."
+        },
+        {
+            "Parameter": "-out_bad <string>",
+            "Description": "By default, the output files are created in the same directory as the input file containing the sequence data with an additional \"_prinseq_bad_XXXX\" in their name (where XXXX is replaced by random characters to prevent overwriting previous files). To change the output filename and location, specify the filename using this option. The file extension will be added automatically (either .fasta, .qual, or .fastq). For paired-end data, filenames contain additionally \"_1\" and \"_2\" before the file extension. Use \"-out_bad null\" to prevent the program from generating the output file(s) for data not passing any filter. Use \"-out_bad stdout\" to write data not passing any filter to STDOUT (only for FASTA or FASTQ output files)."
+        },
+        {
+            "Parameter": "-phred64",
+            "Description": "Quality data in FASTQ file is in Phred+64 format (http://en.wikipedia.org/wiki/FASTQ_format#Encoding). Not required for Illumina 1.8+, Sanger, Roche/454, Ion Torrent, PacBio data."
+        },
+        {
+            "Parameter": "-stats_info",
+            "Description": "Outputs basic information such as number of reads (reads) and total bases (bases)."
+        },
+        {
+            "Parameter": "-stats_len",
+            "Description": "Outputs minimum (min), maximum (max), range (range), mean (mean), standard deviation (stddev), mode (mode) and mode value (modeval), and median (median) for read length."
+        },
+        {
+            "Parameter": "-stats_dinuc",
+            "Description": "Outputs the dinucleotide odds ratio for AA/TT (aatt), AC/GT (acgt), AG/CT (agct), AT (at), CA/TG (catg), CC/GG (ccgg), CG (cg), GA/TC (gatc), GC (gc) and TA (ta)."
+        },
+        {
+            "Parameter": "-stats_tag",
+            "Description": "Outputs the probability of a tag sequence at the 5'-end (prob5) and 3'-end (prob3) in percentage (0..100). Provides the number of predefined MIDs (midnum) and the MID sequences (midseq, separated by comma, only provided if midnum > 0) that occur in more than 34/100 (approx. 3%) of the reads."
+        },
+        {
+            "Parameter": "-stats_dupl",
+            "Description": "Outputs the number of exact duplicates (exact), 5' duplicates (5), 3' duplicates (3), exact duplicates with reverse complements (exactrevcom) and 5'/3' duplicates with reverse complements (revcomp), and total number of duplicates (total). The maximum number of duplicates is given under the value name with an additional \"maxd\" (e.g. exactmaxd or 5maxd)."
+        },
+        {
+            "Parameter": "-stats_ns",
+            "Description": "Outputs the number of reads with ambiguous base N (seqswithn), the maximum number of Ns per read (maxn) and the maximum percentage of Ns per read (maxp). The maxn and maxp value are not necessary from the same sequence."
+        },
+        {
+            "Parameter": "-stats_assembly",
+            "Description": "Outputs the N50, N90, etc contig sizes. The Nxx contig size is a weighted median that is defined as the length of the smallest contig C in the sorted list of all contigs where the cumulative length from the largest contig to contig C is at least xx% of the total length (sum of contig lengths)."
+        },
+        {
+            "Parameter": "-stats_all",
+            "Description": "Outputs all available summary statistics."
+        },
+        {
+            "Parameter": "-aa",
+            "Description": "Input is amino acid (protein) sequences instead of nucleic acid (DNA or RNA) sequences. Allowed amino acid characters: ABCDEFGHIKLMNOPQRSTUVWYZXabcdefghiklmmopqrstuvwyzx*- and allowed nucleic acid characters: ACGTURYKMSWBDHVNXacgturykmswbdhvnx-\n\nThe following options are ignored for -aa:\nstats_dinuc,stats_tag,stats_ns,dna_rna"
+        },
+        {
+            "Parameter": "-graph_data <file>",
+            "Description": "File that contains the necessary information to generate the graphs similar to the ones in the web version. The file name is optional. If no file name is given, the file name will be \"inputname.gd\". If the file already exists, new content will overwrite the file. Use \"-out_good null -out_bad null\" to prevent generating any additional outputs. (See below for more options related to the graph data.)"
+        },
+        {
+            "Parameter": "-graph_stats <string>",
+            "Description": "Use this option to select what statistics should be calculated and included in the graph_data file. This is useful if you e.g. do not need sequence complexity information, which requires a lot of computation. Requires to have graph_data specified. Default is all selected."
+        },
+        {
+            "Parameter": "-qual_noscale",
+            "Description": "Use this option if all your sequences are shorter than 100bp as they do not require to scale quality data to 100 data points in the graph. By default, quality scores of sequences shorter than 100bp or longer than 100bp are fit to 100 data points. (To retrieve this information and calculate the graph data would otherwise require to parse the data two times or store all the quality data in memory.)"
+        },
+        {
+            "Parameter": "-no_qual_header",
+            "Description": "In order to reduce the file size, this option will generate an empty header line for the quality data in FASTQ files. Instead of +header, only the + sign will be output. The header of the sequence data will be left unchanged. This option applies to FASTQ output files only."
+        },
+        {
+            "Parameter": "-exact_only",
+            "Description": "Use this option to check for exact (forward and reverse) duplicates only when generating the graph data. This allows to keep the memory requirements low for large input files and is faster. This option will automatically be applied when using -derep options 1 and/or 4 only. Specify option -derep 1 or -derep 4 if you do not want to apply both at the same time."
+        },
+        {
+            "Parameter": "-log <file>",
+            "Description": "Log file to keep track of parameters, errors, etc. The log file name is optional. If no file name is given, the log file name will be \"inputname.log\". If the log file already exists, new content will be added to the file."
+        },
+        {
+            "Parameter": "-custom_params <string>",
+            "Description": "Can be used to specify additional filters. The current set of possible rules is limited and has to follow the specifications below. The custom parameters have to be specified within quotes (either ' or \")."
+        },
+        {
+            "Parameter": "-params <file>",
+            "Description": "Input file in text format that contains PRINSEQ parameters. Each parameter should be specified on a new line and arguments should be separated by spaces or tabs. Comments can be specified on lines starting with the # sign. Can be combined with command line parameters. Parameters specified on the command line will overwrite the arguments in the file (if any)."
+        },
+        {
+            "Parameter": "-seq_id_mappings <file>",
+            "Description": "Text file containing the old and new (specified with -seq_id) identifiers for later reference. This option is useful if e.g. a renamed sequence has to be identified based on the new sequence identifier. The file name is optional. If no file name is given, the file name will be \"inputname_prinseq_good.ids\" (only good sequences are renamed). If a file with the same name already exists, new content will overwrite the old file. The text file contains one sequence identifier pair per line, separated by tabs (old-tab-new). Requires option -seq_id."
+        }
+    ]
+}

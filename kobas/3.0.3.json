@@ -1,0 +1,72 @@
+{
+    "Command": [
+        {
+            "Parameter": "-h, --help",
+            "Description": "show this help message and exit"
+        },
+        {
+            "Parameter": "-l, --list",
+            "Description": "list available species, or list available databases for a specific species"
+        },
+        {
+            "Parameter": "-i INFILE, --infile=INFILE",
+            "Description": "input data file"
+        },
+        {
+            "Parameter": "-t INTYPE, --intype=INTYPE",
+            "Description": "input type (fasta:pro, fasta:nuc, blastout:xml, blastout:tab, id:refseqpro, id:uniprot, id:ensembl, id:ncbigene), default fasta:pro"
+        },
+        {
+            "Parameter": "-s SPECIES, --species=SPECIES",
+            "Description": "species abbreviation (for example: ko for KEGG Orthology, hsa for Homo sapiens, mmu for Mus musculus, dme for Drosophila melanogaster, ath for Arabidopsis thaliana, sce for Saccharomyces cerevisiae and eco for Escherichia coli K-12 MG1655)"
+        },
+        {
+            "Parameter": "-o OUTFILE, --outfile=OUTFILE",
+            "Description": "output file for annotation result, default stdout"
+        },
+        {
+            "Parameter": "-e EVALUE, --evalue=EVALUE",
+            "Description": "expect threshold for BLAST, default 1e-5"
+        },
+        {
+            "Parameter": "-r RANK, --rank=RANK",
+            "Description": "rank cutoff for valid hits from BLAST result, default 5"
+        },
+        {
+            "Parameter": "-n NCPUS, --nCPUs=NCPUS",
+            "Description": "number of CPUs to be used by BLAST, default 1"
+        },
+        {
+            "Parameter": "-c COVERAGE, --coverage=COVERAGE",
+            "Description": "subject coverage cutoff for BLAST, default 0"
+        },
+        {
+            "Parameter": "-z ORTHOLOG, --ortholog=ORTHOLOG",
+            "Description": "whether only use orthologs for cross-species annotation or not, default NO (if only use orthologs, please provide the species abbreviation of your input)"
+        },
+        {
+            "Parameter": "-k KOBAS_HOME, --kobashome=KOBAS_HOME",
+            "Description": "Optional parameter. To set path to kobas_home, which is parent directory of sqlite3/ and seq_pep/ , default value is read from ~/.kobasrcwhere you set before running kobas. If you set this parameter, it means you set \"kobasdb\" and \"blastdb\" in this following directory. e.g. \"-k /home/user/kobas/\", means that you set kobasdb = /home/user/kobas/sqlite3/ and blastdb = /home/user/kobas/seq_pep/"
+        },
+        {
+            "Parameter": "-v BLAST_HOME, --blasthome=BLAST_HOME",
+            "Description": "Optional parameter. To set parent directory of blastx and blastp. If you set this parameter, it means you set \"blastx\" and \"blastp\" in this following directory. Default value is read from ~/.kobasrc where you set before running kobas"
+        },
+        {
+            "Parameter": "-y BLASTDB, --blastdb=BLASTDB",
+            "Description": "Optional parameter. To set path to sep_pep/, default value is read from ~/.kobasrc where you set before running kobas"
+        },
+        {
+            "Parameter": "-q KOBASDB, --kobasdb=KOBASDB",
+            "Description": "Optional parameter. To set path to sqlite3/, default value is read from ~/.kobasrc where you set before running kobas, e.g. \"-q /kobas_home/sqlite3/\""
+        },
+        {
+            "Parameter": "-p BLASTP, --blastp=BLASTP",
+            "Description": "Optional parameter. To set path to blastp program, default value is read from ~/.kobasrc where you set before running kobas"
+        },
+        {
+            "Parameter": "-x BLASTX, --blastx=BLASTX",
+            "Description": "Optional parameter. To set path to blASX program, default value is read from ~/.kobasrc where you set before running kobas"
+        }
+    ]
+}

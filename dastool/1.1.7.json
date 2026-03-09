@@ -1,0 +1,80 @@
+{
+    "Command": [
+        {
+            "Parameter": "-i --bins=<contig2bin>",
+            "Description": "Comma separated list of tab separated contigs to bin tables."
+        },
+        {
+            "Parameter": "-c --contigs=<contigs>",
+            "Description": "Contigs in fasta format."
+        },
+        {
+            "Parameter": "-o --outputbasename=<outputbasename>",
+            "Description": "Basename of output files."
+        },
+        {
+            "Parameter": "-l --labels=<labels>",
+            "Description": "Comma separated list of binning prediction names."
+        },
+        {
+            "Parameter": "--search_engine=<search_engine>",
+            "Description": "Engine used for single copy gene identification (diamond/blastp/usearch) [default: diamond]."
+        },
+        {
+            "Parameter": "-p --proteins=<proteins>",
+            "Description": "Predicted proteins (optional) in prodigal fasta format (>contigID_geneNo). Gene prediction step will be skipped."
+        },
+        {
+            "Parameter": "--write_bin_evals",
+            "Description": "Write evaluation of input bin sets."
+        },
+        {
+            "Parameter": "--write_bins",
+            "Description": "Export bins as fasta files."
+        },
+        {
+            "Parameter": "--write_unbinned",
+            "Description": "Write unbinned contigs."
+        },
+        {
+            "Parameter": "-t --threads=<threads>",
+            "Description": "Number of threads to use [default: 1]."
+        },
+        {
+            "Parameter": "--score_threshold=<score_threshold>",
+            "Description": "Score threshold until selection algorithm will keep selecting bins (0..1) [default: 0.5]."
+        },
+        {
+            "Parameter": "--duplicate_penalty=<duplicate_penalty>",
+            "Description": "Penalty for duplicate single copy genes per bin (weight b). Only change if you know what you are doing (0..3) [default: 0.6]."
+        },
+        {
+            "Parameter": "--megabin_penalty=<megabin_penalty>",
+            "Description": "Penalty for megabins (weight c). Only change if you know what you are doing (0..3) [default: 0.5]."
+        },
+        {
+            "Parameter": "--max_iter_post_threshold=<max_iter>",
+            "Description": "Maximum number of iterations after reaching score threshold [default: 10]."
+        },
+        {
+            "Parameter": "--dbDirectory=<dbDirectory>",
+            "Description": "Directory of single copy gene database [default: db]."
+        },
+        {
+            "Parameter": "--resume",
+            "Description": "Use existing predicted single copy gene files from a previous run."
+        },
+        {
+            "Parameter": "--debug",
+            "Description": "Write debug information to log file."
+        },
+        {
+            "Parameter": "-v --version",
+            "Description": "Print version number and exit."
+        },
+        {
+            "Parameter": "-h --help",
+            "Description": "Show this."
+        }
+    ]
+}

@@ -1,0 +1,180 @@
+{
+    "Command": [
+        {
+            "Parameter": "--help",
+            "Description": "show this help"
+        },
+        {
+            "Parameter": "-h",
+            "Description": "show this help"
+        },
+        {
+            "Parameter": "--dry-run",
+            "Description": "show the command line, but do not run anything"
+        },
+        {
+            "Parameter": "--info",
+            "Description": "informational output"
+        },
+        {
+            "Parameter": "--debug",
+            "Description": "verbose output"
+        },
+        {
+            "Parameter": "--system",
+            "Description": "do not try to run bundled Java"
+        },
+        {
+            "Parameter": "--java-home <path>",
+            "Description": "specify JAVA_HOME explicitly"
+        },
+        {
+            "Parameter": "--print-java-home",
+            "Description": "print ImageJ's idea of JAVA_HOME"
+        },
+        {
+            "Parameter": "--print-ij-dir",
+            "Description": "print where ImageJ thinks it is located"
+        },
+        {
+            "Parameter": "--headless",
+            "Description": "run in text mode"
+        },
+        {
+            "Parameter": "--ij-dir <path>",
+            "Description": "set the ImageJ directory to <path> (used to find jars/, plugins/ and macros/)"
+        },
+        {
+            "Parameter": "--heap",
+            "Description": "set Java's heap size to <amount> (e.g. 512M)"
+        },
+        {
+            "Parameter": "--mem",
+            "Description": "set Java's heap size to <amount> (e.g. 512M)"
+        },
+        {
+            "Parameter": "--memory <amount>",
+            "Description": "set Java's heap size to <amount> (e.g. 512M)"
+        },
+        {
+            "Parameter": "--class-path",
+            "Description": "append <path> to the class path"
+        },
+        {
+            "Parameter": "--classpath",
+            "Description": "append <path> to the class path"
+        },
+        {
+            "Parameter": "-classpath",
+            "Description": "append <path> to the class path"
+        },
+        {
+            "Parameter": "--cp",
+            "Description": "append <path> to the class path"
+        },
+        {
+            "Parameter": "-cp <path>",
+            "Description": "append <path> to the class path"
+        },
+        {
+            "Parameter": "--jar-path",
+            "Description": "append .jar files in <path> to the class path"
+        },
+        {
+            "Parameter": "--jarpath",
+            "Description": "append .jar files in <path> to the class path"
+        },
+        {
+            "Parameter": "-jarpath <path>",
+            "Description": "append .jar files in <path> to the class path"
+        },
+        {
+            "Parameter": "--pass-classpath",
+            "Description": "pass -classpath <classpath> to the main() method"
+        },
+        {
+            "Parameter": "--full-classpath",
+            "Description": "call the main class with the full ImageJ class path"
+        },
+        {
+            "Parameter": "--dont-patch-ij1",
+            "Description": "do not try to runtime-patch ImageJ1"
+        },
+        {
+            "Parameter": "--ext <path>",
+            "Description": "set Java's extension directory to <path>"
+        },
+        {
+            "Parameter": "--default-gc",
+            "Description": "do not use advanced garbage collector settings by default (-Xincgc -XX:PermSize=128m)"
+        },
+        {
+            "Parameter": "--gc-g1",
+            "Description": "use the G1 garbage collector"
+        },
+        {
+            "Parameter": "--debug-gc",
+            "Description": "show debug info about the garbage collector on stderr"
+        },
+        {
+            "Parameter": "--debugger=<port>[,suspend]",
+            "Description": "start the JVM in a mode so Eclipse's debugger can attach to it"
+        },
+        {
+            "Parameter": "--no-splash",
+            "Description": "suppress showing a splash screen upon startup"
+        },
+        {
+            "Parameter": "--ij2",
+            "Description": "start ImageJ2 instead of ImageJ1"
+        },
+        {
+            "Parameter": "--ij1",
+            "Description": "start ImageJ1"
+        },
+        {
+            "Parameter": "--allow-multiple",
+            "Description": "do not reuse existing ImageJ instance"
+        },
+        {
+            "Parameter": "--plugins <dir>",
+            "Description": "use <dir> to discover plugins"
+        },
+        {
+            "Parameter": "--run <plugin> [<arg>]",
+            "Description": "run <plugin> in ImageJ, optionally with arguments"
+        },
+        {
+            "Parameter": "--compile-and-run <path-to-.java-file>",
+            "Description": "compile and run <plugin> in ImageJ"
+        },
+        {
+            "Parameter": "--edit [<file>...]",
+            "Description": "edit the given file in the script editor"
+        },
+        {
+            "Parameter": "--update",
+            "Description": "start the command-line version of the ImageJ updater"
+        },
+        {
+            "Parameter": "--clojure",
+            "Description": "start Clojure instead of ImageJ (this is the default when called with a file ending in .clj)"
+        },
+        {
+            "Parameter": "--beanshell",
+            "Description": "start BeanShell instead of ImageJ (this is the default when called with a file ending in .bs or .bsh"
+        },
+        {
+            "Parameter": "--bsh",
+            "Description": "start BeanShell instead of ImageJ (this is the default when called with a file ending in .bs or .bsh"
+        },
+        {
+            "Parameter": "--main-class <class name>",
+            "Description": "start the given class instead of ImageJ"
+        },
+        {
+            "Parameter": "--retrotranslator",
+            "Description": "use Retrotranslator to support Java < 1.6"
+        }
+    ]
+}

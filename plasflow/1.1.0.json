@@ -1,0 +1,28 @@
+{
+    "Command": [
+        {
+            "Parameter": "-h, --help",
+            "Description": "show this help message and exit"
+        },
+        {
+            "Parameter": "--input INPUTFILE",
+            "Description": "Input fasta file with sequences to classify (required)"
+        },
+        {
+            "Parameter": "--output OUTPUTFILE",
+            "Description": "Output file with classification results (required)"
+        },
+        {
+            "Parameter": "--threshold THRESHOLD",
+            "Description": "Threshold for probability filtering (default=0.7)"
+        },
+        {
+            "Parameter": "--labels LABELS",
+            "Description": "Custom labels file"
+        },
+        {
+            "Parameter": "--models MODELS",
+            "Description": "Custom models localization"
+        }
+    ]
+}

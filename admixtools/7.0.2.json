@@ -1,0 +1,32 @@
+{
+    "Command": [
+        {
+            "Parameter": "-h",
+            "Description": "Print this message and exit."
+        },
+        {
+            "Parameter": "-f <nam>",
+            "Description": "use <nam> as snp details name."
+        },
+        {
+            "Parameter": "-p <file>",
+            "Description": "use parameters from <file>."
+        },
+        {
+            "Parameter": "-L <index>",
+            "Description": "locount -n popfilename."
+        },
+        {
+            "Parameter": "-H <index>",
+            "Description": "hicount -n popfilename."
+        },
+        {
+            "Parameter": "-v",
+            "Description": "print version and exit."
+        },
+        {
+            "Parameter": "-V",
+            "Description": "toggle verbose mode ON."
+        }
+    ]
+}

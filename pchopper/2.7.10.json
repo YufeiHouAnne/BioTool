@@ -1,0 +1,112 @@
+{
+    "Command": [
+        {
+            "Parameter": "input_fastx",
+            "Description": "Input file."
+        },
+        {
+            "Parameter": "output_fastx",
+            "Description": "Output file."
+        },
+        {
+            "Parameter": "-h, --help",
+            "Description": "show this help message and exit"
+        },
+        {
+            "Parameter": "-b primers",
+            "Description": "Primers fasta."
+        },
+        {
+            "Parameter": "-g phmm_file",
+            "Description": "File with custom profile HMMs (None)."
+        },
+        {
+            "Parameter": "-c config_file",
+            "Description": "File to specify primer configurations for each direction (None)."
+        },
+        {
+            "Parameter": "-k {PCS109,PCS110,PCS111,PCS114,LSK114,PCB111,PCB114}",
+            "Description": "Use primer sequences from this kit (PCS109)."
+        },
+        {
+            "Parameter": "-q cutoff",
+            "Description": "Cutoff parameter (autotuned)."
+        },
+        {
+            "Parameter": "-Q min_qual",
+            "Description": "Minimum mean base quality (7.0)."
+        },
+        {
+            "Parameter": "-z min_len",
+            "Description": "Minimum segment length (50)."
+        },
+        {
+            "Parameter": "-r report_pdf",
+            "Description": "Report PDF (pychopper.pdf)."
+        },
+        {
+            "Parameter": "-u unclass_output",
+            "Description": "Write unclassified reads to this file."
+        },
+        {
+            "Parameter": "-l len_fail_output",
+            "Description": "Write fragments failing the length filter in this file."
+        },
+        {
+            "Parameter": "-w rescue_output",
+            "Description": "Write rescued reads to this file."
+        },
+        {
+            "Parameter": "-S stats_output",
+            "Description": "Write statistics to this file."
+        },
+        {
+            "Parameter": "-K qc_fail_output",
+            "Description": "Write reads failing mean quality filter to this file."
+        },
+        {
+            "Parameter": "-Y autotune_nr",
+            "Description": "Approximate number of reads used for tuning the cutoff parameter (10000)."
+        },
+        {
+            "Parameter": "-L autotune_samples",
+            "Description": "Number of samples taken when tuning cutoff parameter (30)."
+        },
+        {
+            "Parameter": "-A scores_output",
+            "Description": "Write alignment scores to this BED file."
+        },
+        {
+            "Parameter": "-m method",
+            "Description": "Detection method: phmm or edlib (phmm)."
+        },
+        {
+            "Parameter": "-x rescue",
+            "Description": "Protocol-specific read rescue: DCS109 (None)."
+        },
+        {
+            "Parameter": "-p",
+            "Description": "Keep primers, but trim the rest."
+        },
+        {
+            "Parameter": "-t threads",
+            "Description": "Number of threads to use (8)."
+        },
+        {
+            "Parameter": "-B batch_size",
+            "Description": "Maximum number of reads processed in each batch (10000)."
+        },
+        {
+            "Parameter": "-D read stats",
+            "Description": "Tab separated file with per-read stats (None)."
+        },
+        {
+            "Parameter": "-y",
+            "Description": "Output FASTQ comment as BAM tags. Use with minimap2 -y to pass UMI and additional info into BAM file."
+        },
+        {
+            "Parameter": "-U",
+            "Description": "Detect UMIs"
+        }
+    ]
+}

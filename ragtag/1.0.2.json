@@ -1,0 +1,32 @@
+{
+    "Command": [
+        {
+            "Parameter": "correct",
+            "Description": "misassembly correction"
+        },
+        {
+            "Parameter": "scaffold",
+            "Description": "synteny scaffolding"
+        },
+        {
+            "Parameter": "agp2fasta",
+            "Description": "build a FASTA file from an AGP file"
+        },
+        {
+            "Parameter": "agpcheck",
+            "Description": "check for valid AGP file format"
+        },
+        {
+            "Parameter": "updategff",
+            "Description": "update gff intervals"
+        },
+        {
+            "Parameter": "-c, --citation",
+            "Description": ""
+        },
+        {
+            "Parameter": "-v, --version",
+            "Description": ""
+        }
+    ]
+}

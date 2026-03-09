@@ -1,0 +1,28 @@
+{
+    "Command": [
+        {
+            "Parameter": "-h, --help",
+            "Description": "Prints the help page."
+        },
+        {
+            "Parameter": "-hh, --advanced-help",
+            "Description": "Prints the help page including advanced options."
+        },
+        {
+            "Parameter": "--version",
+            "Description": "Prints the version information."
+        },
+        {
+            "Parameter": "--copyright",
+            "Description": "Prints the copyright/license information."
+        },
+        {
+            "Parameter": "--export-help",
+            "Description": "Export the help page information. Value must be one of [html, man]."
+        },
+        {
+            "Parameter": "--version-check",
+            "Description": "Whether to check for the newest app version. Default: true."
+        }
+    ]
+}

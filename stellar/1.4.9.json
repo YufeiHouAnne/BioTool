@@ -1,0 +1,92 @@
+{
+    "Command": [
+        {
+            "Parameter": "FASTA_FILE_1",
+            "Description": "Valid filetypes are: .fasta and .fa."
+        },
+        {
+            "Parameter": "FASTA_FILE_2",
+            "Description": "Valid filetypes are: .fasta and .fa."
+        },
+        {
+            "Parameter": "-h, --help",
+            "Description": "Display the help message."
+        },
+        {
+            "Parameter": "--version-check",
+            "Description": "Turn this option off to disable version update notifications of the application. One of 1, ON, TRUE, T, YES, 0, OFF, FALSE, F, and NO. Default: 1."
+        },
+        {
+            "Parameter": "--version",
+            "Description": "Display version information."
+        },
+        {
+            "Parameter": "-e, --epsilon",
+            "Description": "Maximal error rate (max 0.25). In range [0.0000001..0.25]. Default: 0.05."
+        },
+        {
+            "Parameter": "-l, --minLength",
+            "Description": "Minimal length of epsilon-matches. In range [0..inf]. Default: 100."
+        },
+        {
+            "Parameter": "-f, --forward",
+            "Description": "Search only in forward strand of database."
+        },
+        {
+            "Parameter": "-r, --reverse",
+            "Description": "Search only in reverse complement of database."
+        },
+        {
+            "Parameter": "-a, --alphabet",
+            "Description": "Alphabet type of input sequences (dna, rna, dna5, rna5, protein, char). One of dna, dna5, rna, rna5, protein, and char."
+        },
+        {
+            "Parameter": "-v, --verbose",
+            "Description": "Set verbosity mode."
+        },
+        {
+            "Parameter": "-k, --kmer",
+            "Description": "Length of the q-grams (max 32). In range [1..32]."
+        },
+        {
+            "Parameter": "-rp, --repeatPeriod",
+            "Description": "Maximal period of low complexity repeats to be filtered. Default: 1."
+        },
+        {
+            "Parameter": "-rl, --repeatLength",
+            "Description": "Minimal length of low complexity repeats to be filtered. Default: 1000."
+        },
+        {
+            "Parameter": "-c, --abundanceCut",
+            "Description": "k-mer overabundance cut ratio. In range [0..1]. Default: 1."
+        },
+        {
+            "Parameter": "-x, --xDrop",
+            "Description": "Maximal x-drop for extension. Default: 5."
+        },
+        {
+            "Parameter": "-vs, --verification",
+            "Description": "Verification strategy: exact or bestLocal or bandedGlobal One of exact, bestLocal, and bandedGlobal. Default: exact."
+        },
+        {
+            "Parameter": "-dt, --disableThresh",
+            "Description": "Maximal number of verified matches before disabling verification for one query sequence (default infinity). In range [0..inf]."
+        },
+        {
+            "Parameter": "-n, --numMatches",
+            "Description": "Maximal number of kept matches per query and database. If STELLAR finds more matches, only the longest ones are kept. Default: 50."
+        },
+        {
+            "Parameter": "-s, --sortThresh",
+            "Description": "Number of matches triggering removal of duplicates. Choose a smaller value for saving space. Default: 500."
+        },
+        {
+            "Parameter": "-o, --out",
+            "Description": "Name of output file. Valid filetypes are: .txt and .gff. Default: stellar.gff."
+        },
+        {
+            "Parameter": "-od, --outDisabled",
+            "Description": "Name of output file for disabled query sequences. Valid filetypes are: .fasta and .fa. Default: stellar.disabled.fasta."
+        }
+    ]
+}

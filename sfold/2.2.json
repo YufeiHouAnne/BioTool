@@ -1,0 +1,40 @@
+{
+    "Command": [
+        {
+            "Parameter": "-a",
+            "Description": "Run clustering on the sampled ensemble [default=1]"
+        },
+        {
+            "Parameter": "-f",
+            "Description": "Name of file containing folding constraints. Constraint syntax follows what is used in mfold 3.1 [default=no constraint]"
+        },
+        {
+            "Parameter": "-h",
+            "Description": "Display this information"
+        },
+        {
+            "Parameter": "-l",
+            "Description": "Maximum distance between paired bases [default=no limit]"
+        },
+        {
+            "Parameter": "-m",
+            "Description": "Name of file containing the MFE structure in GCG connect format. If provided, Sfold clustering module will determine the cluster to which this structure belongs."
+        },
+        {
+            "Parameter": "-o",
+            "Description": "Name of directory to which output files are written. Directory will be created if it does not already exist. Existing files will be overwritten. [default=/home/houyufei/yfhou/biotoolbenchmark/benchmarkdata/output]"
+        },
+        {
+            "Parameter": "-w",
+            "Description": "Length of antisense oligos [default=20]"
+        },
+        {
+            "Parameter": "-e",
+            "Description": "Do not obliterate sample.out to save space [default=do]"
+        },
+        {
+            "Parameter": "-i",
+            "Description": "1=do Sirna, 2=do Soligo, 3=both, 0=neither [default=0]"
+        }
+    ]
+}

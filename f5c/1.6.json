@@ -1,0 +1,28 @@
+{
+    "Command": [
+        {
+            "Parameter": "index",
+            "Description": "Build an index for accessing the base sequence and raw signal for a given read ID (optimised nanopolish index)"
+        },
+        {
+            "Parameter": "call-methylation",
+            "Description": "Classify nucleotides as methylated or not (optimised nanopolish call-methylation)"
+        },
+        {
+            "Parameter": "meth-freq",
+            "Description": "Calculate methylation frequency at genomic CpG sites (optimised nanopolish calculate_methylation_frequency.py)"
+        },
+        {
+            "Parameter": "eventalign",
+            "Description": "Align nanopore events to reference k-mers (optimised nanopolish eventalign)"
+        },
+        {
+            "Parameter": "freq-merge",
+            "Description": "Merge calculated methylation frequency tsv files"
+        },
+        {
+            "Parameter": "resquiggle",
+            "Description": "Align raw signals to basecalled reads"
+        }
+    ]
+}

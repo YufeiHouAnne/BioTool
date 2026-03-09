@@ -1,0 +1,128 @@
+{
+    "Command": [
+        {
+            "Parameter": "-h",
+            "Description": "show this help message and exit"
+        },
+        {
+            "Parameter": "--help",
+            "Description": "show this help message and exit"
+        },
+        {
+            "Parameter": "-i",
+            "Description": "Input sequence file in fasta format."
+        },
+        {
+            "Parameter": "--in_file",
+            "Description": "Input sequence file in fasta format."
+        },
+        {
+            "Parameter": "-o",
+            "Description": "Filepath for the output alignment."
+        },
+        {
+            "Parameter": "--out_file",
+            "Description": "Filepath for the output alignment."
+        },
+        {
+            "Parameter": "-n",
+            "Description": "Number of models trained in parallel. (default: 5)"
+        },
+        {
+            "Parameter": "--num_model",
+            "Description": "Number of models trained in parallel. (default: 5)"
+        },
+        {
+            "Parameter": "-s",
+            "Description": "Prevents output to stdout."
+        },
+        {
+            "Parameter": "--silent",
+            "Description": "Prevents output to stdout."
+        },
+        {
+            "Parameter": "-b",
+            "Description": "Should be lowered if memory issues with the default settings occur. Default: Adaptive, depending on model length (64-512)."
+        },
+        {
+            "Parameter": "--batch",
+            "Description": "Should be lowered if memory issues with the default settings occur. Default: Adaptive, depending on model length (64-512)."
+        },
+        {
+            "Parameter": "-d",
+            "Description": "Controls the GPU devices visible to learnMSA as a comma-separated list of device IDs. The value -1 forces learnMSA to run on CPU. Per default, learnMSA attempts to use all available GPUs."
+        },
+        {
+            "Parameter": "--cuda_visible_devices",
+            "Description": "Controls the GPU devices visible to learnMSA as a comma-separated list of device IDs. The value -1 forces learnMSA to run on CPU. Per default, learnMSA attempts to use all available GPUs."
+        },
+        {
+            "Parameter": "-f",
+            "Description": "Sequence file format (supports all of Biopython's SeqIO formats)."
+        },
+        {
+            "Parameter": "--format",
+            "Description": "Sequence file format (supports all of Biopython's SeqIO formats)."
+        },
+        {
+            "Parameter": "--max_surgery_runs",
+            "Description": "Maximum number of model surgery iterations. (default: 4)"
+        },
+        {
+            "Parameter": "--length_init_quantile",
+            "Description": "Quantile of the input sequence lengths that defines the initial model lengths. (default: 0.5)"
+        },
+        {
+            "Parameter": "--surgery_quantile",
+            "Description": "learnMSA will not use sequences shorter than this quantile for training during all iterations except the last. (default: 0.5)"
+        },
+        {
+            "Parameter": "--min_surgery_seqs",
+            "Description": "Minimum number of sequences used per iteration. Overshadows the effect of --surgery_quantile. (default: 100000)"
+        },
+        {
+            "Parameter": "--len_mul",
+            "Description": "Multiplicative constant for the quantile used to define the initial model length (see --length_init_quantile). (default: 0.8)"
+        },
+        {
+            "Parameter": "--learning_rate",
+            "Description": "The learning rate used during gradient descent. (default: 0.1)"
+        },
+        {
+            "Parameter": "--epochs",
+            "Description": "Scheme for the number of training epochs during the first, an intermediate and the last iteration (expects 3 integers in this order). (default: [10, 2, 10])"
+        },
+        {
+            "Parameter": "--surgery_del",
+            "Description": "Will discard match states that are expected less often than this fraction. (default: 0.5)"
+        },
+        {
+            "Parameter": "--surgery_ins",
+            "Description": "Will expand insertions that are expected more often than this fraction. (default: 0.5)"
+        },
+        {
+            "Parameter": "--model_criterion",
+            "Description": "Criterion for model selection. (default: AIC)"
+        },
+        {
+            "Parameter": "--indexed_data",
+            "Description": "Don't load all data into memory at once at the cost of training time."
+        },
+        {
+            "Parameter": "--unaligned_insertions",
+            "Description": "Insertions will be left unaligned."
+        },
+        {
+            "Parameter": "--sequence_weights",
+            "Description": "Uses mmseqs2 to rapidly cluster the sequences and compute sequence weights before the MSA. (default: False)"
+        },
+        {
+            "Parameter": "--cluster_dir",
+            "Description": "Directory where the sequence clustering is stored. (default: tmp)"
+        },
+        {
+            "Parameter": "--use_language_model",
+            "Description": "Uses a large protein lanague model to generate per- token embeddings that guide the MSA step. (default: False)"
+        }
+    ]
+}

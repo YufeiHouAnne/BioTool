@@ -1,0 +1,48 @@
+{
+    "Command": [
+        {
+            "Parameter": "-h",
+            "Description": "show this help message and exit"
+        },
+        {
+            "Parameter": "--help",
+            "Description": "show this help message and exit"
+        },
+        {
+            "Parameter": "--contigs",
+            "Description": "The path to your contigs file. It should be one (multi)fasta (DNA)."
+        },
+        {
+            "Parameter": "--outdir",
+            "Description": "Specify the path to your preferred output directory. No / at the end."
+        },
+        {
+            "Parameter": "--prodigal_file",
+            "Description": "If you already have prodigal gene predictions, specify path to the .genes or .gff file"
+        },
+        {
+            "Parameter": "--f",
+            "Description": "If you want new multifastas with only eukaryotes and only prokaryotes."
+        },
+        {
+            "Parameter": "--test",
+            "Description": "If you want to test it on a known dataset."
+        },
+        {
+            "Parameter": "--train",
+            "Description": "For training an RF on your own dataset. Provide name of RF output file."
+        },
+        {
+            "Parameter": "--minsize",
+            "Description": "Select a minimum contig size in bp, default = 5000. Accuracy on contigs below 5000 is lower."
+        },
+        {
+            "Parameter": "--model",
+            "Description": "Choose the stand-alone model or the tiara-integrated model: S or T. Option 'T' only works with argument --contigs"
+        },
+        {
+            "Parameter": "--threads",
+            "Description": "Number of threads for Tiara to use."
+        }
+    ]
+}

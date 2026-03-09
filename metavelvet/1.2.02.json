@@ -1,0 +1,160 @@
+{
+    "Command": [
+        {
+            "Parameter": "directory",
+            "Description": "directory name for output files"
+        },
+        {
+            "Parameter": "-discard_chimera",
+            "Description": "discard chimera sub-graph (default: no)"
+        },
+        {
+            "Parameter": "-max_chimera_rate",
+            "Description": "maximum allowable chimera rate (default: 0.0)"
+        },
+        {
+            "Parameter": "-repeat_cov_sd",
+            "Description": "standard deviation of repeat node coverages (default: 0.1)"
+        },
+        {
+            "Parameter": "-min_split_length",
+            "Description": "minimum node length required for repeat resolution (default: 0)"
+        },
+        {
+            "Parameter": "-valid_connections",
+            "Description": "minimum allowable number of consistent paired-end connections (default: 1)"
+        },
+        {
+            "Parameter": "-noise_connections",
+            "Description": "maximum allowable number of inconsistent paired-end connections (default: 0)"
+        },
+        {
+            "Parameter": "-use_connections",
+            "Description": "use paired-end connections for graph splitting (default: yes)"
+        },
+        {
+            "Parameter": "-report_split_detail",
+            "Description": "report sequences around repeat nodes (default: no)"
+        },
+        {
+            "Parameter": "-report_subgraph",
+            "Description": "report node sequences for each subgraph (default: no)"
+        },
+        {
+            "Parameter": "-exp_covs",
+            "Description": "expected coverages for each species in microbiome (default: auto) ex) -exp_covs 214_122_70_43_25_13.5 coverage values should be sorted in a descending order"
+        },
+        {
+            "Parameter": "-min_peak_cov",
+            "Description": "minimum peak coverage (default: 0)"
+        },
+        {
+            "Parameter": "-max_peak_cov",
+            "Description": "maximum peak coverage (default: 500)"
+        },
+        {
+            "Parameter": "-histo_bin_width",
+            "Description": "bin width of peak coverage histogram (default: 1)"
+        },
+        {
+            "Parameter": "-histo_sn_ratio",
+            "Description": "signal-noise ratio to remove peak noises (default: 10)"
+        },
+        {
+            "Parameter": "-cov_cutoff",
+            "Description": "removal of low coverage nodes AFTER tour bus or allow the system to infer it (default: auto)"
+        },
+        {
+            "Parameter": "-max_coverage",
+            "Description": "removal of high coverage nodes AFTER tour bus (default: no removal)"
+        },
+        {
+            "Parameter": "-long_cov_cutoff",
+            "Description": "removal of nodes with low long-read coverage AFTER tour bus (default: no removal)"
+        },
+        {
+            "Parameter": "-max_branch_length",
+            "Description": "maximum length in base pair of bubble (default: 100)"
+        },
+        {
+            "Parameter": "-max_divergence",
+            "Description": "maximum divergence rate between two branches in a bubble (default: 0.2)"
+        },
+        {
+            "Parameter": "-max_gap_count",
+            "Description": "maximum number of gaps allowed in the alignment of the two branches of a bubble (default: 3)"
+        },
+        {
+            "Parameter": "-min_contig_lgth",
+            "Description": "minimum contig length exported to contigs.fa file (default: hash length * 2)"
+        },
+        {
+            "Parameter": "-scaffolding",
+            "Description": "scaffolding of contigs used paired end information (default: on)"
+        },
+        {
+            "Parameter": "-exp_cov",
+            "Description": "expected coverage of unique regions or allow the system to infer it (default: auto)"
+        },
+        {
+            "Parameter": "-ins_length",
+            "Description": "expected distance between two paired end reads for the category (default: no read pairing)"
+        },
+        {
+            "Parameter": "-ins_length_sd",
+            "Description": "standard deviation of insert length for the category (default: insert length / 10)"
+        },
+        {
+            "Parameter": "-ins_length2",
+            "Description": "expected distance between two paired end reads for the category (default: no read pairing)"
+        },
+        {
+            "Parameter": "-ins_length2_sd",
+            "Description": "standard deviation of insert length for the category (default: insert length / 10)"
+        },
+        {
+            "Parameter": "-ins_length_long",
+            "Description": "expected distance between two long paired-end reads (default: no read pairing)"
+        },
+        {
+            "Parameter": "-ins_length_long_sd",
+            "Description": "standard deviation of insert length for the category"
+        },
+        {
+            "Parameter": "-min_pair_count",
+            "Description": "minimum number of paired end connections to justify the scaffolding of two long contigs (default: 5)"
+        },
+        {
+            "Parameter": "-long_mult_cutoff",
+            "Description": "minimum number of long reads required to merge contigs (default: 2)"
+        },
+        {
+            "Parameter": "-shortMatePaired",
+            "Description": "for mate-pair libraries, indicate that the library might be contaminated with paired-end reads (default no)"
+        },
+        {
+            "Parameter": "-amos_file",
+            "Description": "export assembly to AMOS file (default: no export)"
+        },
+        {
+            "Parameter": "-coverage_mask",
+            "Description": "minimum coverage required for confident regions of contigs (default: 1)"
+        },
+        {
+            "Parameter": "-unused_reads",
+            "Description": "export unused reads in UnusedReads.fa file (default: no)"
+        },
+        {
+            "Parameter": "-alignments",
+            "Description": "export a summary of contig alignment to the reference sequences (default: no)"
+        },
+        {
+            "Parameter": "-exportFiltered",
+            "Description": "export the long nodes which were eliminated by the coverage filters (default: no)"
+        },
+        {
+            "Parameter": "-paired_exp_fraction",
+            "Description": "remove all the paired end connections which less than the specified fraction of the expected count (default: 0.1)"
+        }
+    ]
+}

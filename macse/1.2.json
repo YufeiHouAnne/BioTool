@@ -1,0 +1,8 @@
+{
+    "Command": [
+        {
+            "Parameter": "-prog",
+            "Description": "the program to be used among those proposed by MACSE toolkit"
+        }
+    ]
+}

@@ -1,0 +1,108 @@
+{
+    "Command": [
+        {
+            "Parameter": "newick_file",
+            "Description": "Input Newick tree file."
+        },
+        {
+            "Parameter": "fasta_file",
+            "Description": "Input FASTA alignment file."
+        },
+        {
+            "Parameter": "output_file",
+            "Description": "Output file for results."
+        },
+        {
+            "Parameter": "-em",
+            "Description": "Estimate parameters by a Baum-Welch expectation maximization algorithm. (default: true)"
+        },
+        {
+            "Parameter": "-embranch",
+            "Description": "Estimate parameters for each branch using the EM algorithm. (default: false)"
+        },
+        {
+            "Parameter": "-rescale_no_recombination",
+            "Description": "Rescale branch lengths for given sites with no recombination model. (default: false)"
+        },
+        {
+            "Parameter": "-imputation_only",
+            "Description": "Perform only ancestral state reconstruction and imputation. (default: false)"
+        },
+        {
+            "Parameter": "-kappa",
+            "Description": "Relative rate of transitions vs transversions in substitution model. (default: 2.0)"
+        },
+        {
+            "Parameter": "-fasta_file_list",
+            "Description": "Take fasta_file to be a white-space separated file list. (default: false)"
+        },
+        {
+            "Parameter": "-xmfa_file",
+            "Description": "Take fasta_file to be an XMFA file. (default: false)"
+        },
+        {
+            "Parameter": "-ignore_user_sites",
+            "Description": "Ignore sites listed in whitespace-separated sites_file."
+        },
+        {
+            "Parameter": "-ignore_incomplete_sites",
+            "Description": "Ignore sites with any ambiguous bases. (default: false)"
+        },
+        {
+            "Parameter": "-use_incompatible_sites",
+            "Description": "Use homoplasious and multiallelic sites to correct branch lengths. (default: true)"
+        },
+        {
+            "Parameter": "-show_progress",
+            "Description": "Output the progress of the maximum likelihood routines. (default: false)"
+        },
+        {
+            "Parameter": "-chromosome_name",
+            "Description": "Output importation status file in BED format using given chromosome name."
+        },
+        {
+            "Parameter": "-min_branch_length",
+            "Description": "Minimum branch length. (default: 1e-7)"
+        },
+        {
+            "Parameter": "-reconstruct_invariant_sites",
+            "Description": "Reconstruct the ancestral states at invariant sites. (default: false)"
+        },
+        {
+            "Parameter": "-label_uncorrected_tree",
+            "Description": "Regurgitate the uncorrected Newick tree with internal nodes labelled. (default: false)"
+        },
+        {
+            "Parameter": "-prior_mean",
+            "Description": "Prior mean for R/theta, 1/delta, nu and M. (default: \"0.1 0.001 0.1 0.0001\")"
+        },
+        {
+            "Parameter": "-prior_sd",
+            "Description": "Prior standard deviation for R/theta, 1/delta, nu and M. (default: \"0.1 0.001 0.1 0.0001\")"
+        },
+        {
+            "Parameter": "-initial_values",
+            "Description": "Initial values for R/theta, 1/delta and nu. (default: \"0.1 0.001 0.05\")"
+        },
+        {
+            "Parameter": "-guess_initial_m",
+            "Description": "Initialize M and nu jointly in the EM algorithms. (default: true)"
+        },
+        {
+            "Parameter": "-emsim",
+            "Description": "Number of simulations to estimate uncertainty in the EM results. (default: 0)"
+        },
+        {
+            "Parameter": "-embranch_dispersion",
+            "Description": "Dispersion in parameters among branches in the -embranch model. (default: 0.01)"
+        },
+        {
+            "Parameter": "-brent_tolerance",
+            "Description": "Set the tolerance of the Brent routine for -rescale_no_recombination. (default: 0.001)"
+        },
+        {
+            "Parameter": "-powell_tolerance",
+            "Description": "Set the tolerance of the Powell routine for -rescale_no_recombination. (default: 0.001)"
+        }
+    ]
+}

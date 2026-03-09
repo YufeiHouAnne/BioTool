@@ -1,0 +1,52 @@
+{
+    "Command": [
+        {
+            "Parameter": "-InVCF",
+            "Description": "Input SNP VCF Format"
+        },
+        {
+            "Parameter": "-InGenotype",
+            "Description": "Input SNP Genotype Format"
+        },
+        {
+            "Parameter": "-OutStat",
+            "Description": "OutPut Stat Dist ~ r^2/D' File"
+        },
+        {
+            "Parameter": "-SubPop",
+            "Description": "SubGroup Sample File List[ALLsample]"
+        },
+        {
+            "Parameter": "-MaxDist",
+            "Description": "Max Distance (kb) between two SNP [300]"
+        },
+        {
+            "Parameter": "-MAF",
+            "Description": "Min minor allele frequency filter [0.005]"
+        },
+        {
+            "Parameter": "-Het",
+            "Description": "Max ratio of het allele filter [0.88]"
+        },
+        {
+            "Parameter": "-Miss",
+            "Description": "Max ratio of miss allele filter [0.25]"
+        },
+        {
+            "Parameter": "-EHH",
+            "Description": "To Run EHH Region decay set StartSite [NA]"
+        },
+        {
+            "Parameter": "-OutFilterSNP",
+            "Description": "OutPut the final SNP to calculate"
+        },
+        {
+            "Parameter": "-OutType",
+            "Description": "1: R^2 result 2: R^2 & D' result 3:PairWise LD Out[1] See the Help for more OutType [1-8] details"
+        },
+        {
+            "Parameter": "-help",
+            "Description": "Show more help [hewm2008 v3.43]"
+        }
+    ]
+}

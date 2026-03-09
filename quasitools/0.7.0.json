@@ -1,0 +1,52 @@
+{
+    "Command": [
+        {
+            "Parameter": "-v, --verbose",
+            "Description": "Enables verbose mode."
+        },
+        {
+            "Parameter": "--ver, --version",
+            "Description": "Show the version and exit."
+        },
+        {
+            "Parameter": "--help",
+            "Description": "Show this message and exit."
+        },
+        {
+            "Parameter": "aacoverage",
+            "Description": "Builds an amino acid census and returns its coverage."
+        },
+        {
+            "Parameter": "call",
+            "Description": ""
+        },
+        {
+            "Parameter": "complexity",
+            "Description": "Reports the per-amplicon (fasta) or k-mer complexity of..."
+        },
+        {
+            "Parameter": "consensus",
+            "Description": "Generate a consensus sequence from a BAM file."
+        },
+        {
+            "Parameter": "distance",
+            "Description": "Calculate the evolutionary distance between viral quasispecies using angular cosine distance."
+        },
+        {
+            "Parameter": "dnds",
+            "Description": "Calculate the dn/ds value for each region in a bed file."
+        },
+        {
+            "Parameter": "drmutations",
+            "Description": "Identifies amino acid mutations."
+        },
+        {
+            "Parameter": "hydra",
+            "Description": "Identify HIV Drug Resistance in a next generation sequencing dataset."
+        },
+        {
+            "Parameter": "quality",
+            "Description": "Perform quality control on FASTQ reads."
+        }
+    ]
+}

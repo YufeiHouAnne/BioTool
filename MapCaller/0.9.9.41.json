@@ -1,0 +1,116 @@
+{
+    "Command": [
+        {
+            "Parameter": "-i",
+            "Description": "BWT_Index_Prefix"
+        },
+        {
+            "Parameter": "-r",
+            "Description": "Reference filename (format:fa)"
+        },
+        {
+            "Parameter": "-f",
+            "Description": "files with #1 mates reads (format:fa, fq, fq.gz)"
+        },
+        {
+            "Parameter": "-f2",
+            "Description": "files with #2 mates reads (format:fa, fq, fq.gz)"
+        },
+        {
+            "Parameter": "-t",
+            "Description": "number of threads [16]"
+        },
+        {
+            "Parameter": "-size",
+            "Description": "sequencing fragment size [500]"
+        },
+        {
+            "Parameter": "-indel",
+            "Description": "maximal indel size [30]"
+        },
+        {
+            "Parameter": "-ad",
+            "Description": "minimal ALT allele count [5]"
+        },
+        {
+            "Parameter": "-dup",
+            "Description": "maximal PCR duplicates [5]"
+        },
+        {
+            "Parameter": "-maxmm",
+            "Description": "maximal mismatch rate in read alignment [0.05]"
+        },
+        {
+            "Parameter": "-maxclip",
+            "Description": "maximal clip size at either ends [5]"
+        },
+        {
+            "Parameter": "-sam",
+            "Description": "SAM output filename [NULL]"
+        },
+        {
+            "Parameter": "-bam",
+            "Description": "BAM output filename [NULL]"
+        },
+        {
+            "Parameter": "-alg",
+            "Description": "gapped alignment algorithm (option: nw|ksw2)"
+        },
+        {
+            "Parameter": "-vcf",
+            "Description": "VCF output filename [output.vcf]"
+        },
+        {
+            "Parameter": "-gvcf",
+            "Description": "GVCF mode [false]"
+        },
+        {
+            "Parameter": "-log",
+            "Description": "log filename [job.log]"
+        },
+        {
+            "Parameter": "-monomorphic",
+            "Description": "report all loci which do not have any potential alternates."
+        },
+        {
+            "Parameter": "-min_cnv",
+            "Description": "the minimal cnv size to be reported [50]."
+        },
+        {
+            "Parameter": "-min_gap",
+            "Description": "the minimal gap(unmapped) size to be reported [50]."
+        },
+        {
+            "Parameter": "-ploidy",
+            "Description": "number of sets of chromosomes in a cell (1:monoploid, 2:diploid) [2]"
+        },
+        {
+            "Parameter": "-m",
+            "Description": "output multiple alignments"
+        },
+        {
+            "Parameter": "-somatic",
+            "Description": "detect somatic mutations [false]"
+        },
+        {
+            "Parameter": "-no_vcf",
+            "Description": "No VCF output [false]"
+        },
+        {
+            "Parameter": "-p",
+            "Description": "paired-end reads are interlaced in the same file"
+        },
+        {
+            "Parameter": "-filter",
+            "Description": "apply variant filters (under test) [false]"
+        },
+        {
+            "Parameter": "-id",
+            "Description": "assign sample id"
+        },
+        {
+            "Parameter": "-v",
+            "Description": "version"
+        }
+    ]
+}

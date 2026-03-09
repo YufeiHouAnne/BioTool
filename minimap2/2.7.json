@@ -1,0 +1,136 @@
+{
+    "Command": [
+        {
+            "Parameter": "-H",
+            "Description": "use homopolymer-compressed k-mer"
+        },
+        {
+            "Parameter": "-k",
+            "Description": "k-mer size (no larger than 28) [15]"
+        },
+        {
+            "Parameter": "-w",
+            "Description": "minizer window size [10]"
+        },
+        {
+            "Parameter": "-I",
+            "Description": "split index for every ~NUM input bases [4G]"
+        },
+        {
+            "Parameter": "-d",
+            "Description": "dump index to FILE []"
+        },
+        {
+            "Parameter": "-f",
+            "Description": "filter out top FLOAT fraction of repetitive minimizers [0.0002]"
+        },
+        {
+            "Parameter": "-g",
+            "Description": "stop chain enlongation if there are no minimizers in INT-bp [5000]"
+        },
+        {
+            "Parameter": "-G",
+            "Description": "max intron length (effective with -xsplice; changing -r) [200k]"
+        },
+        {
+            "Parameter": "-F",
+            "Description": "max fragment length (effective with -xsr or in the fragment mode) [800]"
+        },
+        {
+            "Parameter": "-r",
+            "Description": "bandwidth used in chaining and DP-based alignment [500]"
+        },
+        {
+            "Parameter": "-n",
+            "Description": "minimal number of minimizers on a chain [3]"
+        },
+        {
+            "Parameter": "-m",
+            "Description": "minimal chaining score (matching bases minus log gap penalty) [40]"
+        },
+        {
+            "Parameter": "-X",
+            "Description": "skip self and dual mappings (for the all-vs-all mode)"
+        },
+        {
+            "Parameter": "-p",
+            "Description": "min secondary-to-primary score ratio [0.8]"
+        },
+        {
+            "Parameter": "-N",
+            "Description": "retain at most INT secondary alignments [5]"
+        },
+        {
+            "Parameter": "-A",
+            "Description": "matching score [2]"
+        },
+        {
+            "Parameter": "-B",
+            "Description": "mismatch penalty [4]"
+        },
+        {
+            "Parameter": "-O",
+            "Description": "gap open penalty [4,24]"
+        },
+        {
+            "Parameter": "-E",
+            "Description": "gap extension penalty; a k-long gap costs min{O1+k*E1,O2+k*E2} [2,1]"
+        },
+        {
+            "Parameter": "-z",
+            "Description": "Z-drop score [400]"
+        },
+        {
+            "Parameter": "-s",
+            "Description": "minimal peak DP alignment score [80]"
+        },
+        {
+            "Parameter": "-u",
+            "Description": "how to find GT-AG. f:transcript strand, b:both strands, n:don't match GT-AG [n]"
+        },
+        {
+            "Parameter": "-a",
+            "Description": "output in the SAM format (PAF by default)"
+        },
+        {
+            "Parameter": "-Q",
+            "Description": "don't output base quality in SAM"
+        },
+        {
+            "Parameter": "-L",
+            "Description": "write CIGAR with >65535 ops at the CG tag"
+        },
+        {
+            "Parameter": "-R",
+            "Description": "SAM read group line in a format like '@RG\\tID:foo\\tSM:bar' []"
+        },
+        {
+            "Parameter": "-c",
+            "Description": "output CIGAR in PAF"
+        },
+        {
+            "Parameter": "--cs[=STR]",
+            "Description": "output the cs tag; STR is 'short' (if absent) or 'long' [none]"
+        },
+        {
+            "Parameter": "-Y",
+            "Description": "use soft clipping for supplementary alignments"
+        },
+        {
+            "Parameter": "-t",
+            "Description": "number of threads [3]"
+        },
+        {
+            "Parameter": "-K",
+            "Description": "minibatch size for mapping [500M]"
+        },
+        {
+            "Parameter": "--version",
+            "Description": "show version number"
+        },
+        {
+            "Parameter": "-x",
+            "Description": "preset (always applied before other options) []\n                 map-pb: -Hk19 (PacBio vs reference mapping)\n                 map-ont: -k15 (Oxford Nanopore vs reference mapping)\n                 asm5: -k19 -w19 -A1 -B19 -O39,81 -E3,1 -s200 -z200 (asm to ref mapping; break at 5% div.)\n                 asm10: -k19 -w19 -A1 -B9 -O16,41 -E2,1 -s200 -z200 (asm to ref mapping; break at 10% div.)\n                 ava-pb: -Hk19 -w5 -Xp0 -m100 -g10000 --max-chain-skip 25 (PacBio read overlap)\n                 ava-ont: -k15 -w5 -Xp0 -m100 -g10000 --max-chain-skip 25 (ONT read overlap)\n                 splice: long-read spliced alignment (see minimap2.1 for details)\n                 sr: short single-end reads without splicing (see minimap2.1 for details)"
+        }
+    ]
+}

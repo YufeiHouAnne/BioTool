@@ -1,0 +1,28 @@
+{
+    "Command": [
+        {
+            "Parameter": "expr",
+            "Description": "trio and group expressions and filtering"
+        },
+        {
+            "Parameter": "gnotate",
+            "Description": "filter and/or annotate a VCF/BCF"
+        },
+        {
+            "Parameter": "make-gnotate",
+            "Description": "make a gnotate zip file for a given VCF"
+        },
+        {
+            "Parameter": "compound-hets",
+            "Description": "find compound hets in a (previously filtered and gene-annotated) VCF"
+        },
+        {
+            "Parameter": "tsv",
+            "Description": "converted a filtered VCF to a tab-separated-value spreadsheet for final examination"
+        },
+        {
+            "Parameter": "duo-del",
+            "Description": "find large denovo deletions in parent-child duos using non-transmission from SNP VCF"
+        }
+    ]
+}

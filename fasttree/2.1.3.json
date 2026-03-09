@@ -1,0 +1,76 @@
+{
+    "Command": [
+        {
+            "Parameter": "-quiet",
+            "Description": "to suppress reporting information"
+        },
+        {
+            "Parameter": "-nopr",
+            "Description": "to suppress progress indicator"
+        },
+        {
+            "Parameter": "-log logfile",
+            "Description": "-- save intermediate trees, settings, and model details"
+        },
+        {
+            "Parameter": "-fastest",
+            "Description": "-- speed up the neighbor joining phase & reduce memory usage (recommended for >50,000 sequences)"
+        },
+        {
+            "Parameter": "-n <number>",
+            "Description": "to analyze multiple alignments (phylip format only) (use for global bootstrap, with seqboot and CompareToBootstrap.pl)"
+        },
+        {
+            "Parameter": "-nosupport",
+            "Description": "to not compute support values"
+        },
+        {
+            "Parameter": "-intree newick_file",
+            "Description": "to set the starting tree(s)"
+        },
+        {
+            "Parameter": "-intree1 newick_file",
+            "Description": "to use this starting tree for all the alignments (for faster global bootstrap on huge alignments)"
+        },
+        {
+            "Parameter": "-pseudo",
+            "Description": "to use pseudocounts (recommended for highly gapped sequences)"
+        },
+        {
+            "Parameter": "-gtr",
+            "Description": "-- generalized time-reversible model (nucleotide alignments only)"
+        },
+        {
+            "Parameter": "-noml",
+            "Description": "to turn off maximum-likelihood"
+        },
+        {
+            "Parameter": "-nome",
+            "Description": "to turn off minimum-evolution NNIs and SPRs (recommended if running additional ML NNIs with -intree)"
+        },
+        {
+            "Parameter": "-nome -mllen",
+            "Description": "with -intree to optimize branch lengths for a fixed topology"
+        },
+        {
+            "Parameter": "-cat #",
+            "Description": "to specify the number of rate categories of sites (default 20)"
+        },
+        {
+            "Parameter": "-nocat",
+            "Description": "to use constant rates"
+        },
+        {
+            "Parameter": "-gamma",
+            "Description": "-- after optimizing the tree under the CAT approximation, rescale the lengths to optimize the Gamma20 likelihood"
+        },
+        {
+            "Parameter": "-constraints constraintAlignment",
+            "Description": "to constrain the topology search constraintAlignment should have 1s or 0s to indicates splits"
+        },
+        {
+            "Parameter": "-expert",
+            "Description": "-- see more options"
+        }
+    ]
+}

@@ -1,0 +1,320 @@
+{
+    "Command": [
+        {
+            "Parameter": "-b, --tags",
+            "Description": "List of tag sequences (comma-separated)"
+        },
+        {
+            "Parameter": "-d, --distances",
+            "Description": "List of error distance (mismatch:indel:total) thresholds (comma-separated)"
+        },
+        {
+            "Parameter": "-l, --locations",
+            "Description": "List of locations (file:pos1:pos2) (comma-separated)"
+        },
+        {
+            "Parameter": "-i, --ids",
+            "Description": "List of tag names/identifiers (comma-separated)"
+        },
+        {
+            "Parameter": "-g, --groups",
+            "Description": "List of tag group names (comma-separated)"
+        },
+        {
+            "Parameter": "-f, --minFinds",
+            "Description": "List of minimum times a tag must be found in a read (comma-separated)"
+        },
+        {
+            "Parameter": "-F, --maxFinds",
+            "Description": "List of maximum times a tag can be found in a read (comma-separated)"
+        },
+        {
+            "Parameter": "-j, --minFindsG",
+            "Description": "List of minimum times tags in a group must be found in a read (comma-separated group_name:min_times)"
+        },
+        {
+            "Parameter": "-J, --maxFindsG",
+            "Description": "List of maximum times tags in a group can be found in a read (comma-separated group_name:max_times)"
+        },
+        {
+            "Parameter": "-e, --exclude",
+            "Description": "List of what to exclude from final barcode (comma-separated; 1 = exclude, 0 = include)"
+        },
+        {
+            "Parameter": "-L, --left",
+            "Description": "List of what tags to include when trimming from the left (comma-separated; 1 = include, 0 = exclude)"
+        },
+        {
+            "Parameter": "-R, --right",
+            "Description": "List of what tags to include when trimming from the right (comma-separated; 1 = include, 0 = exclude)"
+        },
+        {
+            "Parameter": "-a, --next",
+            "Description": "List of what tag names must come immediately after each tag (comma-separated)"
+        },
+        {
+            "Parameter": "-v, --previous",
+            "Description": "List of what tag names must come immediately before each tag (comma-separated)"
+        },
+        {
+            "Parameter": "-U, --subs",
+            "Description": "Specifies sequence to substitute tag with when found in read (. = original sequence) (comma-separated)"
+        },
+        {
+            "Parameter": "-z, --partial5",
+            "Description": "Specifies tag may be truncated at the 5\u2032 end (comma-separated min_match:mismatch_freq)"
+        },
+        {
+            "Parameter": "-Z, --partial3",
+            "Description": "Specifies tag may be truncated at the 3\u2032 end (comma-separated min_match:mismatch_freq)"
+        },
+        {
+            "Parameter": "--revcomp",
+            "Description": "Specifies tag may be reverse complemented"
+        },
+        {
+            "Parameter": "-x, --extract",
+            "Description": "Pattern(s) describing how to extract UMI and UMI-like sequences from reads"
+        },
+        {
+            "Parameter": "--no-chain",
+            "Description": "If an extraction pattern for a UMI/UMI-like sequence is matched multiple times, only extract based on the first match"
+        },
+        {
+            "Parameter": "-5, --trim-5",
+            "Description": "Number of base pairs to trim from the 5\u2032-end of reads (comma-separated; one number per each FASTQ file in a run)"
+        },
+        {
+            "Parameter": "-3, --trim-3",
+            "Description": "Number of base pairs to trim from the 3\u2032-end of reads (comma-separated; one number per each FASTQ file in a run)"
+        },
+        {
+            "Parameter": "-w, --filter-len",
+            "Description": "Filter reads based on length (min_length:max_length)"
+        },
+        {
+            "Parameter": "-q, --qtrim",
+            "Description": "Quality trimming threshold"
+        },
+        {
+            "Parameter": "--qtrim-5",
+            "Description": "Perform quality trimming from the 5\u2032-end of reads of each FASTQ file"
+        },
+        {
+            "Parameter": "--qtrim-3",
+            "Description": "Perform quality trimming from the 3\u2032-end of reads of each FASTQ file"
+        },
+        {
+            "Parameter": "--qtrim-pre",
+            "Description": "Perform quality trimming before sequence identification operations"
+        },
+        {
+            "Parameter": "--qtrim-naive",
+            "Description": "Perform quality trimming using a naive algorithm (i.e. trim until a base that meets the quality threshold is encountered)"
+        },
+        {
+            "Parameter": "--phred64",
+            "Description": "Use phred+64 encoded quality scores"
+        },
+        {
+            "Parameter": "-P, --prefix",
+            "Description": "Bases that will prefix each final barcode sequence (useful for merging separate experiments)"
+        },
+        {
+            "Parameter": "-D, --min-delta",
+            "Description": "When matching tags error-tolerantly, specifies how much worse the next best match must be than the best match"
+        },
+        {
+            "Parameter": "--from-name",
+            "Description": "Extract sequences from FASTQ header comments. Format: fastq_number,output_file_number,output_position,pattern."
+        },
+        {
+            "Parameter": "--random",
+            "Description": "Insert a random sequence. Format: output_file_number,output_position,length."
+        },
+        {
+            "Parameter": "-c, --config",
+            "Description": "Configuration file"
+        },
+        {
+            "Parameter": "-m, --mapping",
+            "Description": "Output file where the mapping between final barcode sequences and names will be written"
+        },
+        {
+            "Parameter": "-o, --output",
+            "Description": "FASTQ file(s) where output will be written (comma-separated)"
+        },
+        {
+            "Parameter": "-O, --outb",
+            "Description": "FASTQ file where final barcodes will be written"
+        },
+        {
+            "Parameter": "-u, --unassigned",
+            "Description": "FASTQ file(s) where output of unassigned reads will be written (comma-separated)"
+        },
+        {
+            "Parameter": "-E, --empty",
+            "Description": "Sequence to fill in empty reads in output FASTQ files (default: no sequence is used to fill in those reads)"
+        },
+        {
+            "Parameter": "--empty-remove",
+            "Description": "Empty reads are stripped in output FASTQ files (don't even output an empty sequence)"
+        },
+        {
+            "Parameter": "-p, --pipe",
+            "Description": "Write to standard output (instead of output FASTQ files)"
+        },
+        {
+            "Parameter": "-S, --select",
+            "Description": "Select which FASTQ files to output (comma-separated) (e.g. 0,1,3 = Output files #0, #1, #3)"
+        },
+        {
+            "Parameter": "--gzip",
+            "Description": "Output compressed gzip'ed FASTQ files"
+        },
+        {
+            "Parameter": "--out-fasta",
+            "Description": "Output in FASTA format rather than FASTQ format"
+        },
+        {
+            "Parameter": "--out-bam",
+            "Description": "Output a BAM file rather than FASTQ files (enter the output BAM file name to -o or --output)"
+        },
+        {
+            "Parameter": "--keep-com",
+            "Description": "Preserve the comments of the read names of the input FASTQ file(s)"
+        },
+        {
+            "Parameter": "--no-output",
+            "Description": "Don't output any sequences"
+        },
+        {
+            "Parameter": "--no-outb",
+            "Description": "Don't output final barcode sequences"
+        },
+        {
+            "Parameter": "--no-x-out",
+            "Description": "Don't output extracted UMI-like sequences (should be used with --x-names)"
+        },
+        {
+            "Parameter": "--mod-names",
+            "Description": "Modify names of outputted sequences to include identified tag names"
+        },
+        {
+            "Parameter": "--com-names",
+            "Description": "Modify names of outputted sequences to include final barcode sequence ID"
+        },
+        {
+            "Parameter": "--seq-names",
+            "Description": "Modify names of outputted sequences to include the sequences of identified tags"
+        },
+        {
+            "Parameter": "--loc-names",
+            "Description": "Modify names of outputted sequences to include found tag names and locations"
+        },
+        {
+            "Parameter": "--x-names",
+            "Description": "Modify names of outputted sequences to include extracted UMI-like sequences"
+        },
+        {
+            "Parameter": "--x-only",
+            "Description": "Only output extracted UMI-like sequences"
+        },
+        {
+            "Parameter": "--bc-names",
+            "Description": "Modify names of outputted sequences to include final barcode sequence string"
+        },
+        {
+            "Parameter": "-X, --sub-assign",
+            "Description": "Assign reads to a secondary sequence ID based on a subset of tags present (must be used with --assign)"
+        },
+        {
+            "Parameter": "-C  --compress",
+            "Description": "Set the gzip compression level (default: 1) (range: 1-9)"
+        },
+        {
+            "Parameter": "-M  --sam-tags",
+            "Description": "Modify the default SAM tags (default: CB:Z:,RX:Z:,BI:i:,SI:i:,BC:Z:,LX:Z:,YM:Z:)"
+        },
+        {
+            "Parameter": "-N, --nFastqs",
+            "Description": "Number of FASTQ file(s) per run"
+        },
+        {
+            "Parameter": "-n, --numReads",
+            "Description": "Maximum number of reads to process from supplied input"
+        },
+        {
+            "Parameter": "-A, --append",
+            "Description": "An existing mapping file that will be added on to"
+        },
+        {
+            "Parameter": "-k, --keep",
+            "Description": "File containing a list of arrangements of tag names to keep"
+        },
+        {
+            "Parameter": "-r, --remove",
+            "Description": "File containing a list of arrangements of tag names to remove/discard"
+        },
+        {
+            "Parameter": "-y, --keep-grp",
+            "Description": "File containing a list of arrangements of tag groups to keep"
+        },
+        {
+            "Parameter": "-Y, --remove-grp",
+            "Description": "File containing a list of arrangements of tag groups to remove/discard"
+        },
+        {
+            "Parameter": "-t, --threads",
+            "Description": "Number of threads to use"
+        },
+        {
+            "Parameter": "-s, --summary",
+            "Description": "File where summary statistics will be written to"
+        },
+        {
+            "Parameter": "-h, --help",
+            "Description": "Displays usage information"
+        },
+        {
+            "Parameter": "--assign",
+            "Description": "Assign reads to a final barcode sequence identifier based on tags present"
+        },
+        {
+            "Parameter": "--barcode-encode",
+            "Description": "Optimize barcode assignment using a sequence of group names (e.g. group1,group2,group3)"
+        },
+        {
+            "Parameter": "--bclen",
+            "Description": "The length of the final barcode sequence identifier (default: 16)"
+        },
+        {
+            "Parameter": "--inleaved",
+            "Description": "Specifies that input is an interleaved FASTQ file"
+        },
+        {
+            "Parameter": "--keep-r1-r2",
+            "Description": "Use R1.fastq, R2.fastq, etc. file name formats when demultiplexing using --keep or --keep-grp"
+        },
+        {
+            "Parameter": "--remultiplex",
+            "Description": "Turn on remultiplexing mode"
+        },
+        {
+            "Parameter": "--unmask",
+            "Description": "Turn on unmasking mode (extract differences from a masked vs. unmasked FASTA)"
+        },
+        {
+            "Parameter": "--lift",
+            "Description": "Turn lift mode (make variant genomes from VCF files)"
+        },
+        {
+            "Parameter": "--version",
+            "Description": "Prints version number"
+        },
+        {
+            "Parameter": "--cite",
+            "Description": "Prints citation information"
+        }
+    ]
+}

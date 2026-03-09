@@ -1,0 +1,36 @@
+{
+    "Command": [
+        {
+            "Parameter": "-h, --help",
+            "Description": "show this help message and exit"
+        },
+        {
+            "Parameter": "--version",
+            "Description": "Print Mikado current version and exit."
+        },
+        {
+            "Parameter": "configure",
+            "Description": "This utility guides the user through the process of creating a configuration file for Mikado."
+        },
+        {
+            "Parameter": "prepare",
+            "Description": "Mikado prepare analyses an input GTF file and prepares it for the picking analysis by sorting its transcripts and performing some simple consistency checks."
+        },
+        {
+            "Parameter": "serialise",
+            "Description": "Mikado serialise creates the database used by the pick program. It handles Junction and ORF BED12 files as well as BLAST XML results."
+        },
+        {
+            "Parameter": "pick",
+            "Description": "Mikado pick analyses a sorted GTF/GFF files in order to identify its loci and choose the best transcripts according to user-specified criteria. It is dependent on files produced by the \"prepare\" and \"serialise\" components."
+        },
+        {
+            "Parameter": "compare",
+            "Description": "Mikado compare produces a detailed comparison of reference and prediction files. It has been directly inspired by Cufflinks's cuffcompare and ParsEval."
+        },
+        {
+            "Parameter": "util",
+            "Description": "Miscellaneous utilities"
+        }
+    ]
+}

@@ -1,0 +1,32 @@
+{
+    "Command": [
+        {
+            "Parameter": "--help",
+            "Description": "This help."
+        },
+        {
+            "Parameter": "--debug!",
+            "Description": "Debug info (default '0')."
+        },
+        {
+            "Parameter": "--version!",
+            "Description": "Print version and exit."
+        },
+        {
+            "Parameter": "--outdir=s",
+            "Description": "Output folder (default '')."
+        },
+        {
+            "Parameter": "--readlen=i",
+            "Description": "Average read length (default '20000')."
+        },
+        {
+            "Parameter": "--force!",
+            "Description": "Force overwite of existing (default '0')."
+        },
+        {
+            "Parameter": "--keepfiles!",
+            "Description": "Keep intermediate files (default '0')."
+        }
+    ]
+}

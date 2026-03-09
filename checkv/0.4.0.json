@@ -1,0 +1,28 @@
+{
+    "Command": [
+        {
+            "Parameter": "contamination",
+            "Description": "estimate host contamination for integrated proviruses"
+        },
+        {
+            "Parameter": "completeness",
+            "Description": "estimate completeness for genome fragments"
+        },
+        {
+            "Parameter": "repeats",
+            "Description": "identify terminal repeats & estimate genome copy #"
+        },
+        {
+            "Parameter": "quality_summary",
+            "Description": "summarize results across modules"
+        },
+        {
+            "Parameter": "-h, --help",
+            "Description": "show this help message and exit"
+        },
+        {
+            "Parameter": "--version",
+            "Description": "show program's version number and exit"
+        }
+    ]
+}

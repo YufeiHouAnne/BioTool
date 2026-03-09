@@ -1,0 +1,40 @@
+{
+    "Command": [
+        {
+            "Parameter": "sect",
+            "Description": "SEquence Coverage estimator Tool. Estimates the coverage of each sequence in a file using K-mers from another sequence file."
+        },
+        {
+            "Parameter": "comp",
+            "Description": "K-mer comparison tool. Creates a matrix of shared K-mers between two (or three) sequence files."
+        },
+        {
+            "Parameter": "gcp",
+            "Description": "K-mer GC Processor. Creates a matrix of the number of K-mers found given a GC count and a K-mer count."
+        },
+        {
+            "Parameter": "hist",
+            "Description": "Create an histogram of k-mer occurrences from a sequence file. Similar to jellyfish histogram sub command but adds metadata in output for easy plotting, also actually runs multi-threaded."
+        },
+        {
+            "Parameter": "filter",
+            "Description": "Filtering tools. Contains tools for filtering k-mers and sequences based on user-defined GC and coverage limits."
+        },
+        {
+            "Parameter": "plot",
+            "Description": "Plotting tools. Contains several plotting tools to visualise K-mer and compare distributions."
+        },
+        {
+            "Parameter": "-v [ --verbose ]",
+            "Description": "Print extra information"
+        },
+        {
+            "Parameter": "--version",
+            "Description": "Print version string"
+        },
+        {
+            "Parameter": "--help",
+            "Description": "Produce help message"
+        }
+    ]
+}

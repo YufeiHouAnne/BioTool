@@ -1,0 +1,92 @@
+{
+    "Command": [
+        {
+            "Parameter": "-IP{INT}",
+            "Description": "lib_id inward_pair_files (reads in 2 files, fasta or fastq; at least one library required)"
+        },
+        {
+            "Parameter": "-OP{INT}",
+            "Description": "lib_id outward_pair_files (reads in 2 files, fasta or fastq; aka mate-pairs or jumping-library)"
+        },
+        {
+            "Parameter": "-binning_IP{INT}",
+            "Description": "lib_id inward_pair_files for binning process. (reads in 2 files, fasta or fastq; the data are usually from another sample)"
+        },
+        {
+            "Parameter": "-p",
+            "Description": "PacBio long-read file (fasta or fastq)"
+        },
+        {
+            "Parameter": "-ont",
+            "Description": "Oxford Nanopore long-read file (fasta or fastq)"
+        },
+        {
+            "Parameter": "-x",
+            "Description": "barcoded_pair_files (10x Genomics) (reads in 1 file, interleaved, fasta or fastq)"
+        },
+        {
+            "Parameter": "-X",
+            "Description": "barcoded_pair_files (10x Genomics) (reads in 2 files, fasta or fastq)"
+        },
+        {
+            "Parameter": "-t",
+            "Description": "number of threads (<= 1; default, 1)"
+        },
+        {
+            "Parameter": "-m",
+            "Description": "memory limit for making kmer distribution (unit, GB; default, 64)"
+        },
+        {
+            "Parameter": "-o",
+            "Description": "prefix of output files (default \"out\")"
+        },
+        {
+            "Parameter": "-tmp",
+            "Description": "directory for temporary files (default, \".\")"
+        },
+        {
+            "Parameter": "-sub_bin",
+            "Description": "directory for sub-executables, such as mata_plantaus and minimap2 (default, directory-of-this-script/sub_bin)"
+        },
+        {
+            "Parameter": "-min_cov_contig",
+            "Description": "k-mer coverage cutoff for contig-assembly of MetaPlatanus (default, 4 with MEGAHIT, 2 otherwise)"
+        },
+        {
+            "Parameter": "-min_map_idt_binning",
+            "Description": "minimum identity (%) in read mapping for binning (default, 97)"
+        },
+        {
+            "Parameter": "-no_megahit",
+            "Description": "do not perfom MEGAHIT assembly (default, off)"
+        },
+        {
+            "Parameter": "-no_binning",
+            "Description": "do not perfom binning (default, off)"
+        },
+        {
+            "Parameter": "-no_re_scaffold",
+            "Description": "do not perfom re-scaffolding (default, off)"
+        },
+        {
+            "Parameter": "-no_tgsgapcloser",
+            "Description": "do not use TGS-GapCloser and NextPolish (default, off)"
+        },
+        {
+            "Parameter": "-no_nextpolish",
+            "Description": "do not use NextPolish (default, off)"
+        },
+        {
+            "Parameter": "-overwrite",
+            "Description": "overwrite the previous results, not re-start (default, off)"
+        },
+        {
+            "Parameter": "-h, -help",
+            "Description": "display usage"
+        },
+        {
+            "Parameter": "-v, -version",
+            "Description": "display version"
+        }
+    ]
+}

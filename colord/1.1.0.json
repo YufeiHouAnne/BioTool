@@ -1,0 +1,28 @@
+{
+    "Command": [
+        {
+            "Parameter": "-h,--help",
+            "Description": "Print this help message and exit"
+        },
+        {
+            "Parameter": "compress-ont",
+            "Description": "compress ONT data"
+        },
+        {
+            "Parameter": "compress-pbraw",
+            "Description": "compress PacBio Raw data"
+        },
+        {
+            "Parameter": "compress-pbhifi",
+            "Description": "compress PacBio HiFi data"
+        },
+        {
+            "Parameter": "decompress",
+            "Description": "decompression mode"
+        },
+        {
+            "Parameter": "info",
+            "Description": "print archive informations"
+        }
+    ]
+}

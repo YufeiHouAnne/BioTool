@@ -1,0 +1,48 @@
+{
+    "Command": [
+        {
+            "Parameter": "MVP_00_set_up_MVP",
+            "Description": "Check for any potential errors/issues in the metadata and the sequencing/read files, create all the directories that MVP needs, and install the latest versions of geNomad and checkV databases."
+        },
+        {
+            "Parameter": "MVP_01_run_genomad_checkv",
+            "Description": "Run geNomad and CheckV."
+        },
+        {
+            "Parameter": "MVP_02_filter_genomad_checkv",
+            "Description": "Merge and filter geNomad and CheckV outputs."
+        },
+        {
+            "Parameter": "MVP_03_do_clustering",
+            "Description": "Sequence clustering based on pairwise ANI."
+        },
+        {
+            "Parameter": "MVP_04_do_read_mapping",
+            "Description": "Run CoverM to calculate coverage based on read mapping, using the sorted BAM files sorted by reference, and return to one tabular file per sample."
+        },
+        {
+            "Parameter": "MVP_05_create_vOTU_table",
+            "Description": "Merge all the CoverM output tables and create a set of viral OTU tables based on the cutoffs (i.e., horizontal coverage) and filtration mode (i.e., conservative and relaxed)."
+        },
+        {
+            "Parameter": "MVP_06_do_functional_annotation",
+            "Description": "Functional annotation of protein sequences against multiple databases."
+        },
+        {
+            "Parameter": "MVP_07_do_binning",
+            "Description": "Run vRhyme for binning virus genomes and return outputs."
+        },
+        {
+            "Parameter": "MVP_99_prep_MIUViG_submission",
+            "Description": "Additional module to assist with submitting metagenome-assembled viral genome(s) to GenBank, including MIUViG metadata."
+        },
+        {
+            "Parameter": "MVP_100_summarize_outputs",
+            "Description": "Summarize outputs and create figures."
+        },
+        {
+            "Parameter": "-h, --help",
+            "Description": "show this help message and exit"
+        }
+    ]
+}

@@ -1,0 +1,24 @@
+{
+    "Command": [
+        {
+            "Parameter": "polish",
+            "Description": "Run the polishing pipeline."
+        },
+        {
+            "Parameter": "train",
+            "Description": "Train your own SVM model."
+        },
+        {
+            "Parameter": "make_train_data",
+            "Description": "Make training data with reference genome."
+        },
+        {
+            "Parameter": "-h, --help",
+            "Description": "show this help message and exit"
+        },
+        {
+            "Parameter": "-v, --version",
+            "Description": "Show version."
+        }
+    ]
+}

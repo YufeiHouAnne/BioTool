@@ -1,0 +1,120 @@
+{
+    "Command": [
+        {
+            "Parameter": "-g",
+            "Description": "input graph (.gfa / .vg)"
+        },
+        {
+            "Parameter": "--graph",
+            "Description": "input graph (.gfa / .vg)"
+        },
+        {
+            "Parameter": "-f",
+            "Description": "input reads (fasta or fastq, uncompressed or gzipped)"
+        },
+        {
+            "Parameter": "--reads",
+            "Description": "input reads (fasta or fastq, uncompressed or gzipped)"
+        },
+        {
+            "Parameter": "-a",
+            "Description": "output alignment file (.gam/.json)"
+        },
+        {
+            "Parameter": "--alignments-out",
+            "Description": "output alignment file (.gam/.json)"
+        },
+        {
+            "Parameter": "-h",
+            "Description": "help message"
+        },
+        {
+            "Parameter": "--help",
+            "Description": "help message"
+        },
+        {
+            "Parameter": "--version",
+            "Description": "print version"
+        },
+        {
+            "Parameter": "-t",
+            "Description": "number of threads (int) (default 1)"
+        },
+        {
+            "Parameter": "--threads",
+            "Description": "number of threads (int) (default 1)"
+        },
+        {
+            "Parameter": "--verbose",
+            "Description": "print progress messages"
+        },
+        {
+            "Parameter": "--all-alignments",
+            "Description": "return all alignments instead of the best non-overlapping alignments"
+        },
+        {
+            "Parameter": "--try-all-seeds",
+            "Description": "extend all seeds instead of a reasonable looking subset"
+        },
+        {
+            "Parameter": "--global-alignment",
+            "Description": "force the read to be aligned end-to-end even if the alignment score is poor"
+        },
+        {
+            "Parameter": "--seeds-mum-count",
+            "Description": "arg longest maximal unique matches fully contained in a node (int) (-1 for all)"
+        },
+        {
+            "Parameter": "--seeds-mem-count",
+            "Description": "arg longest maximal exact matches fully contained in a node (int) (-1 for all)"
+        },
+        {
+            "Parameter": "--seeds-mxm-length",
+            "Description": "minimum length for maximal unique / exact matches (int)"
+        },
+        {
+            "Parameter": "--seeds-mxm-cache-prefix",
+            "Description": "store the mum/mem seeding index to the disk for reuse, or reuse it if it exists (filename prefix)"
+        },
+        {
+            "Parameter": "-s",
+            "Description": "external seeds (.gam)"
+        },
+        {
+            "Parameter": "--seeds-file",
+            "Description": "external seeds (.gam)"
+        },
+        {
+            "Parameter": "--seeds-first-full-rows",
+            "Description": "no seeding, instead calculate the first arg rows fully. VERY SLOW except on tiny graphs (int)"
+        },
+        {
+            "Parameter": "-b",
+            "Description": "alignment bandwidth (int)"
+        },
+        {
+            "Parameter": "--bandwidth",
+            "Description": "alignment bandwidth (int)"
+        },
+        {
+            "Parameter": "-B",
+            "Description": "ramp bandwidth (int)"
+        },
+        {
+            "Parameter": "--ramp-bandwidth",
+            "Description": "ramp bandwidth (int)"
+        },
+        {
+            "Parameter": "-C",
+            "Description": "tangle effort limit, higher results in slower but more accurate alignments (int) (-1 for unlimited)"
+        },
+        {
+            "Parameter": "--tangle-effort",
+            "Description": "tangle effort limit, higher results in slower but more accurate alignments (int) (-1 for unlimited)"
+        },
+        {
+            "Parameter": "--high-memory",
+            "Description": "use slightly less CPU but a lot more memory"
+        }
+    ]
+}

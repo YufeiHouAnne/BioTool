@@ -1,0 +1,60 @@
+{
+    "Command": [
+        {
+            "Parameter": "-h, --help",
+            "Description": "show this help message and exit"
+        },
+        {
+            "Parameter": "--file_pred",
+            "Description": "Path to peptide file for which to make predictions (required)"
+        },
+        {
+            "Parameter": "--file_cal",
+            "Description": "Path to peptide file with retention times to use for calibration (optional)"
+        },
+        {
+            "Parameter": "--file_pred_out",
+            "Description": "Path to output file with predictions (optional)"
+        },
+        {
+            "Parameter": "--file_model",
+            "Description": "Path to prediction model(s). Seperate with spaces. Leave empty to select the best of the default models (optional)"
+        },
+        {
+            "Parameter": "--split_cal",
+            "Description": ""
+        },
+        {
+            "Parameter": "--dict_divider",
+            "Description": ""
+        },
+        {
+            "Parameter": "--batch_num",
+            "Description": "Batch size (in peptides) for predicting the retention time. Set lower to decrease memory footprint (optional, default=250000)"
+        },
+        {
+            "Parameter": "--plot_predictions",
+            "Description": "Save scatter plot of predictions vs observations (default=False)"
+        },
+        {
+            "Parameter": "--n_threads",
+            "Description": "Number of threads to use (optional, default=maximum available)"
+        },
+        {
+            "Parameter": "--log_level",
+            "Description": "Logging level (debug, info, warning, error, or critical; default=info)"
+        },
+        {
+            "Parameter": "--use_library",
+            "Description": "Use a library with previously predicted retention times, argument takes a string with the location to the library"
+        },
+        {
+            "Parameter": "--write_library",
+            "Description": "Append to a library with predicted retention times, will write to the file specified by --use_library"
+        },
+        {
+            "Parameter": "--version",
+            "Description": "show program's version number and exit"
+        }
+    ]
+}

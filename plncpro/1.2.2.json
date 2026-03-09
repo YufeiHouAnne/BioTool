@@ -1,0 +1,16 @@
+{
+    "Command": [
+        {
+            "Parameter": "predict",
+            "Description": "Predicts protein subcellular localization."
+        },
+        {
+            "Parameter": "build",
+            "Description": "Builds a new model."
+        },
+        {
+            "Parameter": "predtoseq",
+            "Description": "Converts prediction output to sequence format."
+        }
+    ]
+}

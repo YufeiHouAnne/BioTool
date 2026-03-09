@@ -1,0 +1,96 @@
+{
+    "Command": [
+        {
+            "Parameter": "-h",
+            "Description": "show this help message and exit"
+        },
+        {
+            "Parameter": "--help",
+            "Description": "show this help message and exit"
+        },
+        {
+            "Parameter": "-v",
+            "Description": "Installed poretools version"
+        },
+        {
+            "Parameter": "--version",
+            "Description": "Installed poretools version"
+        },
+        {
+            "Parameter": "combine",
+            "Description": "Combine a set of FAST5 files in a TAR achive"
+        },
+        {
+            "Parameter": "fastq",
+            "Description": "Extract FASTQ sequences from a set of FAST5 files"
+        },
+        {
+            "Parameter": "fasta",
+            "Description": "Extract FASTA sequences from a set of FAST5 files"
+        },
+        {
+            "Parameter": "stats",
+            "Description": "Get read size stats for a set of FAST5 files"
+        },
+        {
+            "Parameter": "hist",
+            "Description": "Plot read size histogram for a set of FAST5 files"
+        },
+        {
+            "Parameter": "events",
+            "Description": "Extract each nanopore event for each read."
+        },
+        {
+            "Parameter": "readstats",
+            "Description": "Extract signal information for each read over time."
+        },
+        {
+            "Parameter": "tabular",
+            "Description": "Extract the lengths and name/seq/quals from a set of FAST5 files in TAB delimited format"
+        },
+        {
+            "Parameter": "nucdist",
+            "Description": "Get the nucl. composition of a set of FAST5 files"
+        },
+        {
+            "Parameter": "metadata",
+            "Description": "Return run metadata such as ASIC ID and temperature from a set of FAST5 files"
+        },
+        {
+            "Parameter": "index",
+            "Description": "Tabulate all file location info and metadata such as ASIC ID and temperature from a set of FAST5 files"
+        },
+        {
+            "Parameter": "qualdist",
+            "Description": "Get the qual score composition of a set of FAST5 files"
+        },
+        {
+            "Parameter": "qualpos",
+            "Description": "Get the qual score distribution over positions in reads"
+        },
+        {
+            "Parameter": "winner",
+            "Description": "Get the longest read from a set of FAST5 files"
+        },
+        {
+            "Parameter": "squiggle",
+            "Description": "Plot the observed signals for FAST5 reads."
+        },
+        {
+            "Parameter": "times",
+            "Description": "Return the start times from a set of FAST5 files in tabular format"
+        },
+        {
+            "Parameter": "yield_plot",
+            "Description": "Plot the yield over time for a set of FAST5 files"
+        },
+        {
+            "Parameter": "occupancy",
+            "Description": "Inspect pore activity over time for a set of FAST5 files"
+        },
+        {
+            "Parameter": "organise",
+            "Description": "Move FAST5 files into a useful folder hierarchy"
+        }
+    ]
+}

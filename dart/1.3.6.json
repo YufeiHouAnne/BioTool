@@ -1,0 +1,52 @@
+{
+    "Command": [
+        {
+            "Parameter": "-i",
+            "Description": "Index_Prefix"
+        },
+        {
+            "Parameter": "-f",
+            "Description": "files with #1 mates reads"
+        },
+        {
+            "Parameter": "-f2",
+            "Description": "files with #2 mates reads"
+        },
+        {
+            "Parameter": "-o",
+            "Description": "alignment filename in SAM format"
+        },
+        {
+            "Parameter": "-bo",
+            "Description": "alignment filename in BAM format"
+        },
+        {
+            "Parameter": "-t",
+            "Description": "number of threads [4]"
+        },
+        {
+            "Parameter": "-j",
+            "Description": "splice junction output filename [junctions.tab]"
+        },
+        {
+            "Parameter": "-m",
+            "Description": "output multiple alignments"
+        },
+        {
+            "Parameter": "-p",
+            "Description": "paired-end reads are interlaced in the same file"
+        },
+        {
+            "Parameter": "-unique",
+            "Description": "output unique alignments"
+        },
+        {
+            "Parameter": "-intron",
+            "Description": "the maximal intron size [500000]"
+        },
+        {
+            "Parameter": "-v",
+            "Description": "version"
+        }
+    ]
+}

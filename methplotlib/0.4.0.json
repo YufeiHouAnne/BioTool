@@ -1,0 +1,44 @@
+{
+    "Command": [
+        {
+            "Parameter": "-h",
+            "Description": "show this help message and exit"
+        },
+        {
+            "Parameter": "-v",
+            "Description": "Print version and exit."
+        },
+        {
+            "Parameter": "-m",
+            "Description": "nanopolish methylation calls or frequency output"
+        },
+        {
+            "Parameter": "-n",
+            "Description": "names of datasets in --methylation"
+        },
+        {
+            "Parameter": "-w",
+            "Description": "window (region) to which the visualisation has to be restricted"
+        },
+        {
+            "Parameter": "-g",
+            "Description": "add annotation based on a gtf file matching to your reference genome"
+        },
+        {
+            "Parameter": "-b",
+            "Description": "add annotation based on a bed file matching to your reference genome"
+        },
+        {
+            "Parameter": "--simplify",
+            "Description": "simplify annotation track to show genes rather than transcripts"
+        },
+        {
+            "Parameter": "--split",
+            "Description": "split, rather than overlay the methylation tracks"
+        },
+        {
+            "Parameter": "--smooth",
+            "Description": "When plotting frequencies points are averaged using a rolling window"
+        }
+    ]
+}

@@ -1,0 +1,88 @@
+{
+    "Command": [
+        {
+            "Parameter": "-h, --help",
+            "Description": "Show the help message and exit."
+        },
+        {
+            "Parameter": "--version",
+            "Description": "Show the current version and exit."
+        },
+        {
+            "Parameter": "--cores [NCORES]",
+            "Description": "Number of cores to use. The default value is 0 (auto-detection).If you chose to query the whole genome variation graph note that the default option is to use only one core to avoid memory issues; if you are running GRAFIMO on a machine with RAM >= 128 GB maybe you can use more cores."
+        },
+        {
+            "Parameter": "workflow",
+            "Description": "This option accpets only two values: 'buildvg' or 'findmotif'. This option is mandatory. When used 'buildvg', GRAFIMO will compute the genome variation graph for each chromosome or a user defined subset, from the given reference genome and VCF file. When used 'findmotif' GRAFIMO will scan a given VG or all the VGs contained in a given directory, for the given motif occurrences"
+        },
+        {
+            "Parameter": "-l [LINEAR-GENOME], --linear-genome [LINEAR-GENOME]",
+            "Description": "Path to the linear genome (FASTA format required)"
+        },
+        {
+            "Parameter": "-v [VCF], --vcf [VCF]",
+            "Description": "Path to the VCF file. The vcf must be compressed (e.g. myvcf.vcf.gz)"
+        },
+        {
+            "Parameter": "-g [GRAPH-GENOME], --graph-genome [GRAPH-GENOME]",
+            "Description": "Path to the VG genome graph file (VG or XG format)"
+        },
+        {
+            "Parameter": "-d [GRAPH-GENOMES-DIR], --graph-genome-dir [GRAPH-GENOMES-DIR]",
+            "Description": "Path to a directory containing a variable number of VGs graph genomes (VG or XG format)"
+        },
+        {
+            "Parameter": "-b BEDFILE, --bedfile BEDFILE",
+            "Description": "Path to the BED file containing the regions to scan"
+        },
+        {
+            "Parameter": "-m MOTIF1 [MOTIF2 ...], --motif MOTIF1 [MOTIF2 ...]",
+            "Description": "Path to the motif file (JASPAR or MEME format required)"
+        },
+        {
+            "Parameter": "-c [1 [X ...]], --chroms [1 [X ...]]",
+            "Description": "Chromosomes for which the VG will be built or in which GRAFIMO will search the given motif. To consider all the chromosomes, just skip this argument. This argument can be used during the building of VGs or during their scan for the occurrences of the given motif"
+        },
+        {
+            "Parameter": "-k [BACKGROUND], --bgfile [BACKGROUND]",
+            "Description": "Path to the background file [optional]"
+        },
+        {
+            "Parameter": "-p [PSEUDOCOUNT], --pseudo [PSEUDOCOUNT]",
+            "Description": "Pseudocount to add to motif counts [optional]"
+        },
+        {
+            "Parameter": "-t [THRESHOLD], --threshold [THRESHOLD]",
+            "Description": "Threshold that will be applied on the P-values (by default) of each found motif occurrence. It is possible to apply the threshold on the q-values using the -q (--qvalueT) option. Default is 1e-4 [optional]"
+        },
+        {
+            "Parameter": "-q, --no-qvalue",
+            "Description": "With this parameter the q-values will not be computed"
+        },
+        {
+            "Parameter": "-r, --no-reverse",
+            "Description": "With this parameter GRAFIMO will scan only the forward strand"
+        },
+        {
+            "Parameter": "-f, --text-only",
+            "Description": "Print the results in TSV directly to the standard output"
+        },
+        {
+            "Parameter": "-o [OUTDIR], --out [OUTDIR]",
+            "Description": "Name of the directory where the results will be stored [optional]"
+        },
+        {
+            "Parameter": "--qvalueT",
+            "Description": "The threshold will be applied on the q-values, rather than the P-values"
+        },
+        {
+            "Parameter": "--top-graphs [GRAPHS_NUM]",
+            "Description": "The PNG image of the regions containing the top GRAPHS_NUM sequences (sorted by P-value) will be stored in the output directory"
+        },
+        {
+            "Parameter": "--verbose",
+            "Description": "Output a lot of additional information about the execution"
+        }
+    ]
+}

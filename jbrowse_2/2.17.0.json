@@ -1,0 +1,60 @@
+{
+    "Command": [
+        {
+            "Parameter": "add-assembly",
+            "Description": "Add an assembly to a JBrowse 2 configuration"
+        },
+        {
+            "Parameter": "add-connection",
+            "Description": "Add a connection to a JBrowse 2 configuration"
+        },
+        {
+            "Parameter": "add-track",
+            "Description": "Add a track to a JBrowse 2 configuration"
+        },
+        {
+            "Parameter": "add-track-json",
+            "Description": "Add a track configuration directly from a JSON hunk to the JBrowse 2 configuration"
+        },
+        {
+            "Parameter": "admin-server",
+            "Description": "Start up a small admin server for JBrowse configuration"
+        },
+        {
+            "Parameter": "create",
+            "Description": "Downloads and installs the latest JBrowse 2 release"
+        },
+        {
+            "Parameter": "help",
+            "Description": "Display help for jbrowse."
+        },
+        {
+            "Parameter": "make-pif",
+            "Description": "creates pairwise indexed PAF (PIF), with bgzip and tabix"
+        },
+        {
+            "Parameter": "remove-track",
+            "Description": "Remove a track configuration from a JBrowse 2 configuration. Be aware that this can cause crashes in saved sessions that refer to this track!"
+        },
+        {
+            "Parameter": "set-default-session",
+            "Description": "Set a default session with views and tracks"
+        },
+        {
+            "Parameter": "sort-bed",
+            "Description": "Helper utility to sort GFF files for tabix. Moves all lines starting with # to the top of the file, and sort by refname and start position using unix utilities sort and grep"
+        },
+        {
+            "Parameter": "sort-gff",
+            "Description": "Helper utility to sort GFF files for tabix. Moves all lines starting with # to the top of the file, and sort by refname and start position using unix utilities sort and grep"
+        },
+        {
+            "Parameter": "text-index",
+            "Description": "Make a text-indexing file for any given track(s)."
+        },
+        {
+            "Parameter": "upgrade",
+            "Description": "Upgrades JBrowse 2 to latest version"
+        }
+    ]
+}

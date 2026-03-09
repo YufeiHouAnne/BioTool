@@ -1,0 +1,368 @@
+{
+    "Command": [
+        {
+            "Parameter": "-h --shorthelp",
+            "Description": "Display compact help text"
+        },
+        {
+            "Parameter": "--help",
+            "Description": "Displays verbose help text"
+        },
+        {
+            "Parameter": "-v --version",
+            "Description": "Show version number for this program"
+        },
+        {
+            "Parameter": "-q --query <path>",
+            "Description": "Specify query sequences as a fasta format file"
+        },
+        {
+            "Parameter": "-t --target <path>",
+            "Description": "Specify target sequences as a fasta format file"
+        },
+        {
+            "Parameter": "-Q --querytype <alphabet type>",
+            "Description": "Specify query alphabet type"
+        },
+        {
+            "Parameter": "-T --targettype <alphabet type>",
+            "Description": "Specify target alphabet type"
+        },
+        {
+            "Parameter": "--querychunkid",
+            "Description": "Specify query job number"
+        },
+        {
+            "Parameter": "--targetchunkid",
+            "Description": "Specify target job number"
+        },
+        {
+            "Parameter": "--querychunktotal",
+            "Description": "Specify total number of query jobs"
+        },
+        {
+            "Parameter": "--targetchunktotal",
+            "Description": "Specify total number of target jobs"
+        },
+        {
+            "Parameter": "-V --verbose <level>",
+            "Description": "Show search progress"
+        },
+        {
+            "Parameter": "--geneticcode",
+            "Description": "Use built-in or custom genetic code"
+        },
+        {
+            "Parameter": "-E --exhaustive",
+            "Description": "Perform exhaustive alignment (slow)"
+        },
+        {
+            "Parameter": "-B --bigseq",
+            "Description": "Allow rapid comparison between big sequences"
+        },
+        {
+            "Parameter": "-r --revcomp",
+            "Description": "Also search reverse complement of query and target"
+        },
+        {
+            "Parameter": "--forcescan <[q|t]>",
+            "Description": "Force FSM scan on query or target sequences"
+        },
+        {
+            "Parameter": "--saturatethreshold <int>",
+            "Description": "Word saturation threshold"
+        },
+        {
+            "Parameter": "--customserver <command>",
+            "Description": "Custom command to send non-standard server"
+        },
+        {
+            "Parameter": "-c --cores <number>",
+            "Description": "Number of cores/CPUs/threads for alignment computation"
+        },
+        {
+            "Parameter": "--fastasuffix <suffix>",
+            "Description": "Fasta file suffix filter (in subdirectories)"
+        },
+        {
+            "Parameter": "-m --model <alignment model>",
+            "Description": "Specify alignment model type"
+        },
+        {
+            "Parameter": "-s --score <threshold>",
+            "Description": "Score threshold for gapped alignment"
+        },
+        {
+            "Parameter": "--percent <threshold>",
+            "Description": "Percent self-score threshold"
+        },
+        {
+            "Parameter": "--showalignment",
+            "Description": "Include (human readable) alignment in results"
+        },
+        {
+            "Parameter": "--showsugar",
+            "Description": "Include 'sugar' format output in results"
+        },
+        {
+            "Parameter": "--showcigar",
+            "Description": "Include 'cigar' format output in results"
+        },
+        {
+            "Parameter": "--showvulgar",
+            "Description": "Include 'vulgar' format output in results"
+        },
+        {
+            "Parameter": "--showquerygff",
+            "Description": "Include GFF output on query in results"
+        },
+        {
+            "Parameter": "--showtargetgff",
+            "Description": "Include GFF output on target in results"
+        },
+        {
+            "Parameter": "--ryo <format>",
+            "Description": "Roll-your-own printf-esque output format"
+        },
+        {
+            "Parameter": "-n --bestn <number>",
+            "Description": "Report best N results per query"
+        },
+        {
+            "Parameter": "-S --subopt",
+            "Description": "Search for suboptimal alignments"
+        },
+        {
+            "Parameter": "-g --gappedextension",
+            "Description": "Use gapped extension (default is SDP)"
+        },
+        {
+            "Parameter": "--refine",
+            "Description": "Alignment refinement strategy [none|full|region]"
+        },
+        {
+            "Parameter": "--refineboundary",
+            "Description": "Refinement region boundary"
+        },
+        {
+            "Parameter": "-D --dpmemory <Mb>",
+            "Description": "Maximum memory to use for DP tracebacks (Mb)"
+        },
+        {
+            "Parameter": "-C --compiled",
+            "Description": "Use compiled viterbi implementations"
+        },
+        {
+            "Parameter": "--terminalrangeint",
+            "Description": "Internal terminal range"
+        },
+        {
+            "Parameter": "--terminalrangeext",
+            "Description": "External terminal range"
+        },
+        {
+            "Parameter": "--joinrangeint",
+            "Description": "Internal join range"
+        },
+        {
+            "Parameter": "--joinrangeext",
+            "Description": "External join range"
+        },
+        {
+            "Parameter": "--spanrangeint",
+            "Description": "Internal span range"
+        },
+        {
+            "Parameter": "--spanrangeext",
+            "Description": "External span range"
+        },
+        {
+            "Parameter": "-x --extensionthreshold",
+            "Description": "Gapped extension threshold"
+        },
+        {
+            "Parameter": "--singlepass",
+            "Description": "Generate suboptimal alignment in a single pass"
+        },
+        {
+            "Parameter": "--joinfilter",
+            "Description": "BSDP join filter threshold"
+        },
+        {
+            "Parameter": "-A --annotation <path>",
+            "Description": "Path to sequence annotation file"
+        },
+        {
+            "Parameter": "--softmaskquery",
+            "Description": "Allow softmasking on the query sequence"
+        },
+        {
+            "Parameter": "--softmasktarget",
+            "Description": "Allow softmasking on the target sequence"
+        },
+        {
+            "Parameter": "-d --dnasubmat <name>",
+            "Description": "DNA substitution matrix"
+        },
+        {
+            "Parameter": "-p --proteinsubmat <name>",
+            "Description": "Protein substitution matrix"
+        },
+        {
+            "Parameter": "-M --fsmmemory <Mb>",
+            "Description": "Memory limit for FSM scanning"
+        },
+        {
+            "Parameter": "--forcefsm <fsm type>",
+            "Description": "Force FSM type ( normal | compact )"
+        },
+        {
+            "Parameter": "--wordjump",
+            "Description": "Jump between query words"
+        },
+        {
+            "Parameter": "--wordambiguity",
+            "Description": "Number of ambiguous words to expand"
+        },
+        {
+            "Parameter": "-o --gapopen <penalty>",
+            "Description": "Affine gap open penalty"
+        },
+        {
+            "Parameter": "-e --gapextend <penalty>",
+            "Description": "Affine gap extend penalty"
+        },
+        {
+            "Parameter": "--codongapopen <penalty>",
+            "Description": "Codon affine gap open penalty"
+        },
+        {
+            "Parameter": "--codongapextend <penalty>",
+            "Description": "Codon affine gap extend penalty"
+        },
+        {
+            "Parameter": "--minner <length>",
+            "Description": "Minimum NER length"
+        },
+        {
+            "Parameter": "--maxner <length>",
+            "Description": "Maximum NER length"
+        },
+        {
+            "Parameter": "--neropen <score>",
+            "Description": "NER open penalty"
+        },
+        {
+            "Parameter": "--minintron <length>",
+            "Description": "Minimum intron length"
+        },
+        {
+            "Parameter": "--maxintron <length>",
+            "Description": "Maximum intron length"
+        },
+        {
+            "Parameter": "-i --intronpenalty <score>",
+            "Description": "Intron Opening penalty"
+        },
+        {
+            "Parameter": "-f --frameshift <penalty>",
+            "Description": "Frameshift creation penalty"
+        },
+        {
+            "Parameter": "--useaatla",
+            "Description": "Use three-letter abbreviation for AA names"
+        },
+        {
+            "Parameter": "--hspfilter",
+            "Description": "Aggressive HSP filtering level"
+        },
+        {
+            "Parameter": "--useworddropoff",
+            "Description": "Use word neighbourhood dropoff"
+        },
+        {
+            "Parameter": "--seedrepeat",
+            "Description": "Seeds per diagonal required for HSP seeding"
+        },
+        {
+            "Parameter": "--dnawordlen <bp>",
+            "Description": "Wordlength for DNA words"
+        },
+        {
+            "Parameter": "--proteinwordlen <aa>",
+            "Description": "Wordlength for protein words"
+        },
+        {
+            "Parameter": "--codonwordlen <bp>",
+            "Description": "Wordlength for codon words"
+        },
+        {
+            "Parameter": "--dnahspdropoff <score>",
+            "Description": "DNA HSP dropoff score"
+        },
+        {
+            "Parameter": "--proteinhspdropoff <score>",
+            "Description": "Protein HSP dropoff score"
+        },
+        {
+            "Parameter": "--codonhspdropoff <score>",
+            "Description": "Codon HSP dropoff score"
+        },
+        {
+            "Parameter": "--dnahspthreshold <score>",
+            "Description": "DNA HSP threshold score"
+        },
+        {
+            "Parameter": "--proteinhspthreshold <score>",
+            "Description": "Protein HSP threshold score"
+        },
+        {
+            "Parameter": "--codonhspthreshold <score>",
+            "Description": "Codon HSP threshold score"
+        },
+        {
+            "Parameter": "--dnawordlimit <score>",
+            "Description": "Score limit for dna word neighbourhood"
+        },
+        {
+            "Parameter": "--proteinwordlimit <score>",
+            "Description": "Score limit for protein word neighbourhood"
+        },
+        {
+            "Parameter": "--codonwordlimit <score>",
+            "Description": "Score limit for codon word neighbourhood"
+        },
+        {
+            "Parameter": "--geneseed <threshold>",
+            "Description": "Geneseed Threshold"
+        },
+        {
+            "Parameter": "--geneseedrepeat <number>",
+            "Description": "Seeds per diagonal required for geneseed HSP seeding"
+        },
+        {
+            "Parameter": "--alignmentwidth",
+            "Description": "Alignment display width"
+        },
+        {
+            "Parameter": "--forwardcoordinates",
+            "Description": "Report all coordinates on the forward strand"
+        },
+        {
+            "Parameter": "--quality <percent>",
+            "Description": "HSP quality threshold"
+        },
+        {
+            "Parameter": "--splice3",
+            "Description": "Supply frequency matrix for 3' splice sites"
+        },
+        {
+            "Parameter": "--splice5",
+            "Description": "Supply frequency matrix for 5' splice sites"
+        },
+        {
+            "Parameter": "--forcegtag",
+            "Description": "Force use of gt...ag splice sites"
+        }
+    ]
+}

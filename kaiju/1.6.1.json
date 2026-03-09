@@ -1,0 +1,64 @@
+{
+    "Command": [
+        {
+            "Parameter": "-t",
+            "Description": "Name of nodes.dmp file"
+        },
+        {
+            "Parameter": "-f",
+            "Description": "Name of database (.fmi) file"
+        },
+        {
+            "Parameter": "-i",
+            "Description": "Name of input file containing reads in FASTA or FASTQ format"
+        },
+        {
+            "Parameter": "-j",
+            "Description": "Name of second input file for paired-end reads"
+        },
+        {
+            "Parameter": "-o",
+            "Description": "Name of output file. If not specified, output will be printed to STDOUT"
+        },
+        {
+            "Parameter": "-z",
+            "Description": "Number of parallel threads for classification (default: 1)"
+        },
+        {
+            "Parameter": "-a",
+            "Description": "Run mode, either \"mem\"  or \"greedy\" (default: greedy)"
+        },
+        {
+            "Parameter": "-e",
+            "Description": "Number of mismatches allowed in Greedy mode (default: 3)"
+        },
+        {
+            "Parameter": "-m",
+            "Description": "Minimum match length (default: 11)"
+        },
+        {
+            "Parameter": "-s",
+            "Description": "Minimum match score in Greedy mode (default: 65)"
+        },
+        {
+            "Parameter": "-E",
+            "Description": "Minimum E-value in Greedy mode"
+        },
+        {
+            "Parameter": "-x",
+            "Description": "Enable SEG low complexity filter (enabled by default)"
+        },
+        {
+            "Parameter": "-X",
+            "Description": "Disable SEG low complexity filter"
+        },
+        {
+            "Parameter": "-p",
+            "Description": "Input sequences are protein sequences"
+        },
+        {
+            "Parameter": "-v",
+            "Description": "Enable verbose output"
+        }
+    ]
+}

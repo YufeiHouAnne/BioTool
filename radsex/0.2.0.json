@@ -1,0 +1,36 @@
+{
+    "Command": [
+        {
+            "Parameter": "depth",
+            "Description": "Compute reads and depth metrics for each individual."
+        },
+        {
+            "Parameter": "distrib",
+            "Description": "Compute a matrix of sequences distribution between sexes"
+        },
+        {
+            "Parameter": "freq",
+            "Description": "Calculate the frequency of markers in the population"
+        },
+        {
+            "Parameter": "loci",
+            "Description": "Recreate polymorphic loci from a subset of coverage matrix"
+        },
+        {
+            "Parameter": "map",
+            "Description": "Map a subset of sequences (coverage table or fasta format) to a reference genome."
+        },
+        {
+            "Parameter": "process",
+            "Description": "Compute a matrix of coverage from a set of demultiplexed reads files"
+        },
+        {
+            "Parameter": "signif",
+            "Description": "Extract sequences significantly associated with sex from the coverage matrix."
+        },
+        {
+            "Parameter": "subset",
+            "Description": "Extract a subset of the coverage matrix"
+        }
+    ]
+}

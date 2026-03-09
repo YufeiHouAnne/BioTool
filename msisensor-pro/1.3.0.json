@@ -1,0 +1,20 @@
+{
+    "Command": [
+        {
+            "Parameter": "scan",
+            "Description": "scan the reference genome to get microsatellites information"
+        },
+        {
+            "Parameter": "msi",
+            "Description": "evaluate MSI using paired tumor-normal sequencing data"
+        },
+        {
+            "Parameter": "baseline",
+            "Description": "build baseline for tumor only detection"
+        },
+        {
+            "Parameter": "pro",
+            "Description": "evaluate MSI using single (tumor) sample sequencing data"
+        }
+    ]
+}

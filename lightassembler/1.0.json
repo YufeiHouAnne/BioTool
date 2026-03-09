@@ -1,0 +1,28 @@
+{
+    "Command": [
+        {
+            "Parameter": "-k",
+            "Description": "kmer size"
+        },
+        {
+            "Parameter": "-g",
+            "Description": "gap size"
+        },
+        {
+            "Parameter": "-e",
+            "Description": "expected error rate"
+        },
+        {
+            "Parameter": "-G",
+            "Description": "genome size"
+        },
+        {
+            "Parameter": "-t",
+            "Description": "number of threads"
+        },
+        {
+            "Parameter": "-o",
+            "Description": "output file name"
+        }
+    ]
+}

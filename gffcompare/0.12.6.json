@@ -1,0 +1,100 @@
+{
+    "Command": [
+        {
+            "Parameter": "-v",
+            "Description": "display gffcompare version (also --version)"
+        },
+        {
+            "Parameter": "-i",
+            "Description": "provide a text file with a list of (query) GTF files to process instead of expecting them as command line arguments (useful when a large number of GTF files should be processed)"
+        },
+        {
+            "Parameter": "-r",
+            "Description": "reference annotation file (GTF/GFF)"
+        },
+        {
+            "Parameter": "-R",
+            "Description": "for -r option, consider only the reference transcripts that overlap any of the input transfrags (Sn correction)"
+        },
+        {
+            "Parameter": "-Q",
+            "Description": "for -r option, consider only the input transcripts that overlap any of the reference transcripts (Precision correction); (Warning: this will discard all \"novel\" loci!)"
+        },
+        {
+            "Parameter": "-M",
+            "Description": "discard (ignore) single-exon transfrags and reference transcripts"
+        },
+        {
+            "Parameter": "-N",
+            "Description": "discard (ignore) single-exon reference transcripts"
+        },
+        {
+            "Parameter": "-D",
+            "Description": "discard \"duplicate\" query transfrags (i.e. same intron chain) within a single sample (disable \"annotation\" mode for a single file); this option is automatically enabled when multiple query files are provided"
+        },
+        {
+            "Parameter": "-S",
+            "Description": "when -D is enabled (or multiple query files are provided), perform a more strict duplicate checking: only discard matching (same intron chain) query transcripts from the same sample if their boundaries are fully contained within (or same with) matching transcripts if --strict-match is also given, exact match of all exons is required"
+        },
+        {
+            "Parameter": "--no-merge",
+            "Description": "disable close-exon merging (default: merge exons separated by \"introns\" shorter than 5 bases"
+        },
+        {
+            "Parameter": "-s",
+            "Description": "path to genome sequences (optional); this can be either a multi-FASTA file or a directory containing single-fasta files (one for each contig); repeats must be soft-masked (lower case) in order to be able to classify transfrags as repeats"
+        },
+        {
+            "Parameter": "-e",
+            "Description": "when estimating exon level accuracy, this is the maximum range variation allowed for the free ends of terminal exons (default 100); this terminal exon restriction applies to transcript level accuracy when --strict-match option is given"
+        },
+        {
+            "Parameter": "--strict-match",
+            "Description": "transcript matching takes into account the -e range for terminal exons; code '=' is only assigned if transcript ends are within that range, otherwise code '~' is assigned just for intron chain match (or significant overlap in the case of single exon transcripts)"
+        },
+        {
+            "Parameter": "-d",
+            "Description": "max. distance (range) for grouping transcript start sites (100)"
+        },
+        {
+            "Parameter": "-V",
+            "Description": "verbose processing mode (also shows GFF parser warnings)"
+        },
+        {
+            "Parameter": "-T",
+            "Description": "do not generate .tmap and .refmap files for each input file"
+        },
+        {
+            "Parameter": "--chr-stats",
+            "Description": "the .stats file will show summary and accuracy data per reference contig/chromosome"
+        },
+        {
+            "Parameter": "-j",
+            "Description": "<output.tab> if -r was given, writes novel junctions in this file"
+        },
+        {
+            "Parameter": "--debug",
+            "Description": "enables -V and generates additional files: <outprefix>.Q_discarded.lst, <outprefix>.missed_introns.gff, <outprefix>.R_missed.lst"
+        },
+        {
+            "Parameter": "-p",
+            "Description": "the name prefix to use for consensus transcripts in the <outprefix>.combined.gtf file (default: 'TCONS')"
+        },
+        {
+            "Parameter": "-C",
+            "Description": "discard matching and \"contained\" transfrags in the GTF output (i.e. collapse intron-redundant transfrags across all query files)"
+        },
+        {
+            "Parameter": "-A",
+            "Description": "like -C but does not discard intron-redundant transfrags if they start with a different 5' exon (keep alternate TSS)"
+        },
+        {
+            "Parameter": "-X",
+            "Description": "like -C but also discard contained transfrags if transfrag ends stick out within the container's introns"
+        },
+        {
+            "Parameter": "-K",
+            "Description": "for -C/-A/-X, do NOT discard any redundant transfrag matching a reference"
+        }
+    ]
+}

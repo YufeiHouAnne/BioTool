@@ -1,0 +1,52 @@
+{
+    "Command": [
+        {
+            "Parameter": "-i --input <input file>",
+            "Description": "Input file"
+        },
+        {
+            "Parameter": "-o --output <output file>",
+            "Description": "Output file"
+        },
+        {
+            "Parameter": "-m --method <pearson or spearman>",
+            "Description": "Correlation coefficient method (default: spearman)"
+        },
+        {
+            "Parameter": "-l --log <log | log2 | log10>",
+            "Description": "Make a log(x+1) transformation (default: not transform)"
+        },
+        {
+            "Parameter": "-t --thread <number>",
+            "Description": "CPU cores (default: 2)"
+        },
+        {
+            "Parameter": "-p --pval <number>",
+            "Description": "P value cutoff (default: 0.001)"
+        },
+        {
+            "Parameter": "-c --cor <number>",
+            "Description": "Correlation coefficient cutoff (default: 0.1)"
+        },
+        {
+            "Parameter": "-s --signed",
+            "Description": "Signed network (default: unsigned)"
+        },
+        {
+            "Parameter": "-f --fdr",
+            "Description": "Calculate FDR (default: not calculated)"
+        },
+        {
+            "Parameter": "-a --all",
+            "Description": "Output all edges without any cutoff (if -a is specified, the -p and -c are ignored)"
+        },
+        {
+            "Parameter": "-v --version",
+            "Description": "Display GCEN version"
+        },
+        {
+            "Parameter": "-h --help",
+            "Description": "Print help information"
+        }
+    ]
+}

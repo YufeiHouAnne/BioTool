@@ -1,0 +1,8 @@
+{
+    "Command": [
+        {
+            "Parameter": "-h",
+            "Description": "Print help message."
+        }
+    ]
+}

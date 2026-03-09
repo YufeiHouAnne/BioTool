@@ -1,0 +1,40 @@
+{
+    "Command": [
+        {
+            "Parameter": "train",
+            "Description": "Train a binding site prediction model"
+        },
+        {
+            "Parameter": "eval",
+            "Description": "Evaluate properties learned from training set"
+        },
+        {
+            "Parameter": "predict",
+            "Description": "Predict binding sites (whole sites or profiles)"
+        },
+        {
+            "Parameter": "gt",
+            "Description": "Generate training data set"
+        },
+        {
+            "Parameter": "gp",
+            "Description": "Generate prediction data set"
+        },
+        {
+            "Parameter": "-h",
+            "Description": "show this help message and exit"
+        },
+        {
+            "Parameter": "--help",
+            "Description": "show this help message and exit"
+        },
+        {
+            "Parameter": "-v",
+            "Description": "show program's version number and exit"
+        },
+        {
+            "Parameter": "--version",
+            "Description": "show program's version number and exit"
+        }
+    ]
+}

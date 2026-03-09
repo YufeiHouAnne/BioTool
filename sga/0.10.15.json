@@ -1,0 +1,108 @@
+{
+    "Command": [
+        {
+            "Parameter": "preprocess",
+            "Description": "filter and quality-trim reads"
+        },
+        {
+            "Parameter": "index",
+            "Description": "build the BWT and FM-index for a set of reads"
+        },
+        {
+            "Parameter": "merge",
+            "Description": "merge multiple BWT/FM-index files into a single index"
+        },
+        {
+            "Parameter": "bwt2fa",
+            "Description": "transform a bwt back into a set of sequences"
+        },
+        {
+            "Parameter": "correct",
+            "Description": "correct sequencing errors in a set of reads"
+        },
+        {
+            "Parameter": "fm-merge",
+            "Description": "merge unambiguously overlapped sequences using the FM-index"
+        },
+        {
+            "Parameter": "overlap",
+            "Description": "compute overlaps between reads"
+        },
+        {
+            "Parameter": "assemble",
+            "Description": "generate contigs from an assembly graph"
+        },
+        {
+            "Parameter": "oview",
+            "Description": "view overlap alignments"
+        },
+        {
+            "Parameter": "subgraph",
+            "Description": "extract a subgraph from a graph"
+        },
+        {
+            "Parameter": "filter",
+            "Description": "remove reads from a data set"
+        },
+        {
+            "Parameter": "rmdup",
+            "Description": "duplicate read removal"
+        },
+        {
+            "Parameter": "gen-ssa",
+            "Description": "generate a sampled suffix array for the given set of reads"
+        },
+        {
+            "Parameter": "scaffold",
+            "Description": "generate ordered sets of contigs using distance estimates"
+        },
+        {
+            "Parameter": "scaffold2fasta",
+            "Description": "convert the output of the scaffold subprogram into a fasta file"
+        },
+        {
+            "Parameter": "gapfill",
+            "Description": "fill intra-scaffold gaps"
+        },
+        {
+            "Parameter": "graph-diff",
+            "Description": "compare reads to find sequence variants"
+        },
+        {
+            "Parameter": "graph-concordance",
+            "Description": "check called variants for representation in the assembly graph"
+        },
+        {
+            "Parameter": "rewrite-evidence-bam",
+            "Description": "fill in sequence and quality information for a variant evidence BAM"
+        },
+        {
+            "Parameter": "haplotype-filter",
+            "Description": "filter out low-quality haplotypes"
+        },
+        {
+            "Parameter": "somatic-variant-filters",
+            "Description": "filter out low-quality variants"
+        },
+        {
+            "Parameter": "preqc",
+            "Description": "perform pre-assembly quality checks on a set of reads"
+        },
+        {
+            "Parameter": "stats",
+            "Description": "print summary statistics about a read set"
+        },
+        {
+            "Parameter": "filterBAM",
+            "Description": "filter out contaminating mate-pair data in a BAM file"
+        },
+        {
+            "Parameter": "cluster",
+            "Description": "find clusters of reads belonging to the same connected component in an assembly graph"
+        },
+        {
+            "Parameter": "kmer-count",
+            "Description": "extract all kmers from a BWT file"
+        }
+    ]
+}

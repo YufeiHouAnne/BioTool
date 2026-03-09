@@ -1,0 +1,56 @@
+{
+    "Command": [
+        {
+            "Parameter": "-h",
+            "Description": "show this help message and exit"
+        },
+        {
+            "Parameter": "--help",
+            "Description": "show this help message and exit"
+        },
+        {
+            "Parameter": "--input-file",
+            "Description": "Input file with neoantigens candidates represented by long mutated peptide sequences. Supported formats: tab-separated columns (extensions: .txt or .tsv) or JSON (extension: .json)"
+        },
+        {
+            "Parameter": "--patient-data",
+            "Description": "file with data for patients with columns: identifier, estimated_tumor_content, mhc_i_alleles, mhc_ii_alleles, tissue"
+        },
+        {
+            "Parameter": "--output-folder",
+            "Description": "output folder"
+        },
+        {
+            "Parameter": "--output-prefix",
+            "Description": "prefix to name output files in the output folder"
+        },
+        {
+            "Parameter": "--with-all-neoepitopes",
+            "Description": "output annotations for all MHC-I and MHC-II neoepitopes on all HLA alleles"
+        },
+        {
+            "Parameter": "--rank-mhci-threshold",
+            "Description": "MHC-I epitopes with a netMHCpan predicted rank greater than or equal than this threshold will be filtered out (default: 2.0)"
+        },
+        {
+            "Parameter": "--rank-mhcii-threshold",
+            "Description": "MHC-II epitopes with a netMHCIIpan predicted rank greater than or equal than this threshold will be filtered out (default: 5.0)"
+        },
+        {
+            "Parameter": "--num-cpus",
+            "Description": "number of CPUs for computation"
+        },
+        {
+            "Parameter": "--config",
+            "Description": "an optional configuration file with all the environment variables"
+        },
+        {
+            "Parameter": "--organism",
+            "Description": "the organism to which the data corresponds"
+        },
+        {
+            "Parameter": "--verbose",
+            "Description": "verbose logs"
+        }
+    ]
+}

@@ -1,0 +1,44 @@
+{
+    "Command": [
+        {
+            "Parameter": "-v, --version",
+            "Description": "Show the version and exit."
+        },
+        {
+            "Parameter": "-h, --help",
+            "Description": "Show this message and exit."
+        },
+        {
+            "Parameter": "run",
+            "Description": "Run hecatomb"
+        },
+        {
+            "Parameter": "test",
+            "Description": "Run the Hecatomb test dataset"
+        },
+        {
+            "Parameter": "config",
+            "Description": "Copy the system default config file"
+        },
+        {
+            "Parameter": "install",
+            "Description": "Install the Hecatomb databases"
+        },
+        {
+            "Parameter": "combine",
+            "Description": "Combine multiple Hecatomb runs"
+        },
+        {
+            "Parameter": "add-host",
+            "Description": "Add a new host genome to use with Hecatomb"
+        },
+        {
+            "Parameter": "list-hosts",
+            "Description": "List the available host genomes"
+        },
+        {
+            "Parameter": "citation",
+            "Description": "Print the citation(s) for this tool"
+        }
+    ]
+}

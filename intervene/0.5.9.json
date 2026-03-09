@@ -1,0 +1,24 @@
+{
+    "Command": [
+        {
+            "Parameter": "venn",
+            "Description": "Venn diagram of intersection of genomic regions or list sets (upto 6-way)."
+        },
+        {
+            "Parameter": "upset",
+            "Description": "UpSet diagram of intersection of genomic regions or list sets."
+        },
+        {
+            "Parameter": "pairwise",
+            "Description": "Pairwise intersection and heatmap of N genomic region sets in <BED/GTF/GFF> format."
+        },
+        {
+            "Parameter": "-h, --help",
+            "Description": "show this help message and exit"
+        },
+        {
+            "Parameter": "-v, --version",
+            "Description": "show program's version number and exit"
+        }
+    ]
+}

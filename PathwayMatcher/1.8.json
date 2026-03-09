@@ -1,0 +1,56 @@
+{
+    "Command": [
+        {
+            "Parameter": "-f,--fasta",
+            "Description": "Proteins where to find the peptides"
+        },
+        {
+            "Parameter": "-g,--graph",
+            "Description": "Create connection graph"
+        },
+        {
+            "Parameter": "-gg,--graphGene",
+            "Description": "Create gene connection graph"
+        },
+        {
+            "Parameter": "-gp,--graphProteoform",
+            "Description": "Create proteoform connection graph"
+        },
+        {
+            "Parameter": "-gu,--graphUniprot",
+            "Description": "Create protein connection graph"
+        },
+        {
+            "Parameter": "-h,--help",
+            "Description": "Print usage and available arguments"
+        },
+        {
+            "Parameter": "-i,--input",
+            "Description": "Input file"
+        },
+        {
+            "Parameter": "-m,--matchType",
+            "Description": "Proteoform match criteria: strict|one|superset|subset|one_no_types|superset_no_types|subset_no_types"
+        },
+        {
+            "Parameter": "-o,--output",
+            "Description": "Output path"
+        },
+        {
+            "Parameter": "-r,--range",
+            "Description": "Ptm sites margin of error"
+        },
+        {
+            "Parameter": "-t,--inputType",
+            "Description": "Input inputType: gene|ensembl|uniprot|peptide|rsid|proteoform"
+        },
+        {
+            "Parameter": "-tlp,--toplevelpathways",
+            "Description": "Show Top Level Pathway columns"
+        },
+        {
+            "Parameter": "-v,--version",
+            "Description": "Print version of PathwayMatcher"
+        }
+    ]
+}

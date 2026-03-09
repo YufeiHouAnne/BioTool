@@ -1,0 +1,8 @@
+{
+    "Command": [
+        {
+            "Parameter": "<in.fasta|in.fastq>",
+            "Description": "Input file in FASTA or FASTQ format."
+        }
+    ]
+}

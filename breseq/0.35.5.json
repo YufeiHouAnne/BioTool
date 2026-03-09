@@ -1,0 +1,288 @@
+{
+    "Command": [
+        {
+            "Parameter": "-h,--help",
+            "Description": "Produce help message showing advanced options"
+        },
+        {
+            "Parameter": "-r,--reference <arg>",
+            "Description": "File containing reference sequences in GenBank, GFF3, or FASTA format. Option may be provided multiple times for multiple files (REQUIRED)"
+        },
+        {
+            "Parameter": "-n,--name <arg>",
+            "Description": "Human-readable name of the analysis run for output (DEFAULT=<none>)"
+        },
+        {
+            "Parameter": "-j,--num-processors <arg>",
+            "Description": "Number of processors to use in multithreaded steps (DEFAULT=1)"
+        },
+        {
+            "Parameter": "-o,--output <arg>",
+            "Description": "Path to breseq output (DEFAULT=.)"
+        },
+        {
+            "Parameter": "-p,--polymorphism-prediction",
+            "Description": "The sample is not clonal. Predict polymorphic (mixed) mutations. Setting this flag changes from CONSENSUS MODE (the default) to POLYMORPHISM MODE"
+        },
+        {
+            "Parameter": "-l,--limit-fold-coverage <arg>",
+            "Description": "Analyze a subset of the input FASTQ sequencing reads with enough bases to provide this theoretical coverage of the reference sequences. A value between 60 and 120 will usually speed up the analysis with no loss in sensitivity for clonal samples. The actual coverage achieved will be somewhat less because not all reads will map (DEFAULT=OFF)"
+        },
+        {
+            "Parameter": "--aligned-sam",
+            "Description": "Input files are aligned SAM files, rather than FASTQ files. Junction prediction steps will be skipped. Be aware that breseq assumes: (1) Your SAM file is sorted such that all alignments for a given read are on consecutive lines. You can use 'samtools sort -n' if you are not sure that this is true for the output of your alignment program. (2) You EITHER have alignment scores as additional SAM fields with the form 'AS:i:n', where n is a positive integer and higher values indicate a better alignment OR it defaults to calculating an alignment score that is equal to the number of bases in the read minus the number of inserted bases, deleted bases, and soft clipped bases in the alignment to the reference. The default highly penalizes split-read matches (with CIGAR strings such as M35D303M65)."
+        },
+        {
+            "Parameter": "--read-min-length <arg>",
+            "Description": "Reads in the input FASTQ file that are shorter than this length will be ignored. (0 = OFF) (DEFAULT=18)"
+        },
+        {
+            "Parameter": "--read-max-same-base-fraction <arg>",
+            "Description": "Reads in the input FASTQ file in which this fraction or more of the bases are the same will be ignored. (0 = OFF) (DEFAULT=0.9)"
+        },
+        {
+            "Parameter": "--read-max-N-fraction <arg>",
+            "Description": "Reads in the input FASTQ file in which this fraction or more of the bases are uncalled as N will be ignored. (0 = OFF) (DEFAULT=0.5)"
+        },
+        {
+            "Parameter": "--genbank-field-for-seq-id <arg>",
+            "Description": "Which GenBank header field will be used to assign sequence IDs. Valid choices are LOCUS, ACCESSION, and VERSION. The default is to check those fields, in that order, for the first one that exists. If you override the default, you will need to use the converted reference file (data/reference.gff) for further breseq and gdtools operations on breseq output! (DEFAULT=AUTOMATIC)"
+        },
+        {
+            "Parameter": "-c,--contig-reference <arg>",
+            "Description": "File containing reference sequences in GenBank, GFF3, or FASTA format. The same coverage distribution will be fit to all of the reference sequences in this file simultaneously. This is appropriate when they are all contigs from a genome that should be present with the same copy number. Use of this option will improve performance when there are many contigs and especially when some are very short (\u22641,000 bases). (DEFAULT=0)"
+        },
+        {
+            "Parameter": "-s,--junction-only-reference <arg>",
+            "Description": "File containing reference sequences in GenBank, GFF3, or FASTA format. These references are only used for calling junctions with other reference sequences. An example of appropriate usage is including a transposon sequence not present in a reference genome. Option may be provided multiple times for multiple files. (DEFAULT=0)"
+        },
+        {
+            "Parameter": "-t,--targeted-sequencing",
+            "Description": "Reference sequences were targeted for ultra-deep sequencing (using pull-downs or amplicons). Do not fit coverage distribution."
+        },
+        {
+            "Parameter": "--user-evidence-gd <arg>",
+            "Description": "User supplied Genome Diff file of JC and/or RA evidence items. The breseq output will report the support for these sequence changes even if they do not pass the normal filters for calling mutations in this sample."
+        },
+        {
+            "Parameter": "-m,--minimum-mapping-quality <arg>",
+            "Description": "Ignore alignments with less than this mapping quality (MQ) when calling mutations. MQ scores are equal to -10log10(P), where P is the probability that the best alignment is not to the correct location in the reference genome. The range of MQ scores returned by bowtie2 is 0 to 255. (DEFAULT=0)"
+        },
+        {
+            "Parameter": "-b,--base-quality-cutoff <arg>",
+            "Description": "Ignore bases with quality scores lower than this value (DEFAULT=3)"
+        },
+        {
+            "Parameter": "--quality-score-trim",
+            "Description": "Trim the ends of reads past any base with a quality score below --base-quality-score-cutoff."
+        },
+        {
+            "Parameter": "--require-match-length <arg>",
+            "Description": "Only consider alignments that cover this many bases of a read (DEFAULT=0)"
+        },
+        {
+            "Parameter": "--require-match-fraction <arg>",
+            "Description": "Only consider alignments that cover this fraction of a read (DEFAULT=0.9)"
+        },
+        {
+            "Parameter": "--maximum-read-mismatches <arg>",
+            "Description": "Don't consider reads with this many or more bases or indels that are different from the reference sequence. Unaligned bases at the end of a read also count as mismatches. Unaligned bases at the beginning of the read do NOT count as mismatches. (DEFAULT=OFF)"
+        },
+        {
+            "Parameter": "--deletion-coverage-propagation-cutoff <arg>",
+            "Description": "Value for coverage above which deletions are cutoff. 0 = calculated from coverage distribution (DEFAULT=0)"
+        },
+        {
+            "Parameter": "--deletion-coverage-seed-cutoff <arg>",
+            "Description": "Value for coverage below which deletions are seeded (DEFAULT=0)"
+        },
+        {
+            "Parameter": "--bowtie2-scoring <arg>",
+            "Description": "All calls to bowtie2 must use the same commands for assigning scores to read alignments. Larger scores are assumed to be better by breseq. Each call to bowtie2 has this option added to its command line. (DEFAULT=\"--ma 1 --mp 3 --np 0 --rdg 2,3 --rfg 2,3 --ignore-quals\")"
+        },
+        {
+            "Parameter": "--bowtie2-stage1 <arg>",
+            "Description": "Settings for mapping criteria used for the stage 1 alignment. This step is normally meant for quickly aligning near-perfect matches. (DEFAULT=\"--local -i S,1,0.25 --score-min L,1,0.9 -k 2000\")"
+        },
+        {
+            "Parameter": "--bowtie2-stage2 <arg>",
+            "Description": "Settings for mapping criteria used for the stage 2 alignment. If set to the empty string \"\", then stage 2 alignment is skipped. This step is normally meant for exhaustively mapping reads that were unmapped by stage 1. (DEFAULT=\"--local -i S,1,0.25 --score-min L,6,0.2 -k 2000\")"
+        },
+        {
+            "Parameter": "--bowtie2-junction <arg>",
+            "Description": "Settings for mapping criteria used in aligning reads to candidate junctions. (DEFAULT=\"--local -i S,1,0.25 --score-min L,1,0.70 -k 2000\")"
+        },
+        {
+            "Parameter": "--no-junction-prediction",
+            "Description": "Do not predict new sequence junctions"
+        },
+        {
+            "Parameter": "--junction-indel-split-length <arg>",
+            "Description": "Split read alignments on indels of this many or more bases. Indel mutations of this length or longer will be predicted by JC evidence and those that are shorter will be predicted from RA evience (DEFAULT=3)"
+        },
+        {
+            "Parameter": "--junction-alignment-pair-limit <arg>",
+            "Description": "Only consider this many passed alignment pairs when creating candidate junction sequences (0 = DO NOT LIMIT) (DEFAULT=100000)"
+        },
+        {
+            "Parameter": "--junction-minimum-candidates <arg>",
+            "Description": "Test at least this many of the top-scoring junction candidates, regardless of their length (DEFAULT=100)"
+        },
+        {
+            "Parameter": "--junction-maximum-candidates <arg>",
+            "Description": "Test no more than this many of the top-scoring junction candidates (0 = DO NOT LIMIT) (DEFAULT=5000)"
+        },
+        {
+            "Parameter": "--junction-candidate-length-factor <arg>",
+            "Description": "Accept top-scoring junction candidates to test until their cumulative length is this factor times the total reference sequence length (0 = DO NOT LIMIT) (DEFAULT=0.1)"
+        },
+        {
+            "Parameter": "--junction-minimum-candidate-pos-hash-score <arg>",
+            "Description": "Minimum number of distinct spanning read start positions required to create a junction candidate for further testing (DEFAULT=2)"
+        },
+        {
+            "Parameter": "--junction-score-cutoff <arg>",
+            "Description": "Maximum negative log10 probability of uneven coverage across a junction breakpoint to accept (0 = OFF) (DEFAULT=3.0)"
+        },
+        {
+            "Parameter": "--junction-minimum-pos-hash-score <arg>",
+            "Description": "Minimum number of distinct spanning read start positions required to accept a junction (DEFAULT = consensus mode, 3; polymorphism mode, 3)"
+        },
+        {
+            "Parameter": "--junction-minimum-side-match <arg>",
+            "Description": "Minimum number of bases a read must extend past any overlap or read-only sequence at the breakpoint of a junction on each side to count as support for the junction (DEFAULT = consensus mode, 1; polymorphism mode, 6)"
+        },
+        {
+            "Parameter": "--junction-minimum-pr-no-read-start-per-position <arg>",
+            "Description": "Minimum probablilty assigned that no mapped read will start at a given position and strand for junction prediction (DEFAULT=0.1)"
+        },
+        {
+            "Parameter": "--junction-allow-suboptimal-matches",
+            "Description": "Assign a read to the junction candidate with the most overall support as long as its match to this junction is better than to any location in the reference sequence, even if it matches a different junction candidate better. This behavior was the default before v0.35.0. It will align more reads to junctions but risks misassigning some reads to the wrong junction candidates. It is only recommended that you use this option in CONSENSUS mode"
+        },
+        {
+            "Parameter": "--consensus-score-cutoff <arg>",
+            "Description": "Log10 E-value cutoff for consensus base substitutions and small indels (DEFAULT = 10)"
+        },
+        {
+            "Parameter": "--consensus-frequency-cutoff <arg>",
+            "Description": "Only predict consensus mutations when the variant allele frequency is above this value. (DEFAULT = consensus mode, 0.8; polymorphism mode, 0.8)"
+        },
+        {
+            "Parameter": "--consensus-minimum-variant-coverage <arg>",
+            "Description": "Only predict consensus mutations when at least this many reads support the mutation. (DEFAULT = consensus mode, 0; polymorphism mode, 0)"
+        },
+        {
+            "Parameter": "--consensus-minimum-total-coverage <arg>",
+            "Description": "Only predict consensus mutations when at least this many reads total are aligned to a genome position. (DEFAULT = consensus mode, 0; polymorphism mode, 0)"
+        },
+        {
+            "Parameter": "--consensus-minimum-variant-coverage-each-strand <arg>",
+            "Description": "Only predict consensus mutations when at least this many reads on each strand support the mutation. (DEFAULT = consensus mode, 0; polymorphism mode, 0)"
+        },
+        {
+            "Parameter": "--consensus-minimum-total-coverage-each-strand <arg>",
+            "Description": "Only predict consensus mutations when at least this many reads on each strand are aligned to a genome position. (DEFAULT = consensus mode, 0; polymorphism mode, 0)"
+        },
+        {
+            "Parameter": "--consensus-reject-indel-homopolymer-length <arg>",
+            "Description": "Reject insertion/deletion polymorphisms which could result from expansion/contraction of homopolymer repeats with this length or greater in the reference genome (0 = OFF) (DEFAULT = consensus mode, OFF; polymorphism mode, OFF)"
+        },
+        {
+            "Parameter": "--consensus-reject-surrounding-homopolymer-length <arg>",
+            "Description": "Reject polymorphic base substitutions that create a homopolymer with this many or more of one base in a row. The homopolymer must begin and end after the changed base. For example, TATTT->TTTTT would be rejected with a setting of 5, but ATTTT->TTTTT would not. (0 = OFF) (DEFAULT = consensus mode, OFF; polymorphism mode, OFF)"
+        },
+        {
+            "Parameter": "--polymorphism-score-cutoff <arg>",
+            "Description": "Log10 E-value cutoff for test of polymorphism vs no polymorphism (DEFAULT = consensus mode, 10; polymorphism mode, 2)"
+        },
+        {
+            "Parameter": "--polymorphism-frequency-cutoff <arg>",
+            "Description": "Only predict polymorphisms when the minor variant allele frequency is greater than this value. For example, a setting of 0.05 will reject all polymorphisms with a non-reference frequency of <0.05, and any variants with a non-reference frequency of \u2265 0.95 (which is 1 - 0.05) will be rejected as polymorphisms and instead predicted to be consensus mutations (DEFAULT = consensus mode, 0.2; polymorphism mode, 0.05)"
+        },
+        {
+            "Parameter": "--polymorphism-minimum-variant-coverage <arg>",
+            "Description": "Only predict polymorphisms when at least this many reads support each alternative allele. (DEFAULT = consensus mode, 0; polymorphism mode, 0)"
+        },
+        {
+            "Parameter": "--polymorphism-minimum-total-coverage <arg>",
+            "Description": "Only predict polymorphisms when at least this many reads total are aligned to a genome position. (DEFAULT = consensus mode, 0; polymorphism mode, 0)"
+        },
+        {
+            "Parameter": "--polymorphism-minimum-variant-coverage-each-strand <arg>",
+            "Description": "Only predict polymorphisms when at least this many reads on each strand support each alternative allele. (DEFAULT = consensus mode, 0; polymorphism mode, 2)"
+        },
+        {
+            "Parameter": "--polymorphism-minimum-total-coverage-each-strand <arg>",
+            "Description": "Only predict polymorphisms when at least this many reads on each strand are aligned to a genome position. (DEFAULT = consensus mode, 0; polymorphism mode, 0)"
+        },
+        {
+            "Parameter": "--polymorphism-bias-cutoff <arg>",
+            "Description": "P-value criterion for Fisher's exact test for strand bias AND K-S test for quality score bias. (0 = OFF) (DEFAULT = consensus mode, OFF; polymorphism mode, OFF)"
+        },
+        {
+            "Parameter": "--polymorphism-no-indels",
+            "Description": "Do not predict insertion/deletion polymorphisms from read alignment evidence"
+        },
+        {
+            "Parameter": "--polymorphism-reject-indel-homopolymer-length <arg>",
+            "Description": "Reject insertion/deletion polymorphisms which could result from expansion/contraction of homopolymer repeats with this length or greater in the reference genome (0 = OFF) (DEFAULT = consensus mode, OFF; polymorphism mode, 3)"
+        },
+        {
+            "Parameter": "--polymorphism-reject-surrounding-homopolymer-length <arg>",
+            "Description": "Reject polymorphic base substitutions that create a homopolymer with this many or more of one base in a row. The homopolymer must begin and end after the changed base. For example, TATTT->TTTTT would be rejected with a setting of 5, but ATTTT->TTTTT would not. (0 = OFF) (DEFAULT = consensus mode, OFF; polymorphism mode, 5)"
+        },
+        {
+            "Parameter": "--max-displayed-reads <arg>",
+            "Description": "Maximum number of reads to display in the HTML output for an evidence item (DEFAULT=100)"
+        },
+        {
+            "Parameter": "--brief-html-output",
+            "Description": "Don't create detailed output files for evidence (no read alignments or coverage plots)"
+        },
+        {
+            "Parameter": "-g,--header-genome-diff <arg>",
+            "Description": "Include header information from this GenomeDiff file in output.gd"
+        },
+        {
+            "Parameter": "--no-javascript",
+            "Description": "Don't include javascript in the HTML output"
+        },
+        {
+            "Parameter": "--skip-RA-MC-prediction",
+            "Description": "Skip generating read alignment and missing coverage evidence."
+        },
+        {
+            "Parameter": "--skip-JC-prediction",
+            "Description": "Skip generating new junction evidence."
+        },
+        {
+            "Parameter": "--skip-MC-prediction",
+            "Description": "Skip generating missing coverage evidence."
+        },
+        {
+            "Parameter": "-k,--keep-intermediates",
+            "Description": "Do not delete intermediate files."
+        },
+        {
+            "Parameter": "--per-position-file",
+            "Description": "Create additional file of per-position aligned bases"
+        },
+        {
+            "Parameter": "--junction-debug",
+            "Description": "Output additional junction debugging files"
+        },
+        {
+            "Parameter": "--cnv",
+            "Description": "Do experimental copy number variation prediction"
+        },
+        {
+            "Parameter": "--cnv-tile-size <arg>",
+            "Description": "Tile size for copy number variation prediction (DEFAULT=500)"
+        },
+        {
+            "Parameter": "--cnv-ignore-redundant",
+            "Description": "Only consider non-redundant coverage when using cnv"
+        }
+    ]
+}

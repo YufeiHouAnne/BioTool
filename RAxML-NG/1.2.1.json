@@ -1,0 +1,232 @@
+{
+    "Command": [
+        {
+            "Parameter": "--help",
+            "Description": "display help information"
+        },
+        {
+            "Parameter": "--version",
+            "Description": "display version information"
+        },
+        {
+            "Parameter": "--evaluate",
+            "Description": "evaluate the likelihood of a tree (with model+brlen optimization)"
+        },
+        {
+            "Parameter": "--search",
+            "Description": "ML tree search (default: 10 parsimony + 10 random starting trees)"
+        },
+        {
+            "Parameter": "--bootstrap",
+            "Description": "bootstrapping (default: use bootstopping to auto-detect #replicates)"
+        },
+        {
+            "Parameter": "--all",
+            "Description": "all-in-one (ML search + bootstrapping)"
+        },
+        {
+            "Parameter": "--support",
+            "Description": "compute bipartition support for a given reference tree (e.g., best ML tree) and a set of replicate trees (e.g., from a bootstrap analysis)"
+        },
+        {
+            "Parameter": "--bsconverge",
+            "Description": "test for bootstrapping convergence using autoMRE criterion"
+        },
+        {
+            "Parameter": "--bsmsa",
+            "Description": "generate bootstrap replicate MSAs"
+        },
+        {
+            "Parameter": "--terrace",
+            "Description": "check whether a tree lies on a phylogenetic terrace"
+        },
+        {
+            "Parameter": "--check",
+            "Description": "check alignment correctness and remove empty columns/rows"
+        },
+        {
+            "Parameter": "--parse",
+            "Description": "parse alignment, compress patterns and create binary MSA file"
+        },
+        {
+            "Parameter": "--start",
+            "Description": "generate parsimony/random starting trees and exit"
+        },
+        {
+            "Parameter": "--rfdist",
+            "Description": "compute pair-wise Robinson-Foulds (RF) distances between trees"
+        },
+        {
+            "Parameter": "--consense",
+            "Description": "build strict, majority-rule (MR) or extended MR (MRE) consensus tree (default: MR) eg: --consense MR75 --tree bsrep.nw"
+        },
+        {
+            "Parameter": "--ancestral",
+            "Description": "ancestral state reconstruction at all inner nodes"
+        },
+        {
+            "Parameter": "--sitelh",
+            "Description": "print per-site log-likelihood values"
+        },
+        {
+            "Parameter": "--search1",
+            "Description": "Alias for: --search --tree rand{1}"
+        },
+        {
+            "Parameter": "--loglh",
+            "Description": "Alias for: --evaluate --opt-model off --opt-branches off --nofiles --log result"
+        },
+        {
+            "Parameter": "--rf",
+            "Description": "Alias for: --rfdist --nofiles --log result"
+        },
+        {
+            "Parameter": "--tree",
+            "Description": "starting tree: rand(om), pars(imony) or user-specified (newick file) N = number of trees (default: rand{10},pars{10})"
+        },
+        {
+            "Parameter": "--msa",
+            "Description": "alignment file"
+        },
+        {
+            "Parameter": "--msa-format",
+            "Description": "alignment file format: FASTA, PHYLIP, CATG or AUTO-detect (default)"
+        },
+        {
+            "Parameter": "--data-type",
+            "Description": "data type: DNA, AA, BIN(ary) or AUTO-detect (default)"
+        },
+        {
+            "Parameter": "--tree-constraint",
+            "Description": "constraint tree"
+        },
+        {
+            "Parameter": "--prefix",
+            "Description": "prefix for output files (default: MSA file name)"
+        },
+        {
+            "Parameter": "--log",
+            "Description": "log verbosity: ERROR,WARNING,RESULT,INFO,PROGRESS,DEBUG (default: PROGRESS)"
+        },
+        {
+            "Parameter": "--redo",
+            "Description": "overwrite existing result files and ignore checkpoints (default: OFF)"
+        },
+        {
+            "Parameter": "--nofiles",
+            "Description": "do not create any output files, print results to the terminal only"
+        },
+        {
+            "Parameter": "--precision",
+            "Description": "number of decimal places to print (default: 6)"
+        },
+        {
+            "Parameter": "--outgroup",
+            "Description": "comma-separated list of outgroup taxon names (it's just a drawing option!)"
+        },
+        {
+            "Parameter": "--site-weights",
+            "Description": "file with MSA column weights (positive integers only!)"
+        },
+        {
+            "Parameter": "--seed",
+            "Description": "seed for pseudo-random number generator (default: current time)"
+        },
+        {
+            "Parameter": "--pat-comp",
+            "Description": "alignment pattern compression (default: ON)"
+        },
+        {
+            "Parameter": "--tip-inner",
+            "Description": "tip-inner case optimization (default: OFF)"
+        },
+        {
+            "Parameter": "--site-repeats",
+            "Description": "use site repeats optimization, 10%-60% faster than tip-inner (default: ON)"
+        },
+        {
+            "Parameter": "--threads",
+            "Description": "number of parallel threads to use (default: 80)"
+        },
+        {
+            "Parameter": "--workers",
+            "Description": "number of tree searches to run in parallel (default: 1)"
+        },
+        {
+            "Parameter": "--simd",
+            "Description": "vector instruction set to use (default: auto-detect)."
+        },
+        {
+            "Parameter": "--rate-scalers",
+            "Description": "use individual CLV scalers for each rate category (default: ON for >2000 taxa)"
+        },
+        {
+            "Parameter": "--force",
+            "Description": "disable safety checks (please think twice!)"
+        },
+        {
+            "Parameter": "--model",
+            "Description": "model specification OR partition file"
+        },
+        {
+            "Parameter": "--brlen",
+            "Description": "branch length linkage between partitions (default: scaled)"
+        },
+        {
+            "Parameter": "--blmin",
+            "Description": "minimum branch length (default: 1e-6)"
+        },
+        {
+            "Parameter": "--blmax",
+            "Description": "maximum branch length (default: 100)"
+        },
+        {
+            "Parameter": "--blopt",
+            "Description": "branch length optimization method (default: nr_fast)"
+        },
+        {
+            "Parameter": "--opt-model",
+            "Description": "ML optimization of all model parameters (default: ON)"
+        },
+        {
+            "Parameter": "--opt-branches",
+            "Description": "ML optimization of all branch lengths (default: ON)"
+        },
+        {
+            "Parameter": "--prob-msa",
+            "Description": "use probabilistic alignment (works with CATG and VCF)"
+        },
+        {
+            "Parameter": "--lh-epsilon",
+            "Description": "log-likelihood epsilon for optimization/tree search (default: 0.1)"
+        },
+        {
+            "Parameter": "--spr-radius",
+            "Description": "SPR re-insertion radius for fast iterations (default: AUTO)"
+        },
+        {
+            "Parameter": "--spr-cutoff",
+            "Description": "relative LH cutoff for descending into subtrees (default: 1.0)"
+        },
+        {
+            "Parameter": "--lh-epsilon-triplet",
+            "Description": "log-likelihood epsilon for branch length triplet optimization (default: 1000)"
+        },
+        {
+            "Parameter": "--bs-trees",
+            "Description": "number of bootstraps replicates"
+        },
+        {
+            "Parameter": "--bs-cutoff",
+            "Description": "cutoff threshold for the MRE-based bootstopping criteria (default: 0.03)"
+        },
+        {
+            "Parameter": "--bs-metric",
+            "Description": "branch support metric: fbp = Felsenstein bootstrap (default), tbe = transfer distance"
+        },
+        {
+            "Parameter": "--bs-write-msa",
+            "Description": "write all bootstrap alignments (default: OFF)"
+        }
+    ]
+}

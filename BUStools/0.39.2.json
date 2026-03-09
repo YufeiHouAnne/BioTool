@@ -1,0 +1,24 @@
+{
+    "Command": [
+        {
+            "Parameter": "sort",
+            "Description": "Sort bus file by barcodes and UMI"
+        },
+        {
+            "Parameter": "text",
+            "Description": "Output as tab separated text file"
+        },
+        {
+            "Parameter": "correct",
+            "Description": "Error correct bus files"
+        },
+        {
+            "Parameter": "count",
+            "Description": "Generate count matrices from bus file"
+        },
+        {
+            "Parameter": "capture",
+            "Description": "Capture reads mapping to a transcript capture list"
+        }
+    ]
+}

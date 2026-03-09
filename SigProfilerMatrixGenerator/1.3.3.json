@@ -1,0 +1,20 @@
+{
+    "Command": [
+        {
+            "Parameter": "install",
+            "Description": "Install reference genome files (required to generate matrices)."
+        },
+        {
+            "Parameter": "matrix_generator",
+            "Description": "Create mutational matrices for SBSs, DBSs, and INDELs."
+        },
+        {
+            "Parameter": "sv_matrix_generator",
+            "Description": "Create mutational matrices for SVs."
+        },
+        {
+            "Parameter": "cnv_matrix_generator",
+            "Description": "Create mutational matrices for CNVs."
+        }
+    ]
+}

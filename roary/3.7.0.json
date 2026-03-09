@@ -1,0 +1,96 @@
+{
+    "Command": [
+        {
+            "Parameter": "-p",
+            "Description": "number of threads [1]"
+        },
+        {
+            "Parameter": "-o",
+            "Description": "clusters output filename [clustered_proteins]"
+        },
+        {
+            "Parameter": "-f",
+            "Description": "output directory [.]"
+        },
+        {
+            "Parameter": "-e",
+            "Description": "create a multiFASTA alignment of core genes using PRANK"
+        },
+        {
+            "Parameter": "-n",
+            "Description": "fast core gene alignment with MAFFT, use with -e"
+        },
+        {
+            "Parameter": "-i",
+            "Description": "minimum percentage identity for blastp [95]"
+        },
+        {
+            "Parameter": "-cd",
+            "Description": "percentage of isolates a gene must be in to be core [99]"
+        },
+        {
+            "Parameter": "-qc",
+            "Description": "generate QC report with Kraken"
+        },
+        {
+            "Parameter": "-k",
+            "Description": "path to Kraken database for QC, use with -qc"
+        },
+        {
+            "Parameter": "-a",
+            "Description": "check dependancies and print versions"
+        },
+        {
+            "Parameter": "-b",
+            "Description": "blastp executable [blastp]"
+        },
+        {
+            "Parameter": "-c",
+            "Description": "mcl executable [mcl]"
+        },
+        {
+            "Parameter": "-d",
+            "Description": "mcxdeblast executable [mcxdeblast]"
+        },
+        {
+            "Parameter": "-g",
+            "Description": "maximum number of clusters [50000]"
+        },
+        {
+            "Parameter": "-m",
+            "Description": "makeblastdb executable [makeblastdb]"
+        },
+        {
+            "Parameter": "-r",
+            "Description": "create R plots, requires R and ggplot2"
+        },
+        {
+            "Parameter": "-s",
+            "Description": "dont split paralogs"
+        },
+        {
+            "Parameter": "-t",
+            "Description": "translation table [11]"
+        },
+        {
+            "Parameter": "-z",
+            "Description": "dont delete intermediate files"
+        },
+        {
+            "Parameter": "-v",
+            "Description": "verbose output to STDOUT"
+        },
+        {
+            "Parameter": "-w",
+            "Description": "print version and exit"
+        },
+        {
+            "Parameter": "-y",
+            "Description": "add gene inference information to spreadsheet, doesnt work with -e"
+        },
+        {
+            "Parameter": "-h",
+            "Description": "this help message"
+        }
+    ]
+}

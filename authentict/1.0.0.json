@@ -1,0 +1,20 @@
+{
+    "Command": [
+        {
+            "Parameter": "deam2cont",
+            "Description": "Use deamination patterns to estimate contamination rate"
+        },
+        {
+            "Parameter": "deamination",
+            "Description": "Print deamination patterns"
+        },
+        {
+            "Parameter": "simulation",
+            "Description": "Simulate ancient DNA sequences"
+        },
+        {
+            "Parameter": "-h, --help",
+            "Description": "show this help message and exit"
+        }
+    ]
+}

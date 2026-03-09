@@ -1,0 +1,72 @@
+{
+    "Command": [
+        {
+            "Parameter": "exprs_obj",
+            "Description": "Either a matrix representing gene expression counts or a \u2018SummarizedExperiment\u2019. See details."
+        },
+        {
+            "Parameter": "marker_gene_info",
+            "Description": "Information relating marker genes to cell types. See details."
+        },
+        {
+            "Parameter": "s",
+            "Description": "Numeric vector of cell size factors"
+        },
+        {
+            "Parameter": "min_delta",
+            "Description": "The minimum log fold change a marker gene must be over-expressed by in its cell type"
+        },
+        {
+            "Parameter": "X",
+            "Description": "Numeric matrix of external covariates. See details."
+        },
+        {
+            "Parameter": "B",
+            "Description": "Number of bases to use for RBF dispersion function"
+        },
+        {
+            "Parameter": "shrinkage",
+            "Description": "Logical - should the delta parameters have hierarchical shrinkage?"
+        },
+        {
+            "Parameter": "n_batches",
+            "Description": "Number of data subsample batches to use in inference"
+        },
+        {
+            "Parameter": "dirichlet_concentration",
+            "Description": "Dirichlet concentration parameter for cell type abundances"
+        },
+        {
+            "Parameter": "rel_tol_adam",
+            "Description": "The change in Q function value (in pct) below which each optimization round is considered converged"
+        },
+        {
+            "Parameter": "rel_tol_em",
+            "Description": "The change in log marginal likelihood value (in pct) below which the EM algorithm is considered converged"
+        },
+        {
+            "Parameter": "max_iter_adam",
+            "Description": "Maximum number of ADAM iterations to perform in each M-step"
+        },
+        {
+            "Parameter": "max_iter_em",
+            "Description": "Maximum number of EM iterations to perform"
+        },
+        {
+            "Parameter": "learning_rate",
+            "Description": "Learning rate of ADAM optimization"
+        },
+        {
+            "Parameter": "verbose",
+            "Description": "Logical - should running info be printed?"
+        },
+        {
+            "Parameter": "sce_assay",
+            "Description": "The \u2018assay\u2019 from the input \u2018SingleCellExperiment\u2019 to use: this assay should always represent raw counts."
+        },
+        {
+            "Parameter": "num_runs",
+            "Description": "Number of EM runs to perform"
+        }
+    ]
+}

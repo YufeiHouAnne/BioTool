@@ -1,0 +1,252 @@
+{
+    "Command": [
+        {
+            "Parameter": "-h",
+            "Description": "show this help message and exit"
+        },
+        {
+            "Parameter": "--help",
+            "Description": "show this help message and exit"
+        },
+        {
+            "Parameter": "-bam",
+            "Description": "Bam file, should be phased if 'indel' mode is selected (default: None)"
+        },
+        {
+            "Parameter": "--bam",
+            "Description": "Bam file, should be phased if 'indel' mode is selected (default: None)"
+        },
+        {
+            "Parameter": "-ref",
+            "Description": "Reference genome file with .fai index (default: None)"
+        },
+        {
+            "Parameter": "--ref",
+            "Description": "Reference genome file with .fai index (default: None)"
+        },
+        {
+            "Parameter": "-chrom",
+            "Description": "Chromosome (default: None)"
+        },
+        {
+            "Parameter": "--chrom",
+            "Description": "Chromosome (default: None)"
+        },
+        {
+            "Parameter": "-p",
+            "Description": "Apply recommended preset values for SNP and Indel calling parameters, options are 'ont', 'ul_ont', 'ul_ont_extreme', 'ccs' and 'clr'. 'ont' works well for any type of ONT sequencing datasets. However, use 'ul_ont' if you have several ultra-long ONT reads up to 100kbp long, and 'ul_ont_extreme' if you have several ultra-long ONT reads up to 300kbp long. For PacBio CCS (HiFi) and CLR reads, use 'ccs'and 'clr' respectively. Presets are described in detail here: gi thub.com/WGLab/NanoCaller/blob/master/docs/Usage.md#pr eset-options. (default: None)"
+        },
+        {
+            "Parameter": "--preset",
+            "Description": "Apply recommended preset values for SNP and Indel calling parameters, options are 'ont', 'ul_ont', 'ul_ont_extreme', 'ccs' and 'clr'. 'ont' works well for any type of ONT sequencing datasets. However, use 'ul_ont' if you have several ultra-long ONT reads up to 100kbp long, and 'ul_ont_extreme' if you have several ultra-long ONT reads up to 300kbp long. For PacBio CCS (HiFi) and CLR reads, use 'ccs'and 'clr' respectively. Presets are described in detail here: gi thub.com/WGLab/NanoCaller/blob/master/docs/Usage.md#pr eset-options. (default: None)"
+        },
+        {
+            "Parameter": "-mode",
+            "Description": "NanoCaller mode to run, options are 'snps', 'snps_unphased', 'indels' and 'both'. 'snps_unphased' mode quits NanoCaller without using WhatsHap for phasing. (default: both)"
+        },
+        {
+            "Parameter": "--mode",
+            "Description": "NanoCaller mode to run, options are 'snps', 'snps_unphased', 'indels' and 'both'. 'snps_unphased' mode quits NanoCaller without using WhatsHap for phasing. (default: both)"
+        },
+        {
+            "Parameter": "-seq",
+            "Description": "Sequencing type, options are 'ont', 'ul_ont', 'ul_ont_extreme', and 'pacbio'. 'ont' works well for any type of ONT sequencing datasets. However, use 'ul_ont' if you have several ultra-long ONT reads up to 100kbp long, and 'ul_ont_extreme' if you have several ultra-long ONT reads up to 300kbp long. For PacBio CCS (HiFi) and CLR reads, use 'pacbio'. (default: ont)"
+        },
+        {
+            "Parameter": "--sequencing",
+            "Description": "Sequencing type, options are 'ont', 'ul_ont', 'ul_ont_extreme', and 'pacbio'. 'ont' works well for any type of ONT sequencing datasets. However, use 'ul_ont' if you have several ultra-long ONT reads up to 100kbp long, and 'ul_ont_extreme' if you have several ultra-long ONT reads up to 300kbp long. For PacBio CCS (HiFi) and CLR reads, use 'pacbio'. (default: ont)"
+        },
+        {
+            "Parameter": "-cpu",
+            "Description": "Number of CPUs to use (default: 1)"
+        },
+        {
+            "Parameter": "--cpu",
+            "Description": "Number of CPUs to use (default: 1)"
+        },
+        {
+            "Parameter": "-mincov",
+            "Description": "Minimum coverage to call a variant (default: 8)"
+        },
+        {
+            "Parameter": "--mincov",
+            "Description": "Minimum coverage to call a variant (default: 8)"
+        },
+        {
+            "Parameter": "-maxcov",
+            "Description": "Maximum coverage of reads to use. If sequencing depth at a candidate site exceeds maxcov then reads are downsampled. (default: 160)"
+        },
+        {
+            "Parameter": "--maxcov",
+            "Description": "Maximum coverage of reads to use. If sequencing depth at a candidate site exceeds maxcov then reads are downsampled. (default: 160)"
+        },
+        {
+            "Parameter": "-include_bed",
+            "Description": "Only call variants inside the intervals specified in the bgzipped and tabix indexed BED file. If any other flags are used to specify a region, intersect the region with intervals in the BED file, e.g. if -chom chr1 -start 10000000 -end 20000000 flags are set, call variants inside the intervals specified by the BED file that overlap with chr1:10000000-20000000. Same goes for the case when whole genome variant calling flag is set. (default: None)"
+        },
+        {
+            "Parameter": "--include_bed",
+            "Description": "Only call variants inside the intervals specified in the bgzipped and tabix indexed BED file. If any other flags are used to specify a region, intersect the region with intervals in the BED file, e.g. if -chom chr1 -start 10000000 -end 20000000 flags are set, call variants inside the intervals specified by the BED file that overlap with chr1:10000000-20000000. Same goes for the case when whole genome variant calling flag is set. (default: None)"
+        },
+        {
+            "Parameter": "-exclude_bed",
+            "Description": "Path to bgzipped and tabix indexed BED file containing intervals to ignore for variant calling. BED files of centromere and telomere regions for the following genomes are included in NanoCaller: hg38, hg19, mm10 and mm39. To use these BED files use one of the following options: ['hg38', 'hg19', 'mm10', 'mm39']. (default: None)"
+        },
+        {
+            "Parameter": "--exclude_bed",
+            "Description": "Path to bgzipped and tabix indexed BED file containing intervals to ignore for variant calling. BED files of centromere and telomere regions for the following genomes are included in NanoCaller: hg38, hg19, mm10 and mm39. To use these BED files use one of the following options: ['hg38', 'hg19', 'mm10', 'mm39']. (default: None)"
+        },
+        {
+            "Parameter": "-start",
+            "Description": "start, default is 1 (default: None)"
+        },
+        {
+            "Parameter": "--start",
+            "Description": "start, default is 1 (default: None)"
+        },
+        {
+            "Parameter": "-end",
+            "Description": "end, default is the end of contig (default: None)"
+        },
+        {
+            "Parameter": "--end",
+            "Description": "end, default is the end of contig (default: None)"
+        },
+        {
+            "Parameter": "-snp_model",
+            "Description": "NanoCaller SNP model to be used (default: ONT-HG002)"
+        },
+        {
+            "Parameter": "--snp_model",
+            "Description": "NanoCaller SNP model to be used (default: ONT-HG002)"
+        },
+        {
+            "Parameter": "-min_allele_freq",
+            "Description": "minimum alternative allele frequency (default: 0.15)"
+        },
+        {
+            "Parameter": "--min_allele_freq",
+            "Description": "minimum alternative allele frequency (default: 0.15)"
+        },
+        {
+            "Parameter": "-min_nbr_sites",
+            "Description": "minimum number of nbr sites (default: 1)"
+        },
+        {
+            "Parameter": "--min_nbr_sites",
+            "Description": "minimum number of nbr sites (default: 1)"
+        },
+        {
+            "Parameter": "-nbr_t",
+            "Description": "SNP neighboring site thresholds with lower and upper bounds seperated by comma, for Nanopore reads '0.4,0.6' is recommended, for PacBio CCS anc CLR reads '0.3,0.7' and '0.3,0.6' are recommended respectively (default: 0.4,0.6)"
+        },
+        {
+            "Parameter": "--neighbor_threshold",
+            "Description": "SNP neighboring site thresholds with lower and upper bounds seperated by comma, for Nanopore reads '0.4,0.6' is recommended, for PacBio CCS anc CLR reads '0.3,0.7' and '0.3,0.6' are recommended respectively (default: 0.4,0.6)"
+        },
+        {
+            "Parameter": "-sup",
+            "Description": "Use supplementary reads (default: False)"
+        },
+        {
+            "Parameter": "--supplementary",
+            "Description": "Use supplementary reads (default: False)"
+        },
+        {
+            "Parameter": "-indel_model",
+            "Description": "NanoCaller indel model to be used (default: ONT-HG002)"
+        },
+        {
+            "Parameter": "--indel_model",
+            "Description": "NanoCaller indel model to be used (default: ONT-HG002)"
+        },
+        {
+            "Parameter": "-ins_t",
+            "Description": "Insertion Threshold (default: 0.4)"
+        },
+        {
+            "Parameter": "--ins_threshold",
+            "Description": "Insertion Threshold (default: 0.4)"
+        },
+        {
+            "Parameter": "-del_t",
+            "Description": "Deletion Threshold (default: 0.6)"
+        },
+        {
+            "Parameter": "--del_threshold",
+            "Description": "Deletion Threshold (default: 0.6)"
+        },
+        {
+            "Parameter": "-win_size",
+            "Description": "Size of the sliding window in which the number of indels is counted to determine indel candidate site. Only indels longer than 2bp are counted in this window. Larger window size can increase recall, but use a maximum of 50 only (default: 40)"
+        },
+        {
+            "Parameter": "--win_size",
+            "Description": "Size of the sliding window in which the number of indels is counted to determine indel candidate site. Only indels longer than 2bp are counted in this window. Larger window size can increase recall, but use a maximum of 50 only (default: 40)"
+        },
+        {
+            "Parameter": "-small_win_size",
+            "Description": "Size of the sliding window in which indel frequency is determined for small indels (default: 4)"
+        },
+        {
+            "Parameter": "--small_win_size",
+            "Description": "Size of the sliding window in which indel frequency is determined for small indels (default: 4)"
+        },
+        {
+            "Parameter": "-impute_indel_phase",
+            "Description": "Infer read phase by rudimentary allele clustering if the no or insufficient phasing information is available, can be useful for datasets without SNPs or regions with poor phasing quality (default: False)"
+        },
+        {
+            "Parameter": "--impute_indel_phase",
+            "Description": "Infer read phase by rudimentary allele clustering if the no or insufficient phasing information is available, can be useful for datasets without SNPs or regions with poor phasing quality (default: False)"
+        },
+        {
+            "Parameter": "-keep_bam",
+            "Description": "Keep phased bam files. (default: False)"
+        },
+        {
+            "Parameter": "--keep_bam",
+            "Description": "Keep phased bam files. (default: False)"
+        },
+        {
+            "Parameter": "-o",
+            "Description": "VCF output path, default is current working directory (default: None)"
+        },
+        {
+            "Parameter": "--output",
+            "Description": "VCF output path, default is current working directory (default: None)"
+        },
+        {
+            "Parameter": "-prefix",
+            "Description": "VCF file prefix (default: variant_calls)"
+        },
+        {
+            "Parameter": "--prefix",
+            "Description": "VCF file prefix (default: variant_calls)"
+        },
+        {
+            "Parameter": "-sample",
+            "Description": "VCF file sample name (default: SAMPLE)"
+        },
+        {
+            "Parameter": "--sample",
+            "Description": "VCF file sample name (default: SAMPLE)"
+        },
+        {
+            "Parameter": "-phase_bam",
+            "Description": "Phase bam files if snps mode is selected. This will phase bam file without indel calling. (default: False)"
+        },
+        {
+            "Parameter": "--phase_bam",
+            "Description": "Phase bam files if snps mode is selected. This will phase bam file without indel calling. (default: False)"
+        },
+        {
+            "Parameter": "-enable_whatshap",
+            "Description": "Allow WhatsHap to change SNP genotypes when phasing using --distrust-genotypes and --include-homozygous flags (this is not the same as regenotyping), considerably increasing the time needed for phasing. It has a negligible effect on SNP calling accuracy for Nanopore reads, but may make a small improvement for PacBio reads. By default WhatsHap will only phase SNP calls produced by NanoCaller, but not change their genotypes. (default: False)"
+        },
+        {
+            "Parameter": "--enable_whatshap",
+            "Description": "Allow WhatsHap to change SNP genotypes when phasing using --distrust-genotypes and --include-homozygous flags (this is not the same as regenotyping), considerably increasing the time needed for phasing. It has a negligible effect on SNP calling accuracy for Nanopore reads, but may make a small improvement for PacBio reads. By default WhatsHap will only phase SNP calls produced by NanoCaller, but not change their genotypes. (default: False)"
+        }
+    ]
+}

@@ -1,0 +1,92 @@
+{
+    "Command": [
+        {
+            "Parameter": "--out-vcf",
+            "Description": "output file to generate containing a description of mutation counts by position"
+        },
+        {
+            "Parameter": "--out-mutations",
+            "Description": "output file to generate listing the mutations of the queries compared to the reference genome"
+        },
+        {
+            "Parameter": "--out-sam",
+            "Description": "the output file in SAM format"
+        },
+        {
+            "Parameter": "--out-refs-map-count",
+            "Description": "the output file to summarize the number of reads mapped to each combination of references"
+        },
+        {
+            "Parameter": "--reference",
+            "Description": "the reference to use. Should be in .fasta/.fa/.fna or .fastq/.fq format or a .gz of one of those formats."
+        },
+        {
+            "Parameter": "--in-sam",
+            "Description": "alias for --in-unordered-sam <file.sam>"
+        },
+        {
+            "Parameter": "--in-ordered-sam",
+            "Description": "the input alignments. If there are Illumina-style paired-end reads, alignments for each mate should be adjacent in the sam file"
+        },
+        {
+            "Parameter": "--in-unordered-sam",
+            "Description": "same as --in-ordered-sam but doesn't require alignments for matest to be listed in adjacent lines in the file"
+        },
+        {
+            "Parameter": "--vcf-exclude-non-mutations",
+            "Description": "if set, the output vcf file will exclude positions where no mutations were detected"
+        },
+        {
+            "Parameter": "--vcf-omit-support-reads",
+            "Description": "By default, the vcf file has a column showing one or more supporting reads for each variant. If set, the output vcf file will hide the supporting reads for each variant."
+        },
+        {
+            "Parameter": "--distinguish-query-ends",
+            "Description": "(default 0.1) In the output vcf file, we separately display which queries aligned at each position with <fraction> of the end of the query and which didn't. (When detecting indels, only consider the middle <fraction> of each query)"
+        },
+        {
+            "Parameter": "--snp-threshold",
+            "Description": "The minimum total depth and minimum supporting depth fraction required at a position to report the support for the mutation (for VCF) or to report it as a point mutation (for mutations file)"
+        },
+        {
+            "Parameter": "--indel-start-threshold",
+            "Description": "The minimum total (middle) depth and minimum supporting depth fraction required at a position to report support for the start of an insertion or deletion (for VCF) or to report it as the start of an insertion or deletion (for mutations file)"
+        },
+        {
+            "Parameter": "--indel-continue-threshold",
+            "Description": "The minimum total (middle) depth and minimum supporting depth fraction required at a position to report support for a continuation of an insertion or deletion (for VCF) or to report it as a continuation of an insertion or deletion (for mutations file)"
+        },
+        {
+            "Parameter": "--indel-threshold",
+            "Description": "Alias for --indel-start-threshold <min total depth> <min supporting depth frequency> and --indel-continue-threshold <min total depth> <min supporting depth frequency>"
+        },
+        {
+            "Parameter": "--no-output",
+            "Description": "if no output is requested, skip writing output rather than throwing an error"
+        },
+        {
+            "Parameter": "-v, --verbose",
+            "Description": "output diagnostic information"
+        },
+        {
+            "Parameter": "-vv",
+            "Description": "more diagnostic information"
+        },
+        {
+            "Parameter": "--verbosity-auto",
+            "Description": "set verbosity flags dynamically and automatically based on the data and alignment"
+        },
+        {
+            "Parameter": "--num-threads",
+            "Description": "number of threads to use at once for processing. Higher values will run more quickly on a system that has that many CPUs available."
+        },
+        {
+            "Parameter": "--help",
+            "Description": "output this help message"
+        },
+        {
+            "Parameter": "--version",
+            "Description": "Output the version of QuickVariants"
+        }
+    ]
+}

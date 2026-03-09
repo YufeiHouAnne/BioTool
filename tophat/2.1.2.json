@@ -1,0 +1,368 @@
+{
+    "Command": [
+        {
+            "Parameter": "-v/--version",
+            "Description": ""
+        },
+        {
+            "Parameter": "-o/--output-dir",
+            "Description": "<string>    [ default: ./tophat_out         ]"
+        },
+        {
+            "Parameter": "--bowtie1",
+            "Description": "[ default: bowtie2              ]"
+        },
+        {
+            "Parameter": "-N/--read-mismatches",
+            "Description": "<int>       [ default: 2                    ]"
+        },
+        {
+            "Parameter": "--read-gap-length",
+            "Description": "<int>       [ default: 2                    ]"
+        },
+        {
+            "Parameter": "--read-edit-dist",
+            "Description": "<int>       [ default: 2                    ]"
+        },
+        {
+            "Parameter": "--read-realign-edit-dist",
+            "Description": "<int>       [ default: \"read-edit-dist\" + 1 ]"
+        },
+        {
+            "Parameter": "-a/--min-anchor",
+            "Description": "<int>       [ default: 8                    ]"
+        },
+        {
+            "Parameter": "-m/--splice-mismatches",
+            "Description": "<0-2>       [ default: 0                    ]"
+        },
+        {
+            "Parameter": "-i/--min-intron-length",
+            "Description": "<int>       [ default: 50                   ]"
+        },
+        {
+            "Parameter": "-I/--max-intron-length",
+            "Description": "<int>       [ default: 500000               ]"
+        },
+        {
+            "Parameter": "-g/--max-multihits",
+            "Description": "<int>       [ default: 20                   ]"
+        },
+        {
+            "Parameter": "--suppress-hits",
+            "Description": ""
+        },
+        {
+            "Parameter": "-x/--transcriptome-max-hits",
+            "Description": "<int>       [ default: 60                   ]"
+        },
+        {
+            "Parameter": "-M/--prefilter-multihits",
+            "Description": "( for -G/--GTF option, enable an initial bowtie search against the genome )"
+        },
+        {
+            "Parameter": "--max-insertion-length",
+            "Description": "<int>       [ default: 3                    ]"
+        },
+        {
+            "Parameter": "--max-deletion-length",
+            "Description": "<int>       [ default: 3                    ]"
+        },
+        {
+            "Parameter": "--solexa-quals",
+            "Description": ""
+        },
+        {
+            "Parameter": "--solexa1.3-quals",
+            "Description": "(same as phred64-quals)"
+        },
+        {
+            "Parameter": "--phred64-quals",
+            "Description": "(same as solexa1.3-quals)"
+        },
+        {
+            "Parameter": "-Q/--quals",
+            "Description": ""
+        },
+        {
+            "Parameter": "--integer-quals",
+            "Description": ""
+        },
+        {
+            "Parameter": "-C/--color",
+            "Description": "(Solid - color space)"
+        },
+        {
+            "Parameter": "--color-out",
+            "Description": ""
+        },
+        {
+            "Parameter": "--library-type",
+            "Description": "<string>    (fr-unstranded, fr-firststrand, fr-secondstrand)"
+        },
+        {
+            "Parameter": "-p/--num-threads",
+            "Description": "<int>       [ default: 1                   ]"
+        },
+        {
+            "Parameter": "-R/--resume",
+            "Description": "<out_dir>   ( try to resume execution )"
+        },
+        {
+            "Parameter": "-G/--GTF",
+            "Description": "<filename>  (GTF/GFF with known transcripts)"
+        },
+        {
+            "Parameter": "--transcriptome-index",
+            "Description": "<bwtidx>    (transcriptome bowtie index)"
+        },
+        {
+            "Parameter": "-T/--transcriptome-only",
+            "Description": "(map only to the transcriptome)"
+        },
+        {
+            "Parameter": "-j/--raw-juncs",
+            "Description": "<filename>"
+        },
+        {
+            "Parameter": "--insertions",
+            "Description": "<filename>"
+        },
+        {
+            "Parameter": "--deletions",
+            "Description": "<filename>"
+        },
+        {
+            "Parameter": "-r/--mate-inner-dist",
+            "Description": "<int>       [ default: 50                  ]"
+        },
+        {
+            "Parameter": "--mate-std-dev",
+            "Description": "<int>       [ default: 20                  ]"
+        },
+        {
+            "Parameter": "--no-novel-juncs",
+            "Description": ""
+        },
+        {
+            "Parameter": "--no-novel-indels",
+            "Description": ""
+        },
+        {
+            "Parameter": "--no-gtf-juncs",
+            "Description": ""
+        },
+        {
+            "Parameter": "--no-coverage-search",
+            "Description": ""
+        },
+        {
+            "Parameter": "--coverage-search",
+            "Description": ""
+        },
+        {
+            "Parameter": "--microexon-search",
+            "Description": ""
+        },
+        {
+            "Parameter": "--keep-tmp",
+            "Description": ""
+        },
+        {
+            "Parameter": "--tmp-dir",
+            "Description": "<dirname>   [ default: <output_dir>/tmp ]"
+        },
+        {
+            "Parameter": "-z/--zpacker",
+            "Description": "<program>   [ default: gzip             ]"
+        },
+        {
+            "Parameter": "-X/--unmapped-fifo",
+            "Description": "[use mkfifo to compress more temporary files for color space reads]"
+        },
+        {
+            "Parameter": "--report-secondary-alignments",
+            "Description": ""
+        },
+        {
+            "Parameter": "--no-discordant",
+            "Description": ""
+        },
+        {
+            "Parameter": "--no-mixed",
+            "Description": ""
+        },
+        {
+            "Parameter": "--segment-mismatches",
+            "Description": "<int>       [ default: 2                ]"
+        },
+        {
+            "Parameter": "--segment-length",
+            "Description": "<int>       [ default: 25               ]"
+        },
+        {
+            "Parameter": "--bowtie-n",
+            "Description": "[ default: bowtie -v        ]"
+        },
+        {
+            "Parameter": "--min-coverage-intron",
+            "Description": "<int>       [ default: 50               ]"
+        },
+        {
+            "Parameter": "--max-coverage-intron",
+            "Description": "<int>       [ default: 20000            ]"
+        },
+        {
+            "Parameter": "--min-segment-intron",
+            "Description": "<int>       [ default: 50               ]"
+        },
+        {
+            "Parameter": "--max-segment-intron",
+            "Description": "<int>       [ default: 500000           ]"
+        },
+        {
+            "Parameter": "--no-sort-bam",
+            "Description": "(Output BAM is not coordinate-sorted)"
+        },
+        {
+            "Parameter": "--no-convert-bam",
+            "Description": "(Do not output bam format. Output is <output_dir>/accepted_hits.sam)"
+        },
+        {
+            "Parameter": "--keep-fasta-order",
+            "Description": ""
+        },
+        {
+            "Parameter": "--allow-partial-mapping",
+            "Description": ""
+        },
+        {
+            "Parameter": "--b2-very-fast",
+            "Description": ""
+        },
+        {
+            "Parameter": "--b2-fast",
+            "Description": ""
+        },
+        {
+            "Parameter": "--b2-sensitive",
+            "Description": ""
+        },
+        {
+            "Parameter": "--b2-very-sensitive",
+            "Description": ""
+        },
+        {
+            "Parameter": "--b2-N",
+            "Description": "<int>       [ default: 0                ]"
+        },
+        {
+            "Parameter": "--b2-L",
+            "Description": "<int>       [ default: 20               ]"
+        },
+        {
+            "Parameter": "--b2-i",
+            "Description": "<func>      [ default: S,1,1.25         ]"
+        },
+        {
+            "Parameter": "--b2-n-ceil",
+            "Description": "<func>      [ default: L,0,0.15         ]"
+        },
+        {
+            "Parameter": "--b2-gbar",
+            "Description": "<int>       [ default: 4                ]"
+        },
+        {
+            "Parameter": "--b2-mp",
+            "Description": "<int>,<int> [ default: 6,2              ]"
+        },
+        {
+            "Parameter": "--b2-np",
+            "Description": "<int>       [ default: 1                ]"
+        },
+        {
+            "Parameter": "--b2-rdg",
+            "Description": "<int>,<int> [ default: 5,3              ]"
+        },
+        {
+            "Parameter": "--b2-rfg",
+            "Description": "<int>,<int> [ default: 5,3              ]"
+        },
+        {
+            "Parameter": "--b2-score-min",
+            "Description": "<func>      [ default: L,-0.6,-0.6      ]"
+        },
+        {
+            "Parameter": "--b2-D",
+            "Description": "<int>       [ default: 15               ]"
+        },
+        {
+            "Parameter": "--b2-R",
+            "Description": "<int>       [ default: 2                ]"
+        },
+        {
+            "Parameter": "--fusion-search",
+            "Description": ""
+        },
+        {
+            "Parameter": "--fusion-anchor-length",
+            "Description": "<int>       [ default: 20               ]"
+        },
+        {
+            "Parameter": "--fusion-min-dist",
+            "Description": "<int>       [ default: 10000000         ]"
+        },
+        {
+            "Parameter": "--fusion-read-mismatches",
+            "Description": "<int>       [ default: 2                ]"
+        },
+        {
+            "Parameter": "--fusion-multireads",
+            "Description": "<int>       [ default: 2                ]"
+        },
+        {
+            "Parameter": "--fusion-multipairs",
+            "Description": "<int>       [ default: 2                ]"
+        },
+        {
+            "Parameter": "--fusion-ignore-chromosomes",
+            "Description": "<list>      [ e.g, <chrM,chrX>          ]"
+        },
+        {
+            "Parameter": "--fusion-do-not-resolve-conflicts",
+            "Description": "[this is for test purposes  ]"
+        },
+        {
+            "Parameter": "--rg-id",
+            "Description": "<string>    (read group ID)"
+        },
+        {
+            "Parameter": "--rg-sample",
+            "Description": "<string>    (sample ID)"
+        },
+        {
+            "Parameter": "--rg-library",
+            "Description": "<string>    (library ID)"
+        },
+        {
+            "Parameter": "--rg-description",
+            "Description": "<string>    (descriptive string, no tabs allowed)"
+        },
+        {
+            "Parameter": "--rg-platform-unit",
+            "Description": "<string>    (e.g Illumina lane ID)"
+        },
+        {
+            "Parameter": "--rg-center",
+            "Description": "<string>    (sequencing center name)"
+        },
+        {
+            "Parameter": "--rg-date",
+            "Description": "<string>    (ISO 8601 date of the sequencing run)"
+        },
+        {
+            "Parameter": "--rg-platform",
+            "Description": "<string>    (Sequencing platform descriptor)"
+        }
+    ]
+}

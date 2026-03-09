@@ -1,0 +1,52 @@
+{
+    "Command": [
+        {
+            "Parameter": "-in <inputfile>",
+            "Description": "Input file in FASTA format (default stdin)"
+        },
+        {
+            "Parameter": "-out <outputfile>",
+            "Description": "Output alignment in FASTA format (default stdout)"
+        },
+        {
+            "Parameter": "-diags",
+            "Description": "Find diagonals (faster for similar sequences)"
+        },
+        {
+            "Parameter": "-maxiters <n>",
+            "Description": "Maximum number of iterations (integer, default 16)"
+        },
+        {
+            "Parameter": "-maxhours <h>",
+            "Description": "Maximum time to iterate in hours (default no limit)"
+        },
+        {
+            "Parameter": "-html",
+            "Description": "Write output in HTML format (default FASTA)"
+        },
+        {
+            "Parameter": "-msf",
+            "Description": "Write output in GCG MSF format (default FASTA)"
+        },
+        {
+            "Parameter": "-clw",
+            "Description": "Write output in CLUSTALW format (default FASTA)"
+        },
+        {
+            "Parameter": "-clwstrict",
+            "Description": "As -clw, with 'CLUSTAL W (1.81)' header"
+        },
+        {
+            "Parameter": "-log[a] <logfile>",
+            "Description": "Log to file (append if -loga, overwrite if -log)"
+        },
+        {
+            "Parameter": "-quiet",
+            "Description": "Do not write progress messages to stderr"
+        },
+        {
+            "Parameter": "-version",
+            "Description": "Display version information and exit"
+        }
+    ]
+}

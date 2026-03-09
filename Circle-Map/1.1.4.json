@@ -1,0 +1,28 @@
+{
+    "Command": [
+        {
+            "Parameter": "ReadExtractor",
+            "Description": "Extracts circular DNA read candidates"
+        },
+        {
+            "Parameter": "Realign",
+            "Description": "Realign circular DNA read candidates"
+        },
+        {
+            "Parameter": "bam2bam",
+            "Description": "Realign circular DNA read candidates and report them on a new BAM file"
+        },
+        {
+            "Parameter": "Repeats",
+            "Description": "Identify circular DNA from repetitive regions"
+        },
+        {
+            "Parameter": "Simulate",
+            "Description": "Simulate circular DNA"
+        },
+        {
+            "Parameter": "-h, --help",
+            "Description": "show this help message and exit"
+        }
+    ]
+}

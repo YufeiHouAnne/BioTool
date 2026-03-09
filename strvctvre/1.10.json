@@ -1,0 +1,32 @@
+{
+    "Command": [
+        {
+            "Parameter": "-h, --help",
+            "Description": "show this help message and exit"
+        },
+        {
+            "Parameter": "-i /path/to/input/file, --input /path/to/input/file",
+            "Description": "Input file path"
+        },
+        {
+            "Parameter": "-o /path/to/output/file, --output /path/to/output/file",
+            "Description": "Output file path"
+        },
+        {
+            "Parameter": "-f {vcf,bed}, --format {vcf,bed}",
+            "Description": "Input file format, either vcf or bed, defaults to vcf when not provided"
+        },
+        {
+            "Parameter": "-p path/to/hg38.phyloP100way.bw, --phyloP path/to/hg38.phyloP100way.bw",
+            "Description": "phyloP file path, defaults to 'data/hg38.phyloP100way.bw' when not provided"
+        },
+        {
+            "Parameter": "-a {GRCh37,GRCh38}, --assembly {GRCh37,GRCh38}",
+            "Description": "Genome assembly of input, either GRCh38 or GRCh37"
+        },
+        {
+            "Parameter": "-l /path/to/liftover, --liftover /path/to/liftover",
+            "Description": "Liftover executable path, required if assembly is GRCh37"
+        }
+    ]
+}

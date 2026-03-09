@@ -1,0 +1,48 @@
+{
+    "Command": [
+        {
+            "Parameter": "gen-mut-model",
+            "Description": "Generate mutation model from a pickle or BED file and user input."
+        },
+        {
+            "Parameter": "model-fraglen",
+            "Description": "Generate fragment length model from a BAM or SAM file_list."
+        },
+        {
+            "Parameter": "model-seq-err",
+            "Description": "Generate sequencing error model from a FASTQ, BAM, or SAM file_list."
+        },
+        {
+            "Parameter": "parallel",
+            "Description": "Split the reference, run read-simulator in parallel, and stitch outputs together."
+        },
+        {
+            "Parameter": "read-simulator",
+            "Description": "Simulate NGS reads dataset (See README for complete description of the config input)."
+        },
+        {
+            "Parameter": "-h, --help",
+            "Description": "show this help message and exit"
+        },
+        {
+            "Parameter": "--no-log",
+            "Description": "Set to turn off log file creation."
+        },
+        {
+            "Parameter": "--log-name",
+            "Description": "Name of the log file to produce, if producing. Can be a full path."
+        },
+        {
+            "Parameter": "--log-level",
+            "Description": "Severity level of the log messages to display"
+        },
+        {
+            "Parameter": "--log-detail",
+            "Description": "Level of detail to include in the log message"
+        },
+        {
+            "Parameter": "--silent-mode",
+            "Description": "If entered, this will suppress messages to stdout"
+        }
+    ]
+}

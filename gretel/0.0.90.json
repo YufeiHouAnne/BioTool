@@ -1,0 +1,64 @@
+{
+    "Command": [
+        {
+            "Parameter": "bam",
+            "Description": ""
+        },
+        {
+            "Parameter": "vcf",
+            "Description": ""
+        },
+        {
+            "Parameter": "contig",
+            "Description": ""
+        },
+        {
+            "Parameter": "-h, --help",
+            "Description": "show this help message and exit"
+        },
+        {
+            "Parameter": "-s START, --start START",
+            "Description": "1-indexed start base position [default: 1]"
+        },
+        {
+            "Parameter": "-e END, --end END",
+            "Description": "1-indexed end base position [default: reference length]"
+        },
+        {
+            "Parameter": "-l LORDER, --lorder LORDER",
+            "Description": "Order of markov chain to predict next nucleotide [default calculated from read data]"
+        },
+        {
+            "Parameter": "-p PATHS, --paths PATHS",
+            "Description": "Maximum number of paths to generate [default:100]"
+        },
+        {
+            "Parameter": "--master MASTER",
+            "Description": "Master sequence (will be used to fill in homogeneous gaps in haplotypes, otherwise Ns)"
+        },
+        {
+            "Parameter": "--quiet",
+            "Description": "Don't output anything other than a single summary line."
+        },
+        {
+            "Parameter": "--sentinels",
+            "Description": "Add additional sentinels for read ends [default:False][EXPERIMENTAL]"
+        },
+        {
+            "Parameter": "-o OUT, --out OUT",
+            "Description": "Output directory [default .]"
+        },
+        {
+            "Parameter": "-@ THREADS, --threads THREADS",
+            "Description": "Number of BAM iterators [default 1]"
+        },
+        {
+            "Parameter": "--debugreads DEBUGREADS",
+            "Description": "A newline delimited list of read names to output debug data when parsing the BAM"
+        },
+        {
+            "Parameter": "--debugpos DEBUGPOS",
+            "Description": "A newline delimited list of 1-indexed genomic positions to output debug data when parsing the BAM"
+        }
+    ]
+}

@@ -1,0 +1,40 @@
+{
+    "Command": [
+        {
+            "Parameter": "-h",
+            "Description": "Print this help"
+        },
+        {
+            "Parameter": "-v",
+            "Description": "Print version and exit"
+        },
+        {
+            "Parameter": "-q",
+            "Description": "No output while running, only errors"
+        },
+        {
+            "Parameter": "-k",
+            "Description": "Skip, don't die, on bad input files"
+        },
+        {
+            "Parameter": "-n",
+            "Description": "Replace non-[AGTC] with 'N'"
+        },
+        {
+            "Parameter": "-l",
+            "Description": "Lowercase the sequence"
+        },
+        {
+            "Parameter": "-u",
+            "Description": "Uppercase the sequence"
+        },
+        {
+            "Parameter": "-g",
+            "Description": "Include VERSION (GENBANK,EMBL)"
+        },
+        {
+            "Parameter": "-s",
+            "Description": "Strip sequence descriptions (FASTA,FASTQ)"
+        }
+    ]
+}

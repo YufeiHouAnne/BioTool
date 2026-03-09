@@ -1,0 +1,20 @@
+{
+    "Command": [
+        {
+            "Parameter": "-h, --help",
+            "Description": "Print help information"
+        },
+        {
+            "Parameter": "-V, --version",
+            "Description": "Print version information"
+        },
+        {
+            "Parameter": "contain",
+            "Description": "Calculate coverage-adjusted containment ANI between queries and samples. Can also operate on raw fastq/fasta files. Ex: sylph contain reads.fq.sylsample sylph_queries.sylqueries"
+        },
+        {
+            "Parameter": "sketch",
+            "Description": "Sketch sequences into samples (reads) and queries (genomes). Ex: sylph sketch reads.fq genomes.fa"
+        }
+    ]
+}

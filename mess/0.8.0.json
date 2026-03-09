@@ -1,0 +1,48 @@
+{
+    "Command": [
+        {
+            "Parameter": "--help",
+            "Description": "Show this message and exit."
+        },
+        {
+            "Parameter": "-h",
+            "Description": "Show this message and exit."
+        },
+        {
+            "Parameter": "--version",
+            "Description": "Show the version and exit."
+        },
+        {
+            "Parameter": "-v",
+            "Description": "Show the version and exit."
+        },
+        {
+            "Parameter": "run",
+            "Description": "Run MeSS workflow: download and simulate commands"
+        },
+        {
+            "Parameter": "download",
+            "Description": "Download genomes with assembly_finder"
+        },
+        {
+            "Parameter": "simulate",
+            "Description": "Simulate reads from local fastas"
+        },
+        {
+            "Parameter": "hmp-template",
+            "Description": "Download and simulate healthy human microbiome templates"
+        },
+        {
+            "Parameter": "config",
+            "Description": "Copy the system default config file"
+        },
+        {
+            "Parameter": "test",
+            "Description": "Run mess on test data"
+        },
+        {
+            "Parameter": "citation",
+            "Description": "Print the citation(s) for this tool"
+        }
+    ]
+}

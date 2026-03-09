@@ -1,0 +1,28 @@
+{
+    "Command": [
+        {
+            "Parameter": "predict",
+            "Description": "run full pipeline to generate host prediction for some input phage genome(s)"
+        },
+        {
+            "Parameter": "download",
+            "Description": "download and setup the latest host database"
+        },
+        {
+            "Parameter": "add_to_db",
+            "Description": "add some host genomes to the database of hosts (e.g. MAGs derived from the same metagenome(s))"
+        },
+        {
+            "Parameter": "split",
+            "Description": "small utility to split a fasta file into smaller batches (can be useful if you would like to split your input and run iPHoP separately for each batch)"
+        },
+        {
+            "Parameter": "clean",
+            "Description": "small utility to clean the output directory of iPHoP by compressing some of the larger files."
+        },
+        {
+            "Parameter": "-h, --help",
+            "Description": "show this help message and exit"
+        }
+    ]
+}

@@ -1,0 +1,24 @@
+{
+    "Command": [
+        {
+            "Parameter": "--help",
+            "Description": "this (help) message"
+        },
+        {
+            "Parameter": "--verbose",
+            "Description": "verbose mode"
+        },
+        {
+            "Parameter": "--single",
+            "Description": "single exome study"
+        },
+        {
+            "Parameter": "--denovo",
+            "Description": "family study (mom,dad,affected,sibling)"
+        },
+        {
+            "Parameter": "--somatic",
+            "Description": "normal/tumor study"
+        }
+    ]
+}

@@ -1,0 +1,24 @@
+{
+    "Command": [
+        {
+            "Parameter": "abundance",
+            "Description": "Generate relative abundance estimates"
+        },
+        {
+            "Parameter": "build-database",
+            "Description": "Build custom Emu database"
+        },
+        {
+            "Parameter": "collapse-taxonomy",
+            "Description": "Collapse emu output at specified taxonomic rank"
+        },
+        {
+            "Parameter": "-h, --help",
+            "Description": "show this help message and exit"
+        },
+        {
+            "Parameter": "--version, -v",
+            "Description": "show program's version number and exit"
+        }
+    ]
+}

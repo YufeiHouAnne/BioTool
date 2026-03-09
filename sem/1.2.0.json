@@ -1,0 +1,88 @@
+{
+    "Command": [
+        {
+            "Parameter": "--out",
+            "Description": "<output file prefix>"
+        },
+        {
+            "Parameter": "--geninfo",
+            "Description": "<genome info file>"
+        },
+        {
+            "Parameter": "--seq",
+            "Description": "<fasta seq directory reqd if using motif prior>"
+        },
+        {
+            "Parameter": "--expt",
+            "Description": "<file name>"
+        },
+        {
+            "Parameter": "--format",
+            "Description": "<SAM/BED/SCIDX>"
+        },
+        {
+            "Parameter": "--design",
+            "Description": "<experiment design file name to use instead of --expt and --ctrl; see website for format>"
+        },
+        {
+            "Parameter": "--threads",
+            "Description": "<number of threads to use (default=1)>"
+        },
+        {
+            "Parameter": "--verbose",
+            "Description": "[flag to print intermediate files and extra output]"
+        },
+        {
+            "Parameter": "--config",
+            "Description": "<config file: all options here can be specified in a name<space>value text file, over-ridden by command-line args>"
+        },
+        {
+            "Parameter": "--providedPotenialRegions",
+            "Description": "<bed file to restrict nucleosome detection regions>"
+        },
+        {
+            "Parameter": "--nonunique",
+            "Description": "[flag to use non-unique reads]"
+        },
+        {
+            "Parameter": "--mappability",
+            "Description": "<fraction of the genome that is mappable for these experiments (default=0.8)>"
+        },
+        {
+            "Parameter": "--nocache",
+            "Description": "[flag to turn off caching of the entire set of experiments (i.e. run slower with less memory)]"
+        },
+        {
+            "Parameter": "--numClusters",
+            "Description": "<number of nucleosome types> number of clusters for finite GMM on fragment size distribution, if set -1, GMM with Dirichlet prior will be used to determine number of types"
+        },
+        {
+            "Parameter": "--providedBindingSubtypes",
+            "Description": "<custom binding subtypes (format: mean variance weight, sum of weights = 1)>"
+        },
+        {
+            "Parameter": "--onlyGMM",
+            "Description": "<only Run GMM without the following nucleosome calling steps, use it to optimize nucleosome subtype parameters>"
+        },
+        {
+            "Parameter": "--r",
+            "Description": "<max. model update rounds, default=3>"
+        },
+        {
+            "Parameter": "--alphascale",
+            "Description": "<alpha scaling factor(default=1.0>"
+        },
+        {
+            "Parameter": "--fixedalpha",
+            "Description": "<minimum number of fragments a nucleosome should have (default=1, must >= 1)>"
+        },
+        {
+            "Parameter": "--exclude",
+            "Description": "<file of regions to ignore>"
+        },
+        {
+            "Parameter": "--consensusExclusion",
+            "Description": "<consensus exclusion zone>"
+        }
+    ]
+}

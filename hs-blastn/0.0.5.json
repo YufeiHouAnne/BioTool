@@ -1,0 +1,84 @@
+{
+    "Command": [
+        {
+            "Parameter": "-h",
+            "Description": "Show help message"
+        },
+        {
+            "Parameter": "-help",
+            "Description": "Print detailed descriptions of command line arguments"
+        },
+        {
+            "Parameter": "-db",
+            "Description": "database_name"
+        },
+        {
+            "Parameter": "-query",
+            "Description": "input_file"
+        },
+        {
+            "Parameter": "-evalue",
+            "Description": "evalue"
+        },
+        {
+            "Parameter": "-word_size",
+            "Description": "int_value"
+        },
+        {
+            "Parameter": "-gapoptn",
+            "Description": "open_penalty"
+        },
+        {
+            "Parameter": "-gapextend",
+            "Description": "extend_penalty"
+        },
+        {
+            "Parameter": "-perc_identity",
+            "Description": "float_value"
+        },
+        {
+            "Parameter": "-xdrop_ungap",
+            "Description": "float_value"
+        },
+        {
+            "Parameter": "-xdrop_gap",
+            "Description": "float_value"
+        },
+        {
+            "Parameter": "-xdrop_gap_final",
+            "Description": "float_value"
+        },
+        {
+            "Parameter": "-penalty",
+            "Description": "penalty"
+        },
+        {
+            "Parameter": "-reward",
+            "Description": "reward"
+        },
+        {
+            "Parameter": "-min_raw_gapped_score",
+            "Description": "int_value"
+        },
+        {
+            "Parameter": "-dust",
+            "Description": "DUST_options"
+        },
+        {
+            "Parameter": "-num_descriptions",
+            "Description": "int_value"
+        },
+        {
+            "Parameter": "-num_alignments",
+            "Description": "int_value"
+        },
+        {
+            "Parameter": "-num_threads",
+            "Description": "int_value"
+        },
+        {
+            "Parameter": "-max_target_seqs",
+            "Description": "num_sequences"
+        }
+    ]
+}

@@ -1,0 +1,284 @@
+{
+    "Command": [
+        {
+            "Parameter": "-h",
+            "Description": "show this help message and exit"
+        },
+        {
+            "Parameter": "-V",
+            "Description": "show program's version number and exit"
+        },
+        {
+            "Parameter": "-s {readqc,processing,assembling,polishing,check_genome,annotation}",
+            "Description": "First step of the pipeline. Default: readqc"
+        },
+        {
+            "Parameter": "--first-step {readqc,processing,assembling,polishing,check_genome,annotation}",
+            "Description": "First step of the pipeline. Default: readqc"
+        },
+        {
+            "Parameter": "-l {readqc,processing,assembling,polishing,check_genome,annotation}",
+            "Description": "Last step of the pipeline. Default: annotation"
+        },
+        {
+            "Parameter": "--last-step {readqc,processing,assembling,polishing,check_genome,annotation}",
+            "Description": "Last step of the pipeline. Default: annotation"
+        },
+        {
+            "Parameter": "-o OUTPUT_DIR",
+            "Description": "Output directory"
+        },
+        {
+            "Parameter": "--output-dir OUTPUT_DIR",
+            "Description": "Output directory"
+        },
+        {
+            "Parameter": "--force",
+            "Description": "Overwrite output directory if exists"
+        },
+        {
+            "Parameter": "-t THREADS",
+            "Description": "Number of CPU threads to use (where possible), default: 4."
+        },
+        {
+            "Parameter": "--threads THREADS",
+            "Description": "Number of CPU threads to use (where possible), default: 4."
+        },
+        {
+            "Parameter": "-m MEMORY_LIMIT",
+            "Description": "Memory limit in GB, default: 8."
+        },
+        {
+            "Parameter": "--memory-limit MEMORY_LIMIT",
+            "Description": "Memory limit in GB, default: 8."
+        },
+        {
+            "Parameter": "--genus GENUS",
+            "Description": "Genus name if known, default: 'Unknown'."
+        },
+        {
+            "Parameter": "--species SPECIES",
+            "Description": "Species name if known, , default: 'sp.'"
+        },
+        {
+            "Parameter": "--strain STRAIN",
+            "Description": "Strain name if known"
+        },
+        {
+            "Parameter": "--transparent",
+            "Description": "Show output from tools inside the pipeline"
+        },
+        {
+            "Parameter": "--domain {Archaea,Bacteria}",
+            "Description": "Prokaryotic domain: Bacteria or Archaea, default: Bacteria."
+        },
+        {
+            "Parameter": "-1 PE_1 [PE_1 ...]",
+            "Description": "FASTQ file(s) with first (left) paired-end reads. Space-separated if multiple."
+        },
+        {
+            "Parameter": "--pe-1 PE_1 [PE_1 ...]",
+            "Description": "FASTQ file(s) with first (left) paired-end reads. Space-separated if multiple."
+        },
+        {
+            "Parameter": "-2 PE_2 [PE_2 ...]",
+            "Description": "FASTQ file(s) with second (right) paired-end reads. Space-separated if multiple."
+        },
+        {
+            "Parameter": "--pe-2 PE_2 [PE_2 ...]",
+            "Description": "FASTQ file(s) with second (right) paired-end reads. Space-separated if multiple."
+        },
+        {
+            "Parameter": "--pe-merged PE_MERGED [PE_MERGED ...]",
+            "Description": "FASTQ file(s) with merged overlapped paired-end reads"
+        },
+        {
+            "Parameter": "-S SINGLE_END [SINGLE_END ...]",
+            "Description": "FASTQ file(s) with unpaired or single-end reads"
+        },
+        {
+            "Parameter": "--single-end SINGLE_END [SINGLE_END ...]",
+            "Description": "FASTQ file(s) with unpaired or single-end reads"
+        },
+        {
+            "Parameter": "--mp-1 MP_1 [MP_1 ...]",
+            "Description": "Mate pair forward reads. SPAdes only"
+        },
+        {
+            "Parameter": "--mp-2 MP_2 [MP_2 ...]",
+            "Description": "Mate pair forward reads. SPAdes only"
+        },
+        {
+            "Parameter": "--pacbio PACBIO [PACBIO ...]",
+            "Description": "PacBio reads. Space-separated if multiple."
+        },
+        {
+            "Parameter": "--nanopore NANOPORE [NANOPORE ...]",
+            "Description": "Nanopore reads. Space-separated if multiple."
+        },
+        {
+            "Parameter": "-q QUALITY_CUTOFF",
+            "Description": "Base quality cutoff for short reads, default: 18"
+        },
+        {
+            "Parameter": "--quality-cutoff QUALITY_CUTOFF",
+            "Description": "Base quality cutoff for short reads, default: 18"
+        },
+        {
+            "Parameter": "--adapters ADAPTERS",
+            "Description": "Adapter sequences for short reads trimming (FASTA). By default Illumina and BGI adapter sequences are used."
+        },
+        {
+            "Parameter": "--filter-by-tile",
+            "Description": "Filter short reads (Illumina only!) based on positional quality over a flowcell."
+        },
+        {
+            "Parameter": "--min-short-read-length MIN_SHORT_READ_LENGTH",
+            "Description": "Minimum short read length to keep after quality trimming."
+        },
+        {
+            "Parameter": "--entropy-cutoff ENTROPY_CUTOFF",
+            "Description": "Set between 0 and 1 to filter reads with entropy below that value. Higher is more stringent. Default = -1, filtering disabled."
+        },
+        {
+            "Parameter": "--bbduk-k BBDUK_K",
+            "Description": "Kmer length used for finding contaminants with BBduk."
+        },
+        {
+            "Parameter": "--bbduk-extra [BBDUK_EXTRA ...]",
+            "Description": "Extra options for BBduk. Should be space-separated."
+        },
+        {
+            "Parameter": "--tadpole-correct",
+            "Description": "Perform error correction of short reads with tadpole.sh from BBtools.SPAdes correction may be disabled with \"--no-spades-correction\"."
+        },
+        {
+            "Parameter": "--bbmerge",
+            "Description": "Merge overlapped paired-end reads with BBMerge."
+        },
+        {
+            "Parameter": "--bbmerge-extra [BBMERGE_EXTRA ...]",
+            "Description": "Extra options for BBMerge. Should be space-separated."
+        },
+        {
+            "Parameter": "--normalize-kmer-cov NORMALIZE_KMER_COV",
+            "Description": "Normalize read depth based on kmer counts to arbitrary value."
+        },
+        {
+            "Parameter": "--calculate-genome-size",
+            "Description": "Estimate genome size with mash."
+        },
+        {
+            "Parameter": "--genome-size-estimation GENOME_SIZE_ESTIMATION",
+            "Description": "Genome size in bp (no K/M suffix supported) for Flye assembler, if known."
+        },
+        {
+            "Parameter": "--mash-kmer-copies MASH_KMER_COPIES",
+            "Description": "Minimum copies of each k-mer to include in size estimation, default: 10."
+        },
+        {
+            "Parameter": "--use-unknown-mp",
+            "Description": "NxTrim: Include reads that are probably mate pairs (default: only known mate pairs used)"
+        },
+        {
+            "Parameter": "--no-nxtrim",
+            "Description": "Don't process mate-pair reads with NxTrim. Usefull for preprocessed reads"
+        },
+        {
+            "Parameter": "-a {spades,unicycler,flye,megahit}",
+            "Description": "Assembler: Unicycler (default; better quality), SPAdes (faster, may use mate-pair reads), Flye (long reads only with short-reads polishing), MEGAHIT (short reads only)."
+        },
+        {
+            "Parameter": "--assembler {spades,unicycler,flye,megahit}",
+            "Description": "Assembler: Unicycler (default; better quality), SPAdes (faster, may use mate-pair reads), Flye (long reads only with short-reads polishing), MEGAHIT (short reads only)."
+        },
+        {
+            "Parameter": "--no-spades-correction",
+            "Description": "Disable short read correction by SPAdes."
+        },
+        {
+            "Parameter": "--use-scaffolds",
+            "Description": "SPAdes: Use assembled scaffolds. Contigs are used by default."
+        },
+        {
+            "Parameter": "--spades-k-list SPADES_K_LIST",
+            "Description": "SPAdes: List of kmers, comma-separated even numbers e.g. '21,33,55,77'"
+        },
+        {
+            "Parameter": "--unicycler-mode {conservative,normal,bold}",
+            "Description": "Unicycler: assember mode: conservative, normal (default) or bold."
+        },
+        {
+            "Parameter": "--linear-seqs LINEAR_SEQS",
+            "Description": "Expected number of linear sequences"
+        },
+        {
+            "Parameter": "--extract-replicons",
+            "Description": "Unicycler: extract complete replicons (e.g. plasmids) from the short-read based assembly to separate files"
+        },
+        {
+            "Parameter": "--flye-short-polish",
+            "Description": "Perform polishing of Flye assembly with short reads using racon."
+        },
+        {
+            "Parameter": "--flye-skip-long-polish",
+            "Description": "Skip stage of genome polishing with long reads."
+        },
+        {
+            "Parameter": "--perform-polishing",
+            "Description": "Perform polishing. Useful only for flye assembly of long reads and short reads available."
+        },
+        {
+            "Parameter": "--polishing-iterations POLISHING_ITERATIONS",
+            "Description": "Number of polishing iterations, default: 1."
+        },
+        {
+            "Parameter": "--check-phix",
+            "Description": "Check genome for presence of PhiX control sequence."
+        },
+        {
+            "Parameter": "--checkm-mode {taxonomy_wf,lineage_wf}",
+            "Description": "CheckM working mode. Default is checking for domain- specific marker-set."
+        },
+        {
+            "Parameter": "--checkm-rank CHECKM_RANK",
+            "Description": "Rank of taxon for CheckM. Run 'checkm taxon_list' for details."
+        },
+        {
+            "Parameter": "--checkm-taxon CHECKM_TAXON",
+            "Description": "Taxon for CheckM. Run 'checkm taxon_list' for details."
+        },
+        {
+            "Parameter": "--checkm-full-tree",
+            "Description": "Use full tree for inference of marker set, requires LOTS of memory."
+        },
+        {
+            "Parameter": "-g GENOME",
+            "Description": "Genome assembly (when starting with assembled genome)."
+        },
+        {
+            "Parameter": "--genome GENOME",
+            "Description": "Genome assembly (when starting with assembled genome)."
+        },
+        {
+            "Parameter": "--locus-tag LOCUS_TAG",
+            "Description": "Locus tag prefix. If not provided prefix will be by bakta."
+        },
+        {
+            "Parameter": "--compliant",
+            "Description": "Force Genbank/ENA/DDJB compliance."
+        },
+        {
+            "Parameter": "--minimum-contig-length MINIMUM_CONTIG_LENGTH",
+            "Description": "Minimum sequence length in genome assembly."
+        },
+        {
+            "Parameter": "--prefix PREFIX",
+            "Description": "Prefix for annotated files."
+        },
+        {
+            "Parameter": "--translation-table {4,11}",
+            "Description": "Translation table: 11/4, default: 11."
+        }
+    ]
+}

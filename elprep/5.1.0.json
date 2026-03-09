@@ -1,0 +1,204 @@
+{
+    "Command": [
+        {
+            "Parameter": "filter",
+            "Description": "Command to filter reads."
+        },
+        {
+            "Parameter": "sfm",
+            "Description": "Command for 'sfm' operation."
+        },
+        {
+            "Parameter": "vcf-to-elsites",
+            "Description": "Command to convert VCF to elsites format."
+        },
+        {
+            "Parameter": "bed-to-elsites",
+            "Description": "Command to convert BED to elsites format."
+        },
+        {
+            "Parameter": "fasta-to-elfasta",
+            "Description": "Command to convert FASTA to elfasta format."
+        },
+        {
+            "Parameter": "sam-file",
+            "Description": "Input SAM file."
+        },
+        {
+            "Parameter": "sam-output-file",
+            "Description": "Output SAM file."
+        },
+        {
+            "Parameter": "--output-type",
+            "Description": "Specify output type (sam | bam)."
+        },
+        {
+            "Parameter": "--replace-reference-sequences",
+            "Description": "Replace reference sequences with those from the specified SAM file."
+        },
+        {
+            "Parameter": "--filter-unmapped-reads",
+            "Description": "Filter unmapped reads."
+        },
+        {
+            "Parameter": "--filter-unmapped-reads-strict",
+            "Description": "Strictly filter unmapped reads."
+        },
+        {
+            "Parameter": "--filter-mapping-quality",
+            "Description": "Filter reads based on mapping quality."
+        },
+        {
+            "Parameter": "--filter-non-exact-mapping-reads",
+            "Description": "Filter non-exact mapping reads."
+        },
+        {
+            "Parameter": "--filter-non-exact-mapping-reads-strict",
+            "Description": "Strictly filter non-exact mapping reads."
+        },
+        {
+            "Parameter": "--filter-non-overlapping-reads",
+            "Description": "Filter non-overlapping reads using a BED file."
+        },
+        {
+            "Parameter": "--replace-read-group",
+            "Description": "Replace read group with the specified string."
+        },
+        {
+            "Parameter": "--mark-duplicates",
+            "Description": "Mark duplicate reads."
+        },
+        {
+            "Parameter": "--mark-optical-duplicates",
+            "Description": "Mark optical duplicates using a file."
+        },
+        {
+            "Parameter": "--optical-duplicates-pixel-distance",
+            "Description": "Specify pixel distance for optical duplicates."
+        },
+        {
+            "Parameter": "--remove-duplicates",
+            "Description": "Remove duplicate reads."
+        },
+        {
+            "Parameter": "--remove-optional-fields",
+            "Description": "Remove all or a list of optional fields."
+        },
+        {
+            "Parameter": "--keep-optional-fields",
+            "Description": "Keep none or a list of optional fields."
+        },
+        {
+            "Parameter": "--sorting-order",
+            "Description": "Specify sorting order (keep | unknown | unsorted | queryname | coordinate)."
+        },
+        {
+            "Parameter": "--clean-sam",
+            "Description": "Clean SAM file."
+        },
+        {
+            "Parameter": "--bqsr",
+            "Description": "Perform Base Quality Score Recalibration using a recalibration file."
+        },
+        {
+            "Parameter": "--reference",
+            "Description": "Specify reference in elfasta format."
+        },
+        {
+            "Parameter": "--quantize-levels",
+            "Description": "Quantize quality scores to a specified number of levels."
+        },
+        {
+            "Parameter": "--sqq",
+            "Description": "Specify SQQ list."
+        },
+        {
+            "Parameter": "--max-cycle",
+            "Description": "Specify maximum cycle number."
+        },
+        {
+            "Parameter": "--known-sites",
+            "Description": "Specify known sites list."
+        },
+        {
+            "Parameter": "--haplotypecaller",
+            "Description": "Run HaplotypeCaller and output to a VCF file."
+        },
+        {
+            "Parameter": "--reference-confidence",
+            "Description": "Specify reference confidence mode (GVCF | BP_RESOLUTION | NONE)."
+        },
+        {
+            "Parameter": "--sample-name",
+            "Description": "Specify sample name."
+        },
+        {
+            "Parameter": "--activity-profile",
+            "Description": "Specify activity profile IGV file."
+        },
+        {
+            "Parameter": "--assembly-regions",
+            "Description": "Specify assembly regions IGV file."
+        },
+        {
+            "Parameter": "--assembly-region-padding",
+            "Description": "Specify padding for assembly regions."
+        },
+        {
+            "Parameter": "--target-regions",
+            "Description": "Specify target regions BED file."
+        },
+        {
+            "Parameter": "--nr-of-threads",
+            "Description": "Specify number of threads."
+        },
+        {
+            "Parameter": "--timed",
+            "Description": "Enable timing of operations."
+        },
+        {
+            "Parameter": "--log-path",
+            "Description": "Specify path for log file."
+        },
+        {
+            "Parameter": "--intermediate-files-output-prefix",
+            "Description": "Prefix for intermediate files (sfm only)."
+        },
+        {
+            "Parameter": "--intermediate-files-output-type",
+            "Description": "Output type for intermediate files (sam | bam) (sfm only)."
+        },
+        {
+            "Parameter": "--tmp-path",
+            "Description": "Specify path for temporary files."
+        },
+        {
+            "Parameter": "--single-end",
+            "Description": "Process as single-end reads (sfm only)."
+        },
+        {
+            "Parameter": "--contig-group-size",
+            "Description": "Specify contig group size (sfm only)."
+        },
+        {
+            "Parameter": "vcf-file",
+            "Description": "Input VCF file."
+        },
+        {
+            "Parameter": "elsites-file",
+            "Description": "Output elsites file."
+        },
+        {
+            "Parameter": "bed-file",
+            "Description": "Input BED file."
+        },
+        {
+            "Parameter": "fasta-file",
+            "Description": "Input FASTA file."
+        },
+        {
+            "Parameter": "elfasta-file",
+            "Description": "Output elfasta file."
+        }
+    ]
+}

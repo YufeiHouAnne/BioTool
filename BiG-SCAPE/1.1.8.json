@@ -1,0 +1,156 @@
+{
+    "Command": [
+        {
+            "Parameter": "-h",
+            "Description": "show this help message and exit"
+        },
+        {
+            "Parameter": "--help",
+            "Description": "show this help message and exit"
+        },
+        {
+            "Parameter": "-l LABEL",
+            "Description": "An extra label for this run (will be used as part of the folder name within the network_files results)"
+        },
+        {
+            "Parameter": "--label LABEL",
+            "Description": "An extra label for this run (will be used as part of the folder name within the network_files results)"
+        },
+        {
+            "Parameter": "-i INPUTDIR",
+            "Description": "Input directory of gbk files, if left empty, all gbk files in current and lower directories will be used."
+        },
+        {
+            "Parameter": "--inputdir INPUTDIR",
+            "Description": "Input directory of gbk files, if left empty, all gbk files in current and lower directories will be used."
+        },
+        {
+            "Parameter": "-o OUTPUTDIR",
+            "Description": "Output directory, this will contain all output data files."
+        },
+        {
+            "Parameter": "--outputdir OUTPUTDIR",
+            "Description": "Output directory, this will contain all output data files."
+        },
+        {
+            "Parameter": "--pfam_dir PFAM_DIR",
+            "Description": "Location of hmmpress-processed Pfam files. Default is same location of BiG-SCAPE"
+        },
+        {
+            "Parameter": "-c CORES",
+            "Description": "Set the number of cores the script may use (default: use all available cores)"
+        },
+        {
+            "Parameter": "--cores CORES",
+            "Description": "Set the number of cores the script may use (default: use all available cores)"
+        },
+        {
+            "Parameter": "--include_gbk_str INCLUDE_GBK_STR [INCLUDE_GBK_STR ...]",
+            "Description": "Only gbk files with this string(s) will be used for the analysis (default: 'cluster', 'region'). Use an asterisk to accept every file (overrides '-- exclude_gbk_str')"
+        },
+        {
+            "Parameter": "--exclude_gbk_str EXCLUDE_GBK_STR [EXCLUDE_GBK_STR ...]",
+            "Description": "If any string in this list occurs in the gbk filename, this file will not be used for the analysis (default: final)."
+        },
+        {
+            "Parameter": "-v",
+            "Description": "Prints more detailed information. Toggle to activate."
+        },
+        {
+            "Parameter": "--verbose",
+            "Description": "Prints more detailed information. Toggle to activate."
+        },
+        {
+            "Parameter": "--include_singletons",
+            "Description": "Include nodes that have no edges to other nodes from the network. Toggle to activate."
+        },
+        {
+            "Parameter": "-d DOMAIN_OVERLAP_CUTOFF",
+            "Description": "Specify at which overlap percentage domains are considered to overlap. Domain with the best score is kept (default=0.1)."
+        },
+        {
+            "Parameter": "--domain_overlap_cutoff DOMAIN_OVERLAP_CUTOFF",
+            "Description": "Specify at which overlap percentage domains are considered to overlap. Domain with the best score is kept (default=0.1)."
+        },
+        {
+            "Parameter": "-m MIN_BGC_SIZE",
+            "Description": "Provide the minimum size of a BGC to be included in the analysis. Default is 0 base pairs"
+        },
+        {
+            "Parameter": "--min_bgc_size MIN_BGC_SIZE",
+            "Description": "Provide the minimum size of a BGC to be included in the analysis. Default is 0 base pairs"
+        },
+        {
+            "Parameter": "--mix",
+            "Description": "By default, BiG-SCAPE separates the analysis according to the BGC product (PKS Type I, NRPS, RiPPs, etc.) and will create network directories for each class. Toggle to include an analysis mixing all classes"
+        },
+        {
+            "Parameter": "--no_classify",
+            "Description": "By default, BiG-SCAPE classifies the output files analysis based on the BGC product. Toggle to deactivate (note that if the --mix parameter is not activated, BiG-SCAPE will not create any network file)."
+        },
+        {
+            "Parameter": "--banned_classes {PKSI,PKSother,NRPS,RiPPs,Saccharides,Terpene,PKS-NRP_Hybrids,Others} [{PKSI,PKSother,NRPS,RiPPs,Saccharides,Terpene,PKS-NRP_Hybrids,Others} ...]",
+            "Description": "Classes that should NOT be included in the classification. E.g. \"--banned_classes PKSI PKSOther\""
+        },
+        {
+            "Parameter": "--cutoffs CUTOFFS [CUTOFFS ...]",
+            "Description": "Generate networks using multiple raw distance cutoff values. Values should be in the range [0.0, 1.0]. Example: --cutoffs 0.1 0.25 0.5 1.0. Default: c=0.3."
+        },
+        {
+            "Parameter": "--clans-off",
+            "Description": "Toggle to deactivate a second layer of clustering to attempt to group families into clans"
+        },
+        {
+            "Parameter": "--clan_cutoff CLAN_CUTOFF CLAN_CUTOFF",
+            "Description": "Cutoff Parameters for which clustering families into clans will be performed in raw distance. First value is the cutoff value family assignments for BGCs used in clan clustering (default: 0.3). Second value is the cutoff value for clustering families into clans (default: 0.7). Average linkage for BGCs in a family is used for distances between families. Valid values are in the range [0.0, 1.0]. Example: --clan_cutoff 0.3 0.7)"
+        },
+        {
+            "Parameter": "--hybrids-off",
+            "Description": "Toggle to also add BGCs with hybrid predicted products from the PKS/NRPS Hybrids and Others classes to each subclass (e.g. a 'terpene-nrps' BGC from Others would be added to the Terpene and NRPS classes)"
+        },
+        {
+            "Parameter": "--mode {global,glocal,auto}",
+            "Description": "Alignment mode for each pair of gene clusters. 'global': the whole list of domains of each BGC are compared; 'glocal': Longest Common Subcluster mode. Redefine the subset of the domains used to calculate distance by trying to find the longest slice of common domain content per gene in both BGCs, then expand each slice. 'auto': use glocal when at least one of the BGCs in each pair has the 'contig_edge' annotation from antiSMASH v4+, otherwise use global mode on that pair"
+        },
+        {
+            "Parameter": "--anchorfile ANCHORFILE",
+            "Description": "Provide a custom location for the anchor domains file, default is anchor_domains.txt."
+        },
+        {
+            "Parameter": "--force_hmmscan",
+            "Description": "Force domain prediction using hmmscan even if BiG- SCAPE finds processed domtable files (e.g. to use a new version of PFAM)."
+        },
+        {
+            "Parameter": "--skip_ma",
+            "Description": "Skip multiple alignment of domains' sequences. Use if alignments have been generated in a previous run."
+        },
+        {
+            "Parameter": "--mibig",
+            "Description": "Include MIBiG 3.1 BGCs as reference (https://mibig.secondarymetabolites.org/). These BGCs will only be kept if they are connected to a region in the input set (distance < max(cutoffs))."
+        },
+        {
+            "Parameter": "--mibig21",
+            "Description": "Include BGCs from version 2.1 of MIBiG"
+        },
+        {
+            "Parameter": "--mibig14",
+            "Description": "Include BGCs from version 1.4 of MIBiG"
+        },
+        {
+            "Parameter": "--mibig13",
+            "Description": "Include BGCs from version 1.3 of MIBiG"
+        },
+        {
+            "Parameter": "--query_bgc QUERY_BGC",
+            "Description": "Instead of making an all-VS-all comparison of all the input BGCs, choose one BGC to compare with the rest of the set (one-VS-all). The query BGC does not have to be within inputdir"
+        },
+        {
+            "Parameter": "--domain_includelist",
+            "Description": "Only analyze BGCs that include domains with the pfam accessions found in the domain_includelist.txt file"
+        },
+        {
+            "Parameter": "--version",
+            "Description": "show program's version number and exit"
+        }
+    ]
+}

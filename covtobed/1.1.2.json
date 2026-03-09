@@ -1,0 +1,44 @@
+{
+    "Command": [
+        {
+            "Parameter": "-h, --help",
+            "Description": "show this help message and exit"
+        },
+        {
+            "Parameter": "--version",
+            "Description": "show program's version number and exit"
+        },
+        {
+            "Parameter": "--physical-coverage",
+            "Description": "compute physical coverage (needs paired alignments in input)"
+        },
+        {
+            "Parameter": "-q MINQ, --min-mapq=MINQ",
+            "Description": "skip alignments whose mapping quality is less than MINQ (default: 0)"
+        },
+        {
+            "Parameter": "-m MINCOV, --min-cov=MINCOV",
+            "Description": "print BED feature only if the coverage is bigger than (or equal to) MINCOV (default: 0)"
+        },
+        {
+            "Parameter": "-x MAXCOV, --max-cov=MAXCOV",
+            "Description": "print BED feature only if the coverage is lower than MAXCOV (default: 100000)"
+        },
+        {
+            "Parameter": "-l MINLEN, --min-len=MINLEN",
+            "Description": "print BED feature only if its length is bigger (or equal to) than MINLELN (default: 1)"
+        },
+        {
+            "Parameter": "-d, --discard-invalid-alignments",
+            "Description": "skip duplicates, failed QC, and non primary alignment, minq>0 (or user-defined if higher) (default: 0)"
+        },
+        {
+            "Parameter": "--output-strands",
+            "Description": "output coverage and stats separately for each strand"
+        },
+        {
+            "Parameter": "--format=CHOICE",
+            "Description": "output format"
+        }
+    ]
+}

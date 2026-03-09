@@ -1,0 +1,20 @@
+{
+    "Command": [
+        {
+            "Parameter": "-h, --help",
+            "Description": "Print help information"
+        },
+        {
+            "Parameter": "-V, --version",
+            "Description": "Print version information"
+        },
+        {
+            "Parameter": "contain",
+            "Description": "Calculate coverage-adjusted containment ANI between queries and samples"
+        },
+        {
+            "Parameter": "sketch",
+            "Description": "Sketch sequences into samples (reads) and queries (genomes)"
+        }
+    ]
+}

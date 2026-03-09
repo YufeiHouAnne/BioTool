@@ -1,0 +1,28 @@
+{
+    "Command": [
+        {
+            "Parameter": "SEQ",
+            "Description": "nucleic acid sequence to fold"
+        },
+        {
+            "Parameter": "-h, --help",
+            "Description": "show this help message and exit"
+        },
+        {
+            "Parameter": "-t, --celcius FLOAT",
+            "Description": "temperature in Celsius"
+        },
+        {
+            "Parameter": "-d, --dot-bracket",
+            "Description": "write a dot-bracket of the MFE folding to stdout"
+        },
+        {
+            "Parameter": "-r, --sub-structures",
+            "Description": "write each substructure of the MFE folding to stdout"
+        },
+        {
+            "Parameter": "--version",
+            "Description": "show program's version number and exit"
+        }
+    ]
+}

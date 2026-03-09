@@ -1,0 +1,72 @@
+{
+    "Command": [
+        {
+            "Parameter": "-q",
+            "Description": "query file or stdin (FASTA or FASTQ format)"
+        },
+        {
+            "Parameter": "-d",
+            "Description": "database file (**base name only**, with full path)"
+        },
+        {
+            "Parameter": "-o",
+            "Description": "output file name"
+        },
+        {
+            "Parameter": "-u",
+            "Description": "stream one result through stdout [1: m8 result, 2: aln result, default: don't stream any result through stdout]"
+        },
+        {
+            "Parameter": "-z",
+            "Description": "number of threads [default: 1]"
+        },
+        {
+            "Parameter": "-s",
+            "Description": "report log10(E-value) or E-value for each hit [t/T: log10(E-value), the default; f/F: E-value]"
+        },
+        {
+            "Parameter": "-e",
+            "Description": "E-value threshold, given in the format of log10(E-value), or E-value (when -s is set to f) [default: 1.0/10.0]."
+        },
+        {
+            "Parameter": "-i",
+            "Description": "threshold of bit score [default: 0.0]. It is the alternative option to limit the hits to report."
+        },
+        {
+            "Parameter": "-l",
+            "Description": "threshold of minimal alignment length [default: 0]"
+        },
+        {
+            "Parameter": "-v",
+            "Description": "number of database sequences to show one-line descriptions [default: 500]. If it's -1, all results will be shown."
+        },
+        {
+            "Parameter": "-b",
+            "Description": "number of database sequence to show alignments [default: 100]. If it's -1, all results will be shown."
+        },
+        {
+            "Parameter": "-t",
+            "Description": "type of query sequences [u/U:unknown, n/N:nucleotide, a/A:amino acid, q/Q:fastq, default: u]"
+        },
+        {
+            "Parameter": "-p",
+            "Description": "output ALL/MATCHED query reads into the alignment file [t/T: output all query reads, f/F: output matched reads, default: f]"
+        },
+        {
+            "Parameter": "-g",
+            "Description": "apply gap extension [t/T: yes, f/F: no, default: t]"
+        },
+        {
+            "Parameter": "-a",
+            "Description": "use fast mode (10~30 fold) [t/T: yes, f/F: no, default: f]"
+        },
+        {
+            "Parameter": "-w",
+            "Description": "apply HSSP criterion instead of E-value criterion [t/T: HSSP, f/F: E-value criteria, default: f]"
+        },
+        {
+            "Parameter": "-x",
+            "Description": "print hits in xml format [t/T: yes, f/F: no, default: f]"
+        }
+    ]
+}

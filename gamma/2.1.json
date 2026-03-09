@@ -1,0 +1,48 @@
+{
+    "Command": [
+        {
+            "Parameter": "input_fasta",
+            "Description": "input fasta"
+        },
+        {
+            "Parameter": "database",
+            "Description": "input database"
+        },
+        {
+            "Parameter": "output",
+            "Description": "output name"
+        },
+        {
+            "Parameter": "-h, --help",
+            "Description": "show this help message and exit"
+        },
+        {
+            "Parameter": "-a, --all",
+            "Description": "include all gene matches, even overlaps"
+        },
+        {
+            "Parameter": "-e, --extended",
+            "Description": "writes out all protein mutations"
+        },
+        {
+            "Parameter": "-f, --fasta",
+            "Description": "write fasta of gene matches"
+        },
+        {
+            "Parameter": "-g, --gff",
+            "Description": "write gene matches as gff file"
+        },
+        {
+            "Parameter": "-n, --name",
+            "Description": "writes name in front of each gene match line"
+        },
+        {
+            "Parameter": "-l, --headless",
+            "Description": "removes the header from the output gamma file"
+        },
+        {
+            "Parameter": "-i PERCENT_IDENTITY, --percent_identity PERCENT_IDENTITY",
+            "Description": "minimum nucleotide identity for blat search (default = 90)"
+        }
+    ]
+}

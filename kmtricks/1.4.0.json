@@ -1,0 +1,56 @@
+{
+    "Command": [
+        {
+            "Parameter": "pipeline",
+            "Description": "kmtricks pipeline (run all the steps, repart -> superk -> count -> merge -> format)"
+        },
+        {
+            "Parameter": "repart",
+            "Description": "Compute minimizer repartition."
+        },
+        {
+            "Parameter": "superk",
+            "Description": "Compute super-k-mers."
+        },
+        {
+            "Parameter": "count",
+            "Description": "Count k-mers/hashes in partitions."
+        },
+        {
+            "Parameter": "merge",
+            "Description": "Merge partitions."
+        },
+        {
+            "Parameter": "format",
+            "Description": "Convert Bloom matrices to sample-specific Bloom filters."
+        },
+        {
+            "Parameter": "filter",
+            "Description": "Filter existing matrix with a new sample."
+        },
+        {
+            "Parameter": "dump",
+            "Description": "Dump kmtricks's files in human readable format."
+        },
+        {
+            "Parameter": "aggregate",
+            "Description": "Aggregate partition files."
+        },
+        {
+            "Parameter": "combine",
+            "Description": "Combine kmtricks's matrices (support kmer/hash matrices)."
+        },
+        {
+            "Parameter": "index",
+            "Description": "Build HowDeSBT index."
+        },
+        {
+            "Parameter": "query",
+            "Description": "Query HowDeSBT index."
+        },
+        {
+            "Parameter": "infos",
+            "Description": "Show version and build infos."
+        }
+    ]
+}

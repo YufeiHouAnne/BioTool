@@ -1,0 +1,48 @@
+{
+    "Command": [
+        {
+            "Parameter": "-h,--help",
+            "Description": "Print this help message and exit"
+        },
+        {
+            "Parameter": "-V,--version",
+            "Description": "Display program version information and exit"
+        },
+        {
+            "Parameter": "balance",
+            "Description": "Balance Hi-C matrices using ICE, SCALE, or VC."
+        },
+        {
+            "Parameter": "convert",
+            "Description": "Convert HiC matrices to a different format."
+        },
+        {
+            "Parameter": "dump",
+            "Description": "Dump data from .hic and Cooler files to stdout."
+        },
+        {
+            "Parameter": "fix-mcool",
+            "Description": "Fix corrupted .mcool files."
+        },
+        {
+            "Parameter": "load",
+            "Description": "Build .cool and .hic files from interactions in various text formats."
+        },
+        {
+            "Parameter": "merge",
+            "Description": "Merge multiple Cooler or .hic files into a single file."
+        },
+        {
+            "Parameter": "rename-chromosomes, rename-chroms",
+            "Description": "Rename chromosomes found in a Cooler file."
+        },
+        {
+            "Parameter": "validate",
+            "Description": "Validate .hic and Cooler files."
+        },
+        {
+            "Parameter": "zoomify",
+            "Description": "Convert single-resolution Cooler and .hic files to multi-resolution by coarsening."
+        }
+    ]
+}

@@ -1,0 +1,20 @@
+{
+    "Command": [
+        {
+            "Parameter": "spoligotype",
+            "Description": "Spoligotype BAM file based on digital spoligotyping"
+        },
+        {
+            "Parameter": "merge-spoligotypes",
+            "Description": "Merge multiple spoligotype files together in a single file"
+        },
+        {
+            "Parameter": "multi-type",
+            "Description": "Merge multiple spoligotype files together in a single file, renormalizing across multiple libraries when needed."
+        },
+        {
+            "Parameter": "fix-lineages",
+            "Description": "Fix lineage annotations based on phylogenetic tree and SNP distance matrix using a KNN classifier."
+        }
+    ]
+}

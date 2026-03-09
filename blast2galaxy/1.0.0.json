@@ -1,0 +1,48 @@
+{
+    "Command": [
+        {
+            "Parameter": "--version",
+            "Description": "Show the version and exit."
+        },
+        {
+            "Parameter": "--help",
+            "Description": "Show this message and exit."
+        },
+        {
+            "Parameter": "blastn",
+            "Description": "search nucleotide databases using a nucleotide query"
+        },
+        {
+            "Parameter": "blastp",
+            "Description": "search protein databases using a protein query"
+        },
+        {
+            "Parameter": "blastx",
+            "Description": "search protein databases using a translated nucleotide..."
+        },
+        {
+            "Parameter": "diamond-blastp",
+            "Description": "search protein databases using a protein query with..."
+        },
+        {
+            "Parameter": "diamond-blastx",
+            "Description": "search protein databases using a translated nucleotide..."
+        },
+        {
+            "Parameter": "list-dbs",
+            "Description": "list available databases of a BLAST+ or DIAMOND tool..."
+        },
+        {
+            "Parameter": "list-tools",
+            "Description": "list available and compatible BLAST+ and DIAMOND tools..."
+        },
+        {
+            "Parameter": "show-config",
+            "Description": "Show information about the currently available..."
+        },
+        {
+            "Parameter": "tblastn",
+            "Description": "search translated nucleotide databases using a protein..."
+        }
+    ]
+}

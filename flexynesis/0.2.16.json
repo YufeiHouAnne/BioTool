@@ -1,0 +1,152 @@
+{
+    "Command": [
+        {
+            "Parameter": "-h, --help",
+            "Description": "show this help message and exit"
+        },
+        {
+            "Parameter": "--data_path",
+            "Description": "(Required) Path to the folder with train/test data files (default: None)"
+        },
+        {
+            "Parameter": "--model_class",
+            "Description": "(Required) The kind of model class to instantiate (default: None)"
+        },
+        {
+            "Parameter": "--gnn_conv_type",
+            "Description": "If model_class is set to GNN, choose which graph convolution type to use (default: None)"
+        },
+        {
+            "Parameter": "--target_variables",
+            "Description": "(Optional if survival variables are not set to None).Which variables in 'clin.csv' to use for predictions, comma-separated if multiple (default: None)"
+        },
+        {
+            "Parameter": "--covariates",
+            "Description": "Which variables in 'clin.csv' to be used as feature covariates, comma-separated if multiple (default: None)"
+        },
+        {
+            "Parameter": "--surv_event_var",
+            "Description": "Which column in 'clin.csv' to use as event/status indicator for survival modeling (default: None)"
+        },
+        {
+            "Parameter": "--surv_time_var",
+            "Description": "Which column in 'clin.csv' to use as time/duration indicator for survival modeling (default: None)"
+        },
+        {
+            "Parameter": "--config_path",
+            "Description": "Optional path to an external hyperparameter configuration file in YAML format. (default: None)"
+        },
+        {
+            "Parameter": "--fusion_type",
+            "Description": "How to fuse the omics layers (default: intermediate)"
+        },
+        {
+            "Parameter": "--hpo_iter",
+            "Description": "Number of iterations for hyperparameter optimisation (default: 100)"
+        },
+        {
+            "Parameter": "--finetuning_samples",
+            "Description": "Number of samples from the test dataset to use for fine-tuning the model. Set to 0 to disable fine-tuning (default: 0)"
+        },
+        {
+            "Parameter": "--variance_threshold",
+            "Description": "Variance threshold (as percentile) to drop low variance features (default is 1; set to 0 for no variance filtering) (default: 1)"
+        },
+        {
+            "Parameter": "--correlation_threshold",
+            "Description": "Correlation threshold to drop highly redundant features (default is 0.8; set to 1 for no redundancy filtering) (default: 0.8)"
+        },
+        {
+            "Parameter": "--restrict_to_features",
+            "Description": "Restrict the analyis to the list of features provided by the user (default is None) (default: None)"
+        },
+        {
+            "Parameter": "--subsample",
+            "Description": "Downsample training set to randomly drawn N samples for training. Disabled when set to 0 (default: 0)"
+        },
+        {
+            "Parameter": "--features_min",
+            "Description": "Minimum number of features to retain after feature selection (default: 500)"
+        },
+        {
+            "Parameter": "--features_top_percentile",
+            "Description": "Top percentile features (among the features remaining after variance filtering and data cleanup to retain after feature selection (default: 20)"
+        },
+        {
+            "Parameter": "--data_types",
+            "Description": "(Required) Which omic data matrices to work on, comma- separated: e.g. 'gex,cnv' (default: None)"
+        },
+        {
+            "Parameter": "--input_layers",
+            "Description": "If model_class is set to CrossModalPred, choose which data types to use as input/encoded layersComma- separated if multiple (default: None)"
+        },
+        {
+            "Parameter": "--output_layers",
+            "Description": "If model_class is set to CrossModalPred, choose which data types to use as output/decoded layersComma- separated if multiple (default: None)"
+        },
+        {
+            "Parameter": "--outdir",
+            "Description": "Path to the output folder to save the model outputs (default: /home/houyufei/yfhou/biotoolbenchmark/benchmarkdata)"
+        },
+        {
+            "Parameter": "--prefix",
+            "Description": "Job prefix to use for output files (default: job)"
+        },
+        {
+            "Parameter": "--log_transform",
+            "Description": "whether to apply log-transformation to input data matrices (default: False)"
+        },
+        {
+            "Parameter": "--early_stop_patience",
+            "Description": "How many epochs to wait when no improvements in validation loss is observed (default 10; set to -1 to disable early stopping) (default: 10)"
+        },
+        {
+            "Parameter": "--hpo_patience",
+            "Description": "How many hyperparamater optimisation iterations to wait for when no improvements are observed (default is 10; set to 0 to disable early stopping) (default: 20)"
+        },
+        {
+            "Parameter": "--val_size",
+            "Description": "Proportion of training data to be used as validation split (default: 0.2) (default: 0.2)"
+        },
+        {
+            "Parameter": "--use_cv",
+            "Description": "(Optional) If set, the a 5-fold cross-validation training will be done. Otherwise, a single trainig on 80 percent of the dataset is done. (default: False)"
+        },
+        {
+            "Parameter": "--use_loss_weighting",
+            "Description": "whether to apply loss-balancing using uncertainty weights method (default: True)"
+        },
+        {
+            "Parameter": "--evaluate_baseline_performance",
+            "Description": "whether to run Random Forest + SVMs to see the performance of off-the-shelf tools on the same dataset (default: False)"
+        },
+        {
+            "Parameter": "--threads",
+            "Description": "(Optional) How many threads to use when using CPU (default is 4) (default: 4)"
+        },
+        {
+            "Parameter": "--num_workers",
+            "Description": "(Optional) How many workers to use for model training (default is 0) (default: 0)"
+        },
+        {
+            "Parameter": "--use_gpu",
+            "Description": "(Optional) If set, the system will attempt to use CUDA/GPU if available. (default: False)"
+        },
+        {
+            "Parameter": "--feature_importance_method",
+            "Description": "Choose feature importance score method (default: IntegratedGradients)"
+        },
+        {
+            "Parameter": "--disable_marker_finding",
+            "Description": "(Optional) If set, marker discovery after model training is disabled. (default: False)"
+        },
+        {
+            "Parameter": "--string_organism",
+            "Description": "STRING DB organism id. (default: 9606)"
+        },
+        {
+            "Parameter": "--string_node_name",
+            "Description": "Type of node name. (default: gene_name)"
+        }
+    ]
+}

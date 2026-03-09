@@ -1,0 +1,24 @@
+{
+    "Command": [
+        {
+            "Parameter": "-i",
+            "Description": "Axt file name for calculating Ka & Ks."
+        },
+        {
+            "Parameter": "-o",
+            "Description": "Output file name for saving results."
+        },
+        {
+            "Parameter": "-c",
+            "Description": "Genetic code table (Default = 1-Standard Code).\n          1-Standard Code                       2-Vertebrate Mitochondrial Code\n          3-Yeast Mitochondrial Code                      4-Mold Mitochondrial Code\n          5-Invertebrate Mitochondrial Code                      6-Ciliate, Dasycladacean and Hexamita Code\n          9-Echinoderm and Flatworm Mitochondrial Code                      10-Euplotid Nuclear Code\n          11-Bacterial and Plant Plastid Code                      12-Alternative Yeast Nuclear Code\n          13-Ascidian Mitochondrial Code                      14-Alternative Flatworm Mitochondrial Code\n          15-Blepharisma Nuclear Code                      16-Chlorophycean Mitochondrial Code\n          21-Trematode Mitochondrial Code                      22-Scenedesmus obliquus mitochondrial Code\n          23-Thraustochytrium Mitochondrial Code\n          (More information about the Genetic Codes: http://www.ncbi.nlm.nih.gov/Taxonomy/Utils/wprintgc.cgi?mode=c)"
+        },
+        {
+            "Parameter": "-m",
+            "Description": "Methods for estimating Ka and Ks and theirs references(Default = MA)\n          NG                Nei, M. and Gojobori, T. (1986) Mol. Biol. Evol., 3, 418-426.\n          LWL               Li, W.H., Wu, C.I. and Luo, C.C. (1985) Mol. Biol. Evol., 2, 150-174.\n          LPB               Li, W.H. (1993) J. Mol. Evol., 36, 96-99.    Pamilo, P. and Bianchi, N.O. (1993) Mol. Biol. Evol., 10, 271-281.\n          MLWL              Tzeng, Y.H., Pan, R. and Li, W.H. (2004) Mol. Biol. Evol., 21, 2290-2298.\n          MLPB              Tzeng, Y.H., Pan, R. and Li, W.H. (2004) Mol. Biol. Evol., 21, 2290-2298.\n          GY                Goldman, N. and Yang, Z. (1994) Mol. Biol. Evol., 11, 725-736.\n          YN                Yang, Z. and Nielsen, R. (2000) Mol. Biol. Evol., 17, 32-43.\n          MYN               Zhang, Z., Li, J. and Yu, J. (2006) BMC Evolutionary Biology, 6, 44.\n          MS                Model Selection according to the AICc\n          MA                Model Averaging on a set of candidate models\n          GNG               Wang, DP., Zhang, S., He, FH., Zhu, J.,Hu, SN. and Yu, J.(2009) Genomics, Proteomics and Bioinformatics. In press.\n          GLWL              Wang, DP., Zhang, S., He, FH., Zhu, J.,Hu, SN. and Yu, J.(2009) Genomics, Proteomics and Bioinformatics. In press.\n          GLPB              Wang, DP., Zhang, S., He, FH., Zhu, J.,Hu, SN. and Yu, J.(2009) Genomics, Proteomics and Bioinformatics. In press.\n          GMLWL             Wang, DP., Zhang, S., He, FH., Zhu, J.,Hu, SN. and Yu, J.(2009) Genomics, Proteomics and Bioinformatics. In press.\n          GMLPB             Wang, DP., Zhang, S., He, FH., Zhu, J.,Hu, SN. and Yu, J.(2009) Genomics, Proteomics and Bioinformatics. In press.\n          GYN               Wang, DP., Zhang, S., He, FH., Zhu, J.,Hu, SN. and Yu, J.(2009) Genomics, Proteomics and Bioinformatics. In press.\n          GMYN              Wang, DP., Wan, HL., Zhang, S. and Yu, J. (2009) Biology Direct, 4:20 (16 June 2009)"
+        },
+        {
+            "Parameter": "-h",
+            "Description": "For help information"
+        }
+    ]
+}

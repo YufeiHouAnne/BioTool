@@ -1,0 +1,28 @@
+{
+    "Command": [
+        {
+            "Parameter": "{argsoap,abricate,deeparg,resfinder,amrfinderplus}",
+            "Description": "The tool you used to do ARG annotation."
+        },
+        {
+            "Parameter": "-h, --help",
+            "Description": "show this help message and exit"
+        },
+        {
+            "Parameter": "--db {sarg,ncbi,resfinder,deeparg,megares,argannot,resfinderfg}",
+            "Description": "The database you used to do ARG annotation."
+        },
+        {
+            "Parameter": "--hamronized",
+            "Description": "Use this if the input is hamronized (processed using the hAMRonization tool)"
+        },
+        {
+            "Parameter": "-i, --input INPUT",
+            "Description": "The annotation result you have"
+        },
+        {
+            "Parameter": "-o, --output OUTPUT",
+            "Description": "The file to save normalization results"
+        }
+    ]
+}

@@ -1,0 +1,80 @@
+{
+    "Command": [
+        {
+            "Parameter": "-t",
+            "Description": "number of threads [default=1]"
+        },
+        {
+            "Parameter": "-f",
+            "Description": "draft genome assembly (FASTA, Multi-FASTA, and/or gzipped compatible), REQUIRED"
+        },
+        {
+            "Parameter": "-r",
+            "Description": "Bloom filter file (generated from ntHits), REQUIRED"
+        },
+        {
+            "Parameter": "-e",
+            "Description": "secondary Bloom filter with kmers to reject (generated from ntHits), OPTIONAL. EXPERIMENTAL"
+        },
+        {
+            "Parameter": "-b",
+            "Description": "output file prefix, OPTIONAL"
+        },
+        {
+            "Parameter": "-z",
+            "Description": "minimum contig length [default=100]"
+        },
+        {
+            "Parameter": "-i",
+            "Description": "maximum number of insertion bases to try, range 0-5, [default=4]"
+        },
+        {
+            "Parameter": "-d",
+            "Description": "maximum number of deletions bases to try, range 0-5, [default=5]"
+        },
+        {
+            "Parameter": "-x",
+            "Description": "k/x ratio for the number of kmers that should be missing, [default=5.000]"
+        },
+        {
+            "Parameter": "-y",
+            "Description": "k/y ratio for the number of editted kmers that should be present, [default=9.000]"
+        },
+        {
+            "Parameter": "-X",
+            "Description": "ratio of number of kmers in the k subset that should be missing in order to attempt fix (higher=stringent), [default=0.5]"
+        },
+        {
+            "Parameter": "-Y",
+            "Description": "ratio of number of kmers in the k subset that should be present to accept an edit (higher=stringent), [default=0.5]"
+        },
+        {
+            "Parameter": "-c",
+            "Description": "cap for the number of base insertions that can be made at one position, [default=k*1.5]"
+        },
+        {
+            "Parameter": "-j",
+            "Description": "controls size of kmer subset. When checking subset of kmers, check every jth kmer, [default=3]"
+        },
+        {
+            "Parameter": "-m",
+            "Description": "mode of editing, range 0-2, [default=0]\n\t\t\t0: best substitution, or first good indel\n\t\t\t1: best substitution, or best indel\n\t\t\t2: best edit overall (suggestion that you reduce i and d for performance)"
+        },
+        {
+            "Parameter": "-s",
+            "Description": "SNV mode. Overrides draft kmer checks, forcing reassessment at each position (-s 1 = yes, default = 0, no. EXPERIMENTAL)"
+        },
+        {
+            "Parameter": "-v",
+            "Description": "verbose mode (-v 1 = yes, default = 0, no)"
+        },
+        {
+            "Parameter": "--help",
+            "Description": "display this message and exit"
+        },
+        {
+            "Parameter": "--version",
+            "Description": "output version information and exit"
+        }
+    ]
+}

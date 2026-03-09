@@ -1,0 +1,156 @@
+{
+    "Command": [
+        {
+            "Parameter": "-cp",
+            "Description": "A \":\"-separated list of directories, JAR archives, and ZIP archives to search for class files."
+        },
+        {
+            "Parameter": "-classpath",
+            "Description": "A \":\"-separated list of directories, JAR archives, and ZIP archives to search for class files."
+        },
+        {
+            "Parameter": "--class-path",
+            "Description": "A \":\"-separated list of directories, JAR archives, and ZIP archives to search for class files."
+        },
+        {
+            "Parameter": "-p",
+            "Description": "A \":\"-separated list of elements, each element is a file path to a module or a directory containing modules. Each module is either a modular JAR or an exploded-module directory."
+        },
+        {
+            "Parameter": "--module-path",
+            "Description": "A \":\"-separated list of elements, each element is a file path to a module or a directory containing modules. Each module is either a modular JAR or an exploded-module directory."
+        },
+        {
+            "Parameter": "--upgrade-module-path",
+            "Description": "A \":\"-separated list of elements, each element is a file path to a module or a directory containing modules to replace upgradeable modules in the runtime image. Each module is either a modular JAR or an exploded-module directory."
+        },
+        {
+            "Parameter": "--add-modules",
+            "Description": "root modules to resolve in addition to the initial module. <module name> can also be ALL-DEFAULT, ALL-SYSTEM, ALL-MODULE-PATH."
+        },
+        {
+            "Parameter": "--enable-native-access",
+            "Description": "allow code in modules to access code and data outside the Java runtime. <module name> can also be ALL-UNNAMED to indicate code on the class path."
+        },
+        {
+            "Parameter": "--illegal-native-access=<value>",
+            "Description": "allow or deny access to code and data outside the Java runtime by code in modules for which native access is not explicitly enabled. <value> is one of \"deny\", \"warn\" or \"allow\". The default value is \"warn\". This option will be removed in a future release."
+        },
+        {
+            "Parameter": "--list-modules",
+            "Description": "list observable modules and exit"
+        },
+        {
+            "Parameter": "-d",
+            "Description": "describe a module and exit"
+        },
+        {
+            "Parameter": "--describe-module",
+            "Description": "describe a module and exit"
+        },
+        {
+            "Parameter": "--dry-run",
+            "Description": "create VM and load main class but do not execute main method. The --dry-run option may be useful for validating the command-line options such as the module system configuration."
+        },
+        {
+            "Parameter": "--validate-modules",
+            "Description": "validate all modules and exit The --validate-modules option may be useful for finding conflicts and other errors with modules on the module path."
+        },
+        {
+            "Parameter": "-D<name>=<value>",
+            "Description": "set a system property"
+        },
+        {
+            "Parameter": "-verbose:[class|module|gc|jni]",
+            "Description": "enable verbose output for the given subsystem"
+        },
+        {
+            "Parameter": "-version",
+            "Description": "print product version to the error stream and exit"
+        },
+        {
+            "Parameter": "--version",
+            "Description": "print product version to the output stream and exit"
+        },
+        {
+            "Parameter": "-showversion",
+            "Description": "print product version to the error stream and continue"
+        },
+        {
+            "Parameter": "--show-version",
+            "Description": "print product version to the output stream and continue"
+        },
+        {
+            "Parameter": "--show-module-resolution",
+            "Description": "show module resolution output during startup"
+        },
+        {
+            "Parameter": "-? -h -help",
+            "Description": "print this help message to the error stream"
+        },
+        {
+            "Parameter": "--help",
+            "Description": "print this help message to the output stream"
+        },
+        {
+            "Parameter": "-X",
+            "Description": "print help on extra options to the error stream"
+        },
+        {
+            "Parameter": "--help-extra",
+            "Description": "print help on extra options to the output stream"
+        },
+        {
+            "Parameter": "-ea[:<packagename>...|:<classname>]",
+            "Description": "enable assertions with specified granularity"
+        },
+        {
+            "Parameter": "-enableassertions[:<packagename>...|:<classname>]",
+            "Description": "enable assertions with specified granularity"
+        },
+        {
+            "Parameter": "-da[:<packagename>...|:<classname>]",
+            "Description": "disable assertions with specified granularity"
+        },
+        {
+            "Parameter": "-disableassertions[:<packagename>...|:<classname>]",
+            "Description": "disable assertions with specified granularity"
+        },
+        {
+            "Parameter": "-esa | -enablesystemassertions",
+            "Description": "enable system assertions"
+        },
+        {
+            "Parameter": "-dsa | -disablesystemassertions",
+            "Description": "disable system assertions"
+        },
+        {
+            "Parameter": "-agentlib:<libname>[=<options>]",
+            "Description": "load native agent library <libname>, e.g. -agentlib:jdwp see also -agentlib:jdwp=help"
+        },
+        {
+            "Parameter": "-agentpath:<pathname>[=<options>]",
+            "Description": "load native agent library by full pathname"
+        },
+        {
+            "Parameter": "-javaagent:<jarpath>[=<options>]",
+            "Description": "load Java programming language agent, see java.lang.instrument"
+        },
+        {
+            "Parameter": "-splash:<imagepath>",
+            "Description": "show splash screen with specified image HiDPI scaled images are automatically supported and used if available. The unscaled image filename, e.g. image.ext, should always be passed as the argument to the -splash option. The most appropriate scaled image provided will be picked up automatically. See the SplashScreen API documentation for more information"
+        },
+        {
+            "Parameter": "@argument files",
+            "Description": "one or more argument files containing options"
+        },
+        {
+            "Parameter": "--disable-@files",
+            "Description": "prevent further argument file expansion"
+        },
+        {
+            "Parameter": "--enable-preview",
+            "Description": "allow classes to depend on preview features of this release"
+        }
+    ]
+}

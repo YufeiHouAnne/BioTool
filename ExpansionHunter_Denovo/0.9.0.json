@@ -1,0 +1,12 @@
+{
+    "Command": [
+        {
+            "Parameter": "profile",
+            "Description": "Compute genome-wide STR profile"
+        },
+        {
+            "Parameter": "merge",
+            "Description": "Generate multisample STR profile from single-sample profiles"
+        }
+    ]
+}

@@ -1,0 +1,196 @@
+{
+    "Command": [
+        {
+            "Parameter": "-- autoindex",
+            "Description": "mapping tool-oriented index construction from interchange formats"
+        },
+        {
+            "Parameter": "-- construct",
+            "Description": "graph construction"
+        },
+        {
+            "Parameter": "-- rna",
+            "Description": "construct spliced variation graphs and transcript paths"
+        },
+        {
+            "Parameter": "-- index",
+            "Description": "index graphs or alignments for random access or mapping"
+        },
+        {
+            "Parameter": "-- map",
+            "Description": "MEM-based read alignment"
+        },
+        {
+            "Parameter": "-- giraffe",
+            "Description": "fast haplotype-aware short read alignment"
+        },
+        {
+            "Parameter": "-- mpmap",
+            "Description": "splice-aware multipath alignment of short reads"
+        },
+        {
+            "Parameter": "-- augment",
+            "Description": "augment a graph from an alignment"
+        },
+        {
+            "Parameter": "-- pack",
+            "Description": "convert alignments to a compact coverage index"
+        },
+        {
+            "Parameter": "-- call",
+            "Description": "call or genotype VCF variants"
+        },
+        {
+            "Parameter": "-- help",
+            "Description": "show all subcommands"
+        },
+        {
+            "Parameter": "-- deconstruct",
+            "Description": "create a VCF from variation in the graph"
+        },
+        {
+            "Parameter": "-- gbwt",
+            "Description": "build and manipulate GBWTs"
+        },
+        {
+            "Parameter": "-- ids",
+            "Description": "manipulate node ids"
+        },
+        {
+            "Parameter": "-- minimizer",
+            "Description": "build a minimizer index or a syncmer index"
+        },
+        {
+            "Parameter": "-- mod",
+            "Description": "filter, transform, and edit the graph"
+        },
+        {
+            "Parameter": "-- prune",
+            "Description": "prune the graph for GCSA2 indexing"
+        },
+        {
+            "Parameter": "-- sim",
+            "Description": "simulate reads from a graph"
+        },
+        {
+            "Parameter": "-- snarls",
+            "Description": "compute snarls and their traversals"
+        },
+        {
+            "Parameter": "-- stats",
+            "Description": "metrics describing graph and alignment properties"
+        },
+        {
+            "Parameter": "-- view",
+            "Description": "format conversions for graphs and alignments"
+        },
+        {
+            "Parameter": "-- align",
+            "Description": "local alignment"
+        },
+        {
+            "Parameter": "-- annotate",
+            "Description": "annotate alignments with graphs and graphs with alignments"
+        },
+        {
+            "Parameter": "-- chunk",
+            "Description": "split graph or alignment into chunks"
+        },
+        {
+            "Parameter": "-- circularize",
+            "Description": "circularize a path within a graph"
+        },
+        {
+            "Parameter": "-- combine",
+            "Description": "merge multiple graph files together"
+        },
+        {
+            "Parameter": "-- convert",
+            "Description": "convert graphs between handle-graph compliant formats as well as GFA"
+        },
+        {
+            "Parameter": "-- depth",
+            "Description": "estimate sequencing depth"
+        },
+        {
+            "Parameter": "-- dotplot",
+            "Description": "generate the dotplot matrix from the embedded paths in an xg index"
+        },
+        {
+            "Parameter": "-- filter",
+            "Description": "filter reads"
+        },
+        {
+            "Parameter": "-- gamcompare",
+            "Description": "compare alignment positions"
+        },
+        {
+            "Parameter": "-- gampcompare",
+            "Description": "compare multipath alignment positions"
+        },
+        {
+            "Parameter": "-- gamsort",
+            "Description": "Sort a GAM file or index a sorted GAM file."
+        },
+        {
+            "Parameter": "-- genotype",
+            "Description": "Genotype (or type) graphs, GAMS, and VCFs."
+        },
+        {
+            "Parameter": "-- inject",
+            "Description": "lift over alignments for the graph"
+        },
+        {
+            "Parameter": "-- paths",
+            "Description": "traverse paths in the graph"
+        },
+        {
+            "Parameter": "-- simplify",
+            "Description": "graph simplification"
+        },
+        {
+            "Parameter": "-- surject",
+            "Description": "map alignments onto specific paths"
+        },
+        {
+            "Parameter": "-- trace",
+            "Description": "trace haplotypes"
+        },
+        {
+            "Parameter": "-- vectorize",
+            "Description": "transform alignments to simple ML-compatible vectors"
+        },
+        {
+            "Parameter": "-- viz",
+            "Description": "render visualizations of indexed graphs and read sets"
+        },
+        {
+            "Parameter": "-- benchmark",
+            "Description": "run and report on performance benchmarks"
+        },
+        {
+            "Parameter": "-- cluster",
+            "Description": "find and cluster mapping seeds"
+        },
+        {
+            "Parameter": "-- find",
+            "Description": "use an index to find nodes, edges, kmers, paths, or positions"
+        },
+        {
+            "Parameter": "-- mcmc",
+            "Description": "Finds haplotypes based on reads using MCMC methods"
+        },
+        {
+            "Parameter": "-- test",
+            "Description": "run unit tests"
+        },
+        {
+            "Parameter": "-- validate",
+            "Description": "validate the semantics of a graph or gam"
+        },
+        {
+            "Parameter": "-- version",
+            "Description": "version information"
+        }
+    ]
+}

@@ -1,0 +1,60 @@
+{
+    "Command": [
+        {
+            "Parameter": "profile",
+            "Description": "Run whole profiling pipeline"
+        },
+        {
+            "Parameter": "collate",
+            "Description": "Collate results form multiple samples together"
+        },
+        {
+            "Parameter": "update_db",
+            "Description": "Update all databases"
+        },
+        {
+            "Parameter": "create_resistance_db",
+            "Description": "Generate the files required to run resistance profiling with NTM-Profiler"
+        },
+        {
+            "Parameter": "create_species_db",
+            "Description": "Generate the files required to run speciation with NTM-Profiler"
+        },
+        {
+            "Parameter": "list_db",
+            "Description": "List loaded databases"
+        },
+        {
+            "Parameter": "-h, --help",
+            "Description": "show this help message and exit"
+        },
+        {
+            "Parameter": "--version",
+            "Description": "show program's version number and exit"
+        },
+        {
+            "Parameter": "--no_cleanup",
+            "Description": "Don't remove temporary files after run (default: False)"
+        },
+        {
+            "Parameter": "--logging {DEBUG,INFO,WARNING,ERROR,CRITICAL}",
+            "Description": "Logging level (default: INFO)"
+        },
+        {
+            "Parameter": "--debug",
+            "Description": "Enable debug logging (default: False)"
+        },
+        {
+            "Parameter": "--temp TEMP",
+            "Description": "Temp directory to process all files (default: .)"
+        },
+        {
+            "Parameter": "--db_dir DB_DIR",
+            "Description": "Storage directory (default: /home/houyufei/miniconda3/envs/tmp_ntm-profiler_d3280af4/share/ntm-profiler/)"
+        },
+        {
+            "Parameter": "--dir, -d DIR",
+            "Description": "Storage directory (default: .)"
+        }
+    ]
+}

@@ -1,0 +1,64 @@
+{
+    "Command": [
+        {
+            "Parameter": "-cs",
+            "Description": "Collect stat"
+        },
+        {
+            "Parameter": "-type",
+            "Description": "Type for the output file (fasta/fastq)"
+        },
+        {
+            "Parameter": "-binsize",
+            "Description": "Bin Size"
+        },
+        {
+            "Parameter": "-ksorting",
+            "Description": "Kmer based Sorting"
+        },
+        {
+            "Parameter": "-sorting",
+            "Description": "Quality Sorting"
+        },
+        {
+            "Parameter": "-pair2",
+            "Description": "Second read of the pair"
+        },
+        {
+            "Parameter": "-pair1",
+            "Description": "First read of the pair"
+        },
+        {
+            "Parameter": "-base",
+            "Description": "Base for the logarithmic function"
+        },
+        {
+            "Parameter": "-output",
+            "Description": "Prefix of the output File"
+        },
+        {
+            "Parameter": "-input",
+            "Description": "Input File"
+        },
+        {
+            "Parameter": "-kmer",
+            "Description": "kmer required"
+        },
+        {
+            "Parameter": "-nb-cores",
+            "Description": "number of cores"
+        },
+        {
+            "Parameter": "-verbose",
+            "Description": "verbosity level"
+        },
+        {
+            "Parameter": "-version",
+            "Description": "version"
+        },
+        {
+            "Parameter": "-help",
+            "Description": "help"
+        }
+    ]
+}

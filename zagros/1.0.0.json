@@ -1,0 +1,60 @@
+{
+    "Command": [
+        {
+            "Parameter": "-o, -output",
+            "Description": "output file name (default: stdout)"
+        },
+        {
+            "Parameter": "-w, -width",
+            "Description": "width of motifs to find (4 <= w <= 12; default: 6)"
+        },
+        {
+            "Parameter": "-n, -number",
+            "Description": "number of motifs to output (default: 10)"
+        },
+        {
+            "Parameter": "-c, -chrom",
+            "Description": "directory with chrom files (FASTA format)"
+        },
+        {
+            "Parameter": "-t, -structure",
+            "Description": "structure information file"
+        },
+        {
+            "Parameter": "-d, -diagnostic_events",
+            "Description": "diagnostic events information file"
+        },
+        {
+            "Parameter": "-l, -delta",
+            "Description": "provide a fixed value for delta, the offset of cross-linking site from motif occurrences. -8 <= l <= 8; if omitted, delta is optimised using an exhaustive search"
+        },
+        {
+            "Parameter": "-g, -geo",
+            "Description": "optimize the geometric distributionparameter for the distirbution of cross-link sites around motif occurrences, using the Newton-Raphson algorithm. If omitted, this parameter is not optimised and is set to a empirically pre-determined default value."
+        },
+        {
+            "Parameter": "-k, -de_weight",
+            "Description": "A weight to determine the diagnostic events' level of contribution (default: 1.1)"
+        },
+        {
+            "Parameter": "-a, -indicators",
+            "Description": "output indicator probabilities for each sequence and motif to this file"
+        },
+        {
+            "Parameter": "-s, -starting-points",
+            "Description": "number of starting points to try for EM search. Higher values will be slower, but more likely to find the global maximum (default: 10)"
+        },
+        {
+            "Parameter": "-v, -verbose",
+            "Description": "print more run info"
+        },
+        {
+            "Parameter": "-?, -help",
+            "Description": "print this help message"
+        },
+        {
+            "Parameter": "-about",
+            "Description": "print about message"
+        }
+    ]
+}

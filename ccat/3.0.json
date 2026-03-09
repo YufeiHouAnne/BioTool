@@ -1,0 +1,24 @@
+{
+    "Command": [
+        {
+            "Parameter": "library 1 tag file name",
+            "Description": "The name of the tag file for library 1."
+        },
+        {
+            "Parameter": "library 2 tag file name",
+            "Description": "The name of the tag file for library 2."
+        },
+        {
+            "Parameter": "chromosome length file name",
+            "Description": "The name of the file containing chromosome lengths."
+        },
+        {
+            "Parameter": "config file name",
+            "Description": "The name of the configuration file."
+        },
+        {
+            "Parameter": "project name",
+            "Description": "The name of the project."
+        }
+    ]
+}

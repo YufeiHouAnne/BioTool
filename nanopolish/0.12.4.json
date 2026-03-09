@@ -1,0 +1,60 @@
+{
+    "Command": [
+        {
+            "Parameter": "--help",
+            "Description": "Show help message and exit."
+        },
+        {
+            "Parameter": "--version",
+            "Description": "Show program's version number and exit."
+        },
+        {
+            "Parameter": "call-methylation",
+            "Description": "Call methylation."
+        },
+        {
+            "Parameter": "eventalign",
+            "Description": "Align events to a reference genome."
+        },
+        {
+            "Parameter": "extract",
+            "Description": "Extract data from files."
+        },
+        {
+            "Parameter": "getmodel",
+            "Description": "Get model."
+        },
+        {
+            "Parameter": "help",
+            "Description": "Show help message for a given command."
+        },
+        {
+            "Parameter": "index",
+            "Description": "Index files."
+        },
+        {
+            "Parameter": "methyltrain",
+            "Description": "Train methylation model."
+        },
+        {
+            "Parameter": "phase-reads",
+            "Description": "Phase reads."
+        },
+        {
+            "Parameter": "polya",
+            "Description": "PolyA tail analysis."
+        },
+        {
+            "Parameter": "scorereads",
+            "Description": "Score reads."
+        },
+        {
+            "Parameter": "variants",
+            "Description": "Call variants."
+        },
+        {
+            "Parameter": "vcf2fasta",
+            "Description": "Convert VCF to FASTA."
+        }
+    ]
+}

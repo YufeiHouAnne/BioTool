@@ -1,0 +1,16 @@
+{
+    "Command": [
+        {
+            "Parameter": "-conf",
+            "Description": "Path to the configuration file."
+        },
+        {
+            "Parameter": "-sample",
+            "Description": "Path to the sample BAM file."
+        },
+        {
+            "Parameter": "-control",
+            "Description": "Path to the control BAM file."
+        }
+    ]
+}

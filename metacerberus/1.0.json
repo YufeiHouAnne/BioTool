@@ -1,0 +1,108 @@
+{
+    "Command": [
+        {
+            "Parameter": "--illumina",
+            "Description": "Specifies that the given FASTQ files are from Illumina"
+        },
+        {
+            "Parameter": "--nanopore",
+            "Description": "Specifies that the given FASTQ files are from Nanopore"
+        },
+        {
+            "Parameter": "--pacbio",
+            "Description": "Specifies that the given FASTQ files are from PacBio"
+        },
+        {
+            "Parameter": "-c CONFIG, --config CONFIG",
+            "Description": "Path to config file, command line takes priority"
+        },
+        {
+            "Parameter": "--prodigal PRODIGAL",
+            "Description": "Prokaryote nucleotide sequence (includes microbes, bacteriophage)"
+        },
+        {
+            "Parameter": "--fraggenescan FRAGGENESCAN",
+            "Description": "Eukaryote nucleotide sequence (includes other viruses, works all around for everything)"
+        },
+        {
+            "Parameter": "--super SUPER",
+            "Description": "Run sequence in both --prodigal and --fraggenescan modes"
+        },
+        {
+            "Parameter": "--protein PROTEIN, --amino PROTEIN",
+            "Description": "Protein Amino Acid sequence"
+        },
+        {
+            "Parameter": "--setup",
+            "Description": "Set this flag to ensure dependencies are setup [False]"
+        },
+        {
+            "Parameter": "--uninstall",
+            "Description": "Set this flag to remove downloaded databases and FragGeneScan+ [False]"
+        },
+        {
+            "Parameter": "--dir_out DIR_OUT",
+            "Description": "path to output directory, creates \"pipeline\" folder. Defaults to current directory. [./meta_cerberus]"
+        },
+        {
+            "Parameter": "--meta",
+            "Description": "Metagenomic nucleotide sequences (for prodigal) [False]"
+        },
+        {
+            "Parameter": "--scaffolds",
+            "Description": "Sequences are treated as scaffolds [False]"
+        },
+        {
+            "Parameter": "--minscore MINSCORE",
+            "Description": "Filter for parsing HMMER results [25]"
+        },
+        {
+            "Parameter": "--cpus CPUS",
+            "Description": "Number of CPUs to use per task. System will try to detect available CPUs if not specified [Auto Detect]"
+        },
+        {
+            "Parameter": "--chunker CHUNKER",
+            "Description": "Split files into smaller chunks, in Megabytes [Disabled by default]"
+        },
+        {
+            "Parameter": "--replace",
+            "Description": "Flag to replace existing files. [False]"
+        },
+        {
+            "Parameter": "--keep",
+            "Description": "Flag to keep temporary files. [False]"
+        },
+        {
+            "Parameter": "--hmm HMM",
+            "Description": "Specify a custom HMM file for HMMER. Default uses downloaded FOAM HMM Database"
+        },
+        {
+            "Parameter": "--class CLASS",
+            "Description": "path to a tsv file which has class information for the samples. If this file is included scripts will be included to run Pathview in R"
+        },
+        {
+            "Parameter": "--slurm_nodes SLURM_NODES",
+            "Description": "list of node hostnames from SLURM, i.e. $SLURM_JOB_NODELIST"
+        },
+        {
+            "Parameter": "--tmpdir TMPDIR",
+            "Description": "temp directory for RAY [system tmp dir]"
+        },
+        {
+            "Parameter": "--version, -v",
+            "Description": "show the version number and exit"
+        },
+        {
+            "Parameter": "-h, --help",
+            "Description": "show this help message and exit"
+        },
+        {
+            "Parameter": "--adapters ADAPTERS",
+            "Description": "FASTA File containing adapter sequences for trimming"
+        },
+        {
+            "Parameter": "--control_seq CONTROL_SEQ",
+            "Description": "FASTA File containing control sequences for decontamination"
+        }
+    ]
+}

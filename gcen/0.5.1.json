@@ -1,0 +1,48 @@
+{
+    "Command": [
+        {
+            "Parameter": "-i",
+            "Description": "<input file>"
+        },
+        {
+            "Parameter": "-o",
+            "Description": "<output file>"
+        },
+        {
+            "Parameter": "-m",
+            "Description": "<pearson or spearman> correlation coefficient method (default: spearman)"
+        },
+        {
+            "Parameter": "-l",
+            "Description": "<log, log2 or log10> make a log(x+1) transformation (default: not transform)"
+        },
+        {
+            "Parameter": "-t",
+            "Description": "<number> cpu cores (default: 2)"
+        },
+        {
+            "Parameter": "-p",
+            "Description": "<number> p value cutoff (default: 0.001)"
+        },
+        {
+            "Parameter": "-c",
+            "Description": "<number> correlation coefficient cutoff (default: 0.1)"
+        },
+        {
+            "Parameter": "-s",
+            "Description": "<y or n> singed network (default: n)"
+        },
+        {
+            "Parameter": "-f",
+            "Description": "<y or n> calculate FDR (default: n)"
+        },
+        {
+            "Parameter": "-v",
+            "Description": "display GCEN version"
+        },
+        {
+            "Parameter": "-h",
+            "Description": "print help information"
+        }
+    ]
+}

@@ -1,0 +1,24 @@
+{
+    "Command": [
+        {
+            "Parameter": "-h",
+            "Description": "Show help message and exit."
+        },
+        {
+            "Parameter": "-r",
+            "Description": "Setup references."
+        },
+        {
+            "Parameter": "-t",
+            "Description": "Setup test data."
+        },
+        {
+            "Parameter": "-w",
+            "Description": "Run the MINTIE wrapper script."
+        },
+        {
+            "Parameter": "-p [params.txt]",
+            "Description": "Specify the parameter file."
+        }
+    ]
+}

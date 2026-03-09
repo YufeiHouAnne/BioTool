@@ -1,0 +1,176 @@
+{
+    "Command": [
+        {
+            "Parameter": "alignment_length",
+            "Description": "calculates alignment length"
+        },
+        {
+            "Parameter": "alignment_length_no_gaps",
+            "Description": "calculates alignment length after removing sites with gaps"
+        },
+        {
+            "Parameter": "column_score",
+            "Description": "calculate column score between a reference and query alignment"
+        },
+        {
+            "Parameter": "create_concatenation_matrix",
+            "Description": "create concatenation matrix from a set of alignments"
+        },
+        {
+            "Parameter": "faidx",
+            "Description": "extract query fasta entry from multi-fasta file"
+        },
+        {
+            "Parameter": "gc_content",
+            "Description": "calculate GC content of a fasta entries or entries thereof"
+        },
+        {
+            "Parameter": "pairwise_identity",
+            "Description": "calculates average pairwise identify among sequences in an alignment file. This is a proxy for evolutionary rate"
+        },
+        {
+            "Parameter": "parsimony_informative_sites",
+            "Description": "calculates the number and percentage of parsimony informative sites in an alignment"
+        },
+        {
+            "Parameter": "relative_composition_variability",
+            "Description": "calculates relative composition variability in an alignment"
+        },
+        {
+            "Parameter": "rename_fasta_entries",
+            "Description": "rename entries in a fasta file"
+        },
+        {
+            "Parameter": "sum_of_pairs_score",
+            "Description": "calculate sum-of-pairs score between a reference and query alignment"
+        },
+        {
+            "Parameter": "thread_dna",
+            "Description": "thread dna sequences over a protein alignment"
+        },
+        {
+            "Parameter": "variable_sites",
+            "Description": "calculates the number and percentage of variable sites in an alignment"
+        },
+        {
+            "Parameter": "bipartition_support_stats",
+            "Description": "calculates summary statistics for bipartition support"
+        },
+        {
+            "Parameter": "branch_length_multiplier",
+            "Description": "multiply all branch lengths by a specified factor"
+        },
+        {
+            "Parameter": "collapse_branches",
+            "Description": "collapses branches according to bipartition support"
+        },
+        {
+            "Parameter": "covarying_evolutionary_rates",
+            "Description": "calculates correlation in the evolutionary rate of two trees"
+        },
+        {
+            "Parameter": "degree_of_violation_of_a_molecular_clock",
+            "Description": "reports the degree of violation of the molecular clock"
+        },
+        {
+            "Parameter": "evolutionary_rate",
+            "Description": "reports a tree-based estimation of evolutionary rate for a gene"
+        },
+        {
+            "Parameter": "hidden_paralogy_check",
+            "Description": "check for monophyly of specific clades of taxa"
+        },
+        {
+            "Parameter": "internal_branch_stats",
+            "Description": "calculates summary statistics for internal branch lengths"
+        },
+        {
+            "Parameter": "internode_labeler",
+            "Description": "create labels at internodes in a phylogeny"
+        },
+        {
+            "Parameter": "last_common_ancestor_subtree",
+            "Description": "get last common ancestor of a set of taxa"
+        },
+        {
+            "Parameter": "long_branch_score",
+            "Description": "calculates lb (long branch) score for taxa in a phylogeny"
+        },
+        {
+            "Parameter": "monophyly_check",
+            "Description": "determines if a set of tip names are monophyletic"
+        },
+        {
+            "Parameter": "nearest_neighbor_interchange",
+            "Description": "make nearest neighbor interchange moves on a tree"
+        },
+        {
+            "Parameter": "patristic_distances",
+            "Description": "calculate all pairwise distances between tips in a tree"
+        },
+        {
+            "Parameter": "polytomy_test",
+            "Description": "conducts a polytomy test using gene support frequencies"
+        },
+        {
+            "Parameter": "print_tree",
+            "Description": "prints ascii tree"
+        },
+        {
+            "Parameter": "prune_tree",
+            "Description": "prune taxa from a phylogeny"
+        },
+        {
+            "Parameter": "rename_tree_tips",
+            "Description": "renames tips in a phylogeny according to a file with the desired new tip names"
+        },
+        {
+            "Parameter": "robinson_foulds_distance",
+            "Description": "calculates Robinson-Foulds distance between two trees"
+        },
+        {
+            "Parameter": "root_tree",
+            "Description": "roots tree on user-specified taxa or taxon"
+        },
+        {
+            "Parameter": "spurious_sequence",
+            "Description": "identifies putatively spurious sequences by identifying branch lengths that are atypically long"
+        },
+        {
+            "Parameter": "tip_labels",
+            "Description": "print leaf names in a phylogeny"
+        },
+        {
+            "Parameter": "tip_to_tip_distance",
+            "Description": "calculate tip-to-tip distance in a phylogeny"
+        },
+        {
+            "Parameter": "tip_to_tip_node_distance",
+            "Description": "calculate tip-to-tip node distance in a phylogeny"
+        },
+        {
+            "Parameter": "total_tree_length",
+            "Description": "calculates total tree length"
+        },
+        {
+            "Parameter": "treeness",
+            "Description": "reports treeness or stemminess, a measure of signal-to- noise ratio in a phylogeny"
+        },
+        {
+            "Parameter": "saturation",
+            "Description": "calculates saturation by examining the slope of patristic distance and uncorrected distances"
+        },
+        {
+            "Parameter": "treeness_over_rcv",
+            "Description": "calculates treeness/rcv, treeness, and rcv"
+        },
+        {
+            "Parameter": "-h",
+            "Description": "show this help message and exit"
+        },
+        {
+            "Parameter": "--help",
+            "Description": "show this help message and exit"
+        }
+    ]
+}

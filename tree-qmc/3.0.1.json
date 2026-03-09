@@ -1,0 +1,120 @@
+{
+    "Command": [
+        {
+            "Parameter": "-h|--help",
+            "Description": "Prints this help message."
+        },
+        {
+            "Parameter": "-i|--input <input file>",
+            "Description": "File with gene trees in newick format (required)"
+        },
+        {
+            "Parameter": "--chars",
+            "Description": "Input are characters rather than trees\n        Missing states are N, -, and ?"
+        },
+        {
+            "Parameter": "--bp",
+            "Description": "Input are binary characters i.e. bipartitions\n        Missing states are N, -, and ?"
+        },
+        {
+            "Parameter": "-a|-mapping <mapping file>",
+            "Description": "File with individual/leaf names (1st col) mapped to species (2nd col)"
+        },
+        {
+            "Parameter": "--root <list of species separated by commas>",
+            "Description": "Root species tree at given species if possible"
+        },
+        {
+            "Parameter": "--rootonly <species tree file>",
+            "Description": "Root species tree in file and then exit"
+        },
+        {
+            "Parameter": "--supportonly <species tree file>",
+            "Description": "Compute quartet support for species tree in file and then exit"
+        },
+        {
+            "Parameter": "--pcsonly <species tree file>",
+            "Description": "Compute partitioned coalescent support (PCS) for specified branch in\n        species tree in file (anotate branch with PCS) and then exit"
+        },
+        {
+            "Parameter": "-o|--output <output file>",
+            "Description": "File for writing output species tree (default: stdout)"
+        },
+        {
+            "Parameter": "--support",
+            "Description": "Compute quartet support for output species tree"
+        },
+        {
+            "Parameter": "--writetable <table file>",
+            "Description": "Write branch and quartet support information to CSV"
+        },
+        {
+            "Parameter": "--char2tree",
+            "Description": "Write character matrix as trees (newick strings) to output and exit"
+        },
+        {
+            "Parameter": "--hybrid",
+            "Description": "Use hybrid weighting scheme (-w h)"
+        },
+        {
+            "Parameter": "--fast",
+            "Description": "Use fast algorithm that does not support weights or polytomies (-w f)"
+        },
+        {
+            "Parameter": "-B|--bayes",
+            "Description": "Use presets for bayesian support (-n 0.333 -x 1.0 -d 0.333)"
+        },
+        {
+            "Parameter": "-L|--lrt",
+            "Description": "Use presets for likelihood support (-n 0.0 -x 1.0 -d 0.0)"
+        },
+        {
+            "Parameter": "-S|--bootstrap",
+            "Description": "Use presets for boostrap support (-n 0 -x 100 -d 0)"
+        },
+        {
+            "Parameter": "-c|--contract <float>",
+            "Description": "Contract internal branches with support less than specified threshold\n       after mapping suport to the interval 0 to 1"
+        },
+        {
+            "Parameter": "-w|--weight <character>",
+            "Description": "Weighting scheme for quartets; see paper for details\n        -w n: none (default)\n        -w h: hybrid of support and length (recommended)\n        -w s: support only\n        -w l: length only\n        -w f: none fast\n              Refines polytomies arbitrarily so faster algorithm can be used"
+        },
+        {
+            "Parameter": "-n|--min <float>",
+            "Description": "Minimum value of input branch support (default: 0.0)"
+        },
+        {
+            "Parameter": "-x|--max <float>",
+            "Description": "Maximum value of input branch support (default: 1.0)"
+        },
+        {
+            "Parameter": "-d|--default <float>",
+            "Description": "Default branch support if not provided as input (default: 0.0)\n        Default branch length if not provided as input is always 0.0"
+        },
+        {
+            "Parameter": "--norm_atax <integer>",
+            "Description": "Normalization scheme for artificial taxa; see paper for details\n        -n 0: none\n        -n 1: uniform\n        -n 2: non-uniform (default)"
+        },
+        {
+            "Parameter": "-e|--execution <execution mode>",
+            "Description": "-x 0: run efficient algorithm (default)\n        -x 1: run brute force algorithm for testing\n        -x 2: compute weighted quartets, then exit\n        -x 3: compute good and bad edges, then exit"
+        },
+        {
+            "Parameter": "-v|--verbose <verbose mode>",
+            "Description": "-v 0: write no subproblem information (default)\n        -v 1: write CSV with subproblem information (subproblem ID, parent\n              problem ID, depth of recursion, total # of taxa, # of artifical\n              taxa, species names)\n        -v 2: write CSV with subproblem information (info from v1 plus # of\n              of elements in f, # of pruned elements in f, # of zeroes in f)"
+        },
+        {
+            "Parameter": "--polyseed <integer>",
+            "Description": "Seeds random number generator with prior to arbitrarily resolving\n        polytomies. If seed is set to -1, system time is used;\n        otherwise, seed should be positive (default: 12345)."
+        },
+        {
+            "Parameter": "--maxcutseed <integer>",
+            "Description": "Seeds random number generator prior to calling the max cut heuristic\n        but after the preprocessing phase. If seed is set to -1, system time\n        is used; otherwise, seed should be positive (default: 1)."
+        },
+        {
+            "Parameter": "--shared <use shared taxon data structure to normalize quartet weights>",
+            "Description": "Do NOT use unless there are NO missing data!!!"
+        }
+    ]
+}

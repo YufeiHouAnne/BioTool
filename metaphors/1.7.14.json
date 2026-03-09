@@ -1,0 +1,24 @@
+{
+    "Command": [
+        {
+            "Parameter": "execute",
+            "Description": "Execute Metaphor on real data."
+        },
+        {
+            "Parameter": "test",
+            "Description": "Test Metaphor with example data."
+        },
+        {
+            "Parameter": "config",
+            "Description": "Sets up Metaphor input data and settings file."
+        },
+        {
+            "Parameter": "-h, --help",
+            "Description": "show this help message and exit"
+        },
+        {
+            "Parameter": "-v, --version",
+            "Description": "show program's version number and exit"
+        }
+    ]
+}

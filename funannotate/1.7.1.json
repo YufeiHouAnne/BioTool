@@ -1,0 +1,76 @@
+{
+    "Command": [
+        {
+            "Parameter": "clean",
+            "Description": "Find/remove small repetitive contigs"
+        },
+        {
+            "Parameter": "sort",
+            "Description": "Sort by size and rename contig headers"
+        },
+        {
+            "Parameter": "mask",
+            "Description": "Repeatmask genome assembly"
+        },
+        {
+            "Parameter": "train",
+            "Description": "RNA-seq mediated training of Augustus/GeneMark"
+        },
+        {
+            "Parameter": "predict",
+            "Description": "Run gene prediction pipeline"
+        },
+        {
+            "Parameter": "fix",
+            "Description": "Fix annotation errors (generate new GenBank file)"
+        },
+        {
+            "Parameter": "update",
+            "Description": "RNA-seq/PASA mediated gene model refinement"
+        },
+        {
+            "Parameter": "remote",
+            "Description": "Partial functional annotation using remote servers"
+        },
+        {
+            "Parameter": "iprscan",
+            "Description": "InterProScan5 search (Docker or local)"
+        },
+        {
+            "Parameter": "annotate",
+            "Description": "Assign functional annotation to gene predictions"
+        },
+        {
+            "Parameter": "compare",
+            "Description": "Compare funannotated genomes"
+        },
+        {
+            "Parameter": "util",
+            "Description": "Format conversion and misc utilities"
+        },
+        {
+            "Parameter": "setup",
+            "Description": "Setup/Install databases"
+        },
+        {
+            "Parameter": "test",
+            "Description": "Download/Run funannotate installation tests"
+        },
+        {
+            "Parameter": "check",
+            "Description": "Check Python, Perl, and External dependencies [--show-versions]"
+        },
+        {
+            "Parameter": "species",
+            "Description": "list pre-trained Augustus species"
+        },
+        {
+            "Parameter": "database",
+            "Description": "Manage databases"
+        },
+        {
+            "Parameter": "outgroups",
+            "Description": "Manage outgroups for funannotate compare"
+        }
+    ]
+}

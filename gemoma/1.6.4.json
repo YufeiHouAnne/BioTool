@@ -1,0 +1,48 @@
+{
+    "Command": [
+        {
+            "Parameter": "GeMoMaPipeline",
+            "Description": "GeMoMa pipeline"
+        },
+        {
+            "Parameter": "ERE",
+            "Description": "Extract RNA-seq Evidence"
+        },
+        {
+            "Parameter": "CheckIntrons",
+            "Description": "CheckIntrons"
+        },
+        {
+            "Parameter": "DenoiseIntrons",
+            "Description": "DenoiseIntrons"
+        },
+        {
+            "Parameter": "NRR",
+            "Description": "NCBI Reference Retriever"
+        },
+        {
+            "Parameter": "Extractor",
+            "Description": "Extractor"
+        },
+        {
+            "Parameter": "GeMoMa",
+            "Description": "GeneModelMapper"
+        },
+        {
+            "Parameter": "GAF",
+            "Description": "GeMoMa Annotation Filter"
+        },
+        {
+            "Parameter": "AnnotationFinalizer",
+            "Description": "AnnotationFinalizer"
+        },
+        {
+            "Parameter": "AnnotationEvidence",
+            "Description": "Annotation evidence"
+        },
+        {
+            "Parameter": "CompareTranscripts",
+            "Description": "Compare transcripts"
+        }
+    ]
+}

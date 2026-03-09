@@ -1,0 +1,144 @@
+{
+    "Command": [
+        {
+            "Parameter": "--bad-align-frac",
+            "Description": "Fraction of read that needs to be mapped in order for it to be used."
+        },
+        {
+            "Parameter": "--bad-align-nonuniq",
+            "Description": "Remove reads that are not mapped uniquely."
+        },
+        {
+            "Parameter": "--bad-align-uniq-kmer-len",
+            "Description": "Kmer length for uniqueness check during read filtering."
+        },
+        {
+            "Parameter": "-b [ --bam ]",
+            "Description": "Input BAM file(s) for read extraction. We align all reads to all graphs."
+        },
+        {
+            "Parameter": "--graph-sequence-matching",
+            "Description": "Enables smith waterman graph alignment"
+        },
+        {
+            "Parameter": "-g [ --graph-spec ]",
+            "Description": "JSON file(s) describing the graph(s)"
+        },
+        {
+            "Parameter": "-z [ --gzip-output ]",
+            "Description": "gzip-compress output files. If -O is used, output file names are appended with .gz"
+        },
+        {
+            "Parameter": "-h [ --help ]",
+            "Description": "produce help message and exit"
+        },
+        {
+            "Parameter": "--help-defaults",
+            "Description": "produce tab-delimited list of command line options and their default values"
+        },
+        {
+            "Parameter": "--help-md",
+            "Description": "produce help message pre-formatted as a markdown file section and exit"
+        },
+        {
+            "Parameter": "--klib-sequence-matching",
+            "Description": "Use klib smith-waterman aligner."
+        },
+        {
+            "Parameter": "--kmer-sequence-matching",
+            "Description": "Use kmer aligner."
+        },
+        {
+            "Parameter": "--log-async",
+            "Description": "Enable / disable async logging."
+        },
+        {
+            "Parameter": "--log-file",
+            "Description": "Log to a file instead of stderr."
+        },
+        {
+            "Parameter": "--log-level",
+            "Description": "Set log level (error, warning, info)."
+        },
+        {
+            "Parameter": "-M [ --max-reads-per-event ]",
+            "Description": "Maximum number of reads to process for a single event."
+        },
+        {
+            "Parameter": "-a [ --output-alignments ]",
+            "Description": "Output alignments for every read (large)."
+        },
+        {
+            "Parameter": "--output-detailed-read-counts",
+            "Description": "Output detailed read counts not just for paths but also for each node/edge on the paths."
+        },
+        {
+            "Parameter": "-E [ --output-everything ]",
+            "Description": "Write all information we have into JSON. (=enable all --output-* above)"
+        },
+        {
+            "Parameter": "-o [ --output-file ]",
+            "Description": "Output file name. Will output to stdout if '-' or neither of output-file or output-folder provided."
+        },
+        {
+            "Parameter": "-A [ --output-filtered-alignments ]",
+            "Description": "Output alignments for every read even when it was filtered (larger)."
+        },
+        {
+            "Parameter": "-O [ --output-folder ]",
+            "Description": "Output folder path. paragraph will attempt to create the folder but not the entire path. Will output to stdout if neither of output-file or output-folder provided. If specified, paragraph will produce one output file for each input file bearing the same name."
+        },
+        {
+            "Parameter": "--output-node-coverage",
+            "Description": "Output coverage for nodes"
+        },
+        {
+            "Parameter": "--output-path-coverage",
+            "Description": "Output coverage for paths"
+        },
+        {
+            "Parameter": "--output-read-haplotypes",
+            "Description": "Output graph haplotypes supported by reads."
+        },
+        {
+            "Parameter": "-v [ --output-variants ]",
+            "Description": "Output variants not present in the graph."
+        },
+        {
+            "Parameter": "--path-sequence-matching",
+            "Description": "Enable path seeding aligner"
+        },
+        {
+            "Parameter": "-r [ --reference ]",
+            "Description": "Reference genome fasta file."
+        },
+        {
+            "Parameter": "--response-file",
+            "Description": "file with more command line arguments"
+        },
+        {
+            "Parameter": "-T [ --target-regions ]",
+            "Description": "Comma-separated list of target regions, e.g. chr1:1-20,chr2:2-40. This overrides the target regions in the graph spec."
+        },
+        {
+            "Parameter": "--threads",
+            "Description": "Number of threads to use for parallel alignment."
+        },
+        {
+            "Parameter": "--validate-alignments",
+            "Description": "Use information in the input bam read names to collect statistics about the accuracy of alignments. Requires bam file produced with simulate-reads.sh"
+        },
+        {
+            "Parameter": "--variant-min-frac",
+            "Description": "Minimum fraction of reads required to report a variant."
+        },
+        {
+            "Parameter": "--variant-min-reads",
+            "Description": "Minimum number of reads required to report a variant."
+        },
+        {
+            "Parameter": "-v [ --version ]",
+            "Description": "print program version information"
+        }
+    ]
+}

@@ -1,0 +1,72 @@
+{
+    "Command": [
+        {
+            "Parameter": "--help|-h|-help",
+            "Description": "Print a short help message"
+        },
+        {
+            "Parameter": "-FDR num",
+            "Description": "Specifies fdr"
+        },
+        {
+            "Parameter": "-a num",
+            "Description": "Specifies a"
+        },
+        {
+            "Parameter": "-e str",
+            "Description": "Edge list file"
+        },
+        {
+            "Parameter": "-enum int",
+            "Description": "Enumeration mode:\n     0 - No enumeration\n     1 - No root\n     2 - Fix root\n     3 - No root per component (default)"
+        },
+        {
+            "Parameter": "-f int",
+            "Description": "Formulation of the problem:\n     0 - Single Commodity Flow\n     1 - Multi Commodity Flow\n     2 - Cut formulation (Flow) \n     3 - Cut formulation (Flow-min)\n     4 - Cut formulation (Node-separator)\n     5 - Cut formulation (Node-separator, BK, default)\n     6 - Tree DP\n     7 - Tree DP heuristic (fixed_edge)\n     8 - Tree DP heuristic (random_edge)\n     9 - Tree DP heuristic (uniform_edge)"
+        },
+        {
+            "Parameter": "-lambda num",
+            "Description": "Specifies lambda"
+        },
+        {
+            "Parameter": "-m int",
+            "Description": "Specifies number of threads (default: 1)"
+        },
+        {
+            "Parameter": "-maxCuts int",
+            "Description": "Specifies the maximum number of cuts per step\n     (only in conjuction with -f 2, optional, default: -1)"
+        },
+        {
+            "Parameter": "-n str",
+            "Description": "Node file"
+        },
+        {
+            "Parameter": "-o str",
+            "Description": "Output file"
+        },
+        {
+            "Parameter": "-p",
+            "Description": "Enable preprocessing"
+        },
+        {
+            "Parameter": "-r str",
+            "Description": "Specifies the root node (optional)"
+        },
+        {
+            "Parameter": "-s str",
+            "Description": "STP node file"
+        },
+        {
+            "Parameter": "-t int",
+            "Description": "Time limit (in seconds, default: -1)"
+        },
+        {
+            "Parameter": "-v|--verbosity int",
+            "Description": "Specifies the verbosity level:\n     0 - No output\n     1 - Only necessary output\n     2 - More verbose output (default)\n     3 - Debug output"
+        },
+        {
+            "Parameter": "-version",
+            "Description": "Show version number"
+        }
+    ]
+}

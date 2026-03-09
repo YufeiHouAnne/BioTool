@@ -1,0 +1,68 @@
+{
+    "Command": [
+        {
+            "Parameter": "-np <np>",
+            "Description": "number of parallel processes (should be at least 2)"
+        },
+        {
+            "Parameter": "-cat -dp",
+            "Description": "infinite mixture (Dirichlet process) of equilibirium frequency profiles"
+        },
+        {
+            "Parameter": "-ncat <ncat>",
+            "Description": "finite mixture of equilibirium frequency profiles"
+        },
+        {
+            "Parameter": "-catfix <pr>",
+            "Description": "specifying a fixed pre-defined mixture of profiles"
+        },
+        {
+            "Parameter": "-lg",
+            "Description": "Le and Gascuel 2008"
+        },
+        {
+            "Parameter": "-wag",
+            "Description": "Whelan and Goldman 2001"
+        },
+        {
+            "Parameter": "-jtt",
+            "Description": "Jones, Taylor, Thornton 1992"
+        },
+        {
+            "Parameter": "-gtr",
+            "Description": "general time reversible"
+        },
+        {
+            "Parameter": "-poisson",
+            "Description": "Poisson matrix, all relative exchangeabilities equal to 1 (Felsenstein 1981)"
+        },
+        {
+            "Parameter": "-dgam <ncat>",
+            "Description": "discrete gamma. ncat = number of categories (4 by default, 1 = uniform rates model)"
+        },
+        {
+            "Parameter": "-dc",
+            "Description": "excludes constant columns"
+        },
+        {
+            "Parameter": "-t <treefile>",
+            "Description": "starts from specified tree"
+        },
+        {
+            "Parameter": "-T <treefile>",
+            "Description": "chain run under fixed, specified tree"
+        },
+        {
+            "Parameter": "-x <every> <until>",
+            "Description": "saving frequency, and chain length (until = -1 : forever)"
+        },
+        {
+            "Parameter": "-f",
+            "Description": "forcing checks"
+        },
+        {
+            "Parameter": "-s/-S",
+            "Description": "-s : save all / -S : save only the trees"
+        }
+    ]
+}

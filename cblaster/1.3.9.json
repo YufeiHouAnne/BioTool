@@ -1,0 +1,56 @@
+{
+    "Command": [
+        {
+            "Parameter": "gui",
+            "Description": "Launch cblaster GUI"
+        },
+        {
+            "Parameter": "makedb",
+            "Description": "Generate local databases from genome files"
+        },
+        {
+            "Parameter": "search",
+            "Description": "Start a local/remote cblaster search"
+        },
+        {
+            "Parameter": "gne",
+            "Description": "Perform gene neighbourhood estimation"
+        },
+        {
+            "Parameter": "extract",
+            "Description": "Extract hit sequences from session files"
+        },
+        {
+            "Parameter": "extract_clusters",
+            "Description": "Extract clusters from a session file in genbank format"
+        },
+        {
+            "Parameter": "plot_clusters",
+            "Description": "Plot clusters using clinker"
+        },
+        {
+            "Parameter": "config",
+            "Description": "Configure cblaster"
+        },
+        {
+            "Parameter": "-h, --help",
+            "Description": "show this help message and exit"
+        },
+        {
+            "Parameter": "--version",
+            "Description": "show program's version number and exit"
+        },
+        {
+            "Parameter": "-d, --debug",
+            "Description": "Print debugging information"
+        },
+        {
+            "Parameter": "--testing",
+            "Description": "Turn this argument on when running tests to suppress certain actions like opening plots"
+        },
+        {
+            "Parameter": "-i, --indent INDENT",
+            "Description": "Total spaces to use as indent in JSON file (def. None)"
+        }
+    ]
+}

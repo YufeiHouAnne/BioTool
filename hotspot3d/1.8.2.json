@@ -1,0 +1,68 @@
+{
+    "Command": [
+        {
+            "Parameter": "drugport",
+            "Description": "0) Parse drugport database (OPTIONAL)"
+        },
+        {
+            "Parameter": "uppro",
+            "Description": "1) Update proximity files"
+        },
+        {
+            "Parameter": "prep",
+            "Description": "2) Run steps 2a-2f of preprocessing"
+        },
+        {
+            "Parameter": "calroi",
+            "Description": "2a) Generate region of interest (ROI) information"
+        },
+        {
+            "Parameter": "statis",
+            "Description": "2b) Calculate p_values for pairs of mutations"
+        },
+        {
+            "Parameter": "anno",
+            "Description": "2c) Add region of interest (ROI) annotation"
+        },
+        {
+            "Parameter": "trans",
+            "Description": "2d) Add transcript annotation"
+        },
+        {
+            "Parameter": "cosmic",
+            "Description": "2e) Add COSMIC annotation to proximity file"
+        },
+        {
+            "Parameter": "prior",
+            "Description": "2f) Prioritization"
+        },
+        {
+            "Parameter": "main",
+            "Description": "0) Run steps a-f of analysis (BETA)"
+        },
+        {
+            "Parameter": "search",
+            "Description": "a) 3D mutation proximity searching"
+        },
+        {
+            "Parameter": "cluster",
+            "Description": "b) Determine mutation-mutation and mutation-drug clusters"
+        },
+        {
+            "Parameter": "sigclus",
+            "Description": "c) Determine significance of clusters (BETA)"
+        },
+        {
+            "Parameter": "summary",
+            "Description": "d) Summarize clusters"
+        },
+        {
+            "Parameter": "visual",
+            "Description": "e) Visulization of 3D proximity"
+        },
+        {
+            "Parameter": "help",
+            "Description": "this message"
+        }
+    ]
+}

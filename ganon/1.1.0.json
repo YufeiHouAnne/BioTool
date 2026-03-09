@@ -1,0 +1,32 @@
+{
+    "Command": [
+        {
+            "Parameter": "build",
+            "Description": "Build ganon database"
+        },
+        {
+            "Parameter": "update",
+            "Description": "Update ganon database"
+        },
+        {
+            "Parameter": "classify",
+            "Description": "Classify reads"
+        },
+        {
+            "Parameter": "report",
+            "Description": "Generate reports"
+        },
+        {
+            "Parameter": "table",
+            "Description": "Generate table from reports"
+        },
+        {
+            "Parameter": "-h, --help",
+            "Description": "show this help message and exit"
+        },
+        {
+            "Parameter": "-v, --version",
+            "Description": "Show program's version number and exit."
+        }
+    ]
+}

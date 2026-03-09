@@ -1,0 +1,20 @@
+{
+    "Command": [
+        {
+            "Parameter": "{tracknames,tracknames_continuous,contigs,sizes}",
+            "Description": "available commands"
+        },
+        {
+            "Parameter": "gdarchive",
+            "Description": "genomedata archive"
+        },
+        {
+            "Parameter": "-h, --help",
+            "Description": "show this help message and exit"
+        },
+        {
+            "Parameter": "-v, --version",
+            "Description": "show program's version number and exit"
+        }
+    ]
+}

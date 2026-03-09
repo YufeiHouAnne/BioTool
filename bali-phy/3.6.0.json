@@ -1,0 +1,56 @@
+{
+    "Command": [
+        {
+            "Parameter": "-h [ --help ] [=arg(=basic)]",
+            "Description": "Print usage information."
+        },
+        {
+            "Parameter": "-v [ --version ]",
+            "Description": "Print version information."
+        },
+        {
+            "Parameter": "-t [ --test ]",
+            "Description": "Analyze the initial values and exit."
+        },
+        {
+            "Parameter": "-c [ --config ] arg",
+            "Description": "Command file to read."
+        },
+        {
+            "Parameter": "-i [ --iterations ] arg",
+            "Description": "The number of iterations to run."
+        },
+        {
+            "Parameter": "-n [ --name ] arg",
+            "Description": "Name for the output directory to create."
+        },
+        {
+            "Parameter": "--align arg",
+            "Description": "Sequence file & initial alignment."
+        },
+        {
+            "Parameter": "-T [ --tree ] arg",
+            "Description": "File with initial tree"
+        },
+        {
+            "Parameter": "-A [ --alphabet ] arg",
+            "Description": "The alphabet."
+        },
+        {
+            "Parameter": "-S [ --smodel ] arg",
+            "Description": "Substitution model."
+        },
+        {
+            "Parameter": "-I [ --imodel ] arg",
+            "Description": "Insertion-deletion model."
+        },
+        {
+            "Parameter": "-R [ --scale ] arg",
+            "Description": "Prior on the scale."
+        },
+        {
+            "Parameter": "-L [ --link ] arg",
+            "Description": "Link partitions."
+        }
+    ]
+}

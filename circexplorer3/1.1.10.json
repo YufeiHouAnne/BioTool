@@ -1,0 +1,40 @@
+{
+    "Command": [
+        {
+            "Parameter": "-h --help",
+            "Description": "Show this screen."
+        },
+        {
+            "Parameter": "--version",
+            "Description": "Show version."
+        },
+        {
+            "Parameter": "-f FUSION --fusion=FUSION",
+            "Description": "TopHat-Fusion fusion BAM file. (used in TopHat-Fusion mapping)"
+        },
+        {
+            "Parameter": "-j JUNC --junc=JUNC",
+            "Description": "STAR Chimeric junction file. (used in STAR mapping)"
+        },
+        {
+            "Parameter": "-g GENOME --genome=GENOME",
+            "Description": "Genome FASTA file."
+        },
+        {
+            "Parameter": "-r REF --ref=REF",
+            "Description": "Gene annotation."
+        },
+        {
+            "Parameter": "-o PREFIX --output=PREFIX",
+            "Description": "Output prefix [default: CIRCexplorer]."
+        },
+        {
+            "Parameter": "--tmp",
+            "Description": "Keep temporary files."
+        },
+        {
+            "Parameter": "--no-fix",
+            "Description": "No-fix mode (useful for species with poor gene annotations)"
+        }
+    ]
+}

@@ -1,0 +1,32 @@
+{
+    "Command": [
+        {
+            "Parameter": "-h, --help",
+            "Description": "show this help message and exit"
+        },
+        {
+            "Parameter": "-v, --version",
+            "Description": "print software version and exit"
+        },
+        {
+            "Parameter": "init",
+            "Description": "init project"
+        },
+        {
+            "Parameter": "simulate_wf",
+            "Description": "simulate reads"
+        },
+        {
+            "Parameter": "mag_wf",
+            "Description": "metagenome-assembly-genome pipeline"
+        },
+        {
+            "Parameter": "gene_wf",
+            "Description": "metagenome-assembly-gene pipeline"
+        },
+        {
+            "Parameter": "sync",
+            "Description": "metapi sync project"
+        }
+    ]
+}

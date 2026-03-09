@@ -1,0 +1,88 @@
+{
+    "Command": [
+        {
+            "Parameter": "-i or --input",
+            "Description": "The path to the gene_presence_absence.csv output from Roary -or- The path of the Alpha-to-Beta file with (alpha)(TAB)(beta)"
+        },
+        {
+            "Parameter": "-I or --inputroary",
+            "Description": "Set if -i is in the gene_presence_absence.csv format from Roary"
+        },
+        {
+            "Parameter": "-p or --phylogeny",
+            "Description": "Phylogeny of Betas in Newick format (required)"
+        },
+        {
+            "Parameter": "-a or --associate",
+            "Description": "Overlap; identify groups that tend to associate/co-occur."
+        },
+        {
+            "Parameter": "-d or --dissociate",
+            "Description": "Separation; identify groups that tend to dissociate/avoid."
+        },
+        {
+            "Parameter": "-L or --level",
+            "Description": "Specify the significnace level cutoff (default: 0.05)"
+        },
+        {
+            "Parameter": "-m or --bonferroni",
+            "Description": "Bonferroni correction multiple correction (recommeneded)"
+        },
+        {
+            "Parameter": "-n or --nocorrection",
+            "Description": "No correction, use value as-is"
+        },
+        {
+            "Parameter": "-c or --fraction",
+            "Description": "(Connectivity analysis only) Use fraction rather than p-value"
+        },
+        {
+            "Parameter": "-g or --greater",
+            "Description": "Greater (recommended)"
+        },
+        {
+            "Parameter": "-l or --less",
+            "Description": "Less"
+        },
+        {
+            "Parameter": "-t or --twotailed",
+            "Description": "Two-tailed"
+        },
+        {
+            "Parameter": "-x or --num_cores",
+            "Description": "The number of cores to use (default: 2)"
+        },
+        {
+            "Parameter": "-v or --verbose",
+            "Description": "Verbose output."
+        },
+        {
+            "Parameter": "-r or --filter",
+            "Description": "Permit filtering of saturated and low-abundance data."
+        },
+        {
+            "Parameter": "-U or --upfilthreshold",
+            "Description": "Upper filter threshold for high-abundance data filtering (default: 1.0 i.e. any alpha in >=100/% of betas."
+        },
+        {
+            "Parameter": "-F or --filthreshold",
+            "Description": "Threshold for low-abundance data filtering (default: 0.05 i.e. any alpha in <=5% of betas."
+        },
+        {
+            "Parameter": "-q or --query",
+            "Description": "Query a specific gene."
+        },
+        {
+            "Parameter": "-T or --test",
+            "Description": "Runs the test cases and exits."
+        },
+        {
+            "Parameter": "-E or --all",
+            "Description": "Outputs all results, regardless of significance."
+        },
+        {
+            "Parameter": "-o or --output",
+            "Description": "The prefix of all output files (default: coincident)."
+        }
+    ]
+}

@@ -1,0 +1,584 @@
+{
+    "Command": [
+        {
+            "Parameter": "cluster",
+            "Description": "Clustering command"
+        },
+        {
+            "Parameter": "cluster.classic",
+            "Description": "Clustering command"
+        },
+        {
+            "Parameter": "cluster.fit",
+            "Description": "Clustering command"
+        },
+        {
+            "Parameter": "cluster.split",
+            "Description": "Clustering command"
+        },
+        {
+            "Parameter": "mgcluster",
+            "Description": "Clustering command"
+        },
+        {
+            "Parameter": "phylotype",
+            "Description": "Clustering command"
+        },
+        {
+            "Parameter": "get.current",
+            "Description": "General command"
+        },
+        {
+            "Parameter": "get.dists",
+            "Description": "General command"
+        },
+        {
+            "Parameter": "make.biom",
+            "Description": "General command"
+        },
+        {
+            "Parameter": "make.file",
+            "Description": "General command"
+        },
+        {
+            "Parameter": "make.group",
+            "Description": "General command"
+        },
+        {
+            "Parameter": "make.lefse",
+            "Description": "General command"
+        },
+        {
+            "Parameter": "merge.count",
+            "Description": "General command"
+        },
+        {
+            "Parameter": "merge.files",
+            "Description": "General command"
+        },
+        {
+            "Parameter": "merge.groups",
+            "Description": "General command"
+        },
+        {
+            "Parameter": "remove.dists",
+            "Description": "General command"
+        },
+        {
+            "Parameter": "rename.file",
+            "Description": "General command"
+        },
+        {
+            "Parameter": "set.current",
+            "Description": "General command"
+        },
+        {
+            "Parameter": "set.dir",
+            "Description": "General command"
+        },
+        {
+            "Parameter": "set.logfile",
+            "Description": "General command"
+        },
+        {
+            "Parameter": "set.seed",
+            "Description": "General command"
+        },
+        {
+            "Parameter": "system",
+            "Description": "General command"
+        },
+        {
+            "Parameter": "amova",
+            "Description": "Hypothesis Testing command"
+        },
+        {
+            "Parameter": "anosim",
+            "Description": "Hypothesis Testing command"
+        },
+        {
+            "Parameter": "clearcut",
+            "Description": "Hypothesis Testing command"
+        },
+        {
+            "Parameter": "cooccurrence",
+            "Description": "Hypothesis Testing command"
+        },
+        {
+            "Parameter": "corr.axes",
+            "Description": "Hypothesis Testing command"
+        },
+        {
+            "Parameter": "deunique.tree",
+            "Description": "Hypothesis Testing command"
+        },
+        {
+            "Parameter": "homova",
+            "Description": "Hypothesis Testing command"
+        },
+        {
+            "Parameter": "indicator",
+            "Description": "Hypothesis Testing command"
+        },
+        {
+            "Parameter": "kruskal.wallis",
+            "Description": "Hypothesis Testing command"
+        },
+        {
+            "Parameter": "libshuff",
+            "Description": "Hypothesis Testing command"
+        },
+        {
+            "Parameter": "mantel",
+            "Description": "Hypothesis Testing command"
+        },
+        {
+            "Parameter": "nmds",
+            "Description": "Hypothesis Testing command"
+        },
+        {
+            "Parameter": "otu.association",
+            "Description": "Hypothesis Testing command"
+        },
+        {
+            "Parameter": "parsimony",
+            "Description": "Hypothesis Testing command"
+        },
+        {
+            "Parameter": "pca",
+            "Description": "Hypothesis Testing command"
+        },
+        {
+            "Parameter": "pcoa",
+            "Description": "Hypothesis Testing command"
+        },
+        {
+            "Parameter": "phylo.diversity",
+            "Description": "Hypothesis Testing command"
+        },
+        {
+            "Parameter": "unifrac.unweighted",
+            "Description": "Hypothesis Testing command"
+        },
+        {
+            "Parameter": "unifrac.weighted",
+            "Description": "Hypothesis Testing command"
+        },
+        {
+            "Parameter": "biom.info",
+            "Description": "OTU-Based Approaches command"
+        },
+        {
+            "Parameter": "classify.svm",
+            "Description": "OTU-Based Approaches command"
+        },
+        {
+            "Parameter": "collect.shared",
+            "Description": "OTU-Based Approaches command"
+        },
+        {
+            "Parameter": "collect.single",
+            "Description": "OTU-Based Approaches command"
+        },
+        {
+            "Parameter": "create.database",
+            "Description": "OTU-Based Approaches command"
+        },
+        {
+            "Parameter": "dist.shared",
+            "Description": "OTU-Based Approaches command"
+        },
+        {
+            "Parameter": "estimator.single",
+            "Description": "OTU-Based Approaches command"
+        },
+        {
+            "Parameter": "filter.shared",
+            "Description": "OTU-Based Approaches command"
+        },
+        {
+            "Parameter": "get.communitytype",
+            "Description": "OTU-Based Approaches command"
+        },
+        {
+            "Parameter": "get.coremicrobiome",
+            "Description": "OTU-Based Approaches command"
+        },
+        {
+            "Parameter": "get.group",
+            "Description": "OTU-Based Approaches command"
+        },
+        {
+            "Parameter": "get.groups",
+            "Description": "OTU-Based Approaches command"
+        },
+        {
+            "Parameter": "get.label",
+            "Description": "OTU-Based Approaches command"
+        },
+        {
+            "Parameter": "get.otus",
+            "Description": "OTU-Based Approaches command"
+        },
+        {
+            "Parameter": "get.otulist",
+            "Description": "OTU-Based Approaches command"
+        },
+        {
+            "Parameter": "get.oturep",
+            "Description": "OTU-Based Approaches command"
+        },
+        {
+            "Parameter": "get.otus",
+            "Description": "OTU-Based Approaches command"
+        },
+        {
+            "Parameter": "get.rabund",
+            "Description": "OTU-Based Approaches command"
+        },
+        {
+            "Parameter": "get.relabund",
+            "Description": "OTU-Based Approaches command"
+        },
+        {
+            "Parameter": "get.sabund",
+            "Description": "OTU-Based Approaches command"
+        },
+        {
+            "Parameter": "get.sharedseqs",
+            "Description": "OTU-Based Approaches command"
+        },
+        {
+            "Parameter": "heatmap.bin",
+            "Description": "OTU-Based Approaches command"
+        },
+        {
+            "Parameter": "heatmap.sim",
+            "Description": "OTU-Based Approaches command"
+        },
+        {
+            "Parameter": "lefse",
+            "Description": "OTU-Based Approaches command"
+        },
+        {
+            "Parameter": "list.otus",
+            "Description": "OTU-Based Approaches command"
+        },
+        {
+            "Parameter": "list.otus",
+            "Description": "OTU-Based Approaches command"
+        },
+        {
+            "Parameter": "make.clr",
+            "Description": "OTU-Based Approaches command"
+        },
+        {
+            "Parameter": "make.shared",
+            "Description": "OTU-Based Approaches command"
+        },
+        {
+            "Parameter": "merge.otus",
+            "Description": "OTU-Based Approaches command"
+        },
+        {
+            "Parameter": "metastats",
+            "Description": "OTU-Based Approaches command"
+        },
+        {
+            "Parameter": "normalize.shared",
+            "Description": "OTU-Based Approaches command"
+        },
+        {
+            "Parameter": "otu.hierarchy",
+            "Description": "OTU-Based Approaches command"
+        },
+        {
+            "Parameter": "primer.design",
+            "Description": "OTU-Based Approaches command"
+        },
+        {
+            "Parameter": "rarefaction.shared",
+            "Description": "OTU-Based Approaches command"
+        },
+        {
+            "Parameter": "rarefaction.single",
+            "Description": "OTU-Based Approaches command"
+        },
+        {
+            "Parameter": "remove.groups",
+            "Description": "OTU-Based Approaches command"
+        },
+        {
+            "Parameter": "remove.otus",
+            "Description": "OTU-Based Approaches command"
+        },
+        {
+            "Parameter": "remove.otus",
+            "Description": "OTU-Based Approaches command"
+        },
+        {
+            "Parameter": "remove.rare",
+            "Description": "OTU-Based Approaches command"
+        },
+        {
+            "Parameter": "sens.spec",
+            "Description": "OTU-Based Approaches command"
+        },
+        {
+            "Parameter": "sparcc",
+            "Description": "OTU-Based Approaches command"
+        },
+        {
+            "Parameter": "split.abund",
+            "Description": "OTU-Based Approaches command"
+        },
+        {
+            "Parameter": "summary.shared",
+            "Description": "OTU-Based Approaches command"
+        },
+        {
+            "Parameter": "summary.single",
+            "Description": "OTU-Based Approaches command"
+        },
+        {
+            "Parameter": "tree.shared",
+            "Description": "OTU-Based Approaches command"
+        },
+        {
+            "Parameter": "venn",
+            "Description": "OTU-Based Approaches command"
+        },
+        {
+            "Parameter": "classify.otu",
+            "Description": "Phylotype Analysis command"
+        },
+        {
+            "Parameter": "classify.seqs",
+            "Description": "Phylotype Analysis command"
+        },
+        {
+            "Parameter": "classify.tree",
+            "Description": "Phylotype Analysis command"
+        },
+        {
+            "Parameter": "get.lineage",
+            "Description": "Phylotype Analysis command"
+        },
+        {
+            "Parameter": "merge.taxsummary",
+            "Description": "Phylotype Analysis command"
+        },
+        {
+            "Parameter": "remove.lineage",
+            "Description": "Phylotype Analysis command"
+        },
+        {
+            "Parameter": "summary.tax",
+            "Description": "Phylotype Analysis command"
+        },
+        {
+            "Parameter": "align.check",
+            "Description": "Sequence Processing command"
+        },
+        {
+            "Parameter": "align.seqs",
+            "Description": "Sequence Processing command"
+        },
+        {
+            "Parameter": "bin.seqs",
+            "Description": "Sequence Processing command"
+        },
+        {
+            "Parameter": "chimera.bellerophon",
+            "Description": "Sequence Processing command"
+        },
+        {
+            "Parameter": "chimera.ccode",
+            "Description": "Sequence Processing command"
+        },
+        {
+            "Parameter": "chimera.check",
+            "Description": "Sequence Processing command"
+        },
+        {
+            "Parameter": "chimera.perseus",
+            "Description": "Sequence Processing command"
+        },
+        {
+            "Parameter": "chimera.pintail",
+            "Description": "Sequence Processing command"
+        },
+        {
+            "Parameter": "chimera.slayer",
+            "Description": "Sequence Processing command"
+        },
+        {
+            "Parameter": "chimera.uchime",
+            "Description": "Sequence Processing command"
+        },
+        {
+            "Parameter": "chimera.vsearch",
+            "Description": "Sequence Processing command"
+        },
+        {
+            "Parameter": "chop.seqs",
+            "Description": "Sequence Processing command"
+        },
+        {
+            "Parameter": "cluster.fragments",
+            "Description": "Sequence Processing command"
+        },
+        {
+            "Parameter": "consensus.seqs",
+            "Description": "Sequence Processing command"
+        },
+        {
+            "Parameter": "count.groups",
+            "Description": "Sequence Processing command"
+        },
+        {
+            "Parameter": "count.seqs",
+            "Description": "Sequence Processing command"
+        },
+        {
+            "Parameter": "degap.seqs",
+            "Description": "Sequence Processing command"
+        },
+        {
+            "Parameter": "deunique.seqs",
+            "Description": "Sequence Processing command"
+        },
+        {
+            "Parameter": "dist.seqs",
+            "Description": "Sequence Processing command"
+        },
+        {
+            "Parameter": "fastq.info",
+            "Description": "Sequence Processing command"
+        },
+        {
+            "Parameter": "filter.seqs",
+            "Description": "Sequence Processing command"
+        },
+        {
+            "Parameter": "get.mimarkspackage",
+            "Description": "Sequence Processing command"
+        },
+        {
+            "Parameter": "get.seqs",
+            "Description": "Sequence Processing command"
+        },
+        {
+            "Parameter": "list.seqs",
+            "Description": "Sequence Processing command"
+        },
+        {
+            "Parameter": "make.contigs",
+            "Description": "Sequence Processing command"
+        },
+        {
+            "Parameter": "make.fastq",
+            "Description": "Sequence Processing command"
+        },
+        {
+            "Parameter": "make.lookup",
+            "Description": "Sequence Processing command"
+        },
+        {
+            "Parameter": "make.sra",
+            "Description": "Sequence Processing command"
+        },
+        {
+            "Parameter": "count.seqs",
+            "Description": "Sequence Processing command"
+        },
+        {
+            "Parameter": "merge.sfffiles",
+            "Description": "Sequence Processing command"
+        },
+        {
+            "Parameter": "pairwise.seqs",
+            "Description": "Sequence Processing command"
+        },
+        {
+            "Parameter": "pcr.seqs",
+            "Description": "Sequence Processing command"
+        },
+        {
+            "Parameter": "pre.cluster",
+            "Description": "Sequence Processing command"
+        },
+        {
+            "Parameter": "remove.seqs",
+            "Description": "Sequence Processing command"
+        },
+        {
+            "Parameter": "rename.seqs",
+            "Description": "Sequence Processing command"
+        },
+        {
+            "Parameter": "reverse.seqs",
+            "Description": "Sequence Processing command"
+        },
+        {
+            "Parameter": "screen.seqs",
+            "Description": "Sequence Processing command"
+        },
+        {
+            "Parameter": "seq.error",
+            "Description": "Sequence Processing command"
+        },
+        {
+            "Parameter": "sff.multiple",
+            "Description": "Sequence Processing command"
+        },
+        {
+            "Parameter": "sff.info",
+            "Description": "Sequence Processing command"
+        },
+        {
+            "Parameter": "shhh.flows",
+            "Description": "Sequence Processing command"
+        },
+        {
+            "Parameter": "shhh.seqs",
+            "Description": "Sequence Processing command"
+        },
+        {
+            "Parameter": "sort.seqs",
+            "Description": "Sequence Processing command"
+        },
+        {
+            "Parameter": "split.groups",
+            "Description": "Sequence Processing command"
+        },
+        {
+            "Parameter": "sra.info",
+            "Description": "Sequence Processing command"
+        },
+        {
+            "Parameter": "sub.sample",
+            "Description": "Sequence Processing command"
+        },
+        {
+            "Parameter": "summary.qual",
+            "Description": "Sequence Processing command"
+        },
+        {
+            "Parameter": "summary.seqs",
+            "Description": "Sequence Processing command"
+        },
+        {
+            "Parameter": "trim.flows",
+            "Description": "Sequence Processing command"
+        },
+        {
+            "Parameter": "trim.seqs",
+            "Description": "Sequence Processing command"
+        },
+        {
+            "Parameter": "unique.seqs",
+            "Description": "Sequence Processing command"
+        }
+    ]
+}

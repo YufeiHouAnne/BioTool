@@ -1,0 +1,24 @@
+{
+    "Command": [
+        {
+            "Parameter": "R",
+            "Description": "radius in dynamic programming."
+        },
+        {
+            "Parameter": "M",
+            "Description": "minimum output width."
+        },
+        {
+            "Parameter": "out1 out2",
+            "Description": "null: stdout; out1 out2: file names for collecting unused input."
+        },
+        {
+            "Parameter": "nohead",
+            "Description": "null: output maf header; nohead: not to output maf header."
+        },
+        {
+            "Parameter": "all",
+            "Description": "null: not to output single-row blocks; all: output all blocks."
+        }
+    ]
+}

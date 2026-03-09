@@ -1,0 +1,132 @@
+{
+    "Command": [
+        {
+            "Parameter": "sequence",
+            "Description": "A single pegRNA sequence, to which linker should avoid complementarity, in 5' -> 3' orientation. Comma-separated subsequences denote: spacer, scaffold, template, PBS, motif."
+        },
+        {
+            "Parameter": "--batch",
+            "Description": "A headered CSV file containing pegRNA sequences. Must contain columns for spacer, scaffold, template, PBS, motif. Output will be written in a CSV with the same name but appended with _linker_designs."
+        },
+        {
+            "Parameter": "--linker-pattern",
+            "Description": "Nucleotides allowed in linker. Default: NNNNNNNN."
+        },
+        {
+            "Parameter": "--ac-thresh",
+            "Description": "Minimum allowed AC content in linker sequence. Default: 0.5."
+        },
+        {
+            "Parameter": "--u-thresh",
+            "Description": "Maximum number of consecutive Us allowed in linker sequence.Default: 3."
+        },
+        {
+            "Parameter": "--n-thresh",
+            "Description": "Maximum number of consecutive any nucleotide allowed.Default: 3."
+        },
+        {
+            "Parameter": "--topn",
+            "Description": "Keep this many of the best linkers. Small value -> better linker sequences. Large value -> potentially more diverse. Default: 100."
+        },
+        {
+            "Parameter": "--epsilon",
+            "Description": "Basepairing probabilities are considered equal if their difference is less than this tolerance value. Default: 0.01."
+        },
+        {
+            "Parameter": "--seed",
+            "Description": "Reproducibly initializes pseudorandom number generator. Default: 2020."
+        },
+        {
+            "Parameter": "--num-repeats",
+            "Description": "Number of repeats. Default: 10."
+        },
+        {
+            "Parameter": "--num-steps",
+            "Description": "Number of steps. Default: 250."
+        },
+        {
+            "Parameter": "--temp-init",
+            "Description": "Initial temperature. Default: 0.15."
+        },
+        {
+            "Parameter": "--temp-decay",
+            "Description": "Multiplicative temperature decay per step. Default: 0.95."
+        },
+        {
+            "Parameter": "--bottleneck",
+            "Description": "Number of sequences to output. Default: 1."
+        },
+        {
+            "Parameter": "--verbose",
+            "Description": "In addition to linker sequences, print MFE structure and top Zucker suboptimal structure with linker complementarity."
+        },
+        {
+            "Parameter": "--scaffold-thresh",
+            "Description": "In verbose output, * indicates predicted structure contains scaffold that interacts with the rest of the pegRNA with probability greater than threshold. Default: 0.15."
+        },
+        {
+            "Parameter": "--motif-thresh",
+            "Description": "In verbose output, + indicates predicted structure contains motif that interacts with the rest of the pegRNA with probability greater than threshold. Default: 0.15."
+        },
+        {
+            "Parameter": "--clusters",
+            "Description": "Filename to save clusters plot."
+        },
+        {
+            "Parameter": "-h, --help",
+            "Description": "Show this help message and exit"
+        },
+        {
+            "Parameter": "--linker-pattern-col",
+            "Description": ""
+        },
+        {
+            "Parameter": "--ac-thresh-col",
+            "Description": ""
+        },
+        {
+            "Parameter": "--u-thresh-col",
+            "Description": ""
+        },
+        {
+            "Parameter": "--n-thresh-col",
+            "Description": ""
+        },
+        {
+            "Parameter": "--topn-col",
+            "Description": ""
+        },
+        {
+            "Parameter": "--epsilon-col",
+            "Description": ""
+        },
+        {
+            "Parameter": "--num-repeats-col",
+            "Description": ""
+        },
+        {
+            "Parameter": "--num-steps-col",
+            "Description": ""
+        },
+        {
+            "Parameter": "--temp-init-col",
+            "Description": ""
+        },
+        {
+            "Parameter": "--temp-decay-col",
+            "Description": ""
+        },
+        {
+            "Parameter": "--bottleneck-col",
+            "Description": ""
+        },
+        {
+            "Parameter": "--scaffold-thresh-col",
+            "Description": ""
+        },
+        {
+            "Parameter": "--motif-thresh-col",
+            "Description": ""
+        }
+    ]
+}

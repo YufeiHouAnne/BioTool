@@ -1,0 +1,28 @@
+{
+    "Command": [
+        {
+            "Parameter": "--ehh",
+            "Description": "Calculate EHH (Extended Haplotype Homozygosity)."
+        },
+        {
+            "Parameter": "--ihs",
+            "Description": "Calculate iHS (integrated Haplotype Homozygosity)."
+        },
+        {
+            "Parameter": "--xpehh",
+            "Description": "Calculate XP-EHH (Cross Population Extended Haplotype Homozygosity)."
+        },
+        {
+            "Parameter": "--pi",
+            "Description": "Calculate PI (Population Differentiation Index)."
+        },
+        {
+            "Parameter": "--nsl",
+            "Description": "Calculate nSL (number of segregating sites)."
+        },
+        {
+            "Parameter": "--ihh12",
+            "Description": "Calculate iHH12 (integrated Haplotype Homozygosity for 12-marker haplotypes)."
+        }
+    ]
+}

@@ -1,0 +1,32 @@
+{
+    "Command": [
+        {
+            "Parameter": "-h, --help",
+            "Description": "Print help information"
+        },
+        {
+            "Parameter": "-V, --version",
+            "Description": "Print version information"
+        },
+        {
+            "Parameter": "search",
+            "Description": "Query metadata for any taxon across the tree of life."
+        },
+        {
+            "Parameter": "count",
+            "Description": "Return the number of hits from any \"goat search\" query."
+        },
+        {
+            "Parameter": "lookup",
+            "Description": "Return information relating to a taxon name, e.g. synonyms, authorities."
+        },
+        {
+            "Parameter": "newick",
+            "Description": "Generate a newick tree from input taxa."
+        },
+        {
+            "Parameter": "help",
+            "Description": "Print this message or the help of the given subcommand(s)"
+        }
+    ]
+}

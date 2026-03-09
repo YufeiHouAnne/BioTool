@@ -1,0 +1,100 @@
+{
+    "Command": [
+        {
+            "Parameter": "advHelp",
+            "Description": "set to output adv param file help and quit"
+        },
+        {
+            "Parameter": "advParams",
+            "Description": "path to adv param file"
+        },
+        {
+            "Parameter": "concurrency",
+            "Description": "the number of assays to analyze in parallel"
+        },
+        {
+            "Parameter": "force",
+            "Description": "ignore missing mzML params"
+        },
+        {
+            "Parameter": "maxCharge",
+            "Description": "max searched ion charge"
+        },
+        {
+            "Parameter": "minCharge",
+            "Description": "min searched ion charge"
+        },
+        {
+            "Parameter": "mode",
+            "Description": "analysis mode: global or target. Global mode reports all isotope patterns, targeted only those matching targets."
+        },
+        {
+            "Parameter": "mzML",
+            "Description": "The shotgun MzML file to analyze"
+        },
+        {
+            "Parameter": "nReport",
+            "Description": "number of random assay to export control figure for"
+        },
+        {
+            "Parameter": "outDir",
+            "Description": "output directory (by default same as input mzML)"
+        },
+        {
+            "Parameter": "outName",
+            "Description": "basename for output files (by default same as input mzML)"
+        },
+        {
+            "Parameter": "profiling",
+            "Description": "set to enable CPU profiling"
+        },
+        {
+            "Parameter": "reportDeisoMzHeight",
+            "Description": "mz range in deisotoper reports"
+        },
+        {
+            "Parameter": "reportHighRes",
+            "Description": "generate high-resolution plot trail when supported (for print)"
+        },
+        {
+            "Parameter": "reportSeed",
+            "Description": "seed to use for report assay selection (<0 means random)"
+        },
+        {
+            "Parameter": "reportTargets",
+            "Description": "set to create a special report figure for each target"
+        },
+        {
+            "Parameter": "targetPreference",
+            "Description": "if multiple isotope patterns fit target, take the closest rt apex (rt) or the most intense (intensity)"
+        },
+        {
+            "Parameter": "targets",
+            "Description": "path to isotope patterns target file (not used by default)"
+        },
+        {
+            "Parameter": "verbose",
+            "Description": "increase details in output"
+        },
+        {
+            "Parameter": "writeBinary",
+            "Description": "set to output binary MSFeatureProtocol file"
+        },
+        {
+            "Parameter": "writeHills",
+            "Description": "set to output csv file with all hills assigned to isotope patterns"
+        },
+        {
+            "Parameter": "writeMsInspect",
+            "Description": "set to output MsInspect feature csv file"
+        },
+        {
+            "Parameter": "writeQuantML",
+            "Description": "set to output mzQuantML file"
+        },
+        {
+            "Parameter": "zipQcFolder",
+            "Description": "set to zip the entire qc folder on algorithm completion"
+        }
+    ]
+}

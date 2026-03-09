@@ -1,0 +1,32 @@
+{
+    "Command": [
+        {
+            "Parameter": "find_confs",
+            "Description": "No description provided."
+        },
+        {
+            "Parameter": "table_gen",
+            "Description": "No description provided."
+        },
+        {
+            "Parameter": "convert_table",
+            "Description": "No description provided."
+        },
+        {
+            "Parameter": "pade",
+            "Description": "No description provided."
+        },
+        {
+            "Parameter": "rjmcmc",
+            "Description": "No description provided."
+        },
+        {
+            "Parameter": "post_to_text",
+            "Description": "No description provided."
+        },
+        {
+            "Parameter": "max_lk",
+            "Description": "No description provided."
+        }
+    ]
+}

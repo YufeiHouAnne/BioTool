@@ -1,0 +1,116 @@
+{
+    "Command": [
+        {
+            "Parameter": "-x <str>",
+            "Description": "Adapter sequence/file (AGATCGGAAGAGCACACGTCTGAACTCCAGTCAC)"
+        },
+        {
+            "Parameter": "-y <str>",
+            "Description": "Adapter sequence/file for pair-end reads (AGATCGGAAGAGCGTCGTGTAGGGAAAGAGTGTA),\n                   implied by -x if -x is the only one specified explicitly."
+        },
+        {
+            "Parameter": "-M, --matrix <str>",
+            "Description": "File indicates valid adapter pairing (all-ones matrix)."
+        },
+        {
+            "Parameter": "-j <str>",
+            "Description": "Junction adapter sequence/file for Nextera Mate Pair reads (CTGTCTCTTATACACATCTAGATGTGTATAAGAGACAG)"
+        },
+        {
+            "Parameter": "-m, --mode <str>",
+            "Description": "trimming mode; 1) single-end -- head: 5' end; tail: 3' end; any: anywhere (tail)\n                           2) paired-end -- pe: paired-end; mp: mate-pair; ap: amplicon (pe)"
+        },
+        {
+            "Parameter": "-b, --barcode",
+            "Description": "Demultiplex reads according to adapters/primers (no)"
+        },
+        {
+            "Parameter": "-r <num>",
+            "Description": "Maximum allowed error rate (normalized #errors / length of aligned region) [0, 0.5], (0.1)"
+        },
+        {
+            "Parameter": "-d <num>",
+            "Description": "Maximum allowed indel error rate [0, r], (0.03)\n                   reciprocal is used for -r, -e and -d when num > or = 2"
+        },
+        {
+            "Parameter": "-k <int>",
+            "Description": "Minimum overlap length for adapter detection [1, inf);\n                   (max(1, int(4-10*r)) for single-end; (<junction length>/2) for mate-pair)"
+        },
+        {
+            "Parameter": "-c, --cut <int>,<int>",
+            "Description": "Hard clip off the 5' leading bases as the barcodes in amplicon mode; (no)"
+        },
+        {
+            "Parameter": "-e, --cut3",
+            "Description": "Hard clip off the 3' tailing bases if the read length is greater than\n                                the maximum read length specified by -L; (no)"
+        },
+        {
+            "Parameter": "-q, --end-quality <int>",
+            "Description": "Trim 3' end until specified or higher quality reached; (0)"
+        },
+        {
+            "Parameter": "-Q, --mean-quality <int>",
+            "Description": "The lowest mean quality value allowed before trimming; (0)"
+        },
+        {
+            "Parameter": "-l, --min <int>",
+            "Description": "The minimum read length allowed after trimming; (18)"
+        },
+        {
+            "Parameter": "-L, --max <int>",
+            "Description": "The maximum read length allowed after trimming; (no limit)"
+        },
+        {
+            "Parameter": "-n",
+            "Description": "Whether to filter out highly degenerative (many Ns) reads; (no)"
+        },
+        {
+            "Parameter": "-u",
+            "Description": "Whether to filter out undetermined mate-pair reads; (no)"
+        },
+        {
+            "Parameter": "-N, --fillNs",
+            "Description": "Whether to replace trimmed bases with Ns (has no effect with 'b' or '-m mp'); (no)"
+        },
+        {
+            "Parameter": "-f, --format <str>",
+            "Description": "Format of FASTQ quality value: sanger|solexa|auto; (auto)"
+        },
+        {
+            "Parameter": "-o, --output <str>",
+            "Description": "Base name of output file; ('<reads>.trimmed')"
+        },
+        {
+            "Parameter": "-z, --compress",
+            "Description": "Compress output in GZIP format (no)"
+        },
+        {
+            "Parameter": "-1, --stdout",
+            "Description": "Redirect output to STDOUT, suppressing -b, -o, and -z options (no)"
+        },
+        {
+            "Parameter": "--qiime",
+            "Description": "Prepare the \"barcodes.fastq\" and \"mapping_file.txt\" for processing with QIIME; (default: no)"
+        },
+        {
+            "Parameter": "--quiet",
+            "Description": "No progress update (not quiet)"
+        },
+        {
+            "Parameter": "-A, --masked-output",
+            "Description": "Write output file(s) for trimmed reads (trimmed bases converted to lower case) (no)"
+        },
+        {
+            "Parameter": "-X, --excluded-output",
+            "Description": "Write output file(s) for excluded reads (no)"
+        },
+        {
+            "Parameter": "-i, --intelligent",
+            "Description": "For mate-pair mode, whether to redistribute reads based on junction information; (no)"
+        },
+        {
+            "Parameter": "-t, --threads <int>",
+            "Description": "Number of concurrent threads [1, 32]; (1)"
+        }
+    ]
+}

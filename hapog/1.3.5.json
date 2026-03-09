@@ -1,0 +1,52 @@
+{
+    "Command": [
+        {
+            "Parameter": "-h, --help",
+            "Description": "show this help message and exit"
+        },
+        {
+            "Parameter": "--genome INPUT_GENOME, -g INPUT_GENOME",
+            "Description": "Input genome file to map reads to"
+        },
+        {
+            "Parameter": "--pe1 PE1",
+            "Description": "Fastq.gz paired-end file (pair 1, can be given multiple times)"
+        },
+        {
+            "Parameter": "--pe2 PE2",
+            "Description": "Fastq.gz paired-end file (pair 2, can be given multiple times)"
+        },
+        {
+            "Parameter": "--single LONG_READS",
+            "Description": "Use long reads instead of short reads (can only be given one time, please concatenate all read files into one)"
+        },
+        {
+            "Parameter": "-b BAM_FILE",
+            "Description": "Skip mapping step and provide a sorted bam file"
+        },
+        {
+            "Parameter": "-u",
+            "Description": "Include unpolished sequences in final output"
+        },
+        {
+            "Parameter": "--output OUTPUT_DIR, -o OUTPUT_DIR",
+            "Description": "Output directory name"
+        },
+        {
+            "Parameter": "--threads THREADS, -t THREADS",
+            "Description": "Number of threads (used in BWA, Samtools and Hapo-G)"
+        },
+        {
+            "Parameter": "--hapog-threads HAPOG_THREADS",
+            "Description": "Maximum number of Hapo-G jobs to launch in parallel (Defaults to the same value as --threads)"
+        },
+        {
+            "Parameter": "--bin HAPOG_BIN",
+            "Description": "Use a different Hapo-G binary (for debug purposes)"
+        },
+        {
+            "Parameter": "--samtools-mem SAMTOOLS_MEM",
+            "Description": "Amount of memory to use per samtools thread (Default: '5G')"
+        }
+    ]
+}

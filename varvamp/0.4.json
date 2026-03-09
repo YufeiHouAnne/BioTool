@@ -1,0 +1,48 @@
+{
+    "Command": [
+        {
+            "Parameter": "input",
+            "Description": "alignment file and dir to write results"
+        },
+        {
+            "Parameter": "mode",
+            "Description": "varvamp modes: TILED, SANGER"
+        },
+        {
+            "Parameter": "-h, --help",
+            "Description": "show this help message and exit"
+        },
+        {
+            "Parameter": "-ol, --opt-length",
+            "Description": "optimal length of the amplicons"
+        },
+        {
+            "Parameter": "-ml, --max-length",
+            "Description": "max length of the amplicons"
+        },
+        {
+            "Parameter": "-t, --threshold",
+            "Description": "threshold for conserved nucleotides"
+        },
+        {
+            "Parameter": "-a, --n-ambig",
+            "Description": "max number of ambiguous characters in a primer"
+        },
+        {
+            "Parameter": "-o, --overlap",
+            "Description": "TILED: min overlap of the amplicons"
+        },
+        {
+            "Parameter": "-n, --report-n",
+            "Description": "SANGER: report the top n best hits"
+        },
+        {
+            "Parameter": "--verb, --no-verb",
+            "Description": "show varvamp console output"
+        },
+        {
+            "Parameter": "-v, --version",
+            "Description": "show program's version number and exit"
+        }
+    ]
+}

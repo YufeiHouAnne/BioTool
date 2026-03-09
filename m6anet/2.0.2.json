@@ -1,0 +1,40 @@
+{
+    "Command": [
+        {
+            "Parameter": "-h",
+            "Description": "show this help message and exit"
+        },
+        {
+            "Parameter": "--help",
+            "Description": "show this help message and exit"
+        },
+        {
+            "Parameter": "-v",
+            "Description": "show program's version number and exit"
+        },
+        {
+            "Parameter": "--version",
+            "Description": "show program's version number and exit"
+        },
+        {
+            "Parameter": "dataprep",
+            "Description": "additional help"
+        },
+        {
+            "Parameter": "inference",
+            "Description": "additional help"
+        },
+        {
+            "Parameter": "train",
+            "Description": "additional help"
+        },
+        {
+            "Parameter": "compute_norm_factors",
+            "Description": "additional help"
+        },
+        {
+            "Parameter": "convert",
+            "Description": "additional help"
+        }
+    ]
+}

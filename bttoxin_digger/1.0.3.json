@@ -1,0 +1,76 @@
+{
+    "Command": [
+        {
+            "Parameter": "--help",
+            "Description": "Print the help message and exit"
+        },
+        {
+            "Parameter": "--version",
+            "Description": "Show version number of BtToxin_Digger and exit"
+        },
+        {
+            "Parameter": "--threads (INT)",
+            "Description": "Number of threads to be used ( Default 4 )"
+        },
+        {
+            "Parameter": "--SeqPath (PATH)",
+            "Description": "[Required] The path of input sequences ( Default \"the current directory\" )"
+        },
+        {
+            "Parameter": "--SequenceType (STRING)",
+            "Description": "[Required] Sequence type for inputs. \"reads\", \"nucl\", \"orfs\", and \"prot\" avaliable ( Default nucl )"
+        },
+        {
+            "Parameter": "--platform (STRING)",
+            "Description": "[Required] Sequencing Platform, \"illumina\", \"pacbio\", \"oxford\" and \"hybrid\" available ( Default illumina )"
+        },
+        {
+            "Parameter": "--assemble_only (STRING)",
+            "Description": "Only perform genome assembly without predicting toxins."
+        },
+        {
+            "Parameter": "--reads1 (STRING)",
+            "Description": "[Required by \"reads\"] The suffix name of reads 1 ( for example: if the name of reads 1 is \"YBT-1520_L1_I050.R1.clean.fastq.gz\", \"YBT-1520\" is the strain same, so the suffix name should be \".R1.clean.fastq.gz\" )"
+        },
+        {
+            "Parameter": "--reads2 (STRING)",
+            "Description": "[Required by \"reads\"] The suffix name of reads 2( not required by \"oxford\" and \"pacbio\". For example: if the name of reads 2 is \"YBT-1520_2.fq\", the suffix name should be _2.fq\" )"
+        },
+        {
+            "Parameter": "--suffix_len (INT)",
+            "Description": "[Required by \"reads\"] (Strongly recommended) The suffix length of the reads file, that is the length of the reads name minus the length of the strain name. For example the --suffix_len of \"YBT-1520_L1_I050.R1.clean.fastq.gz\" is 26 ( \"YBT-1520\" is the strain name ) ( Default 0 )"
+        },
+        {
+            "Parameter": "--short1 (STRING)",
+            "Description": "[Required] FASTQ file of first short reads in each pair. Needed by hybrid assembly ( Default Unset )"
+        },
+        {
+            "Parameter": "--short2 (STRING)",
+            "Description": "[Required] FASTQ file of second short reads in each pair. Needed by hybrid assembly ( Default Unset )"
+        },
+        {
+            "Parameter": "--long (STRING)",
+            "Description": "[Required] FASTQ or FASTA file of long reads. Needed by hybrid assembly ( Default Unset )"
+        },
+        {
+            "Parameter": "--hout (STRING)",
+            "Description": "[Required] Output directory for hybrid assembly ( Default ./Results/Assembles/Hybrid )"
+        },
+        {
+            "Parameter": "--genomeSize (STRING)",
+            "Description": "[Required] An estimate of the size of the genome. Common suffixes are allowed, for example, 3.7m or 2.8g. Needed by PacBio data and Oxford data ( Default 6.07m )"
+        },
+        {
+            "Parameter": "--Scaf_suffix (STRING)",
+            "Description": "The suffix of scaffolds or genomes ( Default \".filtered.fas\" )"
+        },
+        {
+            "Parameter": "--orfs_suffix (STRING)",
+            "Description": "The suffix of orfs files ( Default \".ffn\" )"
+        },
+        {
+            "Parameter": "--prot_suffix (STRING)",
+            "Description": "The suffix of protein files ( Default \".faa\" )"
+        }
+    ]
+}

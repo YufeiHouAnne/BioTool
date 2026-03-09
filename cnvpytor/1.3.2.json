@@ -1,0 +1,672 @@
+{
+    "Command": [
+        {
+            "Parameter": "-h",
+            "Description": "show this help message and exit"
+        },
+        {
+            "Parameter": "--help",
+            "Description": "show this help message and exit"
+        },
+        {
+            "Parameter": "-version",
+            "Description": "show version number and exit"
+        },
+        {
+            "Parameter": "--version",
+            "Description": "show version number and exit"
+        },
+        {
+            "Parameter": "-root",
+            "Description": "CNVnator hd5 file: data storage for all calculations"
+        },
+        {
+            "Parameter": "--root",
+            "Description": "CNVnator hd5 file: data storage for all calculations"
+        },
+        {
+            "Parameter": "-download",
+            "Description": "download resource files"
+        },
+        {
+            "Parameter": "--download_resources",
+            "Description": "download resource files"
+        },
+        {
+            "Parameter": "-chrom",
+            "Description": "list of chromosomes to apply calculation"
+        },
+        {
+            "Parameter": "--chrom",
+            "Description": "list of chromosomes to apply calculation"
+        },
+        {
+            "Parameter": "-v",
+            "Description": "verbose level: debug, info (default), warning, error"
+        },
+        {
+            "Parameter": "--verbose",
+            "Description": "verbose level: debug, info (default), warning, error"
+        },
+        {
+            "Parameter": "-log",
+            "Description": "log file"
+        },
+        {
+            "Parameter": "--log_file",
+            "Description": "log file"
+        },
+        {
+            "Parameter": "-j",
+            "Description": "maximal number of cores to use in calculation"
+        },
+        {
+            "Parameter": "--max_cores",
+            "Description": "maximal number of cores to use in calculation"
+        },
+        {
+            "Parameter": "-rd",
+            "Description": "read bam/sam/cram and store read depth information"
+        },
+        {
+            "Parameter": "--rd",
+            "Description": "read bam/sam/cram and store read depth information"
+        },
+        {
+            "Parameter": "-T",
+            "Description": "reference fasta for CRAM"
+        },
+        {
+            "Parameter": "--reference_filename",
+            "Description": "reference fasta for CRAM"
+        },
+        {
+            "Parameter": "-gc",
+            "Description": "read fasta file and store GC/AT content"
+        },
+        {
+            "Parameter": "--gc",
+            "Description": "read fasta file and store GC/AT content"
+        },
+        {
+            "Parameter": "-cgc",
+            "Description": "copy GC/AT content from another cnvnator file"
+        },
+        {
+            "Parameter": "--copy_gc",
+            "Description": "copy GC/AT content from another cnvnator file"
+        },
+        {
+            "Parameter": "-his",
+            "Description": "create histograms for specified bin size (multiple bin sizes separate by space)"
+        },
+        {
+            "Parameter": "--his",
+            "Description": "create histograms for specified bin size (multiple bin sizes separate by space)"
+        },
+        {
+            "Parameter": "-snp2his",
+            "Description": "create histograms for specified bin size (multiple bin sizes separate by space)"
+        },
+        {
+            "Parameter": "--his_from_snp",
+            "Description": "create histograms for specified bin size (multiple bin sizes separate by space)"
+        },
+        {
+            "Parameter": "-stat",
+            "Description": "calculate statistics for specified bin size (multiple bin sizes separate by space)"
+        },
+        {
+            "Parameter": "--stat",
+            "Description": "calculate statistics for specified bin size (multiple bin sizes separate by space)"
+        },
+        {
+            "Parameter": "-partition",
+            "Description": "calculate segmentation for specified bin size (multiple bin sizes separate by space)"
+        },
+        {
+            "Parameter": "--partition",
+            "Description": "calculate segmentation for specified bin size (multiple bin sizes separate by space)"
+        },
+        {
+            "Parameter": "-call",
+            "Description": "CNV caller: [baf] bin_size [bin_size2 ...] (multiple bin sizes separate by space)"
+        },
+        {
+            "Parameter": "--call",
+            "Description": "CNV caller: [baf] bin_size [bin_size2 ...] (multiple bin sizes separate by space)"
+        },
+        {
+            "Parameter": "-filter_nan",
+            "Description": "filter nan values in rd/partition"
+        },
+        {
+            "Parameter": "--filter_nan",
+            "Description": "filter nan values in rd/partition"
+        },
+        {
+            "Parameter": "-vcf",
+            "Description": "read SNP data from vcf files"
+        },
+        {
+            "Parameter": "-snp",
+            "Description": "read SNP data from vcf files"
+        },
+        {
+            "Parameter": "--vcf",
+            "Description": "read SNP data from vcf files"
+        },
+        {
+            "Parameter": "-stdin2snp",
+            "Description": "read SNP data from stdin"
+        },
+        {
+            "Parameter": "--stdin2snp",
+            "Description": "read SNP data from stdin"
+        },
+        {
+            "Parameter": "-somatic_snv",
+            "Description": "read SNP data from vcf files"
+        },
+        {
+            "Parameter": "--somatic_snv",
+            "Description": "read SNP data from vcf files"
+        },
+        {
+            "Parameter": "-minc",
+            "Description": "minimal count of haterozygous SNPs"
+        },
+        {
+            "Parameter": "--min_count",
+            "Description": "minimal count of haterozygous SNPs"
+        },
+        {
+            "Parameter": "-vcf2rd",
+            "Description": "read SNP data from vcf files"
+        },
+        {
+            "Parameter": "--rd_from_vcf",
+            "Description": "read SNP data from vcf files"
+        },
+        {
+            "Parameter": "-noAD",
+            "Description": "read positions of variants, not counts (AD tag)"
+        },
+        {
+            "Parameter": "--no_snp_counts",
+            "Description": "read positions of variants, not counts (AD tag)"
+        },
+        {
+            "Parameter": "-nofilter",
+            "Description": "read all variants (not only PASS)"
+        },
+        {
+            "Parameter": "--no_filter",
+            "Description": "read all variants (not only PASS)"
+        },
+        {
+            "Parameter": "-ad",
+            "Description": "counts tag (default: AD)"
+        },
+        {
+            "Parameter": "--ad_tag",
+            "Description": "counts tag (default: AD)"
+        },
+        {
+            "Parameter": "-gt",
+            "Description": "genotype tag (default: GT)"
+        },
+        {
+            "Parameter": "--gt_tag",
+            "Description": "genotype tag (default: GT)"
+        },
+        {
+            "Parameter": "-dp",
+            "Description": "read depth tag (default: DP)"
+        },
+        {
+            "Parameter": "--dp_tag",
+            "Description": "read depth tag (default: DP)"
+        },
+        {
+            "Parameter": "-callset",
+            "Description": "name for somatic VCF signal"
+        },
+        {
+            "Parameter": "--callset",
+            "Description": "name for somatic VCF signal"
+        },
+        {
+            "Parameter": "-maxcn",
+            "Description": "maximal copy number"
+        },
+        {
+            "Parameter": "--max_copy_number",
+            "Description": "maximal copy number"
+        },
+        {
+            "Parameter": "-mindbaf",
+            "Description": "threshold for change in BAF level"
+        },
+        {
+            "Parameter": "--baf_threshold",
+            "Description": "threshold for change in BAF level"
+        },
+        {
+            "Parameter": "-gnp",
+            "Description": "minimal percentage of genome used for normalisation"
+        },
+        {
+            "Parameter": "--genome_norm_pct",
+            "Description": "minimal percentage of genome used for normalisation"
+        },
+        {
+            "Parameter": "-bafres",
+            "Description": "Resolution for unphased BAF likelihood"
+        },
+        {
+            "Parameter": "--baf_resolution",
+            "Description": "Resolution for unphased BAF likelihood"
+        },
+        {
+            "Parameter": "-nolh",
+            "Description": "do not save likelihood histograms (reduce size of pytor file)"
+        },
+        {
+            "Parameter": "--no_save_likelihood",
+            "Description": "do not save likelihood histograms (reduce size of pytor file)"
+        },
+        {
+            "Parameter": "-oth",
+            "Description": "likelihood overlap threshold"
+        },
+        {
+            "Parameter": "--overlap_threshold",
+            "Description": "likelihood overlap threshold"
+        },
+        {
+            "Parameter": "-mincf",
+            "Description": "minimal cell fraction"
+        },
+        {
+            "Parameter": "--min_cell_fraction",
+            "Description": "minimal cell fraction"
+        },
+        {
+            "Parameter": "-pileup",
+            "Description": "calculate SNP counts from bam files"
+        },
+        {
+            "Parameter": "--pileup_bam",
+            "Description": "calculate SNP counts from bam files"
+        },
+        {
+            "Parameter": "-snp2rd",
+            "Description": "calculate RD from SNP counts"
+        },
+        {
+            "Parameter": "--rd_from_snp",
+            "Description": "calculate RD from SNP counts"
+        },
+        {
+            "Parameter": "-sbin",
+            "Description": "Super bin size (use with -snp2rd)"
+        },
+        {
+            "Parameter": "--s_bin_size",
+            "Description": "Super bin size (use with -snp2rd)"
+        },
+        {
+            "Parameter": "-mask",
+            "Description": "read fasta mask file and flag SNPs in P region"
+        },
+        {
+            "Parameter": "--mask",
+            "Description": "read fasta mask file and flag SNPs in P region"
+        },
+        {
+            "Parameter": "-mask_snps",
+            "Description": "flag SNPs in P region"
+        },
+        {
+            "Parameter": "--mask_snps",
+            "Description": "flag SNPs in P region"
+        },
+        {
+            "Parameter": "-trio_phase",
+            "Description": "Phase trio"
+        },
+        {
+            "Parameter": "--trio_phase",
+            "Description": "Phase trio"
+        },
+        {
+            "Parameter": "-parents",
+            "Description": "Phase parents"
+        },
+        {
+            "Parameter": "--phase_parents",
+            "Description": "Phase parents"
+        },
+        {
+            "Parameter": "-mask_snvs",
+            "Description": "flag SNVs in P region"
+        },
+        {
+            "Parameter": "--mask_snvs",
+            "Description": "flag SNVs in P region"
+        },
+        {
+            "Parameter": "-idvar",
+            "Description": "read vcf file and flag SNPs that exist in database file"
+        },
+        {
+            "Parameter": "--idvar",
+            "Description": "read vcf file and flag SNPs that exist in database file"
+        },
+        {
+            "Parameter": "-random_phase",
+            "Description": "randomly phase SNPs"
+        },
+        {
+            "Parameter": "--random_phase",
+            "Description": "randomly phase SNPs"
+        },
+        {
+            "Parameter": "-baf",
+            "Description": "create BAF histograms for specified bin size (multiple bin sizes separate by space)"
+        },
+        {
+            "Parameter": "--baf",
+            "Description": "create BAF histograms for specified bin size (multiple bin sizes separate by space)"
+        },
+        {
+            "Parameter": "-nomask",
+            "Description": "do not use P mask in BAF histograms"
+        },
+        {
+            "Parameter": "--no_mask",
+            "Description": "do not use P mask in BAF histograms"
+        },
+        {
+            "Parameter": "-useid",
+            "Description": "use id flag filtering in SNP histograms"
+        },
+        {
+            "Parameter": "--use_id",
+            "Description": "use id flag filtering in SNP histograms"
+        },
+        {
+            "Parameter": "-usehom",
+            "Description": "use hom"
+        },
+        {
+            "Parameter": "--use_hom",
+            "Description": "use hom"
+        },
+        {
+            "Parameter": "-usephase",
+            "Description": "use information about phase while processing SNP data"
+        },
+        {
+            "Parameter": "--use_phase",
+            "Description": "use information about phase while processing SNP data"
+        },
+        {
+            "Parameter": "-reducenoise",
+            "Description": "reduce noise in processing SNP data"
+        },
+        {
+            "Parameter": "--reduce_noise",
+            "Description": "reduce noise in processing SNP data"
+        },
+        {
+            "Parameter": "-blw",
+            "Description": "likelihood width used in processing SNP data (default=0.8)"
+        },
+        {
+            "Parameter": "--baf_likelihood_width",
+            "Description": "likelihood width used in processing SNP data (default=0.8)"
+        },
+        {
+            "Parameter": "-altc",
+            "Description": "Remove alt/ref bias"
+        },
+        {
+            "Parameter": "--alt_corr",
+            "Description": "Remove alt/ref bias"
+        },
+        {
+            "Parameter": "-plot",
+            "Description": "plotting"
+        },
+        {
+            "Parameter": "--plot",
+            "Description": "plotting"
+        },
+        {
+            "Parameter": "-view",
+            "Description": "Enters interactive ploting mode"
+        },
+        {
+            "Parameter": "--view",
+            "Description": "Enters interactive ploting mode"
+        },
+        {
+            "Parameter": "-agg",
+            "Description": "Force Agg matplotlib backend"
+        },
+        {
+            "Parameter": "--force_agg",
+            "Description": "Force Agg matplotlib backend"
+        },
+        {
+            "Parameter": "-panels",
+            "Description": "plot panels (with -plot regions)"
+        },
+        {
+            "Parameter": "--panels",
+            "Description": "plot panels (with -plot regions)"
+        },
+        {
+            "Parameter": "-style",
+            "Description": "available plot styles: Solarize_Light2, _classic_test_patch, _mpl-gallery, _mpl-gallery- nogrid, bmh, classic, dark_background, fast, fivethirtyeight, ggplot, grayscale, petroff10, seaborn-v0_8, seaborn-v0_8-bright, seaborn-v0_8-colorblind, seaborn-v0_8-dark, seaborn-v0_8-dark-palette, seaborn-v0_8-darkgrid, seaborn-v0_8-deep, seaborn-v0_8-muted, seaborn-v0_8-notebook, seaborn-v0_8-paper, seaborn-v0_8-pastel, seaborn-v0_8-poster, seaborn-v0_8-talk, seaborn-v0_8-ticks, seaborn-v0_8-white, seaborn-v0_8-whitegrid, tableau- colorblind10"
+        },
+        {
+            "Parameter": "--plot_style",
+            "Description": "available plot styles: Solarize_Light2, _classic_test_patch, _mpl-gallery, _mpl-gallery- nogrid, bmh, classic, dark_background, fast, fivethirtyeight, ggplot, grayscale, petroff10, seaborn-v0_8, seaborn-v0_8-bright, seaborn-v0_8-colorblind, seaborn-v0_8-dark, seaborn-v0_8-dark-palette, seaborn-v0_8-darkgrid, seaborn-v0_8-deep, seaborn-v0_8-muted, seaborn-v0_8-notebook, seaborn-v0_8-paper, seaborn-v0_8-pastel, seaborn-v0_8-poster, seaborn-v0_8-talk, seaborn-v0_8-ticks, seaborn-v0_8-white, seaborn-v0_8-whitegrid, tableau- colorblind10"
+        },
+        {
+            "Parameter": "-o",
+            "Description": "output filename prefix and extension"
+        },
+        {
+            "Parameter": "--plot_output_file",
+            "Description": "output filename prefix and extension"
+        },
+        {
+            "Parameter": "-anim",
+            "Description": "animation folder/prefix"
+        },
+        {
+            "Parameter": "--animation",
+            "Description": "animation folder/prefix"
+        },
+        {
+            "Parameter": "-make_gc_file",
+            "Description": "used with -gc will create genome gc file"
+        },
+        {
+            "Parameter": "--make_gc_genome_file",
+            "Description": "used with -gc will create genome gc file"
+        },
+        {
+            "Parameter": "-make_mask_file",
+            "Description": "used with -mask will create genome mask file"
+        },
+        {
+            "Parameter": "--make_mask_genome_file",
+            "Description": "used with -mask will create genome mask file"
+        },
+        {
+            "Parameter": "-rd_use_mask",
+            "Description": "used P mask in RD histograms"
+        },
+        {
+            "Parameter": "--use_mask_with_rd",
+            "Description": "used P mask in RD histograms"
+        },
+        {
+            "Parameter": "-nogc",
+            "Description": "do not use GC correction in RD histograms"
+        },
+        {
+            "Parameter": "--no_gc_corr",
+            "Description": "do not use GC correction in RD histograms"
+        },
+        {
+            "Parameter": "-gc_auto",
+            "Description": "use autosomal GC correction for X, Y and MT"
+        },
+        {
+            "Parameter": "--gc_auto",
+            "Description": "use autosomal GC correction for X, Y and MT"
+        },
+        {
+            "Parameter": "-gc_corr_rm_ol",
+            "Description": "use only rd bins between 75% and 125% of mean value for gc correction curve"
+        },
+        {
+            "Parameter": "--gc_corr_rm_ol",
+            "Description": "use only rd bins between 75% and 125% of mean value for gc correction curve"
+        },
+        {
+            "Parameter": "-rg",
+            "Description": "Manually set reference genome"
+        },
+        {
+            "Parameter": "--reference_genome",
+            "Description": "Manually set reference genome"
+        },
+        {
+            "Parameter": "-sample",
+            "Description": "Sample name in vcf file"
+        },
+        {
+            "Parameter": "--vcf_sample",
+            "Description": "Sample name in vcf file"
+        },
+        {
+            "Parameter": "-conf",
+            "Description": "Configuration with reference genomes"
+        },
+        {
+            "Parameter": "--reference_genomes_conf",
+            "Description": "Configuration with reference genomes"
+        },
+        {
+            "Parameter": "-ls",
+            "Description": "list pytor file(s) content"
+        },
+        {
+            "Parameter": "--ls",
+            "Description": "list pytor file(s) content"
+        },
+        {
+            "Parameter": "-gc_info",
+            "Description": "list pytor file(s) gc content stat"
+        },
+        {
+            "Parameter": "--gc_info",
+            "Description": "list pytor file(s) gc content stat"
+        },
+        {
+            "Parameter": "-rg_info",
+            "Description": "list loaded reference gnomes"
+        },
+        {
+            "Parameter": "--rg_info",
+            "Description": "list loaded reference gnomes"
+        },
+        {
+            "Parameter": "-info",
+            "Description": "print statistics for pythor file(s)"
+        },
+        {
+            "Parameter": "--info",
+            "Description": "print statistics for pythor file(s)"
+        },
+        {
+            "Parameter": "-qc",
+            "Description": "print quality control statistics"
+        },
+        {
+            "Parameter": "--qc",
+            "Description": "print quality control statistics"
+        },
+        {
+            "Parameter": "-rdqc",
+            "Description": "print quality control statistics without SNP data"
+        },
+        {
+            "Parameter": "--rd_qc",
+            "Description": "print quality control statistics without SNP data"
+        },
+        {
+            "Parameter": "-comp",
+            "Description": "compere two regions: -comp reg1 reg2 [n_bins]"
+        },
+        {
+            "Parameter": "--compare",
+            "Description": "compere two regions: -comp reg1 reg2 [n_bins]"
+        },
+        {
+            "Parameter": "-genotype",
+            "Description": "genotype"
+        },
+        {
+            "Parameter": "--genotype",
+            "Description": "genotype"
+        },
+        {
+            "Parameter": "-genotype_genes",
+            "Description": "genotype genes"
+        },
+        {
+            "Parameter": "--genotype_genes",
+            "Description": "genotype genes"
+        },
+        {
+            "Parameter": "-a",
+            "Description": "Genotype with all columns"
+        },
+        {
+            "Parameter": "--all",
+            "Description": "Genotype with all columns"
+        },
+        {
+            "Parameter": "-meta",
+            "Description": "list Metadata"
+        },
+        {
+            "Parameter": "--metadata",
+            "Description": "list Metadata"
+        },
+        {
+            "Parameter": "-fasta2rg",
+            "Description": "create template for reference genome using chromosome lengths from fasta file"
+        },
+        {
+            "Parameter": "--reference_genome_template",
+            "Description": "create template for reference genome using chromosome lengths from fasta file"
+        },
+        {
+            "Parameter": "-export",
+            "Description": "Export to jbrowse and cnvnator"
+        },
+        {
+            "Parameter": "--export",
+            "Description": "Export to jbrowse and cnvnator"
+        }
+    ]
+}

@@ -1,0 +1,28 @@
+{
+    "Command": [
+        {
+            "Parameter": "-o, --output",
+            "Description": "Assembly script (assemble.sh)"
+        },
+        {
+            "Parameter": "-g, --generate",
+            "Description": "Generate example configuration file"
+        },
+        {
+            "Parameter": "-p, --path",
+            "Description": "Prepend to PATH in assembly script"
+        },
+        {
+            "Parameter": "-l, --ld-library-path",
+            "Description": "Prepend to LD_LIBRARY_PATH in assembly script"
+        },
+        {
+            "Parameter": "--skip-checking",
+            "Description": "Skip checking availability of other executables"
+        },
+        {
+            "Parameter": "-h, --help",
+            "Description": "This message"
+        }
+    ]
+}

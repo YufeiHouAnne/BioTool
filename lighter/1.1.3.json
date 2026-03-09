@@ -1,0 +1,64 @@
+{
+    "Command": [
+        {
+            "Parameter": "-r",
+            "Description": "seq_file is the path to the sequence file. Can use multiple -r to specifiy multiple sequence files. The file can be fasta and fastq, and can be gzip'ed with extension *.gz. When the input file is *.gz, the corresponding output file will also be gzip'ed."
+        },
+        {
+            "Parameter": "-k",
+            "Description": "kmer_length genome_size alpha: (see README for information on setting alpha)"
+        },
+        {
+            "Parameter": "-K",
+            "Description": "kmer_length genom_size: in this case, the genome size should be relative accurate."
+        },
+        {
+            "Parameter": "-od",
+            "Description": "output_file_directory: (default: ./)"
+        },
+        {
+            "Parameter": "-t",
+            "Description": "num_of_threads: number of threads to use (default: 1)"
+        },
+        {
+            "Parameter": "-maxcor",
+            "Description": "INT: the maximum number of corrections within a 20bp window (default: 4)"
+        },
+        {
+            "Parameter": "-trim",
+            "Description": "allow trimming (default: false)"
+        },
+        {
+            "Parameter": "-discard",
+            "Description": "discard unfixable reads. Will LOSE paired-end matching when discarding (default: false)"
+        },
+        {
+            "Parameter": "-noQual",
+            "Description": "ignore the quality socre (default: false)"
+        },
+        {
+            "Parameter": "-newQual",
+            "Description": "ascii_quality_score: set the quality for the bases corrected to the specified score (default: not used)"
+        },
+        {
+            "Parameter": "-saveTrustedKmers",
+            "Description": "file: save the trusted kmers to specified file then stop (default: not used)"
+        },
+        {
+            "Parameter": "-loadTrustedKmers",
+            "Description": "file: directly get solid kmers from specified file (default: not used)"
+        },
+        {
+            "Parameter": "-zlib",
+            "Description": "compress_level: set the compression level(0-9) of gzip (default: 1)"
+        },
+        {
+            "Parameter": "-h",
+            "Description": "print the help message and quit"
+        },
+        {
+            "Parameter": "-v",
+            "Description": "print the version information and quit"
+        }
+    ]
+}

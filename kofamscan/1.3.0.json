@@ -1,0 +1,68 @@
+{
+    "Command": [
+        {
+            "Parameter": "<query>",
+            "Description": "FASTA formatted query sequence file"
+        },
+        {
+            "Parameter": "-o <file>",
+            "Description": "File to output the result  [stdout]"
+        },
+        {
+            "Parameter": "-p, --profile <path>",
+            "Description": "Profile HMM database"
+        },
+        {
+            "Parameter": "-k, --ko-list <file>",
+            "Description": "KO information file"
+        },
+        {
+            "Parameter": "--cpu <num>",
+            "Description": "Number of CPU to use  [1]"
+        },
+        {
+            "Parameter": "-c, --config <file>",
+            "Description": "Config file"
+        },
+        {
+            "Parameter": "--tmp-dir <dir>",
+            "Description": "Temporary directory  [./tmp]"
+        },
+        {
+            "Parameter": "-E, --e-value <e_value>",
+            "Description": "Largest E-value required of the hits"
+        },
+        {
+            "Parameter": "-T, --threshold-scale <scale>",
+            "Description": "The score thresholds will be multiplied by this value"
+        },
+        {
+            "Parameter": "-f, --format <format>",
+            "Description": "Format of the output [detail]\ndetail:          Detail for each hits (including hits below threshold)\ndetail-tsv:      Tab separeted values for detail format\nmapper:          KEGG Mapper compatible format\nmapper-one-line: Similar to mapper, but all hit KOs are listed in one line"
+        },
+        {
+            "Parameter": "--[no-]report-unannotated",
+            "Description": "Sequence name will be shown even if no KOs are assigned\n                             Default is true when format=mapper or mapper-all,\n                             false when format=detail"
+        },
+        {
+            "Parameter": "--create-alignment",
+            "Description": "Create domain annotation files for each sequence\nThey will be located in the tmp directory\nIncompatible with -r"
+        },
+        {
+            "Parameter": "-r, --reannotate",
+            "Description": "Skip hmmsearch\nIncompatible with --create-alignment"
+        },
+        {
+            "Parameter": "--keep-tabular",
+            "Description": "Neither create tabular.txt nor delete K number files\nBy default, all K number files will be combined into\na tabular.txt and delete them"
+        },
+        {
+            "Parameter": "--keep-output",
+            "Description": "Neither create output.txt nor delete K number files\nBy default, all K number files will be combined into\na output.txt and delete them\nMust be with --create-alignment"
+        },
+        {
+            "Parameter": "-h, --help",
+            "Description": "Show this message and exit"
+        }
+    ]
+}

@@ -1,0 +1,20 @@
+{
+    "Command": [
+        {
+            "Parameter": "eval",
+            "Description": "classify predicted RRIs"
+        },
+        {
+            "Parameter": "train",
+            "Description": "Build a model form new data: training"
+        },
+        {
+            "Parameter": "-h, --help",
+            "Description": "show this help message and exit"
+        },
+        {
+            "Parameter": "-v, --version",
+            "Description": "show program's version number and exit"
+        }
+    ]
+}

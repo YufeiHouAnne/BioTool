@@ -1,0 +1,20 @@
+{
+    "Command": [
+        {
+            "Parameter": "--version",
+            "Description": "Show the version and exit."
+        },
+        {
+            "Parameter": "--help",
+            "Description": "Show this message and exit."
+        },
+        {
+            "Parameter": "convert",
+            "Description": "Options for multiple outputs/conversions"
+        },
+        {
+            "Parameter": "manage",
+            "Description": "PyBEL Data Manager Utilities"
+        }
+    ]
+}

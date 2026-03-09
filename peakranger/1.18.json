@@ -1,0 +1,32 @@
+{
+    "Command": [
+        {
+            "Parameter": "nr",
+            "Description": "estimate data quality"
+        },
+        {
+            "Parameter": "lc",
+            "Description": "calculate library complexity"
+        },
+        {
+            "Parameter": "wig",
+            "Description": "generate wiggle files"
+        },
+        {
+            "Parameter": "wigpe",
+            "Description": "generate wiggle files for paired reads"
+        },
+        {
+            "Parameter": "ranger",
+            "Description": "peak calling for sharp peaks"
+        },
+        {
+            "Parameter": "ccat",
+            "Description": "peak calling for broad peaks"
+        },
+        {
+            "Parameter": "bcp",
+            "Description": "peak calling for complex broad peaks"
+        }
+    ]
+}

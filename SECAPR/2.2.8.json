@@ -1,0 +1,72 @@
+{
+    "Command": [
+        {
+            "Parameter": "quality_check",
+            "Description": "This script runs a fastqc test on all fastq samples in a user-provided folder and creates an overview plot"
+        },
+        {
+            "Parameter": "clean_reads",
+            "Description": "Clean and trim raw Illumina read files"
+        },
+        {
+            "Parameter": "assemble_reads",
+            "Description": "Assemble trimmed Illumina read files (fastq)"
+        },
+        {
+            "Parameter": "find_target_contigs",
+            "Description": "Extract the contigs that match the reference database"
+        },
+        {
+            "Parameter": "align_sequences",
+            "Description": "Create multiple sequence alignments from sequence collections"
+        },
+        {
+            "Parameter": "join_exons",
+            "Description": ""
+        },
+        {
+            "Parameter": "reference_assembly",
+            "Description": "Create new reference library and map raw reads against the library (reference-based assembly)"
+        },
+        {
+            "Parameter": "phase_alleles",
+            "Description": "Phase remapped reads form reference-based assembly into two separate alleles. Then produce consensus sequence for each allele."
+        },
+        {
+            "Parameter": "add_missing_sequences",
+            "Description": "This script will add dummy sequences '?' for missing taxa in each alignments, making sure that all alignments in the input folder contain the same taxa (as required for e.g. *BEAST)"
+        },
+        {
+            "Parameter": "locus_selection",
+            "Description": "Extract the n loci with the best read-coverage from you reference-based assembly (bam-files)"
+        },
+        {
+            "Parameter": "automate_all",
+            "Description": "This script automates the complete secapr pipeline, producing MSAs (allele, contig and BAM-consensus) from FASTQ files"
+        },
+        {
+            "Parameter": "concatenate_alignments",
+            "Description": "Concatenate mutliple alignments (MSAs) into one supermatrix"
+        },
+        {
+            "Parameter": "paralogs_to_ref",
+            "Description": "Align paralogous contigs with reference sequence"
+        },
+        {
+            "Parameter": "plot_sequence_yield",
+            "Description": "Plot overview of extracted sequences"
+        },
+        {
+            "Parameter": "-h",
+            "Description": "show this help message and exit"
+        },
+        {
+            "Parameter": "--help",
+            "Description": "show this help message and exit"
+        },
+        {
+            "Parameter": "--version",
+            "Description": "show program's version number and exit"
+        }
+    ]
+}

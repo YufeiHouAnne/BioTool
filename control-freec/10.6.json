@@ -1,0 +1,8 @@
+{
+    "Command": [
+        {
+            "Parameter": "-conf",
+            "Description": "Path to the configuration file."
+        }
+    ]
+}

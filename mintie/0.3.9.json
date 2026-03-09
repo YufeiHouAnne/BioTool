@@ -1,0 +1,24 @@
+{
+    "Command": [
+        {
+            "Parameter": "-h",
+            "Description": "help"
+        },
+        {
+            "Parameter": "-r",
+            "Description": "setup references"
+        },
+        {
+            "Parameter": "-t",
+            "Description": "setup test data"
+        },
+        {
+            "Parameter": "-w",
+            "Description": "wrapper"
+        },
+        {
+            "Parameter": "-p [params.txt]",
+            "Description": "parameters file"
+        }
+    ]
+}

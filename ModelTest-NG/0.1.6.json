@@ -1,0 +1,108 @@
+{
+    "Command": [
+        {
+            "Parameter": "-d, --datatype",
+            "Description": "sets the data type nt nucleotide aa amino acid"
+        },
+        {
+            "Parameter": "-i, --input",
+            "Description": "sets the input alignment file (FASTA or PHYLIP format, required)"
+        },
+        {
+            "Parameter": "-o, --output",
+            "Description": "pipes the output into a file"
+        },
+        {
+            "Parameter": "-p, --processes",
+            "Description": "sets the number of processors to use (shared memory)"
+        },
+        {
+            "Parameter": "-q, --partitions",
+            "Description": "sets a partitioning scheme"
+        },
+        {
+            "Parameter": "-r, --rngseed",
+            "Description": "sets the seed for the random number generator"
+        },
+        {
+            "Parameter": "-t, --topology",
+            "Description": "sets the starting topology ml maximum likelihood mp maximum parsimony fixed-ml-jc fixed maximum likelihood (JC) fixed-ml-gtr fixed maximum likelihood (GTR) fixed-mp fixed maximum parsimony (default) random random generated tree user fixed user defined (requires -u argument)"
+        },
+        {
+            "Parameter": "-u, --utree",
+            "Description": "sets a user tree"
+        },
+        {
+            "Parameter": "--force",
+            "Description": "force output overriding"
+        },
+        {
+            "Parameter": "--disable-checkpoint",
+            "Description": "disable checkpoint writing"
+        },
+        {
+            "Parameter": "-a, --asc-bias",
+            "Description": "includes ascertainment bias correction check modeltest manual for more information lewis Lewis (2001) felsenstein Felsenstein requires number of invariant sites stamatakis Leach\u00e9 et al. (2015) requires invariant sites composition"
+        },
+        {
+            "Parameter": "-f, --frequencies",
+            "Description": "sets the candidate models frequencies e: estimated - maximum likelihood (DNA) / empirical (AA) f: fixed - equal (DNA) / model defined (AA)"
+        },
+        {
+            "Parameter": "-h, --model-het",
+            "Description": "sets the candidate models rate heterogeneity u: *uniform i: *proportion of invariant sites (+I) g: *discrite Gamma rate categories (+G) f: *both +I and +G (+I+G) r: free rate models (+R) * included by default"
+        },
+        {
+            "Parameter": "-m, --models",
+            "Description": "sets the candidate model matrices separated by commas. use '+' or '-' prefix for updating the default list. e.g., \"-m JTT,LG\" evaluates JTT and LG only . \"-m +LG4X,+LG4M,-LG\" adds LG4 models and removes LG and from the list. dna: *JC *HKY *TrN *TPM1 *TPM2 *TPM3 *TIM1 *TIM2 *TIM3 *TVM *GTR protein: *DAYHOFF *LG *DCMUT *JTT *MTREV *WAG *RTREV *CPREV *VT *BLOSUM62 *MTMAM *MTART *MTZOA *PMB *HIVB *HIVW *JTT-DCMUT *FLU *STMTREV LG4M LG4X GTR * included by default"
+        },
+        {
+            "Parameter": "-s, --schemes",
+            "Description": "sets the number of predefined DNA substitution schemes evaluated 3: JC/F81, K80/HKY, SYM/GTR 5: + TrNef/TrN, TPM1/TPM1uf 7: + TIM1ef/TIM1, TVMef/TVM 11: + TPM2/TPM2uf, TPM3/TPM3uf, TIM2ef/TIM2, TIM3ef/TIM3 203: All possible GTR submatrices"
+        },
+        {
+            "Parameter": "-T, --template",
+            "Description": "sets candidate models according to a specified tool raxml RAxML (DNA 3 schemes / AA full search) phyml PhyML (DNA full search / 14 AA matrices) mrbayes MrBayes (DNA 3 schemes / 8 AA matrices) paup PAUP* (DNA full search / AA full search)"
+        },
+        {
+            "Parameter": "--eps",
+            "Description": "sets the model optimization epsilon"
+        },
+        {
+            "Parameter": "--tol",
+            "Description": "sets the parameter optimization tolerance"
+        },
+        {
+            "Parameter": "--smooth-frequencies",
+            "Description": "forces frequencies smoothing"
+        },
+        {
+            "Parameter": "-g, --gamma-rates",
+            "Description": "sets gamma rates mode a uses the average (or mean) per category (default) m uses the median per category"
+        },
+        {
+            "Parameter": "--disable-checkpoint",
+            "Description": "does not create checkpoint files"
+        },
+        {
+            "Parameter": "-H, --no-compress",
+            "Description": "disables pattern compression modeltest ignores if there are missing states"
+        },
+        {
+            "Parameter": "-k, --keep-params",
+            "Description": "keep branch lengths fixed"
+        },
+        {
+            "Parameter": "-v, --verbose",
+            "Description": "run in verbose mode"
+        },
+        {
+            "Parameter": "--help",
+            "Description": "display this help message and exit"
+        },
+        {
+            "Parameter": "--version",
+            "Description": "output version information and exit"
+        }
+    ]
+}

@@ -1,0 +1,92 @@
+{
+    "Command": [
+        {
+            "Parameter": "-i",
+            "Description": "Long reads sequences file (REQUIRED; can be multiple)"
+        },
+        {
+            "Parameter": "-o",
+            "Description": "Prefix of output files (REQUIRED)"
+        },
+        {
+            "Parameter": "-t",
+            "Description": "Number of threads, 0 for all cores"
+        },
+        {
+            "Parameter": "-f",
+            "Description": "Force to overwrite output files"
+        },
+        {
+            "Parameter": "-x",
+            "Description": "Presets, comma delimited"
+        },
+        {
+            "Parameter": "-g",
+            "Description": "Approximate genome size (k/m/g suffix allowed)"
+        },
+        {
+            "Parameter": "-X",
+            "Description": "Choose the best <float> depth from input reads(effective with -g)"
+        },
+        {
+            "Parameter": "-L",
+            "Description": "Choose the longest subread and drop reads shorter than <int> (5000 recommended for PacBio) Negative integer indicate tidying read names too, e.g. -5000."
+        },
+        {
+            "Parameter": "-k",
+            "Description": "Kmer fsize, 0 <= k <= 23"
+        },
+        {
+            "Parameter": "-p",
+            "Description": "Kmer psize, 0 <= p <= 23 k + p <= 25, seed is <k-mer>+<p-homopolymer-compressed>"
+        },
+        {
+            "Parameter": "-K",
+            "Description": "Filter high frequency kmers, maybe repetitive, >= 1000 and indexing >= (1 - 0.05) * total_kmers_count"
+        },
+        {
+            "Parameter": "-S",
+            "Description": "Subsampling kmers, 1/(<-S>) kmers are indexed, -S is very useful in saving memeory and speeding up please note that subsampling kmers will have less matched length"
+        },
+        {
+            "Parameter": "-l",
+            "Description": "Min length of alignment"
+        },
+        {
+            "Parameter": "-m",
+            "Description": "Min matched length by kmer matching"
+        },
+        {
+            "Parameter": "-R",
+            "Description": "Enable realignment mode"
+        },
+        {
+            "Parameter": "-A",
+            "Description": "Keep contained reads during alignment"
+        },
+        {
+            "Parameter": "-s",
+            "Description": "Min similarity, calculated by kmer matched length / aligned length"
+        },
+        {
+            "Parameter": "-e",
+            "Description": "Min read depth of a valid edge"
+        },
+        {
+            "Parameter": "-q",
+            "Description": "Quiet"
+        },
+        {
+            "Parameter": "-v",
+            "Description": "Verbose (can be multiple)"
+        },
+        {
+            "Parameter": "-V",
+            "Description": "Print version information and then exit"
+        },
+        {
+            "Parameter": "--help",
+            "Description": "Show more options"
+        }
+    ]
+}

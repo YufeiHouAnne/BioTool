@@ -1,0 +1,36 @@
+{
+    "Command": [
+        {
+            "Parameter": "-k [KEY_FILE], --key [KEY_FILE]",
+            "Description": "key file name -- MANDATORY\nThe KEY_FILE should contain a password.\nTo make a strong password, the \"keygen\" program can be\nused via the command \"./keygen\"."
+        },
+        {
+            "Parameter": "-d, --dec",
+            "Description": "decrypt & unpack"
+        },
+        {
+            "Parameter": "-f, --force",
+            "Description": "force to consider input as non-FASTA/FASTQ\nForces Cryfa not to compact, but shuffle and encrypt.\nIf the input is FASTA/FASTQ, it is considered as\nnon-FASTA/FASTQ; so, compaction will be ignored, but\nshuffling and encryption will be performed."
+        },
+        {
+            "Parameter": "-s, --stop_shuffle",
+            "Description": "stop shuffling the input"
+        },
+        {
+            "Parameter": "-t [NUMBER], --thread [NUMBER]",
+            "Description": "number of threads"
+        },
+        {
+            "Parameter": "-v, --verbose",
+            "Description": "verbose mode (more information)"
+        },
+        {
+            "Parameter": "-h, --help",
+            "Description": "usage guide"
+        },
+        {
+            "Parameter": "--version",
+            "Description": "version information"
+        }
+    ]
+}

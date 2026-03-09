@@ -1,0 +1,28 @@
+{
+    "Command": [
+        {
+            "Parameter": "{milraa,miser,milret,milcor,miltel,insert}",
+            "Description": "positional arguments"
+        },
+        {
+            "Parameter": "-h, --help",
+            "Description": "show this help message and exit"
+        },
+        {
+            "Parameter": "--log LOG",
+            "Description": "Path to write log file (default: bleties.log)"
+        },
+        {
+            "Parameter": "--log_level LOG_LEVEL",
+            "Description": "Logging level; choose from: ERROR WARNING INFO DEBUG. On screen messages will be at INFO level; see log file for DEBUG messages. (default: INFO)"
+        },
+        {
+            "Parameter": "-v, --version",
+            "Description": "show program's version number and exit"
+        },
+        {
+            "Parameter": "--check_env",
+            "Description": "Print versions of dependencies and exit (default: False)"
+        }
+    ]
+}

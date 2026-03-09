@@ -1,0 +1,40 @@
+{
+    "Command": [
+        {
+            "Parameter": "-x",
+            "Description": "index prefix"
+        },
+        {
+            "Parameter": "-1",
+            "Description": "paired-end read"
+        },
+        {
+            "Parameter": "-2",
+            "Description": "paired-end read"
+        },
+        {
+            "Parameter": "-u",
+            "Description": "single-end read"
+        },
+        {
+            "Parameter": "-t",
+            "Description": "number of threads [1]"
+        },
+        {
+            "Parameter": "-k",
+            "Description": "report upto <int> distinct, primary assignments for each read pair [1]"
+        },
+        {
+            "Parameter": "-v",
+            "Description": "print the version information and quit"
+        },
+        {
+            "Parameter": "--min-hitlen",
+            "Description": "minimum length of partial hits [auto]"
+        },
+        {
+            "Parameter": "--hitk-factor",
+            "Description": "resolve at most <int>*k entries for each hit [40; use 0 for no restriction]"
+        }
+    ]
+}

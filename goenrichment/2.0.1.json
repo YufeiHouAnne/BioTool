@@ -1,0 +1,68 @@
+{
+    "Command": [
+        {
+            "Parameter": "-g, --go",
+            "Description": "Path to the Gene Ontology OBO or OWL file"
+        },
+        {
+            "Parameter": "-a, --annotation",
+            "Description": "Path to the tabular annotation file (GAF, BLAST2GO or 2-column table format"
+        },
+        {
+            "Parameter": "-s, --study",
+            "Description": "Path to the file listing the study set gene products"
+        },
+        {
+            "Parameter": "-p, --population",
+            "Description": "Path to the file listing the population set gene products"
+        },
+        {
+            "Parameter": "-c, --correction",
+            "Description": "Multiple test correction strategy (Bonferroni, Bonferroni-Holm, Sidak, SDA, or Benjamini-Hochberg)"
+        },
+        {
+            "Parameter": "-gf, --graph_format",
+            "Description": "Output graph format (PNG,SVG,TXT)"
+        },
+        {
+            "Parameter": "-so, --summarize_output",
+            "Description": "Summarizes the list of enriched GO terms by removing closely related terms"
+        },
+        {
+            "Parameter": "-e, --exclude_singletons",
+            "Description": "Exclude GO terms that are annotated to a single gene product in the study set"
+        },
+        {
+            "Parameter": "-o, --cut_off",
+            "Description": "q-value (or corrected p-value) cut-off to apply for the graph output"
+        },
+        {
+            "Parameter": "-r, --use_all_relations",
+            "Description": "Infer annotations through 'part_of' and other non-hierarchical relations"
+        },
+        {
+            "Parameter": "-mfr, --mf_result",
+            "Description": "Path to the output MF result file"
+        },
+        {
+            "Parameter": "-bpr, --bp_result",
+            "Description": "Path to the output BP result file"
+        },
+        {
+            "Parameter": "-ccr, --cc_result",
+            "Description": "Path to the output CC result file"
+        },
+        {
+            "Parameter": "-mfg, --mf_graph",
+            "Description": "Path to the output MF graph file"
+        },
+        {
+            "Parameter": "-bpg, --bp_graph",
+            "Description": "Path to the output BP graph file"
+        },
+        {
+            "Parameter": "-ccg, --cc_graph",
+            "Description": "Path to the output CC graph file"
+        }
+    ]
+}

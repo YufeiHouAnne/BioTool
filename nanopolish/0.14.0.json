@@ -1,0 +1,60 @@
+{
+    "Command": [
+        {
+            "Parameter": "--help",
+            "Description": "Show help message and exit."
+        },
+        {
+            "Parameter": "--version",
+            "Description": "Show version information and exit."
+        },
+        {
+            "Parameter": "call-methylation",
+            "Description": "Call methylation."
+        },
+        {
+            "Parameter": "detect-polyi",
+            "Description": "Detect poly-I tails."
+        },
+        {
+            "Parameter": "eventalign",
+            "Description": "Align events to a reference."
+        },
+        {
+            "Parameter": "fast5-check",
+            "Description": "Check FAST5 files."
+        },
+        {
+            "Parameter": "help",
+            "Description": "Show help message for a given command."
+        },
+        {
+            "Parameter": "index",
+            "Description": "Index FAST5 files."
+        },
+        {
+            "Parameter": "methyltrain",
+            "Description": "Train methylation model."
+        },
+        {
+            "Parameter": "phase-reads",
+            "Description": "Phase reads."
+        },
+        {
+            "Parameter": "polya",
+            "Description": "Detect poly-A tails."
+        },
+        {
+            "Parameter": "scorereads",
+            "Description": "Score reads."
+        },
+        {
+            "Parameter": "variants",
+            "Description": "Call variants."
+        },
+        {
+            "Parameter": "vcf2fasta",
+            "Description": "Convert VCF to FASTA."
+        }
+    ]
+}

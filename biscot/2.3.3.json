@@ -1,0 +1,64 @@
+{
+    "Command": [
+        {
+            "Parameter": "--cmap-ref",
+            "Description": "Path to the reference CMAP file (example : '...NGS_contigs_HYBRID_Export_r.cmap')"
+        },
+        {
+            "Parameter": "--cmap-1",
+            "Description": "Path to a query CMAP file (example : 'E_CTTAAG_Q_NGScontigs_A_HYBRID_q.cmap')"
+        },
+        {
+            "Parameter": "--xmap-1",
+            "Description": "Path to a XMAP file"
+        },
+        {
+            "Parameter": "--key",
+            "Description": "Path to the Bionano 'key' file giving the correspondance between maps and contigs"
+        },
+        {
+            "Parameter": "--contigs",
+            "Description": "Path to the contigs file that was scaffolded by the Bionano Access"
+        },
+        {
+            "Parameter": "--cmap-2",
+            "Description": "Path to a query cmap (example : 'E_GCTCTTC_Q_NGScontigs_A_HYBRID_q.cmap')"
+        },
+        {
+            "Parameter": "--xmap-2",
+            "Description": "Path to a query xmap (example : 'E_GCTCTTC_Q_NGScontigs_A_HYBRID.xmap')"
+        },
+        {
+            "Parameter": "--xmap-2enz",
+            "Description": "Path to a xmap file containing mappings for both enzymes"
+        },
+        {
+            "Parameter": "--aggressive",
+            "Description": "Enables Blat phase"
+        },
+        {
+            "Parameter": "--only-confirmed-pos",
+            "Description": "To be retained, an alignment position in --xmap-1 or --xmap-2 has to be present in --xmap-2enz"
+        },
+        {
+            "Parameter": "--output",
+            "Description": "Name of the output directory (default : biscot)"
+        },
+        {
+            "Parameter": "-o",
+            "Description": "Name of the output directory (default : biscot)"
+        },
+        {
+            "Parameter": "--debug",
+            "Description": "Activates debug level logs (default : False)"
+        },
+        {
+            "Parameter": "--help",
+            "Description": "show this help message and exit"
+        },
+        {
+            "Parameter": "-h",
+            "Description": "show this help message and exit"
+        }
+    ]
+}

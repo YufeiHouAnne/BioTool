@@ -1,0 +1,20 @@
+{
+    "Command": [
+        {
+            "Parameter": "-h, --help",
+            "Description": "Print help information"
+        },
+        {
+            "Parameter": "-V, --version",
+            "Description": "Print version information"
+        },
+        {
+            "Parameter": "coverage",
+            "Description": "Extremely fast species-level coverage calculation by k-mer sketching"
+        },
+        {
+            "Parameter": "sketch",
+            "Description": "Sketch (index) reads. Each sample.fq -> sample.bcsp"
+        }
+    ]
+}

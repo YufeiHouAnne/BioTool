@@ -1,0 +1,120 @@
+{
+    "Command": [
+        {
+            "Parameter": "<target_seqs.fa>",
+            "Description": "target sequence file in fasta format"
+        },
+        {
+            "Parameter": "<hits.(sam/bam)>",
+            "Description": "read alignment file in SAM or BAM format"
+        },
+        {
+            "Parameter": "-h [ --help ]",
+            "Description": "produce help message"
+        },
+        {
+            "Parameter": "-o [ --output-dir ] arg (=.)",
+            "Description": "write all output files to this directory"
+        },
+        {
+            "Parameter": "-D [ --preprocess ]",
+            "Description": "run preprocess script for eXpressD"
+        },
+        {
+            "Parameter": "-m [ --frag-len-mean ] arg (=200)",
+            "Description": "prior estimate for average fragment length"
+        },
+        {
+            "Parameter": "-s [ --frag-len-stddev ] arg (=80)",
+            "Description": "prior estimate for fragment length std deviation"
+        },
+        {
+            "Parameter": "-H [ --haplotype-file ] arg",
+            "Description": "path to a file containing haplotype pairs"
+        },
+        {
+            "Parameter": "-B [ --additional-batch ] arg (=0)",
+            "Description": "number of additional batch EM rounds after initial online round"
+        },
+        {
+            "Parameter": "-O [ --additional-online ] arg (=0)",
+            "Description": "number of additional online EM rounds after initial online round"
+        },
+        {
+            "Parameter": "-L [ --max-read-len ] arg (=250)",
+            "Description": "maximum allowed length of a read"
+        },
+        {
+            "Parameter": "--output-align-prob",
+            "Description": "output alignments (sam/bam) with probabilistic assignments"
+        },
+        {
+            "Parameter": "--output-align-samp",
+            "Description": "output alignments (sam/bam) with sampled assignments"
+        },
+        {
+            "Parameter": "--fr-stranded",
+            "Description": "accept only forward->reverse alignments (second-stranded protocols)"
+        },
+        {
+            "Parameter": "--rf-stranded",
+            "Description": "accept only reverse->forward alignments (first-stranded protocols)"
+        },
+        {
+            "Parameter": "--f-stranded",
+            "Description": "accept only forward single-end alignments (second-stranded protocols)"
+        },
+        {
+            "Parameter": "--r-stranded",
+            "Description": "accept only reverse single-end alignments (first-stranded protocols)"
+        },
+        {
+            "Parameter": "--no-update-check",
+            "Description": "disables automatic check for update via web"
+        },
+        {
+            "Parameter": "--logtostderr",
+            "Description": "prints all logging messages to stderr"
+        },
+        {
+            "Parameter": "-f [ --forget-param ] arg (=0.84999999999999998)",
+            "Description": "sets the 'forgetting factor' parameter (0.5 < c <= 1)"
+        },
+        {
+            "Parameter": "--library-size arg",
+            "Description": "specifies library size for FPKM instead of calculating from alignments"
+        },
+        {
+            "Parameter": "--max-indel-size arg (=10)",
+            "Description": "sets the maximum allowed indel size, affecting geometric indel prior"
+        },
+        {
+            "Parameter": "--calc-covar",
+            "Description": "calculate and output covariance matrix"
+        },
+        {
+            "Parameter": "--expr-alpha arg (=0.0050000000000000001)",
+            "Description": "sets the strength of the prior, per bp"
+        },
+        {
+            "Parameter": "--stop-at arg (=0)",
+            "Description": "sets the number of fragments to process, disabled with 0"
+        },
+        {
+            "Parameter": "--burn-out arg (=5000000)",
+            "Description": "sets number of fragments after which to stop updating auxiliary parameters"
+        },
+        {
+            "Parameter": "--no-bias-correct",
+            "Description": "disables bias correction"
+        },
+        {
+            "Parameter": "--no-error-model",
+            "Description": "disables error modelling"
+        },
+        {
+            "Parameter": "--aux-param-file arg",
+            "Description": "path to file containing auxiliary parameters to use instead of learning"
+        }
+    ]
+}

@@ -1,0 +1,60 @@
+{
+    "Command": [
+        {
+            "Parameter": "-i, --input",
+            "Description": "Input fasta/fastq file (required)"
+        },
+        {
+            "Parameter": "-n, --names",
+            "Description": "File of header id names to search for"
+        },
+        {
+            "Parameter": "-N, --names_stdin",
+            "Description": "Use STDIN for header id names"
+        },
+        {
+            "Parameter": "-g, --regex",
+            "Description": "Regular expression to match (PERL compatible; always case-insensitive)"
+        },
+        {
+            "Parameter": "-m, --min",
+            "Description": "Minimum sequence length"
+        },
+        {
+            "Parameter": "-a, --max",
+            "Description": "Maximum sequence length"
+        },
+        {
+            "Parameter": "-l, --length",
+            "Description": "Sequence characters per line (default 50)"
+        },
+        {
+            "Parameter": "-c, --convert",
+            "Description": "Convert input to fastq/fasta (e.g. if input is fastq, output will be fasta)"
+        },
+        {
+            "Parameter": "-q, --quality",
+            "Description": "ASCII code to use for fasta->fastq quality conversions"
+        },
+        {
+            "Parameter": "-e, --excluded",
+            "Description": "Exclude the header id names in the list (-n)"
+        },
+        {
+            "Parameter": "-t, --count",
+            "Description": "Just count the possible output, but don't write it"
+        },
+        {
+            "Parameter": "-h, --help",
+            "Description": "Display this help and exit"
+        },
+        {
+            "Parameter": "-v, --verbose",
+            "Description": "Print extra details during the run"
+        },
+        {
+            "Parameter": "--version",
+            "Description": "Output version information and exit"
+        }
+    ]
+}

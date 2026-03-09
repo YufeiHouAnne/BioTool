@@ -1,0 +1,44 @@
+{
+    "Command": [
+        {
+            "Parameter": "autocompletion",
+            "Description": "Generate shell autocompletion scripts"
+        },
+        {
+            "Parameter": "index",
+            "Description": "Generate an index from FASTA/Q sequences"
+        },
+        {
+            "Parameter": "search",
+            "Description": "Search sequences against an index"
+        },
+        {
+            "Parameter": "utils",
+            "Description": "Some utilities"
+        },
+        {
+            "Parameter": "version",
+            "Description": "Print version information and check for update"
+        },
+        {
+            "Parameter": "-h, --help",
+            "Description": "help for lexicmap"
+        },
+        {
+            "Parameter": "-X, --infile-list string",
+            "Description": "\u25ba File of input file list (one file per line). If given, they are appended to files from CLI arguments."
+        },
+        {
+            "Parameter": "--log string",
+            "Description": "\u25ba Log file."
+        },
+        {
+            "Parameter": "--quiet",
+            "Description": "\u25ba Do not print any verbose information. But you can write them to a file with --log."
+        },
+        {
+            "Parameter": "-j, --threads int",
+            "Description": "\u25ba Number of CPU cores to use. By default, it uses all available cores. (default 160)"
+        }
+    ]
+}

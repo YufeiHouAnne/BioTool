@@ -1,0 +1,176 @@
+{
+    "Command": [
+        {
+            "Parameter": "-h",
+            "Description": "show this help message and exit"
+        },
+        {
+            "Parameter": "--help",
+            "Description": "show this help message and exit"
+        },
+        {
+            "Parameter": "-m MODE",
+            "Description": "what do you want CCMetagen to do? Valid options are 'visual', 'text' or 'both': text: parses kma, filters based on quality and output a text file with taxonomic information and detailed mapping information visual: parses kma, filters based on quality and output a simplified text file and a krona html file for visualization both: outputs both text and visual file formats. Default = both"
+        },
+        {
+            "Parameter": "--mode MODE",
+            "Description": "what do you want CCMetagen to do? Valid options are 'visual', 'text' or 'both': text: parses kma, filters based on quality and output a text file with taxonomic information and detailed mapping information visual: parses kma, filters based on quality and output a simplified text file and a krona html file for visualization both: outputs both text and visual file formats. Default = both"
+        },
+        {
+            "Parameter": "-i RES_FP",
+            "Description": "Path to the KMA result (.res file)"
+        },
+        {
+            "Parameter": "--res_fp RES_FP",
+            "Description": "Path to the KMA result (.res file)"
+        },
+        {
+            "Parameter": "-o OUTPUT_FP",
+            "Description": "Path to the output file. Default = CCMetagen_out"
+        },
+        {
+            "Parameter": "--output_fp OUTPUT_FP",
+            "Description": "Path to the output file. Default = CCMetagen_out"
+        },
+        {
+            "Parameter": "-r REFERENCE_DATABASE",
+            "Description": "Which reference database was used. Options: UNITE, RefSeq or nt. Default = nt"
+        },
+        {
+            "Parameter": "--reference_database REFERENCE_DATABASE",
+            "Description": "Which reference database was used. Options: UNITE, RefSeq or nt. Default = nt"
+        },
+        {
+            "Parameter": "-ef EXTENDED_OUTPUT_FILE",
+            "Description": "Produce an extended output file that includes the percentage of classified reads. Options: y or n. To use this featire, you need to generate the mapstat file when required unning KMA (use flag -ef), and use it as input in CCMetagen (flag --mapstat). Default = n"
+        },
+        {
+            "Parameter": "--extended_output_file EXTENDED_OUTPUT_FILE",
+            "Description": "Produce an extended output file that includes the percentage of classified reads. Options: y or n. To use this featire, you need to generate the mapstat file when required unning KMA (use flag -ef), and use it as input in CCMetagen (flag --mapstat). Default = n"
+        },
+        {
+            "Parameter": "-du DEPTH_UNIT",
+            "Description": "Desired unit for Depth(abundance) measurements. Default = kma (KMA default depth, which is the number of nucleotides overlapping each template, divided by the lengh of the template). Alternatively, you can have abundance calculated in Reads Per Million (RPM, option 'rpm'), in number of nucleotides overlaping the template (option 'nc') or in number of fragments (i.e. PE reads, option 'fr'). If you use the 'nc', 'rpm' or 'fr' options, remember to change the default --depth parameter accordingly. Valid options are nc, rpm, fr and kma"
+        },
+        {
+            "Parameter": "--depth_unit DEPTH_UNIT",
+            "Description": "Desired unit for Depth(abundance) measurements. Default = kma (KMA default depth, which is the number of nucleotides overlapping each template, divided by the lengh of the template). Alternatively, you can have abundance calculated in Reads Per Million (RPM, option 'rpm'), in number of nucleotides overlaping the template (option 'nc') or in number of fragments (i.e. PE reads, option 'fr'). If you use the 'nc', 'rpm' or 'fr' options, remember to change the default --depth parameter accordingly. Valid options are nc, rpm, fr and kma"
+        },
+        {
+            "Parameter": "-map MAPSTAT",
+            "Description": "Path to the mapstat file produced with KMA when using the -ef flag (.mapstat). Required when calculating abundances in RPM or in number of fragments, visualing the abundances in readCounts or readContAln for the krona graph or when producing the extended_output_file"
+        },
+        {
+            "Parameter": "--mapstat MAPSTAT",
+            "Description": "Path to the mapstat file produced with KMA when using the -ef flag (.mapstat). Required when calculating abundances in RPM or in number of fragments, visualing the abundances in readCounts or readContAln for the krona graph or when producing the extended_output_file"
+        },
+        {
+            "Parameter": "-d DEPTH",
+            "Description": "Minimum sequencing depth. Default = 0.2. The unit corresponds to the one used with --depth_unit If you use --depth_unit different from the default, change this accordingly."
+        },
+        {
+            "Parameter": "--depth DEPTH",
+            "Description": "Minimum sequencing depth. Default = 0.2. The unit corresponds to the one used with --depth_unit If you use --depth_unit different from the default, change this accordingly."
+        },
+        {
+            "Parameter": "-c COVERAGE",
+            "Description": "Minimum coverage. Default = 20 (i.e. 20% of the reference sequence)"
+        },
+        {
+            "Parameter": "--coverage COVERAGE",
+            "Description": "Minimum coverage. Default = 20 (i.e. 20% of the reference sequence)"
+        },
+        {
+            "Parameter": "-q QUERY_IDENTITY",
+            "Description": "Minimum query identity (Phylum level). Default = 50"
+        },
+        {
+            "Parameter": "--query_identity QUERY_IDENTITY",
+            "Description": "Minimum query identity (Phylum level). Default = 50"
+        },
+        {
+            "Parameter": "-p PVALUE",
+            "Description": "Minimum p-value. Default = 0.05."
+        },
+        {
+            "Parameter": "--pvalue PVALUE",
+            "Description": "Minimum p-value. Default = 0.05."
+        },
+        {
+            "Parameter": "-k KRONA_MODE",
+            "Description": "Abundance measure for the Krona graph. Default = Depth. Alternatively, you can choose readCount ('rc') or readCountAln ('rca'). 'rc' and 'rca' require a specified --mapstat file."
+        },
+        {
+            "Parameter": "--krona_mode KRONA_MODE",
+            "Description": "Abundance measure for the Krona graph. Default = Depth. Alternatively, you can choose readCount ('rc') or readCountAln ('rca'). 'rc' and 'rca' require a specified --mapstat file."
+        },
+        {
+            "Parameter": "-tax LOCAL_TAXFILE",
+            "Description": "Use if a local taxdump file wants to be used. Default = None"
+        },
+        {
+            "Parameter": "--local_taxfile LOCAL_TAXFILE",
+            "Description": "Use if a local taxdump file wants to be used. Default = None"
+        },
+        {
+            "Parameter": "-st SPECIES_THRESHOLD",
+            "Description": "Species-level similarity threshold. Default = 98.41"
+        },
+        {
+            "Parameter": "--species_threshold SPECIES_THRESHOLD",
+            "Description": "Species-level similarity threshold. Default = 98.41"
+        },
+        {
+            "Parameter": "-gt GENUS_THRESHOLD",
+            "Description": "Genus-level similarity threshold. Default = 96.31"
+        },
+        {
+            "Parameter": "--genus_threshold GENUS_THRESHOLD",
+            "Description": "Genus-level similarity threshold. Default = 96.31"
+        },
+        {
+            "Parameter": "-ft FAMILY_THRESHOLD",
+            "Description": "Family-level similarity threshold. Default = 88.51"
+        },
+        {
+            "Parameter": "--family_threshold FAMILY_THRESHOLD",
+            "Description": "Family-level similarity threshold. Default = 88.51"
+        },
+        {
+            "Parameter": "-ot ORDER_THRESHOLD",
+            "Description": "Order-level similarity threshold. Default = 81.21"
+        },
+        {
+            "Parameter": "--order_threshold ORDER_THRESHOLD",
+            "Description": "Order-level similarity threshold. Default = 81.21"
+        },
+        {
+            "Parameter": "-ct CLASS_THRESHOLD",
+            "Description": "Class-level similarity threshold. Default = 80.91"
+        },
+        {
+            "Parameter": "--class_threshold CLASS_THRESHOLD",
+            "Description": "Class-level similarity threshold. Default = 80.91"
+        },
+        {
+            "Parameter": "-pt PHYLUM_THRESHOLD",
+            "Description": "Phylum-level similarity threshold. Default = 0 - not applied"
+        },
+        {
+            "Parameter": "--phylum_threshold PHYLUM_THRESHOLD",
+            "Description": "Phylum-level similarity threshold. Default = 0 - not applied"
+        },
+        {
+            "Parameter": "-off TURN_OFF_SIM_THRESHOLDS",
+            "Description": "Turns simularity-based filtering off. Options = y or n. Default = n"
+        },
+        {
+            "Parameter": "--turn_off_sim_thresholds TURN_OFF_SIM_THRESHOLDS",
+            "Description": "Turns simularity-based filtering off. Options = y or n. Default = n"
+        },
+        {
+            "Parameter": "--version",
+            "Description": "show program's version number and exit"
+        }
+    ]
+}

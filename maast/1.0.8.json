@@ -1,0 +1,36 @@
+{
+    "Command": [
+        {
+            "Parameter": "<module>",
+            "Description": "The module to run (e.g., end_to_end, genomes, db, genotype, tree)."
+        },
+        {
+            "Parameter": "[options]",
+            "Description": "Options specific to the chosen module."
+        },
+        {
+            "Parameter": "end_to_end",
+            "Description": "Run full Maast pipeline from beginning to end."
+        },
+        {
+            "Parameter": "genomes",
+            "Description": "Perform multiple alignment of genomes to call core-genome SNPs."
+        },
+        {
+            "Parameter": "db",
+            "Description": "Build kmer database targeting snps."
+        },
+        {
+            "Parameter": "genotype",
+            "Description": "Call core-genome SNPs for single genomes and isolate sequencing data."
+        },
+        {
+            "Parameter": "tree",
+            "Description": "Build SNP tree using identified genotypes."
+        },
+        {
+            "Parameter": "-h",
+            "Description": "Show help message for a specific command."
+        }
+    ]
+}

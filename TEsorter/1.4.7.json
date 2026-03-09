@@ -1,0 +1,100 @@
+{
+    "Command": [
+        {
+            "Parameter": "sequence",
+            "Description": "input TE/LTR or genome sequences in fasta format [required]"
+        },
+        {
+            "Parameter": "-h, --help",
+            "Description": "show this help message and exit"
+        },
+        {
+            "Parameter": "-v, --version",
+            "Description": "show program's version number and exit"
+        },
+        {
+            "Parameter": "-db, --hmm-database",
+            "Description": "the database name used [default=rexdb]"
+        },
+        {
+            "Parameter": "--db-hmm DB_HMM",
+            "Description": "the database HMM file used (prior to `-db`) [default=None]"
+        },
+        {
+            "Parameter": "-st, --seq-type",
+            "Description": "'nucl' for DNA or 'prot' for protein [default=nucl]"
+        },
+        {
+            "Parameter": "-pre, --prefix PREFIX",
+            "Description": "output prefix [default='{-s}.{-db}']"
+        },
+        {
+            "Parameter": "-fw, --force-write-hmmscan",
+            "Description": "if False, will use the existed hmmscan outfile and skip hmmscan [default=False]"
+        },
+        {
+            "Parameter": "-p, --processors PROCESSORS",
+            "Description": "processors to use [default=4]"
+        },
+        {
+            "Parameter": "-tmp, --tmp-dir TMP_DIR",
+            "Description": "directory for temporary files [default=./tmp-c7b4956c-0e4e-11f1-b1b8-bcd0eb52fe0b]"
+        },
+        {
+            "Parameter": "-cov, --min-coverage MIN_COVERAGE",
+            "Description": "mininum coverage for protein domains in HMMScan output [default=20]"
+        },
+        {
+            "Parameter": "-eval, --max-evalue MAX_EVALUE",
+            "Description": "maxinum E-value for protein domains in HMMScan output [default=0.001]"
+        },
+        {
+            "Parameter": "-prob, --min-probability MIN_PROBABILITY",
+            "Description": "mininum posterior probability for protein domains in HMMScan output [default=0.5]"
+        },
+        {
+            "Parameter": "-score, --min-score MIN_SCORE",
+            "Description": "mininum score for protein domains in HMMScan output [default=0.1]"
+        },
+        {
+            "Parameter": "-mask",
+            "Description": "output masked sequences (soft: masking with lowercase; hard: masking with N) [default=None]"
+        },
+        {
+            "Parameter": "-nocln, --no-cleanup",
+            "Description": "do not clean up the temporary directory [default=False]"
+        },
+        {
+            "Parameter": "-cite, --citation",
+            "Description": "print the citation and exit [default=False]"
+        },
+        {
+            "Parameter": "-dp2, --disable-pass2",
+            "Description": "do not further classify the unclassified sequences [default=False for `nucl`, True for `prot`]"
+        },
+        {
+            "Parameter": "-rule, --pass2-rule PASS2_RULE",
+            "Description": "classifying rule [identity-coverage-length] in pass-2 based on similarity [default=80-80-80]"
+        },
+        {
+            "Parameter": "-nolib, --no-library",
+            "Description": "do not generate a library file for RepeatMasker [default=False]"
+        },
+        {
+            "Parameter": "-norc, --no-reverse",
+            "Description": "do not reverse complement sequences if they are detected in minus strand [default=False]"
+        },
+        {
+            "Parameter": "-genome",
+            "Description": "input is genome sequences [default=False]"
+        },
+        {
+            "Parameter": "-win_size WIN_SIZE",
+            "Description": "window size of chunking genome sequences [default=270000]"
+        },
+        {
+            "Parameter": "-win_ovl WIN_OVL",
+            "Description": "overlap size of windows [default=30000]"
+        }
+    ]
+}

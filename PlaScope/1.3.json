@@ -1,0 +1,48 @@
+{
+    "Command": [
+        {
+            "Parameter": "-h, --help",
+            "Description": "display this message and exit"
+        },
+        {
+            "Parameter": "-v, --version",
+            "Description": "display version number and exit"
+        },
+        {
+            "Parameter": "-n, --no-banner",
+            "Description": "don't print beautiful banners"
+        },
+        {
+            "Parameter": "-t",
+            "Description": "number of threads[OPTIONAL] [default : 8]"
+        },
+        {
+            "Parameter": "-o",
+            "Description": "output directory [OPTIONAL] [default : current directory]"
+        },
+        {
+            "Parameter": "--sample",
+            "Description": "Sample name [MANDATORY]"
+        },
+        {
+            "Parameter": "--db_dir",
+            "Description": "path to centrifuge database [MANDATORY]"
+        },
+        {
+            "Parameter": "--db_name",
+            "Description": "centrifuge database name [MANDATORY]"
+        },
+        {
+            "Parameter": "-1",
+            "Description": "forward paired-end reads [MANDATORY]"
+        },
+        {
+            "Parameter": "-2",
+            "Description": "reverse paired-end reads [MANDATORY]"
+        },
+        {
+            "Parameter": "--fasta",
+            "Description": "SPAdes assembly fasta file [MANDATORY]"
+        }
+    ]
+}

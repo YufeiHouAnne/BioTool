@@ -1,0 +1,24 @@
+{
+    "Command": [
+        {
+            "Parameter": "-t, --threads=N",
+            "Description": "use N parallel threads [1]"
+        },
+        {
+            "Parameter": "-k, --kmer=N",
+            "Description": "the length of kmer [64]"
+        },
+        {
+            "Parameter": "-c, --cov=N",
+            "Description": "the maximum coverage of kmer in output [64]"
+        },
+        {
+            "Parameter": "--help",
+            "Description": "display this help and exit"
+        },
+        {
+            "Parameter": "--version",
+            "Description": "output version information and exit"
+        }
+    ]
+}

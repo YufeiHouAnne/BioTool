@@ -1,0 +1,8 @@
+{
+    "Command": [
+        {
+            "Parameter": "cache",
+            "Description": "\u2018logical(1)\u2019. Cache files using \u2018BiocFileCache\u2019."
+        }
+    ]
+}

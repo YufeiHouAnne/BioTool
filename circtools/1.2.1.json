@@ -1,0 +1,48 @@
+{
+    "Command": [
+        {
+            "Parameter": "enrich",
+            "Description": "circular RNA RBP enrichment scan"
+        },
+        {
+            "Parameter": "primex",
+            "Description": "circular RNA primer design tool"
+        },
+        {
+            "Parameter": "sirna",
+            "Description": "circular RNA sirna design tool"
+        },
+        {
+            "Parameter": "detect",
+            "Description": "circular RNA detection with DCC"
+        },
+        {
+            "Parameter": "reconstruct",
+            "Description": "circular RNA reconstruction with FUCHS"
+        },
+        {
+            "Parameter": "circtest",
+            "Description": "circular RNA statistical testing"
+        },
+        {
+            "Parameter": "exon",
+            "Description": "circular RNA alternative exon analysis"
+        },
+        {
+            "Parameter": "quickcheck",
+            "Description": "circular RNA sequencing library quick checks"
+        },
+        {
+            "Parameter": "command",
+            "Description": "Command to run"
+        },
+        {
+            "Parameter": "-h, --help",
+            "Description": "show this help message and exit"
+        },
+        {
+            "Parameter": "-V, --version",
+            "Description": "show program's version number and exit"
+        }
+    ]
+}

@@ -1,0 +1,140 @@
+{
+    "Command": [
+        {
+            "Parameter": "--index|-I",
+            "Description": "<index_file.gem>"
+        },
+        {
+            "Parameter": "--input|-i",
+            "Description": "<file> (FASTA/FASTQ, default=stdin)"
+        },
+        {
+            "Parameter": "--i1|-1",
+            "Description": "<file> (paired-end, end-1)"
+        },
+        {
+            "Parameter": "--i2|-2",
+            "Description": "<file> (paired-end, end-2)"
+        },
+        {
+            "Parameter": "--gzip-input|-z",
+            "Description": "(gzip input)"
+        },
+        {
+            "Parameter": "--bzip-input|-j",
+            "Description": "(bzip input)"
+        },
+        {
+            "Parameter": "--output|-o",
+            "Description": "<output_prefix> (default=stdout)"
+        },
+        {
+            "Parameter": "--gzip-output",
+            "Description": "(gzip output)"
+        },
+        {
+            "Parameter": "--bzip-output",
+            "Description": "(bzip output)"
+        },
+        {
+            "Parameter": "--report-file",
+            "Description": "<file_name> (default=disabled)"
+        },
+        {
+            "Parameter": "--mapping-mode",
+            "Description": "'fast'|'sensitive'|'customed' (default=fast)"
+        },
+        {
+            "Parameter": "--alignment-max-error|-e",
+            "Description": "<number|percentage> (default=0.12, 12%)"
+        },
+        {
+            "Parameter": "--alignment-global-min-identity",
+            "Description": "<number|percentage> (default=80%)"
+        },
+        {
+            "Parameter": "--alignment-global-min-score",
+            "Description": "<number|percentage> (default=0.20)"
+        },
+        {
+            "Parameter": "--alignment-local",
+            "Description": "'never'|'if-unmapped' (default=if-unmapped)"
+        },
+        {
+            "Parameter": "--alignment-local-min-identity",
+            "Description": "<number|percentage> (default=40)"
+        },
+        {
+            "Parameter": "--alignment-local-min-score",
+            "Description": "<number|percentage> (default=20)"
+        },
+        {
+            "Parameter": "--paired-end-alignment|-p",
+            "Description": ""
+        },
+        {
+            "Parameter": "--min-template-length|-l",
+            "Description": "<number> (default=disabled)"
+        },
+        {
+            "Parameter": "--max-template-length|-L",
+            "Description": "<number> (default=10000)"
+        },
+        {
+            "Parameter": "--discordant-pair-search",
+            "Description": "'always'|'if-no-concordant'|'never' (default=if-no-concordant)"
+        },
+        {
+            "Parameter": "--bisulfite-read",
+            "Description": "'inferred','1','2','interleaved','non-stranded' (default=inferred)"
+        },
+        {
+            "Parameter": "--underconversion_sequence",
+            "Description": "<sequence name> (default=NC_001416.1)"
+        },
+        {
+            "Parameter": "--overconversion_sequence",
+            "Description": "<sequence name> (default=NC_001604.1)"
+        },
+        {
+            "Parameter": "--control_sequence",
+            "Description": "<sequence name> (default=NC_001422.1)"
+        },
+        {
+            "Parameter": "--gap-affine-penalties",
+            "Description": "A,B,O,X (default=1,4,6,1)"
+        },
+        {
+            "Parameter": "--max-reported-matches|-M",
+            "Description": "<number>|'all' (default=5)"
+        },
+        {
+            "Parameter": "--output-format|-F",
+            "Description": "'MAP'|'SAM' (default=SAM)"
+        },
+        {
+            "Parameter": "--sam-compact",
+            "Description": "'true'|'false' (default=true)"
+        },
+        {
+            "Parameter": "--sam-read-group-header|-r",
+            "Description": "<read_group_header> (i.e. '@RG\\tID:xx\\tSM:yy') (default=NULL)"
+        },
+        {
+            "Parameter": "--threads|-t",
+            "Description": "<number> (default=#cores)"
+        },
+        {
+            "Parameter": "--verbose|-v",
+            "Description": "'quiet'|'user'|'dev' (default=user)"
+        },
+        {
+            "Parameter": "--version",
+            "Description": ""
+        },
+        {
+            "Parameter": "--help|-h",
+            "Description": "(print usage)"
+        }
+    ]
+}

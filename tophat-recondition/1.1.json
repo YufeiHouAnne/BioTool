@@ -1,0 +1,28 @@
+{
+    "Command": [
+        {
+            "Parameter": "tophat_result_dir",
+            "Description": "directory containing accepted_hits.bam and unmapped.bam"
+        },
+        {
+            "Parameter": "-h, --help",
+            "Description": "show this help message and exit"
+        },
+        {
+            "Parameter": "-l LOGFILE, --logfile LOGFILE",
+            "Description": "log file (optional, (default: result_dir/tophat-recondition.log)"
+        },
+        {
+            "Parameter": "-q, --quiet",
+            "Description": "quiet mode, no console output"
+        },
+        {
+            "Parameter": "-r RESULT_DIR, --result_dir RESULT_DIR",
+            "Description": "directory to write unmapped_fixup.bam to (default: tophat_output_dir)"
+        },
+        {
+            "Parameter": "-v, --version",
+            "Description": "show program's version number and exit"
+        }
+    ]
+}

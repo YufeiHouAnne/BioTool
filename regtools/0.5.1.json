@@ -1,0 +1,20 @@
+{
+    "Command": [
+        {
+            "Parameter": "junctions",
+            "Description": "Tools that operate on feature junctions (e.g. exon-exon junctions from RNA-seq)."
+        },
+        {
+            "Parameter": "cis-ase",
+            "Description": "Tools related to allele specific expression in cis."
+        },
+        {
+            "Parameter": "cis-splice-effects",
+            "Description": "Tools related to splicing effects of variants."
+        },
+        {
+            "Parameter": "variants",
+            "Description": "Tools that operate on variants."
+        }
+    ]
+}

@@ -1,0 +1,52 @@
+{
+    "Command": [
+        {
+            "Parameter": "input_tree",
+            "Description": "the input tree in PhyloXML format"
+        },
+        {
+            "Parameter": "output_image",
+            "Description": "the output image, the format is guessed from the extension unless --format is given. Available file formats are: png, pdf, ps, eps, svg"
+        },
+        {
+            "Parameter": "-h, --help",
+            "Description": "show this help message and exit"
+        },
+        {
+            "Parameter": "--format",
+            "Description": "set the format of the output image (default none meaning that the format is guessed from the output file extension)"
+        },
+        {
+            "Parameter": "--warnings",
+            "Description": "set whether warning messages should be reported or not (default 1)"
+        },
+        {
+            "Parameter": "--positions",
+            "Description": "set whether the absolute position of the points should be reported on the standard output. The two cohordinates are r and theta"
+        },
+        {
+            "Parameter": "--dpi",
+            "Description": "the dpi of the output image for non vectorial formats"
+        },
+        {
+            "Parameter": "--size",
+            "Description": "the size of the output image (in inches, default 7.0)"
+        },
+        {
+            "Parameter": "--pad",
+            "Description": "the distance between the most external graphical element and the border of the image"
+        },
+        {
+            "Parameter": "--external_legends",
+            "Description": "specify whether the two external legends should be put in separate file or keep them along with the image (default behavior)"
+        },
+        {
+            "Parameter": "--avoid_reordering",
+            "Description": "specify whether the tree will be reorder or not (default the tree will be reordered)"
+        },
+        {
+            "Parameter": "-v, --version",
+            "Description": "Prints the current GraPhlAn version and exit"
+        }
+    ]
+}

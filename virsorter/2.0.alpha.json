@@ -1,0 +1,28 @@
+{
+    "Command": [
+        {
+            "Parameter": "--version",
+            "Description": "Show the version and exit."
+        },
+        {
+            "Parameter": "-h, --help",
+            "Description": "Show this message and exit."
+        },
+        {
+            "Parameter": "run",
+            "Description": "run virsorter main workflow"
+        },
+        {
+            "Parameter": "setup",
+            "Description": "download reference files (~10GB) and install dependencies"
+        },
+        {
+            "Parameter": "train-feature",
+            "Description": "subcommand for training feature of customized classifier"
+        },
+        {
+            "Parameter": "train-model",
+            "Description": "subcommand for training customized classifier model"
+        }
+    ]
+}

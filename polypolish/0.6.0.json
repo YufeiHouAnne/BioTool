@@ -1,0 +1,20 @@
+{
+    "Command": [
+        {
+            "Parameter": "filter",
+            "Description": "filter paired-end alignments based on insert size"
+        },
+        {
+            "Parameter": "polish",
+            "Description": "polish a long-read assembly using short-read alignments"
+        },
+        {
+            "Parameter": "-h, --help",
+            "Description": "Print help"
+        },
+        {
+            "Parameter": "-V, --version",
+            "Description": "Print version"
+        }
+    ]
+}

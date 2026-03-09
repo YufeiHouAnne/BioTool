@@ -1,0 +1,48 @@
+{
+    "Command": [
+        {
+            "Parameter": "-i",
+            "Description": "amber format trajectory input file"
+        },
+        {
+            "Parameter": "-o",
+            "Description": "compressed output file"
+        },
+        {
+            "Parameter": "-n",
+            "Description": "number of atoms in a snapshot"
+        },
+        {
+            "Parameter": "-v",
+            "Description": "verbose diagnostics"
+        },
+        {
+            "Parameter": "-m",
+            "Description": "pdb format mask file - only atoms in this file will be included in the compression. Atom numbers (2nd field) must be correct!"
+        },
+        {
+            "Parameter": "-M",
+            "Description": "ptraj-like format mask"
+        },
+        {
+            "Parameter": "-e",
+            "Description": "Include nev eigenvectors."
+        },
+        {
+            "Parameter": "-q",
+            "Description": "Include enough eigenvectors to capture qual% (1<=qual<=99) of the total variance"
+        },
+        {
+            "Parameter": "-g",
+            "Description": "Use a gaussian RMSd for fitting"
+        },
+        {
+            "Parameter": "-p",
+            "Description": "Use a PDB file for atom number and name extraction"
+        },
+        {
+            "Parameter": "-h",
+            "Description": "Shows this help"
+        }
+    ]
+}

@@ -1,0 +1,192 @@
+{
+    "Command": [
+        {
+            "Parameter": "-h",
+            "Description": "display full help message"
+        },
+        {
+            "Parameter": "-help",
+            "Description": "display options"
+        },
+        {
+            "Parameter": "-v",
+            "Description": "verbose"
+        },
+        {
+            "Parameter": "-i inputfile",
+            "Description": "if not specified, the standard input is used. This allows to place the command within a pipe."
+        },
+        {
+            "Parameter": "-residue_type residue type",
+            "Description": "Supported: dna (default), cytomod. The cytomod alphabet was introduced in 2017 by Coby Viner and coworker to represent cytosine modifications."
+        },
+        {
+            "Parameter": "-mlist matrix_list",
+            "Description": "Indicate a file containing a list of matrices to be used for scanning the region. This facilitates the scanning of a sequence with a library of matrices (e.g. all the matrices from RegulonDB, or TRANSFAC). Format: the matrix list file is a text file. The first word of each row is suppose to indicate a file name. Any further information on the same row is ignored."
+        },
+        {
+            "Parameter": "-mlist_name input file in -mlist with tf name in second column",
+            "Description": "File containing a list of matrices has in the second column the name of the TF or ID"
+        },
+        {
+            "Parameter": "-matrix_id_file",
+            "Description": "Indicate a file containing a list of IDs which will be returned from the input file."
+        },
+        {
+            "Parameter": "-o outputfile",
+            "Description": "if not specified, the standard output is used. This allows to place the command within a pipe."
+        },
+        {
+            "Parameter": "-split",
+            "Description": "Split a single multi-matrices input file in a set of separate files. The output file names start with the prefix specificed by the option -o, followed by a suffix indicating the order of the matrix in the input file (m1, m2, ...)."
+        },
+        {
+            "Parameter": "-prior [deprecated, use -bgfile] prior frequency file",
+            "Description": "prior frequency file"
+        },
+        {
+            "Parameter": "-bgfile [deprecated] prior frequency file",
+            "Description": "File indicating prior residue frequencies If no prior frequency file is specified, prior frequencies are read from the input file. In case this file does not contain any indication of prior frequencies, equal priors are assumed."
+        },
+        {
+            "Parameter": "-bg_format bg_format",
+            "Description": "Format for the background model (prior) files. Supported formats: all the input formats supported by convert-background-model."
+        },
+        {
+            "Parameter": "-bg_pseudo #",
+            "Description": "Pseudo frequency for the background models. Value must be a real between 0 and 1 (default: 0.01)"
+        },
+        {
+            "Parameter": "-from",
+            "Description": "input matrix format Supported: alignace,assembly,cb,cis-bp,clustal,cluster-buster,consensus,encode,feature,footprintdb,gibbs,homer,info-gibbs,infogibbs,jaspar,meme,meme_block,motifsampler,mscan,sequences,stamp,stamp-transfac,tab,tf,transfac,uniprobe,yeastract"
+        },
+        {
+            "Parameter": "-to",
+            "Description": "output matrix format. Supported: cb,cluster-buster,consensus,infogibbs,jaspar,param_table,patser,stamp,tab,tomtom,transfac"
+        },
+        {
+            "Parameter": "-return",
+            "Description": "return type Supported: consensus,counts,frequencies,header,info,information,links,logo,logo_matrix,logo_table,margins,parameters,profile,sites,wdistrib,weights"
+        },
+        {
+            "Parameter": "-sort desc|asc|alpha key",
+            "Description": "Sort matrices according to the specified attribute (sort_key). The sorting can be done on numerical values, either in descending (desc) or ascending (asc) order. It can also be done in alphabetical order (alpha)."
+        },
+        {
+            "Parameter": "-sort rand",
+            "Description": "Returns the matrices in random order. It can be combined with the option -top N in order to select N matrices from the input file."
+        },
+        {
+            "Parameter": "-top N",
+            "Description": "Maximal number of matrices to return."
+        },
+        {
+            "Parameter": "-skip N",
+            "Description": "Skip the first N matrices. See -top for details."
+        },
+        {
+            "Parameter": "-pseudo",
+            "Description": "pseudo-weight used for the calculation of the weight matrix (default: 1)"
+        },
+        {
+            "Parameter": "-equi_pseudo",
+            "Description": "If this option is called, the pseudo-weight is distributed in an equiprobable way between residues. By default, the pseudo-weight is distributed proportionally to residue priors."
+        },
+        {
+            "Parameter": "-multiply #",
+            "Description": "Multiply all the values of the input matrices by the number #. This option allows to convert frequency matrices into count matrices. It is somewhat tricky, but can be useful for converting matrices for which the actual counts are not provided but which only provide relative frequencies."
+        },
+        {
+            "Parameter": "-rescale #",
+            "Description": "Rescale the matrix to a fixed value for the sums per columns. If columns have unequal counts, the scaling factor is adapted to the maximal count of residues per column."
+        },
+        {
+            "Parameter": "-rescale_col #",
+            "Description": "Rescale each column of the matrix to a fixed value for the sums per columns. In contrast with the option -rescale, the scaling factor is computed separately for each column."
+        },
+        {
+            "Parameter": "-insert_col_left #",
+            "Description": "Insert columns on the left, right, or both flanks of the count matrix. The inserted columns are filled with zeros."
+        },
+        {
+            "Parameter": "-insert_col_right #",
+            "Description": "Insert columns on the left, right, or both flanks of the count matrix. The inserted columns are filled with zeros."
+        },
+        {
+            "Parameter": "-insert_col #",
+            "Description": "Insert columns on the left, right, or both flanks of the count matrix. The inserted columns are filled with zeros."
+        },
+        {
+            "Parameter": "-trim_col_left #",
+            "Description": "Remove columns on the left, right, or both flanks of the count matrix."
+        },
+        {
+            "Parameter": "-trim_col_right #",
+            "Description": "Remove columns on the left, right, or both flanks of the count matrix."
+        },
+        {
+            "Parameter": "-trim_col #",
+            "Description": "Remove columns on the left, right, or both flanks of the count matrix."
+        },
+        {
+            "Parameter": "-trim_info #",
+            "Description": "Remove columns from both flanks with information < value (cutoff >= 0.0)."
+        },
+        {
+            "Parameter": "-base #",
+            "Description": "Base for the logarithms used in the scores involving a log-likelihood (weight and information content). Default: exp(1) (natural logarithms)."
+        },
+        {
+            "Parameter": "-decimals",
+            "Description": "Number of decimals to print for real matrices (frequencies, weights, information) or to compute score distributions."
+        },
+        {
+            "Parameter": "-prefix",
+            "Description": "Prefix to be added before identifier(s) and name(s) of the input matrix/matrices. This can be convenient for converting formats where matrices have no associated name (e.g. tab) to formats with names (e.g. transfac)."
+        },
+        {
+            "Parameter": "-suffix",
+            "Description": "Suffix to be appended after identifier(s) and name(s) of the input matrix/matrices."
+        },
+        {
+            "Parameter": "-attr key value",
+            "Description": "Force an attribute of the matrix (matrices) to have a given value."
+        },
+        {
+            "Parameter": "-perm #",
+            "Description": "Number of permuted matrices to return. Matrix columns are permuted so that the total information content remains identical to the original matrix. Note that the output format for permuted matrix is tab."
+        },
+        {
+            "Parameter": "-max_profile",
+            "Description": "Maximal width of the profile histogram (units = number of characters)."
+        },
+        {
+            "Parameter": "-rc",
+            "Description": "Convert the matrix to its reverse complement."
+        },
+        {
+            "Parameter": "-logo_program weblogo|seqlogo",
+            "Description": "External program used to generate logo drawings."
+        },
+        {
+            "Parameter": "-logo_format",
+            "Description": "Format for logo image file. supported : eps,jpeg,logodata,pdf,png,png_print,svg (default:png). Beware: the logo file will be created in current directory by default, unless the -logo_dir option is specified or the -o option. In the last case the logo will be in the same directory than the output file (-o ). Several formats can be sepcified at the same time by using comma as separator (eg. -logo_format png,pdf)"
+        },
+        {
+            "Parameter": "-logo_dir",
+            "Description": "Specifies a directory for the output of the logo file.By default, the logos are exported in the directory from which is called the convert-matrix command."
+        },
+        {
+            "Parameter": "-logo_file",
+            "Description": "Specifies the name of the logo file. The extension is appended automatically, depending on the image file format. If the matix file contains several matrices, the matrix number is appended to the file name."
+        },
+        {
+            "Parameter": "-logo_no_title",
+            "Description": "By default, a logo title is automatically composed ased on the matrix name and ID. This option inactivates the display of the logo title."
+        },
+        {
+            "Parameter": "-logo_opt",
+            "Description": "Any other option to be passed to weblogo for generating the logo. This option can be used iteratively to specify multiple options."
+        }
+    ]
+}

@@ -1,0 +1,160 @@
+{
+    "Command": [
+        {
+            "Parameter": "-arma_kmeans",
+            "Description": "Whether to use Armadillo's k-means implementation or our own (which is very simple, but it weights the Fiedler vector higher, reducing the effect of the curse of dimensionality) type: bool default: false"
+        },
+        {
+            "Parameter": "-chromosomes",
+            "Description": "The chromosomes on which to run the algorithm) type: string default: \"1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,X\""
+        },
+        {
+            "Parameter": "-clustering",
+            "Description": "If provided read the clustering from this file and only perform variant calling) type: string default: \"\""
+        },
+        {
+            "Parameter": "-clustering_type",
+            "Description": "How to perform spectral clustering. One of FIEDLER, SPECTRAL2, SPECTRAL6. See spectral_clustering.hpp for details.) type: string default: \"SPECTRAL6\""
+        },
+        {
+            "Parameter": "-compute_read_stats",
+            "Description": "If set to true, the algorithm will compute the maximum fragment length and the longest fragment for each pileup file (expensive)) type: bool default: false"
+        },
+        {
+            "Parameter": "-expectation_maximization",
+            "Description": "If true, the spectral clustering results will be refined using an Expectation Maximization algorithm) type: bool default: false"
+        },
+        {
+            "Parameter": "-heterozygous_prob",
+            "Description": "The probability that a locus is heterozygous in the human genome) type: double default: 0.001"
+        },
+        {
+            "Parameter": "-homozygous_filtered_rate",
+            "Description": "The faction of homozygous non-informative loci, i.e. the probability that cells at a filtered locus actually have identical homozygous genotype.) type: double default: 0.5"
+        },
+        {
+            "Parameter": "-i",
+            "Description": "Input file or directory containing 'pileup' textual or binary format from an alignment, as written by preprocessing.py) type: string default: \"./\""
+        },
+        {
+            "Parameter": "-labels_file",
+            "Description": "Input file containing labels) type: string default: \"\""
+        },
+        {
+            "Parameter": "-log_level",
+            "Description": "The log verbosity: debug, trace, info, warn, error, critical, off) type: string default: \"trace\""
+        },
+        {
+            "Parameter": "-map_file",
+            "Description": "If not empty, maps positions in --reference_genome to positions in the haploid genome that --reference_genome is based on (e.g. to GRCh38)) type: string default: \"\""
+        },
+        {
+            "Parameter": "-max_cell_count",
+            "Description": "Maximum expected cell count, used to initialize the cell grouping) type: uint32 default: 10000"
+        },
+        {
+            "Parameter": "-max_coverage",
+            "Description": "Positions with higher coverage are considered anomalies and discarded) type: uint32 default: 100"
+        },
+        {
+            "Parameter": "-merge_count",
+            "Description": "Pool data from merge_count consecutive cells as if they were a single cell, in order to artificially increase coverage. Only works on synthetic data where we know consecutive cells are part of the same cluster!) type: uint32 default: 1"
+        },
+        {
+            "Parameter": "-merge_file",
+            "Description": "File containing cell grouping. Cells in the same group are treated as if they were a single cell. Useful for artificially increasing coverage for testing.) type: string default: \"\""
+        },
+        {
+            "Parameter": "-min_cluster_size",
+            "Description": "Stop clustering when the size of a cluster is below this value) type: uint32 default: 100"
+        },
+        {
+            "Parameter": "-mutation_rate",
+            "Description": "epsilon, estimated frequency of mutated loci in the pre-processed data set) type: double default: 0.01"
+        },
+        {
+            "Parameter": "-normalization",
+            "Description": "How to normalize the similarity matrix. One of ADD_MIN, EXPONENTIATE, SCALE_MAX_1) type: string default: \"ADD_MIN\""
+        },
+        {
+            "Parameter": "-num_threads",
+            "Description": "Number of threads to use) type: uint32 default: 8"
+        },
+        {
+            "Parameter": "-o",
+            "Description": "Directory where the output will be written.) type: string default: \"./\""
+        },
+        {
+            "Parameter": "-pos_file",
+            "Description": "When present, only consider positions in this file. The file must have 2 columns, first one is chromosome id, second is position.) type: string default: \"\""
+        },
+        {
+            "Parameter": "-reference_genome",
+            "Description": "The genome against which variants are called, if provided. The fasta file must have 2x24 sections, with the maternal chromosome being followed by the paternal chromosome) type: string default: \"\""
+        },
+        {
+            "Parameter": "-seq_error_rate",
+            "Description": "Sequencing errors rate, denoted by theta) type: double default: 0.01"
+        },
+        {
+            "Parameter": "-termination",
+            "Description": "Which criteria to use for determining if a Simple or Multivariate Gaussian matches the data better (AIC/BIC)) type: string default: \"BIC\""
+        },
+        {
+            "Parameter": "-flagfile",
+            "Description": "load flags from file) type: string default: \"\""
+        },
+        {
+            "Parameter": "-fromenv",
+            "Description": "set flags from the environment [use 'export FLAGS_flag1=value']) type: string default: \"\""
+        },
+        {
+            "Parameter": "-tryfromenv",
+            "Description": "set flags from the environment if present) type: string default: \"\""
+        },
+        {
+            "Parameter": "-undefok",
+            "Description": "comma-separated list of flag names that it is okay to specify on the command line even if the program does not define a flag with that name. IMPORTANT: flags in this list that have arguments MUST use the flag=value format) type: string default: \"\""
+        },
+        {
+            "Parameter": "-tab_completion_columns",
+            "Description": "Number of columns to use in output for tab completion) type: int32 default: 80"
+        },
+        {
+            "Parameter": "-tab_completion_word",
+            "Description": "If non-empty, HandleCommandLineCompletions() will hijack the process and attempt to do bash-style command line flag completion on this value.) type: string default: \"\""
+        },
+        {
+            "Parameter": "-help",
+            "Description": "show help on all flags [tip: all flags can have two dashes]) type: bool default: false currently: true"
+        },
+        {
+            "Parameter": "-helpfull",
+            "Description": "show help on all flags -- same as -help) type: bool default: false"
+        },
+        {
+            "Parameter": "-helpmatch",
+            "Description": "show help on modules whose name contains the specified substr) type: string default: \"\""
+        },
+        {
+            "Parameter": "-helpon",
+            "Description": "show help on the modules named by this flag value) type: string default: \"\""
+        },
+        {
+            "Parameter": "-helppackage",
+            "Description": "show help on all modules in the main package) type: bool default: false"
+        },
+        {
+            "Parameter": "-helpshort",
+            "Description": "show help on only the main module for this program) type: bool default: false"
+        },
+        {
+            "Parameter": "-helpxml",
+            "Description": "produce an xml version of help) type: bool default: false"
+        },
+        {
+            "Parameter": "-version",
+            "Description": "show version and build info and exit) type: bool default: false"
+        }
+    ]
+}

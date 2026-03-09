@@ -1,0 +1,72 @@
+{
+    "Command": [
+        {
+            "Parameter": "FILE",
+            "Description": "Image file(s) to be processed, one per cycle"
+        },
+        {
+            "Parameter": "-h, --help",
+            "Description": "Show this help message and exit"
+        },
+        {
+            "Parameter": "-o PATH, --output PATH",
+            "Description": "Output file. If PATH ends in .ome.tif a pyramidal OME-TIFF will be written. If PATH ends in just .tif and includes {cycle} and {channel} placeholders, a series of single-channel plain TIFF files will be written. If PATH starts with a relative or absolute path to another directory, that directory must already exist. (default: ashlar_output.ome.tif)"
+        },
+        {
+            "Parameter": "-c CHANNEL, --align-channel CHANNEL",
+            "Description": "Reference channel number for image alignment. Numbering starts at 0. (default: 0)"
+        },
+        {
+            "Parameter": "--flip-x",
+            "Description": "Flip tile positions left-to-right"
+        },
+        {
+            "Parameter": "--flip-y",
+            "Description": "Flip tile positions top-to-bottom"
+        },
+        {
+            "Parameter": "--flip-mosaic-x",
+            "Description": "Flip output image left-to-right"
+        },
+        {
+            "Parameter": "--flip-mosaic-y",
+            "Description": "Flip output image top-to-bottom"
+        },
+        {
+            "Parameter": "--output-channels CHANNEL [CHANNEL ...]",
+            "Description": "Output only specified channels for each cycle. Numbering starts at 0. (default: all channels)"
+        },
+        {
+            "Parameter": "-m SHIFT, --maximum-shift SHIFT",
+            "Description": "Maximum allowed per-tile corrective shift in microns (default: 15)"
+        },
+        {
+            "Parameter": "--filter-sigma SIGMA",
+            "Description": "Filter images before alignment using a Gaussian kernel with s.d. of SIGMA pixels (default: no filtering)"
+        },
+        {
+            "Parameter": "--tile-size PIXELS",
+            "Description": "Pyramid tile size for OME-TIFF output (default: 1024)"
+        },
+        {
+            "Parameter": "--ffp FILE [FILE ...]",
+            "Description": "Perform flat field illumination correction using the given profile image. Specify one common file for all cycles or one file for every cycle. Channel counts must match input files. (default: no flat field correction)"
+        },
+        {
+            "Parameter": "--dfp FILE [FILE ...]",
+            "Description": "Perform dark field illumination correction using the given profile image. Specify one common file for all cycles or one file for every cycle. Channel counts must match input files. (default: no dark field correction)"
+        },
+        {
+            "Parameter": "--plates",
+            "Description": "Enable plate mode for HTS data"
+        },
+        {
+            "Parameter": "-q, --quiet",
+            "Description": "Suppress progress display"
+        },
+        {
+            "Parameter": "--version",
+            "Description": "Show program's version number and exit"
+        }
+    ]
+}

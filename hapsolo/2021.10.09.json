@@ -1,0 +1,140 @@
+{
+    "Command": [
+        {
+            "Parameter": "-h",
+            "Description": "show this help message and exit"
+        },
+        {
+            "Parameter": "--help",
+            "Description": "show this help message and exit"
+        },
+        {
+            "Parameter": "-i",
+            "Description": "Input Fasta file"
+        },
+        {
+            "Parameter": "--input",
+            "Description": "Input Fasta file"
+        },
+        {
+            "Parameter": "-p",
+            "Description": "BLAT PSL alignnment file"
+        },
+        {
+            "Parameter": "--psl",
+            "Description": "BLAT PSL alignnment file"
+        },
+        {
+            "Parameter": "-a",
+            "Description": "Minimap2 PAF alignnment file. Note. paf file functionality is currently experimental"
+        },
+        {
+            "Parameter": "--paf",
+            "Description": "Minimap2 PAF alignnment file. Note. paf file functionality is currently experimental"
+        },
+        {
+            "Parameter": "--mode",
+            "Description": "HapSolo run mode. 0 = Random walking, 1 = No optimization with defaults, 2 = Optimized walking, Default = 0"
+        },
+        {
+            "Parameter": "-b",
+            "Description": "Location BUSCO output directories. i.e. buscoN/"
+        },
+        {
+            "Parameter": "--buscos",
+            "Description": "Location BUSCO output directories. i.e. buscoN/"
+        },
+        {
+            "Parameter": "-m",
+            "Description": "Max # of times cost function delta can consecutively be 0. Default = 10"
+        },
+        {
+            "Parameter": "--maxzeros",
+            "Description": "Max # of times cost function delta can consecutively be 0. Default = 10"
+        },
+        {
+            "Parameter": "-t",
+            "Description": "# of threads. Multiplies iterations by threads. Default = 1"
+        },
+        {
+            "Parameter": "--threads",
+            "Description": "# of threads. Multiplies iterations by threads. Default = 1"
+        },
+        {
+            "Parameter": "-n",
+            "Description": "# of total iterations to run per gradient descent. Default = 1000"
+        },
+        {
+            "Parameter": "--niterations",
+            "Description": "# of total iterations to run per gradient descent. Default = 1000"
+        },
+        {
+            "Parameter": "-B",
+            "Description": "# of best candidate assemblies to return using gradient descent. Default = 1"
+        },
+        {
+            "Parameter": "--Bestn",
+            "Description": "# of best candidate assemblies to return using gradient descent. Default = 1"
+        },
+        {
+            "Parameter": "-S",
+            "Description": "Weight for single BUSCOs in linear fxn. Default = 1.0"
+        },
+        {
+            "Parameter": "--thetaS",
+            "Description": "Weight for single BUSCOs in linear fxn. Default = 1.0"
+        },
+        {
+            "Parameter": "-D",
+            "Description": "Weight for duplicate BUSCOs in linear fxn. Default = 1.0"
+        },
+        {
+            "Parameter": "--thetaD",
+            "Description": "Weight for duplicate BUSCOs in linear fxn. Default = 1.0"
+        },
+        {
+            "Parameter": "-F",
+            "Description": "Weight for fragmented BUSCOs in linear fxn. Default = 0.0"
+        },
+        {
+            "Parameter": "--thetaF",
+            "Description": "Weight for fragmented BUSCOs in linear fxn. Default = 0.0"
+        },
+        {
+            "Parameter": "-M",
+            "Description": "Weight for missing BUSCOs in linear fxn. Default = 1.0"
+        },
+        {
+            "Parameter": "--thetaM",
+            "Description": "Weight for missing BUSCOs in linear fxn. Default = 1.0"
+        },
+        {
+            "Parameter": "-P",
+            "Description": "Restrict values of PID to be >= the value set here. Default = 0.2"
+        },
+        {
+            "Parameter": "--minPID",
+            "Description": "Restrict values of PID to be >= the value set here. Default = 0.2"
+        },
+        {
+            "Parameter": "-Q",
+            "Description": "Restrict values of Q to be >= the value set here. Default = 0.2"
+        },
+        {
+            "Parameter": "--minQ",
+            "Description": "Restrict values of Q to be >= the value set here. Default = 0.2"
+        },
+        {
+            "Parameter": "-R",
+            "Description": "Restrict values of QR to be >= the value set here. Cannot be 0. Default = 0.2"
+        },
+        {
+            "Parameter": "--minQR",
+            "Description": "Restrict values of QR to be >= the value set here. Cannot be 0. Default = 0.2"
+        },
+        {
+            "Parameter": "--min",
+            "Description": "Minimum size of contigs for Primary assembly. Default = 1000"
+        }
+    ]
+}

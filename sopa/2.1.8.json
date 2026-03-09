@@ -1,0 +1,60 @@
+{
+    "Command": [
+        {
+            "Parameter": "--version",
+            "Description": "Show the Sopa version and exit."
+        },
+        {
+            "Parameter": "--install-completion",
+            "Description": "Install completion for the current shell."
+        },
+        {
+            "Parameter": "--show-completion",
+            "Description": "Show completion for the current shell, to copy it or customize the installation."
+        },
+        {
+            "Parameter": "--help",
+            "Description": "Show this message and exit."
+        },
+        {
+            "Parameter": "convert",
+            "Description": "Read any technology data as a SpatialData object and save it as a `.zarr` directory."
+        },
+        {
+            "Parameter": "crop",
+            "Description": "Crop an image based on a user-defined polygon (interactive mode)."
+        },
+        {
+            "Parameter": "aggregate",
+            "Description": "Create an `anndata` table containing the transcript count and/or the channel intensities per cell"
+        },
+        {
+            "Parameter": "scanpy-preprocess",
+            "Description": "Optional scanpy table preprocessing (log1p, UMAP, leiden clustering) after aggregation/annotation."
+        },
+        {
+            "Parameter": "report",
+            "Description": "Create a HTML report of the pipeline run and some quality controls"
+        },
+        {
+            "Parameter": "annotate",
+            "Description": "Perform cell-type annotation (based on transcripts and/or channel intensities)"
+        },
+        {
+            "Parameter": "explorer",
+            "Description": "Convertion to the Xenium Explorer's inputs, and image alignment"
+        },
+        {
+            "Parameter": "segmentation",
+            "Description": "Perform cell segmentation on patches. NB: for `baysor`, use directly the `baysor` command line."
+        },
+        {
+            "Parameter": "resolve",
+            "Description": "Resolve the segmentation conflicts over patches overlaps"
+        },
+        {
+            "Parameter": "patchify",
+            "Description": "Create patches with overlaps. Afterwards, segmentation will be run on each patch"
+        }
+    ]
+}

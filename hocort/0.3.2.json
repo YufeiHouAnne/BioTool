@@ -1,0 +1,32 @@
+{
+    "Command": [
+        {
+            "Parameter": "-h, --help",
+            "Description": "show this help message and exit"
+        },
+        {
+            "Parameter": "-v, --version",
+            "Description": "flag: print version"
+        },
+        {
+            "Parameter": "-d, --debug",
+            "Description": "flag: verbose output"
+        },
+        {
+            "Parameter": "-q, --quiet",
+            "Description": "flag: quiet output (overrides -d/--debug)"
+        },
+        {
+            "Parameter": "-l LOG_FILE, --log-file LOG_FILE",
+            "Description": "str: path to log file"
+        },
+        {
+            "Parameter": "clean",
+            "Description": "Map reads to reference and remove contamination"
+        },
+        {
+            "Parameter": "index",
+            "Description": "Build index/-es for supported tools"
+        }
+    ]
+}

@@ -1,0 +1,24 @@
+{
+    "Command": [
+        {
+            "Parameter": "identifier",
+            "Description": "The ProteomeXchange, PRIDE, or MassIVE identifier for the project."
+        },
+        {
+            "Parameter": "files",
+            "Description": "One or more files to download. If none are provided, all files associated with the project are downloaded. Unix-style glob wildcards can be used, but they will need to be enclosed in quotation marks so as not to match files in your current working directory."
+        },
+        {
+            "Parameter": "-h, --help",
+            "Description": "show this help message and exit"
+        },
+        {
+            "Parameter": "-l, --local LOCAL",
+            "Description": "The local directory where data will be downloaded. The default is ~/.ppx/<identifier>. This can also be changed globally by setting the PPX_DATA_DIR environment variable to your desired location."
+        },
+        {
+            "Parameter": "-f, --force",
+            "Description": "Should ppx download files that are already present in the local data directory?"
+        }
+    ]
+}

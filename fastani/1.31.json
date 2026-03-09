@@ -1,0 +1,56 @@
+{
+    "Command": [
+        {
+            "Parameter": "-h, --help",
+            "Description": "Print this help page"
+        },
+        {
+            "Parameter": "-r <value>, --ref <value>",
+            "Description": "reference genome (fasta/fastq)[.gz]"
+        },
+        {
+            "Parameter": "--refList <value>, --rl <value>",
+            "Description": "a file containing list of reference genome files, one genome per line"
+        },
+        {
+            "Parameter": "-q <value>, --query <value>",
+            "Description": "query genome (fasta/fastq)[.gz]"
+        },
+        {
+            "Parameter": "--ql <value>, --queryList <value>",
+            "Description": "a file containing list of query genome files, one genome per line"
+        },
+        {
+            "Parameter": "-k <value>, --kmer <value>",
+            "Description": "kmer size <= 16 [default : 16]"
+        },
+        {
+            "Parameter": "-t <value>, --threads <value>",
+            "Description": "thread count for parallel execution [default : 1]"
+        },
+        {
+            "Parameter": "--fragLen <value>",
+            "Description": "fragment length [default : 3,000]"
+        },
+        {
+            "Parameter": "--minFraction <value>",
+            "Description": "minimum fraction of genome that must be shared for trusting ANI. If reference and query genome size differ, smaller one among the two is considered. [default : 0.2]"
+        },
+        {
+            "Parameter": "--visualize",
+            "Description": "output mappings for visualization, can be enabled for single genome to single genome comparison only [disabled by default]"
+        },
+        {
+            "Parameter": "--matrix",
+            "Description": "also output ANI values as lower triangular matrix (format inspired from phylip). If enabled, you should expect an output file with .matrix extension [disabled by default]"
+        },
+        {
+            "Parameter": "-o <value>, --output <value>",
+            "Description": "output file name"
+        },
+        {
+            "Parameter": "-v, --version",
+            "Description": "Show version"
+        }
+    ]
+}

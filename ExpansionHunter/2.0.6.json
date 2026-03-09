@@ -1,0 +1,60 @@
+{
+    "Command": [
+        {
+            "Parameter": "--help",
+            "Description": "Print help message"
+        },
+        {
+            "Parameter": "--version",
+            "Description": "Print version number"
+        },
+        {
+            "Parameter": "--bam arg",
+            "Description": "BAM file path"
+        },
+        {
+            "Parameter": "--ref-fasta arg",
+            "Description": "Reference genome file (FASTA) path"
+        },
+        {
+            "Parameter": "--repeat-specs arg",
+            "Description": "Directory containing JSON files specifying target repeat regions"
+        },
+        {
+            "Parameter": "--vcf arg",
+            "Description": "Output VCF file path"
+        },
+        {
+            "Parameter": "--json arg",
+            "Description": "Output JSON file path"
+        },
+        {
+            "Parameter": "--log arg",
+            "Description": "Output read alignment file path"
+        },
+        {
+            "Parameter": "--region-extension-length arg",
+            "Description": "[Optional] How far from on/off-target regions to search for informative reads [Default 1000]"
+        },
+        {
+            "Parameter": "--min-score arg",
+            "Description": "[Optional] Minimum weighted matching score (0 <= x <= 1) [Default 0.900]"
+        },
+        {
+            "Parameter": "--min-baseq arg",
+            "Description": "[Optional] Minimum quality of a high-confidence base call [Default 20]"
+        },
+        {
+            "Parameter": "--min-anchor-mapq arg",
+            "Description": "[Optional] Minimum MAPQ of a read anchor [Default 60]"
+        },
+        {
+            "Parameter": "--skip-unaligned",
+            "Description": "[Optional] Do not search for IRRs in unaligned reads"
+        },
+        {
+            "Parameter": "--read-depth arg",
+            "Description": "[Optional] Read depth"
+        }
+    ]
+}

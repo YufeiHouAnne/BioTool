@@ -1,0 +1,36 @@
+{
+    "Command": [
+        {
+            "Parameter": "-h, --help",
+            "Description": "show this help message and exit"
+        },
+        {
+            "Parameter": "extract",
+            "Description": "extract cell and feature barcodes"
+        },
+        {
+            "Parameter": "map",
+            "Description": "map enriched transcripts"
+        },
+        {
+            "Parameter": "filter",
+            "Description": "filter extracted barcodes"
+        },
+        {
+            "Parameter": "count",
+            "Description": "count feature barcodes per cell"
+        },
+        {
+            "Parameter": "demultiplex",
+            "Description": "demultiplex cells based on feature abundance"
+        },
+        {
+            "Parameter": "qc",
+            "Description": "quality control of feature barcoding assay"
+        },
+        {
+            "Parameter": "kallisto_wrapper",
+            "Description": "deploy kallisto/bustools for feature barcoding quantification"
+        }
+    ]
+}

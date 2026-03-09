@@ -1,0 +1,92 @@
+{
+    "Command": [
+        {
+            "Parameter": "data",
+            "Description": "Coverage dataframe loaded by 'LoadTrackFile'."
+        },
+        {
+            "Parameter": "region",
+            "Description": "Region used to create coverage plot, eg: chr14:21,677,306-21,737,601 or chr14:21,677,306. Default: NULL."
+        },
+        {
+            "Parameter": "gtf.gr",
+            "Description": "Granges object of GTF, created with 'import.gff'. Default: NULL."
+        },
+        {
+            "Parameter": "extend",
+            "Description": "Extend length of 'region'. Default: 2000."
+        },
+        {
+            "Parameter": "gene.name",
+            "Description": "The name of gene. Default: HNRNPC."
+        },
+        {
+            "Parameter": "gene.name.type",
+            "Description": "Gene name type (filed of 'gtf.gr'), chosen from gene_name and gene_id. Default: gene_name."
+        },
+        {
+            "Parameter": "single.nuc",
+            "Description": "Logical value, whether to visualize at single nucleotide level. Default: FALSE."
+        },
+        {
+            "Parameter": "mapping",
+            "Description": "Set of aesthetic mappings created by 'aes' or 'aes_'. Default: NULL."
+        },
+        {
+            "Parameter": "color",
+            "Description": "Track color. Default: NULL (select automatically)."
+        },
+        {
+            "Parameter": "rect.color",
+            "Description": "The color of every bin. Default: NA."
+        },
+        {
+            "Parameter": "facet.key",
+            "Description": "Sample type key to create coverage plot. Default: Type."
+        },
+        {
+            "Parameter": "facet.order",
+            "Description": "The order of Coverage plot. Default: NULL."
+        },
+        {
+            "Parameter": "facet.color",
+            "Description": "The color of sample text. Default: NULL (select automatically)."
+        },
+        {
+            "Parameter": "group.key",
+            "Description": "Group of samples. Default: NULL."
+        },
+        {
+            "Parameter": "range.size",
+            "Description": "The label size of range text, used when 'range.position' is in. Default: 3."
+        },
+        {
+            "Parameter": "range.position",
+            "Description": "The position of y axis range, chosen from in (move y axis in the plot) and out (normal y axis). Default: in."
+        },
+        {
+            "Parameter": "plot.space",
+            "Description": "The space between every facet. Default: 0.2."
+        },
+        {
+            "Parameter": "mark.region",
+            "Description": "Mark region on the plot. Default: NULL."
+        },
+        {
+            "Parameter": "mark.color",
+            "Description": "The color of marked region. Default: \"grey\"."
+        },
+        {
+            "Parameter": "mark.alpha",
+            "Description": "The alpha of marked region. Default: 0.5."
+        },
+        {
+            "Parameter": "show.mark.label",
+            "Description": "Logical value, whether to show mark label (use label column in 'mark.region'). Default: TRUE."
+        },
+        {
+            "Parameter": "mark.label.size",
+            "Description": "The label size of mark label. Default: 4."
+        }
+    ]
+}

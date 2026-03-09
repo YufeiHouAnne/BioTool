@@ -1,0 +1,44 @@
+{
+    "Command": [
+        {
+            "Parameter": "--haplotype-variants",
+            "Description": "Path to the VCF file containing haplotype variants."
+        },
+        {
+            "Parameter": "--haplotype-calls",
+            "Description": "Path to the BCF file containing haplotype calls."
+        },
+        {
+            "Parameter": "--max-haplotypes",
+            "Description": "Maximum number of haplotypes to consider."
+        },
+        {
+            "Parameter": "--output",
+            "Description": "Path to the output TSV file."
+        },
+        {
+            "Parameter": "-h, --help",
+            "Description": "Prints help information"
+        },
+        {
+            "Parameter": "-V, --version",
+            "Description": "Prints version information"
+        },
+        {
+            "Parameter": "call",
+            "Description": "Call haplotypes."
+        },
+        {
+            "Parameter": "candidates",
+            "Description": "Candidate variants are generated."
+        },
+        {
+            "Parameter": "help",
+            "Description": "Prints this message or the help of the given subcommand(s)"
+        },
+        {
+            "Parameter": "preprocess",
+            "Description": "Preprocess raw reads."
+        }
+    ]
+}

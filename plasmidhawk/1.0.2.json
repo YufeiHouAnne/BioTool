@@ -1,0 +1,20 @@
+{
+    "Command": [
+        {
+            "Parameter": "{annotate,predict}",
+            "Description": "sub-command help"
+        },
+        {
+            "Parameter": "annotate",
+            "Description": "Create annotation file which maps labs to fragments"
+        },
+        {
+            "Parameter": "predict",
+            "Description": "Predict lab of origin of input sequences"
+        },
+        {
+            "Parameter": "-h, --help",
+            "Description": "show this help message and exit"
+        }
+    ]
+}

@@ -1,0 +1,92 @@
+{
+    "Command": [
+        {
+            "Parameter": "-h",
+            "Description": "show this help message and exit"
+        },
+        {
+            "Parameter": "--help",
+            "Description": "show this help message and exit"
+        },
+        {
+            "Parameter": "-B",
+            "Description": "BAM files to do NGS Checkmate"
+        },
+        {
+            "Parameter": "--BAM",
+            "Description": "BAM files to do NGS Checkmate"
+        },
+        {
+            "Parameter": "-V",
+            "Description": "VCF files to do NGS Checkmate"
+        },
+        {
+            "Parameter": "--VCF",
+            "Description": "VCF files to do NGS Checkmate"
+        },
+        {
+            "Parameter": "-f",
+            "Description": "apply strict correlation threshold to remove family cases"
+        },
+        {
+            "Parameter": "--family_cutoff",
+            "Description": "apply strict correlation threshold to remove family cases"
+        },
+        {
+            "Parameter": "-l data_list",
+            "Description": "data list"
+        },
+        {
+            "Parameter": "--list data_list",
+            "Description": "data list"
+        },
+        {
+            "Parameter": "-d data_dir",
+            "Description": "data directory"
+        },
+        {
+            "Parameter": "--dir data_dir",
+            "Description": "data directory"
+        },
+        {
+            "Parameter": "-bed BED file",
+            "Description": "A bed file containing SNP polymorphisms"
+        },
+        {
+            "Parameter": "--bedfile BED file",
+            "Description": "A bed file containing SNP polymorphisms"
+        },
+        {
+            "Parameter": "-t test_samplename",
+            "Description": "file including test sample namses with \":\" delimeter (default : all combinations of samples), -t filename"
+        },
+        {
+            "Parameter": "--testsamplename test_samplename",
+            "Description": "file including test sample namses with \":\" delimeter (default : all combinations of samples), -t filename"
+        },
+        {
+            "Parameter": "-O output_dir",
+            "Description": "directory name for temp and output files"
+        },
+        {
+            "Parameter": "--outdir output_dir",
+            "Description": "directory name for temp and output files"
+        },
+        {
+            "Parameter": "-N output_filename",
+            "Description": "OutputFileName ( default : output ), -N filename"
+        },
+        {
+            "Parameter": "--outfilename output_filename",
+            "Description": "OutputFileName ( default : output ), -N filename"
+        },
+        {
+            "Parameter": "-nz",
+            "Description": "Use non-zero mean depth of target loci as reference correlation. (default: Use mean depth of all target loci)"
+        },
+        {
+            "Parameter": "--nonzero",
+            "Description": "Use non-zero mean depth of target loci as reference correlation. (default: Use mean depth of all target loci)"
+        }
+    ]
+}

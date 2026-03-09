@@ -1,0 +1,592 @@
+{
+    "Command": [
+        {
+            "Parameter": "align.check",
+            "Description": "Checks the alignment of sequences."
+        },
+        {
+            "Parameter": "align.seqs",
+            "Description": "Aligns sequences to a reference alignment."
+        },
+        {
+            "Parameter": "amova",
+            "Description": "Performs Analysis of Molecular Variance (AMOVA)."
+        },
+        {
+            "Parameter": "anosim",
+            "Description": "Performs Analysis of Similarities (ANOSIM)."
+        },
+        {
+            "Parameter": "bin.seqs",
+            "Description": "Bins sequences into groups."
+        },
+        {
+            "Parameter": "biom.info",
+            "Description": "Provides information about a BIOM file."
+        },
+        {
+            "Parameter": "catchall",
+            "Description": "Estimates species richness using CatchAll."
+        },
+        {
+            "Parameter": "chimera.bellerophon",
+            "Description": "Detects chimeras using Bellerophon."
+        },
+        {
+            "Parameter": "chimera.ccode",
+            "Description": "Detects chimeras using CCODE."
+        },
+        {
+            "Parameter": "chimera.check",
+            "Description": "Checks for chimeras."
+        },
+        {
+            "Parameter": "chimera.perseus",
+            "Description": "Detects chimeras using Perseus."
+        },
+        {
+            "Parameter": "chimera.pintail",
+            "Description": "Detects chimeras using Pintail."
+        },
+        {
+            "Parameter": "chimera.slayer",
+            "Description": "Detects chimeras using Slayer."
+        },
+        {
+            "Parameter": "chimera.uchime",
+            "Description": "Detects chimeras using UCHIME."
+        },
+        {
+            "Parameter": "chimera.vsearch",
+            "Description": "Detects chimeras using VSEARCH."
+        },
+        {
+            "Parameter": "chop.seqs",
+            "Description": "Chops sequences to a specified length."
+        },
+        {
+            "Parameter": "classify.otu",
+            "Description": "Classifies OTUs."
+        },
+        {
+            "Parameter": "classify.seqs",
+            "Description": "Classifies sequences taxonomically."
+        },
+        {
+            "Parameter": "classify.svm",
+            "Description": "Classifies sequences using Support Vector Machines (SVM)."
+        },
+        {
+            "Parameter": "classify.tree",
+            "Description": "Classifies sequences based on a phylogenetic tree."
+        },
+        {
+            "Parameter": "clearcut",
+            "Description": "Performs ClearCut analysis."
+        },
+        {
+            "Parameter": "cluster",
+            "Description": "Clusters sequences into OTUs."
+        },
+        {
+            "Parameter": "cluster.classic",
+            "Description": "Performs classic clustering."
+        },
+        {
+            "Parameter": "cluster.fit",
+            "Description": "Fits clustering models."
+        },
+        {
+            "Parameter": "cluster.fragments",
+            "Description": "Clusters sequence fragments."
+        },
+        {
+            "Parameter": "cluster.split",
+            "Description": "Splits and clusters sequences."
+        },
+        {
+            "Parameter": "collect.shared",
+            "Description": "Collects shared OTU data."
+        },
+        {
+            "Parameter": "collect.single",
+            "Description": "Collects single OTU data."
+        },
+        {
+            "Parameter": "consensus.seqs",
+            "Description": "Generates consensus sequences."
+        },
+        {
+            "Parameter": "cooccurrence",
+            "Description": "Analyzes co-occurrence patterns."
+        },
+        {
+            "Parameter": "corr.axes",
+            "Description": "Correlates axes."
+        },
+        {
+            "Parameter": "count.groups",
+            "Description": "Counts sequences per group."
+        },
+        {
+            "Parameter": "count.seqs",
+            "Description": "Counts sequences."
+        },
+        {
+            "Parameter": "create.database",
+            "Description": "Creates a database."
+        },
+        {
+            "Parameter": "dega.seqs",
+            "Description": "Removes gaps from sequences."
+        },
+        {
+            "Parameter": "deunique.seqs",
+            "Description": "De-uniques sequences."
+        },
+        {
+            "Parameter": "deunique.tree",
+            "Description": "De-uniques a phylogenetic tree."
+        },
+        {
+            "Parameter": "dist.seqs",
+            "Description": "Calculates pairwise distances between sequences."
+        },
+        {
+            "Parameter": "dist.shared",
+            "Description": "Calculates distances between shared OTUs."
+        },
+        {
+            "Parameter": "fastq.info",
+            "Description": "Provides information about FASTQ files."
+        },
+        {
+            "Parameter": "filter.seqs",
+            "Description": "Filters sequences."
+        },
+        {
+            "Parameter": "filter.shared",
+            "Description": "Filters shared OTU data."
+        },
+        {
+            "Parameter": "get.commandinfo",
+            "Description": "Gets information about a command."
+        },
+        {
+            "Parameter": "get.communitytype",
+            "Description": "Gets community types."
+        },
+        {
+            "Parameter": "get.coremicrobiome",
+            "Description": "Identifies the core microbiome."
+        },
+        {
+            "Parameter": "get.current",
+            "Description": "Gets current settings."
+        },
+        {
+            "Parameter": "get.dists",
+            "Description": "Gets distance data."
+        },
+        {
+            "Parameter": "get.group",
+            "Description": "Gets a specific group."
+        },
+        {
+            "Parameter": "get.groups",
+            "Description": "Gets all groups."
+        },
+        {
+            "Parameter": "get.label",
+            "Description": "Gets a label."
+        },
+        {
+            "Parameter": "get.lineage",
+            "Description": "Gets taxonomic lineage."
+        },
+        {
+            "Parameter": "get.mimarkspackage",
+            "Description": "Gets MIMARKS package information."
+        },
+        {
+            "Parameter": "get.otulabels",
+            "Description": "Gets OTU labels."
+        },
+        {
+            "Parameter": "get.otulist",
+            "Description": "Gets a list of OTUs."
+        },
+        {
+            "Parameter": "get.oturep",
+            "Description": "Gets OTU representatives."
+        },
+        {
+            "Parameter": "get.otus",
+            "Description": "Gets OTUs."
+        },
+        {
+            "Parameter": "get.rabund",
+            "Description": "Gets rank abundance data."
+        },
+        {
+            "Parameter": "get.relabund",
+            "Description": "Gets relative abundance data."
+        },
+        {
+            "Parameter": "get.sabund",
+            "Description": "Gets species abundance data."
+        },
+        {
+            "Parameter": "get.seqs",
+            "Description": "Gets sequences."
+        },
+        {
+            "Parameter": "get.sharedseqs",
+            "Description": "Gets shared sequences."
+        },
+        {
+            "Parameter": "heatmap.bin",
+            "Description": "Generates a heatmap of binned data."
+        },
+        {
+            "Parameter": "heatmap.sim",
+            "Description": "Generates a heatmap of similarity data."
+        },
+        {
+            "Parameter": "help",
+            "Description": "Displays help information."
+        },
+        {
+            "Parameter": "homova",
+            "Description": "Performs Homogeneity of Molecular Variance (HOMOVA)."
+        },
+        {
+            "Parameter": "indicator",
+            "Description": "Performs indicator species analysis."
+        },
+        {
+            "Parameter": "kruskal.wallis",
+            "Description": "Performs Kruskal-Wallis test."
+        },
+        {
+            "Parameter": "lefse",
+            "Description": "Performs LEfSe analysis."
+        },
+        {
+            "Parameter": "libshuff",
+            "Description": "Performs LIBSHUFF analysis."
+        },
+        {
+            "Parameter": "list.otulabels",
+            "Description": "Lists OTU labels."
+        },
+        {
+            "Parameter": "list.otus",
+            "Description": "Lists OTUs."
+        },
+        {
+            "Parameter": "list.seqs",
+            "Description": "Lists sequences."
+        },
+        {
+            "Parameter": "make.biom",
+            "Description": "Creates a BIOM file."
+        },
+        {
+            "Parameter": "make.contigs",
+            "Description": "Assembles contigs."
+        },
+        {
+            "Parameter": "make.fastq",
+            "Description": "Creates a FASTQ file."
+        },
+        {
+            "Parameter": "make.file",
+            "Description": "Creates a file."
+        },
+        {
+            "Parameter": "make.group",
+            "Description": "Creates a group file."
+        },
+        {
+            "Parameter": "make.lefse",
+            "Description": "Prepares data for LEfSe."
+        },
+        {
+            "Parameter": "make.lookup",
+            "Description": "Creates a lookup file."
+        },
+        {
+            "Parameter": "make.shared",
+            "Description": "Creates a shared file."
+        },
+        {
+            "Parameter": "make.sra",
+            "Description": "Creates an SRA file."
+        },
+        {
+            "Parameter": "make.table",
+            "Description": "Creates a table."
+        },
+        {
+            "Parameter": "mantel",
+            "Description": "Performs Mantel test."
+        },
+        {
+            "Parameter": "merge.count",
+            "Description": "Merges count files."
+        },
+        {
+            "Parameter": "merge.files",
+            "Description": "Merges files."
+        },
+        {
+            "Parameter": "merge.groups",
+            "Description": "Merges groups."
+        },
+        {
+            "Parameter": "merge.sfffiles",
+            "Description": "Merges SFF files."
+        },
+        {
+            "Parameter": "merge.taxsummary",
+            "Description": "Merges taxonomic summary files."
+        },
+        {
+            "Parameter": "metastats",
+            "Description": "Performs Metastats analysis."
+        },
+        {
+            "Parameter": "mgcluster",
+            "Description": "Performs MG-RAST clustering."
+        },
+        {
+            "Parameter": "mimarks.attributes",
+            "Description": "Manages MIMARKS attributes."
+        },
+        {
+            "Parameter": "nmds",
+            "Description": "Performs Non-metric Multidimensional Scaling (NMDS)."
+        },
+        {
+            "Parameter": "normalize.shared",
+            "Description": "Normalizes shared OTU data."
+        },
+        {
+            "Parameter": "otu.association",
+            "Description": "Analyzes OTU associations."
+        },
+        {
+            "Parameter": "otu.hierarchy",
+            "Description": "Generates OTU hierarchy."
+        },
+        {
+            "Parameter": "pairwise.seqs",
+            "Description": "Performs pairwise sequence alignment."
+        },
+        {
+            "Parameter": "parse.list",
+            "Description": "Parses a list file."
+        },
+        {
+            "Parameter": "parsimony",
+            "Description": "Performs parsimony analysis."
+        },
+        {
+            "Parameter": "pca",
+            "Description": "Performs Principal Component Analysis (PCA)."
+        },
+        {
+            "Parameter": "pcoa",
+            "Description": "Performs Principal Coordinate Analysis (PCoA)."
+        },
+        {
+            "Parameter": "pcr.seqs",
+            "Description": "Performs in silico PCR on sequences."
+        },
+        {
+            "Parameter": "phylo.diversity",
+            "Description": "Calculates phylogenetic diversity."
+        },
+        {
+            "Parameter": "phylotype",
+            "Description": "Assigns sequences to phylotypes."
+        },
+        {
+            "Parameter": "pre.cluster",
+            "Description": "Performs pre-clustering of sequences."
+        },
+        {
+            "Parameter": "primer.design",
+            "Description": "Designs PCR primers."
+        },
+        {
+            "Parameter": "quit",
+            "Description": "Exits the program."
+        },
+        {
+            "Parameter": "rarefaction.shared",
+            "Description": "Performs rarefaction analysis on shared OTU data."
+        },
+        {
+            "Parameter": "rarefaction.single",
+            "Description": "Performs rarefaction analysis on single OTU data."
+        },
+        {
+            "Parameter": "remove.dists",
+            "Description": "Removes distance data."
+        },
+        {
+            "Parameter": "remove.groups",
+            "Description": "Removes groups."
+        },
+        {
+            "Parameter": "remove.lineage",
+            "Description": "Removes taxonomic lineage."
+        },
+        {
+            "Parameter": "remove.otulabels",
+            "Description": "Removes OTU labels."
+        },
+        {
+            "Parameter": "remove.otus",
+            "Description": "Removes OTUs."
+        },
+        {
+            "Parameter": "remove.rare",
+            "Description": "Removes rare OTUs."
+        },
+        {
+            "Parameter": "remove.seqs",
+            "Description": "Removes sequences."
+        },
+        {
+            "Parameter": "rename.file",
+            "Description": "Renames a file."
+        },
+        {
+            "Parameter": "rename.seqs",
+            "Description": "Renames sequences."
+        },
+        {
+            "Parameter": "reverse.seqs",
+            "Description": "Reverses sequences."
+        },
+        {
+            "Parameter": "screen.seqs",
+            "Description": "Screens sequences based on quality."
+        },
+        {
+            "Parameter": "sens.spec",
+            "Description": "Calculates sensitivity and specificity."
+        },
+        {
+            "Parameter": "seq.error",
+            "Description": "Calculates sequencing error rates."
+        },
+        {
+            "Parameter": "set.current",
+            "Description": "Sets current settings."
+        },
+        {
+            "Parameter": "set.dir",
+            "Description": "Sets the working directory."
+        },
+        {
+            "Parameter": "set.logfile",
+            "Description": "Sets the log file."
+        },
+        {
+            "Parameter": "set.seed",
+            "Description": "Sets the random seed."
+        },
+        {
+            "Parameter": "sff.multiple",
+            "Description": "Processes multiple SFF files."
+        },
+        {
+            "Parameter": "sffinfo",
+            "Description": "Provides information about SFF files."
+        },
+        {
+            "Parameter": "shhh.flows",
+            "Description": "Performs SHHH.FLOWS analysis."
+        },
+        {
+            "Parameter": "shhh.seqs",
+            "Description": "Performs SHHH.SEQS analysis."
+        },
+        {
+            "Parameter": "sort.seqs",
+            "Description": "Sorts sequences."
+        },
+        {
+            "Parameter": "sparcc",
+            "Description": "Performs SparCC analysis."
+        },
+        {
+            "Parameter": "split.abund",
+            "Description": "Splits abundance data."
+        },
+        {
+            "Parameter": "split.groups",
+            "Description": "Splits groups."
+        },
+        {
+            "Parameter": "sub.sample",
+            "Description": "Subsamples data."
+        },
+        {
+            "Parameter": "summary.qual",
+            "Description": "Summarizes quality data."
+        },
+        {
+            "Parameter": "summary.seqs",
+            "Description": "Summarizes sequences."
+        },
+        {
+            "Parameter": "summary.shared",
+            "Description": "Summarizes shared OTU data."
+        },
+        {
+            "Parameter": "summary.single",
+            "Description": "Summarizes single OTU data."
+        },
+        {
+            "Parameter": "summary.tax",
+            "Description": "Summarizes taxonomic data."
+        },
+        {
+            "Parameter": "system",
+            "Description": "Executes system commands."
+        },
+        {
+            "Parameter": "tree.shared",
+            "Description": "Generates a tree from shared OTU data."
+        },
+        {
+            "Parameter": "trim.flows",
+            "Description": "Trims flowgram data."
+        },
+        {
+            "Parameter": "trim.seqs",
+            "Description": "Trims sequences."
+        },
+        {
+            "Parameter": "unifrac.unweighted",
+            "Description": "Calculates unweighted UniFrac distances."
+        },
+        {
+            "Parameter": "unifrac.weighted",
+            "Description": "Calculates weighted UniFrac distances."
+        },
+        {
+            "Parameter": "unique.seqs",
+            "Description": "Identifies unique sequences."
+        },
+        {
+            "Parameter": "venn",
+            "Description": "Generates Venn diagrams."
+        }
+    ]
+}

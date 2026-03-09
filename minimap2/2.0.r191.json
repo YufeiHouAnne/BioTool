@@ -1,0 +1,108 @@
+{
+    "Command": [
+        {
+            "Parameter": "-H",
+            "Description": "use homopolymer-compressed k-mer"
+        },
+        {
+            "Parameter": "-k",
+            "Description": "k-mer size (no larger than 28) [15]"
+        },
+        {
+            "Parameter": "-w",
+            "Description": "minizer window size [{-k}*2/3]"
+        },
+        {
+            "Parameter": "-I",
+            "Description": "split index for every ~NUM input bases [4G]"
+        },
+        {
+            "Parameter": "-d",
+            "Description": "dump index to FILE []"
+        },
+        {
+            "Parameter": "-f",
+            "Description": "filter out top FLOAT fraction of repetitive minimizers [0.0002]"
+        },
+        {
+            "Parameter": "-g",
+            "Description": "stop chain enlongation if there are no minimizers in INT-bp [5000]"
+        },
+        {
+            "Parameter": "-r",
+            "Description": "bandwidth used in chaining and DP-based alignment [500]"
+        },
+        {
+            "Parameter": "-n",
+            "Description": "minimal number of minimizers on a chain [3]"
+        },
+        {
+            "Parameter": "-m",
+            "Description": "minimal chaining score (matching bases minus log gap penalty) [40]"
+        },
+        {
+            "Parameter": "-X",
+            "Description": "skip self and dual mappings (for the all-vs-all mode)"
+        },
+        {
+            "Parameter": "-p",
+            "Description": "min secondary-to-primary score ratio [0.8]"
+        },
+        {
+            "Parameter": "-N",
+            "Description": "retain at most INT secondary alignments [5]"
+        },
+        {
+            "Parameter": "-A",
+            "Description": "matching score [2]"
+        },
+        {
+            "Parameter": "-B",
+            "Description": "mismatch penalty [4]"
+        },
+        {
+            "Parameter": "-O",
+            "Description": "gap open penalty [4,24]"
+        },
+        {
+            "Parameter": "-E",
+            "Description": "gap extension penalty; a k-long gap costs min{O1+k*E1,O2+k*E2} [2,1]"
+        },
+        {
+            "Parameter": "-z",
+            "Description": "Z-drop score [400]"
+        },
+        {
+            "Parameter": "-s",
+            "Description": "minimal peak DP alignment score [40]"
+        },
+        {
+            "Parameter": "-Q",
+            "Description": "ignore base quality in the input"
+        },
+        {
+            "Parameter": "-a",
+            "Description": "output in the SAM format (PAF by default)"
+        },
+        {
+            "Parameter": "-c",
+            "Description": "output CIGAR in PAF"
+        },
+        {
+            "Parameter": "-t",
+            "Description": "number of threads [3]"
+        },
+        {
+            "Parameter": "-K",
+            "Description": "minibatch size [200M]"
+        },
+        {
+            "Parameter": "-V",
+            "Description": "show version number"
+        },
+        {
+            "Parameter": "-x",
+            "Description": "preset (recommended to be applied before other options) []"
+        }
+    ]
+}

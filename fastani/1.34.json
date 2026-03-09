@@ -1,0 +1,104 @@
+{
+    "Command": [
+        {
+            "Parameter": "-h",
+            "Description": "print this help page"
+        },
+        {
+            "Parameter": "--help",
+            "Description": "print this help page"
+        },
+        {
+            "Parameter": "-r",
+            "Description": "reference genome (fasta/fastq)[.gz]"
+        },
+        {
+            "Parameter": "--ref",
+            "Description": "reference genome (fasta/fastq)[.gz]"
+        },
+        {
+            "Parameter": "--rl",
+            "Description": "a file containing list of reference genome files, one genome per line"
+        },
+        {
+            "Parameter": "--refList",
+            "Description": "a file containing list of reference genome files, one genome per line"
+        },
+        {
+            "Parameter": "-q",
+            "Description": "query genome (fasta/fastq)[.gz]"
+        },
+        {
+            "Parameter": "--query",
+            "Description": "query genome (fasta/fastq)[.gz]"
+        },
+        {
+            "Parameter": "--ql",
+            "Description": "a file containing list of query genome files, one genome per line"
+        },
+        {
+            "Parameter": "--queryList",
+            "Description": "a file containing list of query genome files, one genome per line"
+        },
+        {
+            "Parameter": "-k",
+            "Description": "kmer size <= 16 [default : 16]"
+        },
+        {
+            "Parameter": "--kmer",
+            "Description": "kmer size <= 16 [default : 16]"
+        },
+        {
+            "Parameter": "-t",
+            "Description": "thread count for parallel execution [default : 1]"
+        },
+        {
+            "Parameter": "--threads",
+            "Description": "thread count for parallel execution [default : 1]"
+        },
+        {
+            "Parameter": "--fragLen",
+            "Description": "fragment length [default : 3,000]"
+        },
+        {
+            "Parameter": "--minFraction",
+            "Description": "minimum fraction of genome that must be shared for trusting ANI. If reference and query genome size differ, smaller one among the two is considered. [default : 0.2]"
+        },
+        {
+            "Parameter": "--maxRatioDiff",
+            "Description": "maximum difference between (Total Ref. Length/Total Occ. Hashes) and (Total Ref. Length/Total No. Hashes). [default : 10.0]"
+        },
+        {
+            "Parameter": "--visualize",
+            "Description": "output mappings for visualization, can be enabled for single genome to single genome comparison only [disabled by default]"
+        },
+        {
+            "Parameter": "--matrix",
+            "Description": "also output ANI values as lower triangular matrix (format inspired from phylip). If enabled, you should expect an output file with .matrix extension [disabled by default]"
+        },
+        {
+            "Parameter": "-o",
+            "Description": "output file name"
+        },
+        {
+            "Parameter": "--output",
+            "Description": "output file name"
+        },
+        {
+            "Parameter": "-s",
+            "Description": "run sanity check"
+        },
+        {
+            "Parameter": "--sanityCheck",
+            "Description": "run sanity check"
+        },
+        {
+            "Parameter": "-v",
+            "Description": "show version"
+        },
+        {
+            "Parameter": "--version",
+            "Description": "show version"
+        }
+    ]
+}

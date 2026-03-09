@@ -1,0 +1,84 @@
+{
+    "Command": [
+        {
+            "Parameter": "--db",
+            "Description": "Name for Kraken 2 DB (default: none)"
+        },
+        {
+            "Parameter": "--threads",
+            "Description": "Number of threads (default: 1)"
+        },
+        {
+            "Parameter": "--quick",
+            "Description": "Quick operation (use first hit or hits)"
+        },
+        {
+            "Parameter": "--unclassified-out",
+            "Description": "Print unclassified sequences to filename"
+        },
+        {
+            "Parameter": "--classified-out",
+            "Description": "Print classified sequences to filename"
+        },
+        {
+            "Parameter": "--output",
+            "Description": "Print output to filename (default: stdout); \"-\" will suppress normal output"
+        },
+        {
+            "Parameter": "--confidence",
+            "Description": "Confidence score threshold (default: 0.0); must be in [0, 1]."
+        },
+        {
+            "Parameter": "--minimum-base-quality",
+            "Description": "Minimum base quality used in classification (def: 0, only effective with FASTQ input)."
+        },
+        {
+            "Parameter": "--report",
+            "Description": "Print a report with aggregrate counts/clade to file"
+        },
+        {
+            "Parameter": "--use-mpa-style",
+            "Description": "With --report, format report output like Kraken 1's kraken-mpa-report"
+        },
+        {
+            "Parameter": "--report-zero-counts",
+            "Description": "With --report, report counts for ALL taxa, even if counts are zero"
+        },
+        {
+            "Parameter": "--report-minimizer-data",
+            "Description": "With --report, report minimizer and distinct minimizer count information in addition to normal Kraken report"
+        },
+        {
+            "Parameter": "--memory-mapping",
+            "Description": "Avoids loading database into RAM"
+        },
+        {
+            "Parameter": "--paired",
+            "Description": "The filenames provided have paired-end reads"
+        },
+        {
+            "Parameter": "--use-names",
+            "Description": "Print scientific names instead of just taxids"
+        },
+        {
+            "Parameter": "--gzip-compressed",
+            "Description": "Input files are compressed with gzip"
+        },
+        {
+            "Parameter": "--bzip2-compressed",
+            "Description": "Input files are compressed with bzip2"
+        },
+        {
+            "Parameter": "--minimum-hit-groups",
+            "Description": "Minimum number of hit groups (overlapping k-mers sharing the same minimizer) needed to make a call (default: 2)"
+        },
+        {
+            "Parameter": "--help",
+            "Description": "Print this message"
+        },
+        {
+            "Parameter": "--version",
+            "Description": "Print version information"
+        }
+    ]
+}

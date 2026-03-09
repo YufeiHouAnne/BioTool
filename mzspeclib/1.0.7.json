@@ -1,0 +1,32 @@
+{
+    "Command": [
+        {
+            "Parameter": "-d, --debug-logging",
+            "Description": "Enable debug logging"
+        },
+        {
+            "Parameter": "-l, --log-file",
+            "Description": "Write log messages to this file as well as STDERR"
+        },
+        {
+            "Parameter": "-h, --help",
+            "Description": "Show this message and exit."
+        },
+        {
+            "Parameter": "convert",
+            "Description": "Convert a spectral library from one format to another"
+        },
+        {
+            "Parameter": "describe",
+            "Description": "Produce a minimal textual description of a spectral library"
+        },
+        {
+            "Parameter": "index",
+            "Description": "Build an on-disk index for a spectral library"
+        },
+        {
+            "Parameter": "validate",
+            "Description": "Semantically validate a spectral library"
+        }
+    ]
+}

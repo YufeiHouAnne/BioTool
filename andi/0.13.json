@@ -1,0 +1,56 @@
+{
+    "Command": [
+        {
+            "Parameter": "FILES...",
+            "Description": "can be any sequence of FASTA files. Use '-' as file name to read from stdin."
+        },
+        {
+            "Parameter": "-b, --bootstrap=INT",
+            "Description": "Print additional bootstrap matrices"
+        },
+        {
+            "Parameter": "--file-of-filenames=FILE",
+            "Description": "Read additional filenames from FILE; one per line"
+        },
+        {
+            "Parameter": "-j, --join",
+            "Description": "Treat all sequences from one file as a single genome"
+        },
+        {
+            "Parameter": "-l, --low-memory",
+            "Description": "Use less memory at the cost of speed"
+        },
+        {
+            "Parameter": "-m, --model=MODEL",
+            "Description": "Pick an evolutionary model of 'Raw', 'JC', 'Kimura'; default: JC"
+        },
+        {
+            "Parameter": "-p FLOAT",
+            "Description": "Significance of an anchor; default: 0.025"
+        },
+        {
+            "Parameter": "--progress=WHEN",
+            "Description": "Print a progress bar 'always', 'never', or 'auto'; default: auto"
+        },
+        {
+            "Parameter": "-t, --threads=INT",
+            "Description": "Set the number of threads; by default, all processors are used"
+        },
+        {
+            "Parameter": "--truncate-names",
+            "Description": "Truncate names to ten characters"
+        },
+        {
+            "Parameter": "-v, --verbose",
+            "Description": "Prints additional information"
+        },
+        {
+            "Parameter": "-h, --help",
+            "Description": "Display this help and exit"
+        },
+        {
+            "Parameter": "--version",
+            "Description": "Output version information and acknowledgments"
+        }
+    ]
+}

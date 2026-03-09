@@ -1,0 +1,36 @@
+{
+    "Command": [
+        {
+            "Parameter": "--version",
+            "Description": "Show the version and exit."
+        },
+        {
+            "Parameter": "--assembly",
+            "Description": "Input assembly in FASTA format (gzip is OK) [required]"
+        },
+        {
+            "Parameter": "--db",
+            "Description": "Input database in uncompressed FASTA format [default: /home/houyufei/miniconda3/envs/tmp_pasty_4063fce c/share/pasty-1.0.0/OSAdb.fasta]"
+        },
+        {
+            "Parameter": "--prefix",
+            "Description": "Prefix to use for output files [default: basename of input]"
+        },
+        {
+            "Parameter": "--outdir",
+            "Description": "Directory to save output files [default: ./]"
+        },
+        {
+            "Parameter": "--min_pident",
+            "Description": "Minimum percent identity to count a hit [default: 95]"
+        },
+        {
+            "Parameter": "--min_coverage",
+            "Description": "Minimum percent coverage to count a hit [default: 95]"
+        },
+        {
+            "Parameter": "--help",
+            "Description": "Show this message and exit."
+        }
+    ]
+}

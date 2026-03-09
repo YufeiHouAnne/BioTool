@@ -1,0 +1,44 @@
+{
+    "Command": [
+        {
+            "Parameter": "-g,--graph",
+            "Description": "Create connection graph"
+        },
+        {
+            "Parameter": "-gg,--graphGene",
+            "Description": "Create gene connection graph"
+        },
+        {
+            "Parameter": "-gp,--graphProteoform",
+            "Description": "Create proteoform connection graph"
+        },
+        {
+            "Parameter": "-gu,--graphUniprot",
+            "Description": "Create protein connection graph"
+        },
+        {
+            "Parameter": "-i,--input <arg>",
+            "Description": "Input file"
+        },
+        {
+            "Parameter": "-m,--matchType <arg>",
+            "Description": "Proteoform match criteria: STRICT|ONE|SUPERSET|SUBSET"
+        },
+        {
+            "Parameter": "-o,--output <arg>",
+            "Description": "Output path"
+        },
+        {
+            "Parameter": "-r,--range <arg>",
+            "Description": "Ptm sites margin of error"
+        },
+        {
+            "Parameter": "-t,--inputType <arg>",
+            "Description": "Input inputType: GENE|ENSEMBL|UNIPROT|PEPTIDE|RSID|PROTEOFORM"
+        },
+        {
+            "Parameter": "-tlp,--toplevelpathways",
+            "Description": "Show Top Level Pathway columns"
+        }
+    ]
+}

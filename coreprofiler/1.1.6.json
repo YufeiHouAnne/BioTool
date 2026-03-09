@@ -1,0 +1,16 @@
+{
+    "Command": [
+        {
+            "Parameter": "{allele_calling,db}",
+            "Description": "['allele_calling', 'db']"
+        },
+        {
+            "Parameter": "-h, --help",
+            "Description": "show this help message and exit"
+        },
+        {
+            "Parameter": "-V, --version",
+            "Description": "show program's version number and exit"
+        }
+    ]
+}

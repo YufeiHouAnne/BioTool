@@ -1,0 +1,172 @@
+{
+    "Command": [
+        {
+            "Parameter": "-h, --help",
+            "Description": "Print help and exit"
+        },
+        {
+            "Parameter": "--version",
+            "Description": "Print version and exit"
+        },
+        {
+            "Parameter": "-t [INT], --threads=[INT]",
+            "Description": "Number of threads [1]"
+        },
+        {
+            "Parameter": "-o [PATH]",
+            "Description": "redirect output to file [stdout]"
+        },
+        {
+            "Parameter": "-v",
+            "Description": "Verbose output"
+        },
+        {
+            "Parameter": "--no-progress",
+            "Description": "Disable progress report (enabled by default if output is a terminal)"
+        },
+        {
+            "Parameter": "-x",
+            "Description": "Only map reads, no base level alignment (produces PAF file)"
+        },
+        {
+            "Parameter": "--aemb",
+            "Description": "Output the estimated abundance value of contigs, the format of output file is: contig_id abundance_value"
+        },
+        {
+            "Parameter": "--interleaved",
+            "Description": "Interleaved input"
+        },
+        {
+            "Parameter": "--index-statistics=[PATH]",
+            "Description": "Print statistics of indexing to PATH"
+        },
+        {
+            "Parameter": "-i, --create-index",
+            "Description": "Do not map reads; only generate the strobemer index and write it to disk. If read files are provided, they are used to estimate read length"
+        },
+        {
+            "Parameter": "--use-index",
+            "Description": "Use a pre-generated index previously written with --create-index."
+        },
+        {
+            "Parameter": "--eqx",
+            "Description": "Emit =/X instead of M CIGAR operations"
+        },
+        {
+            "Parameter": "--no-PG",
+            "Description": "Do not output PG header"
+        },
+        {
+            "Parameter": "-U",
+            "Description": "Do not output unmapped single-end reads. Do not output pairs where both reads are unmapped"
+        },
+        {
+            "Parameter": "--rg-id=[ID]",
+            "Description": "Read group ID"
+        },
+        {
+            "Parameter": "--rg=[TAG:VALUE...]",
+            "Description": "Add read group metadata to SAM header (can be specified multiple times). Example: SM:samplename"
+        },
+        {
+            "Parameter": "--details",
+            "Description": "Add debugging details to SAM records"
+        },
+        {
+            "Parameter": "-C",
+            "Description": "Append FASTQ comment to SAM record"
+        },
+        {
+            "Parameter": "-N [INT]",
+            "Description": "Retain at most INT secondary alignments (is upper bounded by -M and depends on -S) [0]"
+        },
+        {
+            "Parameter": "-r [INT]",
+            "Description": "Mean read length. This parameter is estimated from the first 500 records in each read file. No need to set this explicitly unless you have a reason."
+        },
+        {
+            "Parameter": "-m [INT]",
+            "Description": "Maximum seed length. Defaults to r - 50. For reasonable values on -l and -u, the seed length distribution is usually determined by parameters l and u. Then, this parameter is only active in regions where syncmers are very sparse."
+        },
+        {
+            "Parameter": "-k [INT]",
+            "Description": "Strobe length, has to be below 32. [20]"
+        },
+        {
+            "Parameter": "-l [INT]",
+            "Description": "Lower syncmer offset from k/(k-s+1). Start sample second syncmer k/(k-s+1) + l syncmers downstream [0]"
+        },
+        {
+            "Parameter": "-u [INT]",
+            "Description": "Upper syncmer offset from k/(k-s+1). End sample second syncmer k/(k-s+1) + u syncmers downstream [7]"
+        },
+        {
+            "Parameter": "-c [INT]",
+            "Description": "Bitcount length between 2 and 63. [8]"
+        },
+        {
+            "Parameter": "-s [INT]",
+            "Description": "Submer size used for creating syncmers [k-4]. Only even numbers on k-s allowed. A value of s=k-4 roughly represents w=10 as minimizer window [k-4]. It is recommended not to change this parameter unless you have a good understanding of syncmers as it will drastically change the memory usage and results with non default values."
+        },
+        {
+            "Parameter": "-b [INT]",
+            "Description": "No. of top bits of hash to use as bucket indices (8-31)[determined from reference size]"
+        },
+        {
+            "Parameter": "--aux-len=[INT]",
+            "Description": "No. of bits to use from secondary strobe hash [17]"
+        },
+        {
+            "Parameter": "-A [INT]",
+            "Description": "Matching score [2]"
+        },
+        {
+            "Parameter": "-B [INT]",
+            "Description": "Mismatch penalty [8]"
+        },
+        {
+            "Parameter": "-O [INT]",
+            "Description": "Gap open penalty [12]"
+        },
+        {
+            "Parameter": "-E [INT]",
+            "Description": "Gap extension penalty [1]"
+        },
+        {
+            "Parameter": "-L [INT]",
+            "Description": "Soft clipping penalty [10]"
+        },
+        {
+            "Parameter": "--mcs",
+            "Description": "Use extended multi-context seed mode for finding hits. Slightly more accurate, but slower"
+        },
+        {
+            "Parameter": "-f [FLOAT]",
+            "Description": "Top fraction of repetitive strobemers to filter out from sampling [0.0002]"
+        },
+        {
+            "Parameter": "-S [FLOAT]",
+            "Description": "Try candidate sites with mapping score at least S of maximum mapping score [0.5]"
+        },
+        {
+            "Parameter": "-M [INT]",
+            "Description": "Maximum number of mapping sites to try [20]"
+        },
+        {
+            "Parameter": "-R [INT]",
+            "Description": "Rescue level. Perform additional search for reads with many repetitive seeds filtered out. This search includes seeds of R*repetitive_seed_size_filter (default: R=2). Higher R than default makes strobealign significantly slower but more accurate. R <= 1 deactivates rescue and is the fastest."
+        },
+        {
+            "Parameter": "reference",
+            "Description": "Reference in FASTA format"
+        },
+        {
+            "Parameter": "reads1",
+            "Description": "Reads 1 in FASTA or FASTQ format, optionally gzip compressed"
+        },
+        {
+            "Parameter": "reads2",
+            "Description": "Reads 2 in FASTA or FASTQ format, optionally gzip compressed"
+        }
+    ]
+}

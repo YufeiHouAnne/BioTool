@@ -1,0 +1,20 @@
+{
+    "Command": [
+        {
+            "Parameter": "-v, --verbose",
+            "Description": "Enables verbose mode."
+        },
+        {
+            "Parameter": "--help",
+            "Description": "Show this message and exit."
+        },
+        {
+            "Parameter": "dnds",
+            "Description": "Calculate the dn/ds value for each region in a bed file."
+        },
+        {
+            "Parameter": "quality",
+            "Description": "Perform quality control on FASTQ reads."
+        }
+    ]
+}

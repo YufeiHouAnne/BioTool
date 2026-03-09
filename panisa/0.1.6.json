@@ -1,0 +1,36 @@
+{
+    "Command": [
+        {
+            "Parameter": "bam",
+            "Description": "Alignment on BAM/SAM format"
+        },
+        {
+            "Parameter": "-h, --help",
+            "Description": "show this help message and exit"
+        },
+        {
+            "Parameter": "-o, --output [OUTPUT]",
+            "Description": "Return list of IS insertion by alignment, default=stdout"
+        },
+        {
+            "Parameter": "-q, --quality [QUALITY]",
+            "Description": "Min alignment quality value to conserve a clipped read, default=20"
+        },
+        {
+            "Parameter": "-m, --minimun [MINIMUN]",
+            "Description": "Min number of clipped reads to look at IS on a position, default=10"
+        },
+        {
+            "Parameter": "-s, --size [SIZE]",
+            "Description": "Maximun size of direct repeat region, default=20pb"
+        },
+        {
+            "Parameter": "-p, --percentage [PERCENTAGE]",
+            "Description": "Minimum percentage of same base to create consensus, default=0.8"
+        },
+        {
+            "Parameter": "-v, --version",
+            "Description": "show program's version number and exit"
+        }
+    ]
+}

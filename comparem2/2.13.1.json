@@ -1,0 +1,80 @@
+{
+    "Command": [
+        {
+            "Parameter": "--config",
+            "Description": "Pass a parameter to the snakemake pipeline, where the following keys are available, defaults are stated as standard. (Longer explanation in paranthesis.)"
+        },
+        {
+            "Parameter": "input_genomes",
+            "Description": "Path to input genomes. As the default value indicates, all fasta type files in the present directory will be analyzed."
+        },
+        {
+            "Parameter": "fofn",
+            "Description": "Deactivated by default. When set to a path it overrides key input_genomes."
+        },
+        {
+            "Parameter": "output_directory",
+            "Description": "All results are written here."
+        },
+        {
+            "Parameter": "annotator",
+            "Description": "Choice of annotation tool. Alternatively \"bakta\"."
+        },
+        {
+            "Parameter": "mlst_scheme",
+            "Description": "MLST scheme (e.g., \"automatic\")"
+        },
+        {
+            "Parameter": "prokka_rfam",
+            "Description": "Prokka Rfam setting (true or false)"
+        },
+        {
+            "Parameter": "prokka_compliant",
+            "Description": "Prokka compliant setting (true or false)"
+        },
+        {
+            "Parameter": "treecluster_threshold",
+            "Description": "Treecluster threshold (interpreted as float)"
+        },
+        {
+            "Parameter": "iqtree_bootstraps",
+            "Description": "IQ-TREE bootstraps (interpreted as int)"
+        },
+        {
+            "Parameter": "--until",
+            "Description": "Select to run up until and including a specific rule in the rule graph. Available rules: abricate annotate antismash assembly_stats bakta checkm2 copy dbcan eggnog fasttree gapseq gapseq_find gtdbtk interproscan iqtree kegg_pathway mashtree mlst prokka sequence_lengths snp_dists treecluster antismash_download bakta_download checkm2_download dbcan_download eggnog_download gtdb_download panaroo. Pseudo rules: downloads, fast, isolate, meta, report."
+        },
+        {
+            "Parameter": "--forcerun",
+            "Description": "Force rerunning of one or more rules that already have been completed. This is generally necessary when changing running parameters in the config (see \"--config\" above)."
+        },
+        {
+            "Parameter": "--downloads",
+            "Description": "Download all databases without performing any analyses."
+        },
+        {
+            "Parameter": "--printshellcmds, -p",
+            "Description": "Print the full generated shell commands of each rule in the workflow."
+        },
+        {
+            "Parameter": "--dry-run",
+            "Description": "Run a \"dry run\": Shows what will run without doing it."
+        },
+        {
+            "Parameter": "--version, -v",
+            "Description": "Show current version."
+        },
+        {
+            "Parameter": "--status",
+            "Description": "Print the state of completion of the rules in the pipeline of the current working directory. The percentage of completed files are shown."
+        },
+        {
+            "Parameter": "--help, -h",
+            "Description": "Show this help and exit."
+        },
+        {
+            "Parameter": "--cite",
+            "Description": "Show citation information."
+        }
+    ]
+}

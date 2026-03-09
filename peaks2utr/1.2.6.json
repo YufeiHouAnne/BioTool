@@ -1,0 +1,72 @@
+{
+    "Command": [
+        {
+            "Parameter": "GFF_IN",
+            "Description": "input 'canonical' annotations file in gff or gtf format"
+        },
+        {
+            "Parameter": "BAM_IN",
+            "Description": "input reads file in bam format"
+        },
+        {
+            "Parameter": "-h, --help",
+            "Description": "show this help message and exit"
+        },
+        {
+            "Parameter": "--max-distance MAX_DISTANCE",
+            "Description": "maximum distance in bases that UTR can be from a transcript. Default: 200"
+        },
+        {
+            "Parameter": "--override-utr",
+            "Description": "ignore already annotated 3' UTRs in criteria"
+        },
+        {
+            "Parameter": "--extend-utr",
+            "Description": "extend previously existing 3' UTR annotations where possible"
+        },
+        {
+            "Parameter": "--five-prime-ext FIVE_PRIME_EXT",
+            "Description": "a peak within this many bases of a gene's 5'-end should be assumed to belong to it. Default: 0"
+        },
+        {
+            "Parameter": "--skip-soft-clip",
+            "Description": "skip the resource-intensive logic to pileup soft-clipped read edges"
+        },
+        {
+            "Parameter": "--min-pileups MIN_PILEUPS",
+            "Description": "minimum number of piled-up mapped reads for UTR cut-off. Default: 10"
+        },
+        {
+            "Parameter": "--min-poly-tail MIN_POLY_TAIL",
+            "Description": "minimum length of poly-A/T tail considered in soft-clipped reads. Default: 10"
+        },
+        {
+            "Parameter": "-p PROCESSORS, --processors PROCESSORS",
+            "Description": "how many processor cores to use. Default: 1"
+        },
+        {
+            "Parameter": "-f, -force, --force",
+            "Description": "overwrite outputs if they exist"
+        },
+        {
+            "Parameter": "-o OUTPUT, --output OUTPUT",
+            "Description": "output filename. Defaults to <GFF_IN basename>.new.<ext>"
+        },
+        {
+            "Parameter": "--gtf",
+            "Description": "output in GTF format (rather than default GFF3)"
+        },
+        {
+            "Parameter": "--skip-validation",
+            "Description": "skip validation of input files"
+        },
+        {
+            "Parameter": "--keep-cache",
+            "Description": "keep cached files on run completion"
+        },
+        {
+            "Parameter": "--version",
+            "Description": "show program's version number and exit"
+        }
+    ]
+}

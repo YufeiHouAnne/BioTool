@@ -1,0 +1,52 @@
+{
+    "Command": [
+        {
+            "Parameter": "--version",
+            "Description": "show program's version number and exit"
+        },
+        {
+            "Parameter": "-h, --help",
+            "Description": "show this help message and exit"
+        },
+        {
+            "Parameter": "--config=FILE",
+            "Description": "provide a configuration file to override defaults in global config file (/home/houyufei/miniconda3/envs/tmp_manta_30b8c7a9/bin/configManta.py.ini)"
+        },
+        {
+            "Parameter": "--allHelp",
+            "Description": "show all extended/hidden options"
+        },
+        {
+            "Parameter": "--bam=FILE, --normalBam=FILE",
+            "Description": "Normal sample BAM or CRAM file. May be specified more than once, multiple inputs will be treated as each BAM file representing a different sample. [optional] (no default)"
+        },
+        {
+            "Parameter": "--tumorBam=FILE, --tumourBam=FILE",
+            "Description": "Tumor sample BAM or CRAM file. Only up to one tumor bam file accepted. [optional] (no default)"
+        },
+        {
+            "Parameter": "--exome",
+            "Description": "Set options for WES input: turn off depth filters"
+        },
+        {
+            "Parameter": "--rna",
+            "Description": "Set options for RNA-Seq input. Must specify exactly one bam input file"
+        },
+        {
+            "Parameter": "--unstrandedRNA",
+            "Description": "Set if RNA-Seq input is unstranded: Allows splice-junctions on either strand"
+        },
+        {
+            "Parameter": "--referenceFasta=FILE",
+            "Description": "samtools-indexed reference fasta file [required]"
+        },
+        {
+            "Parameter": "--runDir=DIR",
+            "Description": "Name of directory to be created where all workflow scripts and output will be written. Each analysis requires a separate directory. (default: MantaWorkflow)"
+        },
+        {
+            "Parameter": "--callRegions=FILE",
+            "Description": "Optionally provide a bgzip-compressed/tabix-indexed BED file containing the set of regions to call. No VCF output will be provided outside of these regions. The full genome will still be used to estimate statistics from the input (such as expected fragment size distribution). Only one BED file may be specified. (default: call the entire genome)"
+        }
+    ]
+}

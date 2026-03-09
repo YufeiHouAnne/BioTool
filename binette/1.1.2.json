@@ -1,0 +1,112 @@
+{
+    "Command": [
+        {
+            "Parameter": "-h",
+            "Description": "show this help message and exit"
+        },
+        {
+            "Parameter": "--help",
+            "Description": "show this help message and exit"
+        },
+        {
+            "Parameter": "-d BIN_DIRS [BIN_DIRS ...]",
+            "Description": "List of bin folders containing each bin in a fasta file. (default: None)"
+        },
+        {
+            "Parameter": "--bin_dirs BIN_DIRS [BIN_DIRS ...]",
+            "Description": "List of bin folders containing each bin in a fasta file. (default: None)"
+        },
+        {
+            "Parameter": "-b CONTIG2BIN_TABLES [CONTIG2BIN_TABLES ...]",
+            "Description": "List of contig2bin table with two columns separated with a tabulation: contig, bin (default: None)"
+        },
+        {
+            "Parameter": "--contig2bin_tables CONTIG2BIN_TABLES [CONTIG2BIN_TABLES ...]",
+            "Description": "List of contig2bin table with two columns separated with a tabulation: contig, bin (default: None)"
+        },
+        {
+            "Parameter": "-c CONTIGS",
+            "Description": "Contigs in fasta format. (default: None)"
+        },
+        {
+            "Parameter": "--contigs CONTIGS",
+            "Description": "Contigs in fasta format. (default: None)"
+        },
+        {
+            "Parameter": "-p PROTEINS",
+            "Description": "FASTA file of predicted proteins in Prodigal format (>contigID_geneID). Skips the gene prediction step if provided. (default: None)"
+        },
+        {
+            "Parameter": "--proteins PROTEINS",
+            "Description": "FASTA file of predicted proteins in Prodigal format (>contigID_geneID). Skips the gene prediction step if provided. (default: None)"
+        },
+        {
+            "Parameter": "-m MIN_COMPLETENESS",
+            "Description": "Minimum completeness required for final bin selections. (default: 40)"
+        },
+        {
+            "Parameter": "--min_completeness MIN_COMPLETENESS",
+            "Description": "Minimum completeness required for final bin selections. (default: 40)"
+        },
+        {
+            "Parameter": "-t THREADS",
+            "Description": "Number of threads to use. (default: 1)"
+        },
+        {
+            "Parameter": "--threads THREADS",
+            "Description": "Number of threads to use. (default: 1)"
+        },
+        {
+            "Parameter": "-o OUTDIR",
+            "Description": "Output directory. (default: results)"
+        },
+        {
+            "Parameter": "--outdir OUTDIR",
+            "Description": "Output directory. (default: results)"
+        },
+        {
+            "Parameter": "-w CONTAMINATION_WEIGHT",
+            "Description": "Bin are scored as follow: completeness - weight * contamination. A low contamination_weight favor complete bins over low contaminated bins. (default: 2)"
+        },
+        {
+            "Parameter": "--contamination_weight CONTAMINATION_WEIGHT",
+            "Description": "Bin are scored as follow: completeness - weight * contamination. A low contamination_weight favor complete bins over low contaminated bins. (default: 2)"
+        },
+        {
+            "Parameter": "-e FASTA_EXTENSIONS [FASTA_EXTENSIONS ...]",
+            "Description": "Specify the FASTA file extensions to search for in bin directories when using the --bin_dirs option. (default: {'.fasta', '.fa', '.fna'})"
+        },
+        {
+            "Parameter": "--fasta_extensions FASTA_EXTENSIONS [FASTA_EXTENSIONS ...]",
+            "Description": "Specify the FASTA file extensions to search for in bin directories when using the --bin_dirs option. (default: {'.fasta', '.fa', '.fna'})"
+        },
+        {
+            "Parameter": "--checkm2_db CHECKM2_DB",
+            "Description": "Provide a path for the CheckM2 diamond database. By default the database set via <checkm2 database> is used. (default: None)"
+        },
+        {
+            "Parameter": "--low_mem",
+            "Description": "Use low mem mode when running diamond (default: False)"
+        },
+        {
+            "Parameter": "-v",
+            "Description": "increase output verbosity (default: False)"
+        },
+        {
+            "Parameter": "--verbose",
+            "Description": "increase output verbosity (default: False)"
+        },
+        {
+            "Parameter": "--debug",
+            "Description": "Activate debug mode (default: False)"
+        },
+        {
+            "Parameter": "--resume",
+            "Description": "Activate resume mode. Binette will examine the 'temporary_files' directory within the output directory and reuse any existing files if possible. (default: False)"
+        },
+        {
+            "Parameter": "--version",
+            "Description": "show program's version number and exit"
+        }
+    ]
+}

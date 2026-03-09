@@ -1,0 +1,68 @@
+{
+    "Command": [
+        {
+            "Parameter": "reconstruct",
+            "Description": "To reconstruct all or a set of genomes out of the pan-genome"
+        },
+        {
+            "Parameter": "build",
+            "Description": "To build a pan-genome out of a set of genomes"
+        },
+        {
+            "Parameter": "annotate",
+            "Description": "To add annotations to a pan-genome"
+        },
+        {
+            "Parameter": "add",
+            "Description": "To add new genomes to an available pan-genome"
+        },
+        {
+            "Parameter": "retrieve genes",
+            "Description": "To extract sequence of some annotated genes"
+        },
+        {
+            "Parameter": "retrieve regions",
+            "Description": "To extract region sequence"
+        },
+        {
+            "Parameter": "group",
+            "Description": "To group some genes by adding group nodes pointing to them"
+        },
+        {
+            "Parameter": "compare",
+            "Description": "To compare two pan-genomes"
+        },
+        {
+            "Parameter": "query",
+            "Description": "To compare write Cypher queries and receive the results"
+        },
+        {
+            "Parameter": "K",
+            "Description": "Size of K for de Bruijn graph"
+        },
+        {
+            "Parameter": "genome_names_file",
+            "Description": "A text file containing genome_number and genome_name seperated by a single space in each line"
+        },
+        {
+            "Parameter": "fasta_names_file",
+            "Description": "A text file containing paths to FASTA files; each in one line"
+        },
+        {
+            "Parameter": "gff_names_file",
+            "Description": "A text file containing paths to GFF files corresponding to the stored genomes, in the same order. Missing annotations are shown by an empty line."
+        },
+        {
+            "Parameter": "annotation_records",
+            "Description": "A text file containing annotation titles as they appear in gff file."
+        },
+        {
+            "Parameter": "regions_file",
+            "Description": "A text file containing genome_number, sequence_number, begin and end of a region in each line seperated by one space"
+        },
+        {
+            "Parameter": "groups_file",
+            "Description": "A FASTA file with titles being names given to the groups followed by lines containing annotation titles as they appear in gff files."
+        }
+    ]
+}

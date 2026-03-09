@@ -1,0 +1,400 @@
+{
+    "Command": [
+        {
+            "Parameter": "-h, --help",
+            "Description": "show this help message and exit"
+        },
+        {
+            "Parameter": "-v, --version",
+            "Description": "show program's version number and exit"
+        },
+        {
+            "Parameter": "-bam [BAM ...]",
+            "Description": "bam or cram file(s)"
+        },
+        {
+            "Parameter": "-bamlist BAMLIST",
+            "Description": "list file with bam (or cram) file paths"
+        },
+        {
+            "Parameter": "-title [TITLE ...]",
+            "Description": "title (name) of bam (or cram) file(s)"
+        },
+        {
+            "Parameter": "-no_title",
+            "Description": "do not draw label."
+        },
+        {
+            "Parameter": "-title_fontsize TITLE_FONTSIZE",
+            "Description": "font size of title"
+        },
+        {
+            "Parameter": "-pos [POS ...]",
+            "Description": "genomic position (ex. 1:816687-818057, 12:7462545)"
+        },
+        {
+            "Parameter": "-vcf VCF",
+            "Description": "list file with genomic positions with VCF format"
+        },
+        {
+            "Parameter": "-bed BED",
+            "Description": "list file with genomic positions with BED format"
+        },
+        {
+            "Parameter": "-out OUT",
+            "Description": "output file or title of output file"
+        },
+        {
+            "Parameter": "-imagetype IMAGETYPE",
+            "Description": "output file type"
+        },
+        {
+            "Parameter": "-conf CONF",
+            "Description": "configuration file"
+        },
+        {
+            "Parameter": "-ref REF",
+            "Description": "Reference sequence fasta file (ex. hg19.fa)"
+        },
+        {
+            "Parameter": "-ref_index_rebuild",
+            "Description": "if you want to rebuild fasta index file (.fai), when it is older than the fasta file. (Default: false)"
+        },
+        {
+            "Parameter": "-refversion REFVERSION",
+            "Description": "Reference version (default: hg38)"
+        },
+        {
+            "Parameter": "-margin MARGIN",
+            "Description": "genomic margin size"
+        },
+        {
+            "Parameter": "-save_image_only",
+            "Description": "save image only"
+        },
+        {
+            "Parameter": "-image_dir_name IMAGE_DIR_NAME",
+            "Description": "image directory name"
+        },
+        {
+            "Parameter": "-zipout",
+            "Description": "make a single zip file"
+        },
+        {
+            "Parameter": "-separator_height SEPARATOR_HEIGHT",
+            "Description": "separator's height"
+        },
+        {
+            "Parameter": "-process PROCESS",
+            "Description": "number of process for multi-processing (default: 1)"
+        },
+        {
+            "Parameter": "-draw [DRAW ...]",
+            "Description": "track composition (default: -draw coordinates bamplot base gene)"
+        },
+        {
+            "Parameter": "-bamplot [BAMPLOT ...]",
+            "Description": "track composition of bamplot (default: -bamplot coverage base read)"
+        },
+        {
+            "Parameter": "-width WIDTH",
+            "Description": "image width (unit:px, default: 1000)"
+        },
+        {
+            "Parameter": "-height HEIGHT",
+            "Description": "image height (unit:px)"
+        },
+        {
+            "Parameter": "-bgcolor BGCOLOR",
+            "Description": "background color (default: FFFFFF)"
+        },
+        {
+            "Parameter": "-plot_margin_top PLOT_MARGIN_TOP",
+            "Description": "top margin size of plot (default: 20)"
+        },
+        {
+            "Parameter": "-plot_margin_bottom PLOT_MARGIN_BOTTOM",
+            "Description": "bottom margin size of plot (default: 20)"
+        },
+        {
+            "Parameter": "-plot_margin_left PLOT_MARGIN_LEFT",
+            "Description": "left margin size of plot (default: 0)"
+        },
+        {
+            "Parameter": "-plot_margin_right PLOT_MARGIN_RIGHT",
+            "Description": "right margin size of plot (default: 0)"
+        },
+        {
+            "Parameter": "-border",
+            "Description": "draw border in plot (default: false)"
+        },
+        {
+            "Parameter": "-grid GRID",
+            "Description": "draw grid in plot (default: 0 (grid size))"
+        },
+        {
+            "Parameter": "-read_thickness READ_THICKNESS",
+            "Description": "read thickness (unit:px)"
+        },
+        {
+            "Parameter": "-read_gap_height READ_GAP_HEIGHT",
+            "Description": "read gap height (unit:px)"
+        },
+        {
+            "Parameter": "-read_gap_width READ_GAP_WIDTH",
+            "Description": "min size of read gap width (unit:px)"
+        },
+        {
+            "Parameter": "-read_bgcolor READ_BGCOLOR",
+            "Description": "read background color"
+        },
+        {
+            "Parameter": "-read_color READ_COLOR",
+            "Description": "read color"
+        },
+        {
+            "Parameter": "-read_pos_color READ_POS_COLOR",
+            "Description": "positive strand read color"
+        },
+        {
+            "Parameter": "-read_neg_color READ_NEG_COLOR",
+            "Description": "negative strand read color"
+        },
+        {
+            "Parameter": "-read_color_deletion READ_COLOR_DELETION",
+            "Description": "read color of deletion"
+        },
+        {
+            "Parameter": "-read_color_inversion READ_COLOR_INVERSION",
+            "Description": "read color of inversion"
+        },
+        {
+            "Parameter": "-insert_size_del_threshold INSERT_SIZE_DEL_THRESHOLD",
+            "Description": "insert size threshold for deletion (default: 1000)"
+        },
+        {
+            "Parameter": "-insert_size_ins_threshold INSERT_SIZE_INS_THRESHOLD",
+            "Description": "insert size threshold for insertion (default: 50)"
+        },
+        {
+            "Parameter": "-read_group READ_GROUP",
+            "Description": "read group"
+        },
+        {
+            "Parameter": "-read_color_by READ_COLOR_BY",
+            "Description": "read color by"
+        },
+        {
+            "Parameter": "-read_color_interchrom_chr1 READ_COLOR_INTERCHROM_CHR1",
+            "Description": "paired read color located in chromosome 1"
+        },
+        {
+            "Parameter": "-read_color_interchrom_chr2 READ_COLOR_INTERCHROM_CHR2",
+            "Description": "paired read color located in chromosome 2"
+        },
+        {
+            "Parameter": "-read_color_interchrom_chr3 READ_COLOR_INTERCHROM_CHR3",
+            "Description": "paired read color located in chromosome 3"
+        },
+        {
+            "Parameter": "-read_color_interchrom_chr4 READ_COLOR_INTERCHROM_CHR4",
+            "Description": "paired read color located in chromosome 4"
+        },
+        {
+            "Parameter": "-read_color_interchrom_chr5 READ_COLOR_INTERCHROM_CHR5",
+            "Description": "paired read color located in chromosome 5"
+        },
+        {
+            "Parameter": "-read_color_interchrom_chr6 READ_COLOR_INTERCHROM_CHR6",
+            "Description": "paired read color located in chromosome 6"
+        },
+        {
+            "Parameter": "-read_color_interchrom_chr7 READ_COLOR_INTERCHROM_CHR7",
+            "Description": "paired read color located in chromosome 7"
+        },
+        {
+            "Parameter": "-read_color_interchrom_chr8 READ_COLOR_INTERCHROM_CHR8",
+            "Description": "paired read color located in chromosome 8"
+        },
+        {
+            "Parameter": "-read_color_interchrom_chr9 READ_COLOR_INTERCHROM_CHR9",
+            "Description": "paired read color located in chromosome 9"
+        },
+        {
+            "Parameter": "-read_color_interchrom_chr10 READ_COLOR_INTERCHROM_CHR10",
+            "Description": "paired read color located in chromosome 10"
+        },
+        {
+            "Parameter": "-read_color_interchrom_chr11 READ_COLOR_INTERCHROM_CHR11",
+            "Description": "paired read color located in chromosome 11"
+        },
+        {
+            "Parameter": "-read_color_interchrom_chr12 READ_COLOR_INTERCHROM_CHR12",
+            "Description": "paired read color located in chromosome 12"
+        },
+        {
+            "Parameter": "-read_color_interchrom_chr13 READ_COLOR_INTERCHROM_CHR13",
+            "Description": "paired read color located in chromosome 13"
+        },
+        {
+            "Parameter": "-read_color_interchrom_chr14 READ_COLOR_INTERCHROM_CHR14",
+            "Description": "paired read color located in chromosome 14"
+        },
+        {
+            "Parameter": "-read_color_interchrom_chr15 READ_COLOR_INTERCHROM_CHR15",
+            "Description": "paired read color located in chromosome 15"
+        },
+        {
+            "Parameter": "-read_color_interchrom_chr16 READ_COLOR_INTERCHROM_CHR16",
+            "Description": "paired read color located in chromosome 16"
+        },
+        {
+            "Parameter": "-read_color_interchrom_chr17 READ_COLOR_INTERCHROM_CHR17",
+            "Description": "paired read color located in chromosome 17"
+        },
+        {
+            "Parameter": "-read_color_interchrom_chr18 READ_COLOR_INTERCHROM_CHR18",
+            "Description": "paired read color located in chromosome 18"
+        },
+        {
+            "Parameter": "-read_color_interchrom_chr19 READ_COLOR_INTERCHROM_CHR19",
+            "Description": "paired read color located in chromosome 19"
+        },
+        {
+            "Parameter": "-read_color_interchrom_chr20 READ_COLOR_INTERCHROM_CHR20",
+            "Description": "paired read color located in chromosome 20"
+        },
+        {
+            "Parameter": "-read_color_interchrom_chr21 READ_COLOR_INTERCHROM_CHR21",
+            "Description": "paired read color located in chromosome 21"
+        },
+        {
+            "Parameter": "-read_color_interchrom_chr22 READ_COLOR_INTERCHROM_CHR22",
+            "Description": "paired read color located in chromosome 22"
+        },
+        {
+            "Parameter": "-read_color_interchrom_chrX READ_COLOR_INTERCHROM_CHRX",
+            "Description": "paired read color located in chromosome X"
+        },
+        {
+            "Parameter": "-read_color_interchrom_chrY READ_COLOR_INTERCHROM_CHRY",
+            "Description": "paired read color located in chromosome Y"
+        },
+        {
+            "Parameter": "-read_color_interchrom_other READ_COLOR_INTERCHROM_OTHER",
+            "Description": "paired read color located in other chromosome"
+        },
+        {
+            "Parameter": "-show_soft_clipped",
+            "Description": "show soft clipped part (default: false)"
+        },
+        {
+            "Parameter": "-show_hard_clipped",
+            "Description": "show hard clipped part (default: false)"
+        },
+        {
+            "Parameter": "-show_clipped",
+            "Description": "show soft and hard clipped part (default: false)"
+        },
+        {
+            "Parameter": "-center_line",
+            "Description": "draw center line"
+        },
+        {
+            "Parameter": "-no_target_line",
+            "Description": "do not draw target line"
+        },
+        {
+            "Parameter": "-base_fontsize BASE_FONTSIZE",
+            "Description": "font size of base track"
+        },
+        {
+            "Parameter": "-base_height BASE_HEIGHT",
+            "Description": "base track height"
+        },
+        {
+            "Parameter": "-base_margin_top BASE_MARGIN_TOP",
+            "Description": "top margin size of base track"
+        },
+        {
+            "Parameter": "-base_margin_bottom BASE_MARGIN_BOTTOM",
+            "Description": "bottom margin size of base track"
+        },
+        {
+            "Parameter": "-coverage_height COVERAGE_HEIGHT",
+            "Description": "coverage track height"
+        },
+        {
+            "Parameter": "-coverage_fontsize COVERAGE_FONTSIZE",
+            "Description": "coverage font size"
+        },
+        {
+            "Parameter": "-coverage_vaf COVERAGE_VAF",
+            "Description": "coverage variant allele fraction threshold (default: 0.2)"
+        },
+        {
+            "Parameter": "-coverage_color COVERAGE_COLOR",
+            "Description": "coverage color"
+        },
+        {
+            "Parameter": "-coverage_bgcolor COVERAGE_BGCOLOR",
+            "Description": "coverage track background color"
+        },
+        {
+            "Parameter": "-heatmap_height HEATMAP_HEIGHT",
+            "Description": "coverage heatmap height"
+        },
+        {
+            "Parameter": "-heatmap_bgcolor HEATMAP_BGCOLOR",
+            "Description": "coverage heatmap background color"
+        },
+        {
+            "Parameter": "-gene_height GENE_HEIGHT",
+            "Description": "gene track height"
+        },
+        {
+            "Parameter": "-gene_fontsize GENE_FONTSIZE",
+            "Description": "font size of gene track"
+        },
+        {
+            "Parameter": "-gene_pos_color GENE_POS_COLOR",
+            "Description": "positive strand color"
+        },
+        {
+            "Parameter": "-gene_neg_color GENE_NEG_COLOR",
+            "Description": "negative strand color"
+        },
+        {
+            "Parameter": "-coordinates_height COORDINATES_HEIGHT",
+            "Description": "coordinate height"
+        },
+        {
+            "Parameter": "-coordinates_fontsize COORDINATES_FONTSIZE",
+            "Description": "coordinate font size"
+        },
+        {
+            "Parameter": "-coordinates_axisloc COORDINATES_AXISLOC",
+            "Description": "coordinate axis location"
+        },
+        {
+            "Parameter": "-coordinates_bgcolor COORDINATES_BGCOLOR",
+            "Description": "coordinate background color"
+        },
+        {
+            "Parameter": "-coordinates_labelcolor COORDINATES_LABELCOLOR",
+            "Description": "coordinate label color"
+        },
+        {
+            "Parameter": "-separated_bam",
+            "Description": "draw a plot for each bam"
+        },
+        {
+            "Parameter": "-debug",
+            "Description": "turn on the debugging mode"
+        },
+        {
+            "Parameter": "-silence",
+            "Description": "don't print any log."
+        }
+    ]
+}

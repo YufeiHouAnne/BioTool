@@ -1,0 +1,36 @@
+{
+    "Command": [
+        {
+            "Parameter": "--install-completion",
+            "Description": "Install completion for the current shell."
+        },
+        {
+            "Parameter": "--show-completion",
+            "Description": "Show completion for the current shell, to copy it or customize the installation."
+        },
+        {
+            "Parameter": "--help",
+            "Description": "Show this message and exit."
+        },
+        {
+            "Parameter": "-h",
+            "Description": "Show this message and exit."
+        },
+        {
+            "Parameter": "fatotwobit",
+            "Description": "Convert DNA from fasta to 2bit format."
+        },
+        {
+            "Parameter": "client",
+            "Description": "A client for the genomic finding program that produces a .psl file."
+        },
+        {
+            "Parameter": "twobittofa",
+            "Description": "Convert all or part of .2bit file to fasta."
+        },
+        {
+            "Parameter": "server",
+            "Description": "Make a server to quickly find where DNA occurs in genome"
+        }
+    ]
+}

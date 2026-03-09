@@ -1,0 +1,172 @@
+{
+    "Command": [
+        {
+            "Parameter": "filter",
+            "Description": "Command to filter SAM/BAM files."
+        },
+        {
+            "Parameter": "sfm",
+            "Description": "Command for 'sfm' operation."
+        },
+        {
+            "Parameter": "vcf-to-elsites",
+            "Description": "Command to convert VCF to ELSITES format."
+        },
+        {
+            "Parameter": "bed-to-elsites",
+            "Description": "Command to convert BED to ELSITES format."
+        },
+        {
+            "Parameter": "fasta-to-elfasta",
+            "Description": "Command to convert FASTA to ELFASTA format."
+        },
+        {
+            "Parameter": "sam-file",
+            "Description": "Input SAM file."
+        },
+        {
+            "Parameter": "sam-output-file",
+            "Description": "Output SAM file."
+        },
+        {
+            "Parameter": "--replace-reference-sequences",
+            "Description": "Replace reference sequences with those from the specified SAM file."
+        },
+        {
+            "Parameter": "--filter-unmapped-reads",
+            "Description": "Filter out unmapped reads."
+        },
+        {
+            "Parameter": "--filter-unmapped-reads-strict",
+            "Description": "Strictly filter out unmapped reads."
+        },
+        {
+            "Parameter": "--filter-mapping-quality",
+            "Description": "Filter reads based on mapping quality."
+        },
+        {
+            "Parameter": "--filter-non-exact-mapping-reads",
+            "Description": "Filter out reads that are not exactly mapped."
+        },
+        {
+            "Parameter": "--filter-non-exact-mapping-reads-strict",
+            "Description": "Strictly filter out reads that are not exactly mapped."
+        },
+        {
+            "Parameter": "--filter-non-overlapping-reads",
+            "Description": "Filter out non-overlapping reads using a BED file."
+        },
+        {
+            "Parameter": "--replace-read-group",
+            "Description": "Replace read group with the specified string."
+        },
+        {
+            "Parameter": "--mark-duplicates",
+            "Description": "Mark duplicate reads."
+        },
+        {
+            "Parameter": "--mark-optical-duplicates",
+            "Description": "Mark optical duplicates using a file."
+        },
+        {
+            "Parameter": "--optical-duplicates-pixel-distance",
+            "Description": "Pixel distance for optical duplicate marking."
+        },
+        {
+            "Parameter": "--remove-duplicates",
+            "Description": "Remove duplicate reads."
+        },
+        {
+            "Parameter": "--remove-optional-fields",
+            "Description": "Remove optional fields (all or a specified list)."
+        },
+        {
+            "Parameter": "--keep-optional-fields",
+            "Description": "Keep optional fields (none or a specified list)."
+        },
+        {
+            "Parameter": "--sorting-order",
+            "Description": "Specify the sorting order (keep, unknown, unsorted, queryname, or coordinate)."
+        },
+        {
+            "Parameter": "--clean-sam",
+            "Description": "Clean SAM file."
+        },
+        {
+            "Parameter": "--bqsr",
+            "Description": "Perform Base Quality Score Recalibration using a recalibration file."
+        },
+        {
+            "Parameter": "--bqsr-reference",
+            "Description": "Reference for BQSR in ELFASTA format."
+        },
+        {
+            "Parameter": "--quantize-levels",
+            "Description": "Number of quantization levels."
+        },
+        {
+            "Parameter": "--sqq",
+            "Description": "SQQ list."
+        },
+        {
+            "Parameter": "--max-cycle",
+            "Description": "Maximum cycle number."
+        },
+        {
+            "Parameter": "--known-sites",
+            "Description": "List of known sites."
+        },
+        {
+            "Parameter": "--nr-of-threads",
+            "Description": "Number of threads to use."
+        },
+        {
+            "Parameter": "--timed",
+            "Description": "Enable timing."
+        },
+        {
+            "Parameter": "--log-path",
+            "Description": "Path for log files."
+        },
+        {
+            "Parameter": "--intermediate-files-output-prefix",
+            "Description": "Prefix for intermediate files output (sfm only)."
+        },
+        {
+            "Parameter": "--intermediate-files-output-type",
+            "Description": "Type of intermediate files output (sam or bam) (sfm only)."
+        },
+        {
+            "Parameter": "--tmp-path",
+            "Description": "Path for temporary files."
+        },
+        {
+            "Parameter": "--single-end",
+            "Description": "Process as single-end reads (sfm only)."
+        },
+        {
+            "Parameter": "--contig-group-size",
+            "Description": "Contig group size (sfm only)."
+        },
+        {
+            "Parameter": "vcf-file",
+            "Description": "Input VCF file."
+        },
+        {
+            "Parameter": "elsites-file",
+            "Description": "Output ELSITES file."
+        },
+        {
+            "Parameter": "bed-file",
+            "Description": "Input BED file."
+        },
+        {
+            "Parameter": "fasta-file",
+            "Description": "Input FASTA file."
+        },
+        {
+            "Parameter": "elfasta-file",
+            "Description": "Output ELFASTA file."
+        }
+    ]
+}

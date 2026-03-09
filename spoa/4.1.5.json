@@ -1,0 +1,60 @@
+{
+    "Command": [
+        {
+            "Parameter": "<sequences>",
+            "Description": "input file in FASTA/FASTQ format (can be compressed with gzip)"
+        },
+        {
+            "Parameter": "-m",
+            "Description": "score for matching bases"
+        },
+        {
+            "Parameter": "-n",
+            "Description": "score for mismatching bases"
+        },
+        {
+            "Parameter": "-g",
+            "Description": "gap opening penalty (must be non-positive)"
+        },
+        {
+            "Parameter": "-e",
+            "Description": "gap extension penalty (must be non-positive)"
+        },
+        {
+            "Parameter": "-q",
+            "Description": "gap opening penalty of the second affine function (must be non-positive)"
+        },
+        {
+            "Parameter": "-c",
+            "Description": "gap extension penalty of the second affine function (must be non-positive)"
+        },
+        {
+            "Parameter": "-l, --algorithm",
+            "Description": "alignment mode:\n        0 - local (Smith-Waterman)\n        1 - global (Needleman-Wunsch)\n        2 - semi-global"
+        },
+        {
+            "Parameter": "-r, --result",
+            "Description": "result mode:\n        0 - consensus (FASTA)\n        1 - multiple sequence alignment (FASTA)\n        2 - 0 & 1 (FASTA)\n        3 - partial order graph (GFA)\n        4 - 0 & 3 (GFA)"
+        },
+        {
+            "Parameter": "--min-coverage",
+            "Description": "minimal consensus coverage (usable only with -r 0)"
+        },
+        {
+            "Parameter": "-d, --dot",
+            "Description": "output file for the partial order graph in DOT format"
+        },
+        {
+            "Parameter": "-s, --strand-ambiguous",
+            "Description": "for each sequence pick the strand with the better alignment"
+        },
+        {
+            "Parameter": "--version",
+            "Description": "prints the version number"
+        },
+        {
+            "Parameter": "-h, --help",
+            "Description": "prints the usage"
+        }
+    ]
+}

@@ -1,0 +1,24 @@
+{
+    "Command": [
+        {
+            "Parameter": "-h",
+            "Description": "show this help message and exit"
+        },
+        {
+            "Parameter": "--help",
+            "Description": "show this help message and exit"
+        },
+        {
+            "Parameter": "--version",
+            "Description": "mykrobe version"
+        },
+        {
+            "Parameter": "predict",
+            "Description": "predict the sample's antibiogram"
+        },
+        {
+            "Parameter": "genotype",
+            "Description": "genotype a sample using a probe set"
+        }
+    ]
+}

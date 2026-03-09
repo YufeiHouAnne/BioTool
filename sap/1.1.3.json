@@ -1,0 +1,16 @@
+{
+    "Command": [
+        {
+            "Parameter": "file1.pdb",
+            "Description": "The first PDB file for comparison."
+        },
+        {
+            "Parameter": "file2.pdb",
+            "Description": "The second PDB file for comparison."
+        },
+        {
+            "Parameter": "<one2one>",
+            "Description": "An integer value added to the diagonal. Any negative value selects the default value of 1000."
+        }
+    ]
+}

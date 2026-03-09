@@ -1,0 +1,28 @@
+{
+    "Command": [
+        {
+            "Parameter": "ARGUMENT-1",
+            "Description": "The sub-program to execute. See above. Value must be one of [searchp, searchn, searchbs, mkindexp, mkindexn, mkindexbs]."
+        },
+        {
+            "Parameter": "-h, --help",
+            "Description": "Prints the help page."
+        },
+        {
+            "Parameter": "-hh, --advanced-help",
+            "Description": "Prints the help page including advanced options."
+        },
+        {
+            "Parameter": "--version",
+            "Description": "Prints the version information."
+        },
+        {
+            "Parameter": "--copyright",
+            "Description": "Prints the copyright/license information."
+        },
+        {
+            "Parameter": "--export-help",
+            "Description": "Export the help page information. Value must be one of [html, man]."
+        }
+    ]
+}

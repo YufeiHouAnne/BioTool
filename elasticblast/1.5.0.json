@@ -1,0 +1,28 @@
+{
+    "Command": [
+        {
+            "Parameter": "submit",
+            "Description": "Submit an ElasticBLAST search"
+        },
+        {
+            "Parameter": "status",
+            "Description": "Get the status of an ElasticBLAST search"
+        },
+        {
+            "Parameter": "delete",
+            "Description": "Delete resources associated with an ElasticBLAST search"
+        },
+        {
+            "Parameter": "run-summary",
+            "Description": "ElasticBLAST run summary generation tool"
+        },
+        {
+            "Parameter": "-h, --help",
+            "Description": "show this help message and exit"
+        },
+        {
+            "Parameter": "--version",
+            "Description": "show program's version number and exit"
+        }
+    ]
+}

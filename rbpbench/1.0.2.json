@@ -1,0 +1,76 @@
+{
+    "Command": [
+        {
+            "Parameter": "search",
+            "Description": "Search motifs in genomic sites"
+        },
+        {
+            "Parameter": "batch",
+            "Description": "Search motifs on > 1 dataset"
+        },
+        {
+            "Parameter": "compare",
+            "Description": "Compare different search results"
+        },
+        {
+            "Parameter": "searchseq",
+            "Description": "Search motifs in sequences"
+        },
+        {
+            "Parameter": "searchregex",
+            "Description": "Search regex in genomic sites or sequences"
+        },
+        {
+            "Parameter": "searchlong",
+            "Description": "Search motifs in long genomic regions"
+        },
+        {
+            "Parameter": "searchrna",
+            "Description": "Search motifs in spliced transcript sites"
+        },
+        {
+            "Parameter": "searchlongrna",
+            "Description": "Search motifs in spliced full transcripts"
+        },
+        {
+            "Parameter": "enmo",
+            "Description": "Check for enriched motifs in input sites"
+        },
+        {
+            "Parameter": "nemo",
+            "Description": "Check for neighboring motifs in input sites"
+        },
+        {
+            "Parameter": "streme",
+            "Description": "Discover motifs in input sites using STREME"
+        },
+        {
+            "Parameter": "tomtom",
+            "Description": "Compare motif(s) with database using TOMOTM"
+        },
+        {
+            "Parameter": "goa",
+            "Description": "Run GO enrichment analysis on gene list"
+        },
+        {
+            "Parameter": "optex",
+            "Description": "Investigate optimal extension"
+        },
+        {
+            "Parameter": "dist",
+            "Description": "Plot nt distribution at genomic positions"
+        },
+        {
+            "Parameter": "info",
+            "Description": "Inform about motif database content"
+        },
+        {
+            "Parameter": "-h, --help",
+            "Description": "show this help message and exit"
+        },
+        {
+            "Parameter": "-v, --version",
+            "Description": "show program's version number and exit"
+        }
+    ]
+}

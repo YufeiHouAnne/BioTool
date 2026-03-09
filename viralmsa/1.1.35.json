@@ -1,0 +1,60 @@
+{
+    "Command": [
+        {
+            "Parameter": "-h, --help",
+            "Description": "show this help message and exit"
+        },
+        {
+            "Parameter": "-s, --sequences",
+            "Description": "Input Sequences (FASTA format, or SAM if already mapped)"
+        },
+        {
+            "Parameter": "-r, --reference",
+            "Description": "Reference"
+        },
+        {
+            "Parameter": "-e, --email",
+            "Description": "Email Address (for Entrez)"
+        },
+        {
+            "Parameter": "-o, --output",
+            "Description": "Output Directory"
+        },
+        {
+            "Parameter": "-a, --aligner",
+            "Description": "Aligner (options: bowtie2, dragmap, hisat2, lra, minimap2, mm2-fast, ngmlr, star, unimap, wfmash, winnowmap) (default: minimap2)"
+        },
+        {
+            "Parameter": "-t, --threads",
+            "Description": "Number of Threads (default: 160)"
+        },
+        {
+            "Parameter": "-b, --buffer_size",
+            "Description": "File Stream Buffer Size (bytes) (default: 1048576)"
+        },
+        {
+            "Parameter": "-l, --list_references",
+            "Description": "List all reference sequences (default: False)"
+        },
+        {
+            "Parameter": "--omit_ref",
+            "Description": "Omit reference sequence from output alignment (default: False)"
+        },
+        {
+            "Parameter": "--stdout",
+            "Description": "Write MSA to standard output instead of to file (default: False)"
+        },
+        {
+            "Parameter": "-q, --quiet",
+            "Description": "Suppress log output (default: False)"
+        },
+        {
+            "Parameter": "--viralmsa_dir",
+            "Description": "ViralMSA Cache Directory (default: /home/houyufei/.viralmsa)"
+        },
+        {
+            "Parameter": "-u, --update",
+            "Description": "Update ViralMSA (current version: 1.1.35) (default: False)"
+        }
+    ]
+}

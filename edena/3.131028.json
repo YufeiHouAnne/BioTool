@@ -1,0 +1,144 @@
+{
+    "Command": [
+        {
+            "Parameter": "-nThreads",
+            "Description": "Number of threads to use. Default 2"
+        },
+        {
+            "Parameter": "-r",
+            "Description": ""
+        },
+        {
+            "Parameter": "-singleEnd",
+            "Description": "Reads file(s) in FASTA or FASTQ format. Several files can be specified"
+        },
+        {
+            "Parameter": "-DRpairs",
+            "Description": ""
+        },
+        {
+            "Parameter": "-paired",
+            "Description": "Direct-Reverse paired reads files. Several pairs of files can be specified."
+        },
+        {
+            "Parameter": "-RDpairs",
+            "Description": ""
+        },
+        {
+            "Parameter": "-matePairs",
+            "Description": "Reverse-Direct paired reads files. Several pairs of files can be specified."
+        },
+        {
+            "Parameter": "-p",
+            "Description": ""
+        },
+        {
+            "Parameter": "-prefix",
+            "Description": "Prefix for the output files. Default is \"out\"."
+        },
+        {
+            "Parameter": "-M",
+            "Description": ""
+        },
+        {
+            "Parameter": "-minOverlap",
+            "Description": "Minimum size of the overlaps to compute. Default is half of the reads length."
+        },
+        {
+            "Parameter": "-t",
+            "Description": ""
+        },
+        {
+            "Parameter": "-truncate",
+            "Description": "Truncate the 3' end of the reads TO the specified length"
+        },
+        {
+            "Parameter": "-e",
+            "Description": ""
+        },
+        {
+            "Parameter": "-edenaFile",
+            "Description": "Edena overlap (.ovl) file. Required."
+        },
+        {
+            "Parameter": "-p",
+            "Description": "Prefix for the output files."
+        },
+        {
+            "Parameter": "-m",
+            "Description": ""
+        },
+        {
+            "Parameter": "-overlapCutoff",
+            "Description": "Only consider overlaps >= than the specified size. The optimal setting of this parameter depends on the coverage that was achieved by the sequencing run. You should therefore try different values in order to get the optimal one."
+        },
+        {
+            "Parameter": "-c",
+            "Description": ""
+        },
+        {
+            "Parameter": "-minContigSize",
+            "Description": "Minimum size of the contigs to output. Default is 1.5*readLength."
+        },
+        {
+            "Parameter": "-cc",
+            "Description": ""
+        },
+        {
+            "Parameter": "-contextualCleaning",
+            "Description": "Contextual cleaning of spurious edges."
+        },
+        {
+            "Parameter": "-minCoverage",
+            "Description": "Minimum required coverage for the contigs. This value is automatically determined if not specified."
+        },
+        {
+            "Parameter": "-sph",
+            "Description": ""
+        },
+        {
+            "Parameter": "-shortPeHorizon",
+            "Description": "Maximum search distance for short >< paired-end sampling. Default: 1000"
+        },
+        {
+            "Parameter": "-lph",
+            "Description": ""
+        },
+        {
+            "Parameter": "-longPeHorizon",
+            "Description": "Maximum search distance for long <> paired-end sampling. Default: 15000"
+        },
+        {
+            "Parameter": "-peHorizon",
+            "Description": "obsolete: Maximum search distance for both short and long paired-end reads sampling."
+        },
+        {
+            "Parameter": "-trimRed",
+            "Description": "By default, possible redundant sequences, caused by unresolved repeats, are trimmed from contigs ends. Setting this flag to 'no' allows keeping such redundancies up to the length of the largest insert size (maxJump). !! setting this setting to 'no' produces an artificially increased assembly size !!"
+        },
+        {
+            "Parameter": "-maxRed",
+            "Description": "Max ending redundancy length. Default: 0 (equivalent to '-trimRed yes'. Overrides -trimRed."
+        },
+        {
+            "Parameter": "-d",
+            "Description": ""
+        },
+        {
+            "Parameter": "-deadEnds",
+            "Description": "Maximum length for dead-end paths removal. Default value is set to 2*readLength-1."
+        },
+        {
+            "Parameter": "-discardNonUsable",
+            "Description": "Reads that are involved in orphan nodes smaller than 1.5*readLength are considered as \"non-usable\". This filter discards such nodes. Default: enabled"
+        },
+        {
+            "Parameter": "-trim",
+            "Description": "Coverage cutoff for contigs ends: Contig ends ending in a gap may contain errors due to low coverage. This option trim a few bases from these ends until a minimum coverage is reached. Default is 4. Ends are not trimmed if set to 1."
+        },
+        {
+            "Parameter": "-shell",
+            "Description": "Interactive shell. Allows querying the assembly graph."
+        }
+    ]
+}

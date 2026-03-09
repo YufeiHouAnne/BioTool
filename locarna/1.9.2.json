@@ -1,0 +1,256 @@
+{
+    "Command": [
+        {
+            "Parameter": "-h,--help",
+            "Description": "Print this help."
+        },
+        {
+            "Parameter": "--galaxy-xml",
+            "Description": "Print galaxy xml wrapper."
+        },
+        {
+            "Parameter": "-V,--version",
+            "Description": "Print only version string."
+        },
+        {
+            "Parameter": "-v,--verbose",
+            "Description": "Be verbose. Prints input parameters, sequences and size information."
+        },
+        {
+            "Parameter": "-q,--quiet",
+            "Description": "Be quiet."
+        },
+        {
+            "Parameter": "-i,--indel=<score>",
+            "Description": "Indel score. Score contribution of each single base insertion or deletion. Indel opening score and indel score define the affine scoring of gaps."
+        },
+        {
+            "Parameter": "--indel-opening=<score>",
+            "Description": "Indel opening score. Score contribution of opening an insertion or deletion, i.e. score for a consecutive run of deletions or insertions. Indel opening score and indel score define the affine scoring of gaps."
+        },
+        {
+            "Parameter": "--ribosum-file=<f>",
+            "Description": "File specifying the Ribosum base and base-pair similarities. [default: use RIBOSUM85_60 without requiring a Ribosum file.]"
+        },
+        {
+            "Parameter": "--use-ribosum=<bool>",
+            "Description": "Use ribosum scores for scoring base matches and base pair matches; note that tau=0 suppresses any effect on the latter."
+        },
+        {
+            "Parameter": "-m,--match=<score>",
+            "Description": "Set score contribution of a base match (unless ribosum scoring)."
+        },
+        {
+            "Parameter": "-M,--mismatch=<score>",
+            "Description": "Set score contribution of a base mismatch (unless ribosum scoring)."
+        },
+        {
+            "Parameter": "--unpaired-penalty=<score>",
+            "Description": "Penalty for unpaired bases"
+        },
+        {
+            "Parameter": "-s,--struct-weight=<score>",
+            "Description": "Maximal weight of 1/2 arc match. Balances structure vs. sequence score contributions."
+        },
+        {
+            "Parameter": "-e,--exp-prob=<prob>",
+            "Description": "Expected base pair probability. Used as background probability for base pair scoring [default: calculated from sequence length]."
+        },
+        {
+            "Parameter": "-t,--tau=<factor>",
+            "Description": "Tau factor. Factor for contribution of sequence similarity in an arc match (in percent). tau=0 does not penalize any sequence information including compensatory mutations at arc matches, while tau=100 scores sequence similarity at ends of base matches (if a scoring matrix like ribosum is used, this adds the contributions for base pair match from the matrix). [default tau=0!]"
+        },
+        {
+            "Parameter": "-E,--exclusion=<score>",
+            "Description": "Score contribution per exclusion in structure local alignment. Set to zero for unrestricted structure locality."
+        },
+        {
+            "Parameter": "--stacking",
+            "Description": "Use stacking terms (requires stack-probs by RNAfold -p2)"
+        },
+        {
+            "Parameter": "--new-stacking",
+            "Description": "Use new stacking terms (requires stack-probs by RNAfold -p2)"
+        },
+        {
+            "Parameter": "--struct-local=<bool>",
+            "Description": "Turn on/off structure locality. Allow exclusions in alignments of connected substructures."
+        },
+        {
+            "Parameter": "--sequ-local=<bool>",
+            "Description": "Turn on/off sequence locality. Find best alignment of arbitrary subsequences of the input sequences."
+        },
+        {
+            "Parameter": "--free-endgaps=<spec>",
+            "Description": "Control where end gaps are allowed for free. String of four +/- symbols, allowing/disallowing free end gaps at the four sequence ends in the order left end of first sequence, right end of first sequence, left end of second sequence, right end of second sequence. For example, \"+---\" allows free end gaps at the left end of the first alignment string; \"----\" forbids free end gaps [default]."
+        },
+        {
+            "Parameter": "--normalized=<L>",
+            "Description": "Perform normalized local alignment with parameter L. This causes locarna to compute the best local alignment according to 'Score' / ( L + 'length' ), where length is the sum of the lengths of the two locally aligned subsequences. Thus, the larger L, the larger the local alignment; the size of value L is in the order of local alignment lengths. Verbose yields info on the iterative optimizations."
+        },
+        {
+            "Parameter": "--penalized=<PP>",
+            "Description": "Penalized local alignment with penalty PP"
+        },
+        {
+            "Parameter": "-w,--width=<columns>",
+            "Description": "Width of alignment output."
+        },
+        {
+            "Parameter": "--clustal=<file>",
+            "Description": "Write alignment in ClustalW (aln) format to given file."
+        },
+        {
+            "Parameter": "--stockholm=<file>",
+            "Description": "Write alignment Stockholm format to given file."
+        },
+        {
+            "Parameter": "--pp=<file>",
+            "Description": "Write alignment in PP format to given file."
+        },
+        {
+            "Parameter": "--alifold-consensus-dp",
+            "Description": "Compute consensus dot plot by alifold."
+        },
+        {
+            "Parameter": "--consensus-structure=<type>",
+            "Description": "Type of consensus structures written to screen and stockholm output [alifold|mea|none]"
+        },
+        {
+            "Parameter": "-L,--local-output",
+            "Description": "Output only local sub-alignment (to std out)."
+        },
+        {
+            "Parameter": "--local-file-output",
+            "Description": "Write only local sub-alignment to output files."
+        },
+        {
+            "Parameter": "-P,--pos-output",
+            "Description": "Output only local sub-alignment positions."
+        },
+        {
+            "Parameter": "--write-structure",
+            "Description": "Write guidance structure in output."
+        },
+        {
+            "Parameter": "--score-components",
+            "Description": "Output components of the score (experimental)."
+        },
+        {
+            "Parameter": "--stopwatch",
+            "Description": "Print run time informations."
+        },
+        {
+            "Parameter": "-p,--min-prob=<prob>",
+            "Description": "Minimal probability. Only base pairs of at least this probability are taken into account."
+        },
+        {
+            "Parameter": "--max-bps-length-ratio=<factor>",
+            "Description": "Maximal ratio of #base pairs divided by sequence length. This serves as a second filter on the \"significant\" base pairs. [default: 0.0 = no effect]."
+        },
+        {
+            "Parameter": "-D,--max-diff-am=<diff>",
+            "Description": "Maximal difference for sizes of matched arcs. [-1=off]"
+        },
+        {
+            "Parameter": "-d,--max-diff=<diff>",
+            "Description": "Maximal difference for positions of alignment traces (and aligned bases). [-1=off]"
+        },
+        {
+            "Parameter": "--max-diff-at-am=<diff>",
+            "Description": "Maximal difference for positions of alignment traces at arc match ends. [-1=off]"
+        },
+        {
+            "Parameter": "--max-diff-aln=<aln file>",
+            "Description": "Maximal difference relative to given alignment (file in clustalw format)"
+        },
+        {
+            "Parameter": "--max-diff-pw-aln=<alignment>",
+            "Description": "Maximal difference relative to given alignment (string, delim=AMPERSAND)"
+        },
+        {
+            "Parameter": "--max-diff-relax",
+            "Description": "Relax deviation constraints in multiple aligmnent"
+        },
+        {
+            "Parameter": "--kbest=<k>",
+            "Description": "Enumerate k-best alignments"
+        },
+        {
+            "Parameter": "--better=<t>",
+            "Description": "Enumerate alignments better threshold t"
+        },
+        {
+            "Parameter": "--mea-alignment",
+            "Description": "Perform maximum expected accuracy alignment (instead of using the default similarity scoring)."
+        },
+        {
+            "Parameter": "--match-prob-method=<int>",
+            "Description": "Select method for computing sequence-based base match probablities (to be used for mea-type alignment scores). Methods: 1=probcons-style from HMM, 2=probalign-style from PFs, 3=from PFs, local"
+        },
+        {
+            "Parameter": "--probcons-file=<file>",
+            "Description": "Read parameters for probcons-like calculation of match probabilities from probcons parameter file."
+        },
+        {
+            "Parameter": "--temperature-alipf=<int>",
+            "Description": "Temperature for the /alignment/ partition functions used by the probcons-like sequence-based match probability computation (this temperature is different from the 'physical' temperature of RNA folding!)."
+        },
+        {
+            "Parameter": "--pf-struct-weight=<weight>",
+            "Description": "Structure weight in PF computations (for the computation of sequence-based match probabilties from partition functions)."
+        },
+        {
+            "Parameter": "--mea-gapcost",
+            "Description": "Use gap cost in mea alignment"
+        },
+        {
+            "Parameter": "--mea-alpha=<weight>",
+            "Description": "Weight alpha for MEA"
+        },
+        {
+            "Parameter": "--mea-beta=<weight>",
+            "Description": "Weight beta for MEA"
+        },
+        {
+            "Parameter": "--mea-gamma=<weight>",
+            "Description": "Weight gamm for MEA"
+        },
+        {
+            "Parameter": "--probability-scale=<scale>",
+            "Description": "Scale for probabilities/resolution of mea score"
+        },
+        {
+            "Parameter": "--write-match-probs=<file>",
+            "Description": "Write match probs to file (don't align!)."
+        },
+        {
+            "Parameter": "--read-match-probs=<file>",
+            "Description": "Read match probabilities from file."
+        },
+        {
+            "Parameter": "--write-arcmatch-scores=<file>",
+            "Description": "Write arcmatch scores (don't align!)"
+        },
+        {
+            "Parameter": "--read-arcmatch-scores=<file>",
+            "Description": "Read arcmatch scores."
+        },
+        {
+            "Parameter": "--read-arcmatch-probs=<file>",
+            "Description": "Read arcmatch probabilities (weighted by factor mea_beta/100)"
+        },
+        {
+            "Parameter": "--noLP",
+            "Description": "Disallow lonely pairs in prediction and alignment."
+        },
+        {
+            "Parameter": "--maxBPspan=<span>",
+            "Description": "Limit maximum base pair span [default=off]."
+        },
+        {
+            "Parameter": "--relaxed-anchors",
+            "Description": "Use relaxed semantics of anchor constraints [default=strict semantics]."
+        }
+    ]
+}

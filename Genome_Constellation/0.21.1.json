@@ -1,0 +1,76 @@
+{
+    "Command": [
+        {
+            "Parameter": "-h [ --help ]",
+            "Description": "produce help message"
+        },
+        {
+            "Parameter": "-i [ --query ] arg",
+            "Description": "Query file. Either a single column list file or precalculated fingerprints file. [Mandatory]"
+        },
+        {
+            "Parameter": "--target arg",
+            "Description": "Target file. Either a single column list file or precalculated fingerprints file."
+        },
+        {
+            "Parameter": "--outGC arg",
+            "Description": "GC score output file."
+        },
+        {
+            "Parameter": "--outFP arg",
+            "Description": "Fingerprints output file."
+        },
+        {
+            "Parameter": "--minANI arg (=70)",
+            "Description": "Minimum ANI threshold to output [60-100]"
+        },
+        {
+            "Parameter": "--minScore arg (=18.721900000000002)",
+            "Description": "Minimum score"
+        },
+        {
+            "Parameter": "--noANI",
+            "Description": "No ANI transformation. Keep raw GC Score."
+        },
+        {
+            "Parameter": "--append",
+            "Description": "Append new fingerprints to supplied reference fingerprint file."
+        },
+        {
+            "Parameter": "--self",
+            "Description": "Indicate query and target are the same. Set to true if target is missing."
+        },
+        {
+            "Parameter": "--cache arg (=50)",
+            "Description": "Percentage of system memory allocated for caching [1-90]"
+        },
+        {
+            "Parameter": "-t [ --numThreads ] arg (=0)",
+            "Description": "Number of threads to use (0: use all cores)"
+        },
+        {
+            "Parameter": "--batchIndex arg (=0)",
+            "Description": "Batch index (0: the first)"
+        },
+        {
+            "Parameter": "--batchSize arg (=0)",
+            "Description": "Batch size (0: no batches)"
+        },
+        {
+            "Parameter": "--minFraction arg (=1024)",
+            "Description": "(expert) Minimum hash threshold. 1 kmer out of minFraction bases in the genome will be added to the fingerprint. It must be power of 2 (1==all)"
+        },
+        {
+            "Parameter": "--numBits arg (=131072)",
+            "Description": "(expert) Number of bits in the fingerprint. It must be a factor of 1024 and >=2048"
+        },
+        {
+            "Parameter": "-d [ --debug ]",
+            "Description": "Debug output"
+        },
+        {
+            "Parameter": "-v [ --verbose ]",
+            "Description": "Verbose output"
+        }
+    ]
+}

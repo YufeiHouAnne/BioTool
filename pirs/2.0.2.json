@@ -1,0 +1,12 @@
+{
+    "Command": [
+        {
+            "Parameter": "diploid",
+            "Description": "generate diploid genome."
+        },
+        {
+            "Parameter": "simulate",
+            "Description": "simulate Illumina reads."
+        }
+    ]
+}

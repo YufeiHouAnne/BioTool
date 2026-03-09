@@ -1,0 +1,256 @@
+{
+    "Command": [
+        {
+            "Parameter": "-o <fname>",
+            "Description": "write output to file <fname>"
+        },
+        {
+            "Parameter": "--version",
+            "Description": "show version"
+        },
+        {
+            "Parameter": "-h",
+            "Description": "output description of most important options"
+        },
+        {
+            "Parameter": "--help",
+            "Description": "output description of options"
+        },
+        {
+            "Parameter": "-z",
+            "Description": "show some of the default settings"
+        },
+        {
+            "Parameter": "--jury-charter",
+            "Description": "show the meaning of the jury pruning synopsis"
+        },
+        {
+            "Parameter": "-how-much-ram <int>",
+            "Description": "show estimated RAM usage for graphs with <int> nodes"
+        },
+        {
+            "Parameter": "--show-schemes",
+            "Description": "show the preset -scheme options"
+        },
+        {
+            "Parameter": "-overlap <split|cut|keep>",
+            "Description": "what to do with overlap (default cut)"
+        },
+        {
+            "Parameter": "-force-connected y/n",
+            "Description": "analyze clustering, make sure it induces cocos"
+        },
+        {
+            "Parameter": "-check-connected y/n",
+            "Description": "analyze clustering, see whether it induces cocos"
+        },
+        {
+            "Parameter": "--write-limit",
+            "Description": "output the limit matrix"
+        },
+        {
+            "Parameter": "-show-log y/n",
+            "Description": "send log to stdout"
+        },
+        {
+            "Parameter": "-discard-loops y/n",
+            "Description": "remove loops in input graphs if any"
+        },
+        {
+            "Parameter": "--sum-loops",
+            "Description": "set loop weight to sum of node arc weights"
+        },
+        {
+            "Parameter": "-c <num>",
+            "Description": "increase loop-weights <num>-fold"
+        },
+        {
+            "Parameter": "-q log-spec",
+            "Description": "quiet level of logging"
+        },
+        {
+            "Parameter": "-analyze y/n",
+            "Description": "append performance/characteristics measures"
+        },
+        {
+            "Parameter": "-sort <mode>",
+            "Description": "order clustering by one of lex|size|revsize|none"
+        },
+        {
+            "Parameter": "-digits <int>",
+            "Description": "precision in interchange (intermediate matrices) output"
+        },
+        {
+            "Parameter": "--write-binary",
+            "Description": "write binary output"
+        },
+        {
+            "Parameter": "--abc",
+            "Description": "expect abc-format (label input), write label output"
+        },
+        {
+            "Parameter": "--sif",
+            "Description": "expect sif-format (label input), write label output"
+        },
+        {
+            "Parameter": "--etc",
+            "Description": "expect etc-format (label input), write label output"
+        },
+        {
+            "Parameter": "--expect-values",
+            "Description": "accept extended SIF or ETC format (label:weight fields)"
+        },
+        {
+            "Parameter": "-use-tab fname",
+            "Description": "expect native network format, write label output using dictionary"
+        },
+        {
+            "Parameter": "-abc-tf tf-spec",
+            "Description": "transform label values"
+        },
+        {
+            "Parameter": "--abc-neg-log",
+            "Description": "log-transform label value, negate sign"
+        },
+        {
+            "Parameter": "--abc-neg-log10",
+            "Description": "log10-transform label value, negate sign"
+        },
+        {
+            "Parameter": "-write-graph fname",
+            "Description": "write input matrix to file"
+        },
+        {
+            "Parameter": "-write-graphx fname",
+            "Description": "write transformed matrix to file"
+        },
+        {
+            "Parameter": "-write-expanded <fname>",
+            "Description": "file name to write expanded graph to"
+        },
+        {
+            "Parameter": "-annot <description>",
+            "Description": "string describing the experiment"
+        },
+        {
+            "Parameter": "-aa <suffix>",
+            "Description": "append <suffix> to mcl-created output file name"
+        },
+        {
+            "Parameter": "-odir <directory>",
+            "Description": "use this directory for output"
+        },
+        {
+            "Parameter": "-az",
+            "Description": "show output file name mcl would construct"
+        },
+        {
+            "Parameter": "-ax",
+            "Description": "show the suffix mcl constructs from parameters"
+        },
+        {
+            "Parameter": "-ap <prefix>",
+            "Description": "prepend <prefix> to mcl-created output file name"
+        },
+        {
+            "Parameter": "--d",
+            "Description": "use automatic naming and use input directory for output"
+        },
+        {
+            "Parameter": "-tf tf-spec",
+            "Description": "transform matrix values"
+        },
+        {
+            "Parameter": "-icl fname",
+            "Description": "subcluster this clustering"
+        },
+        {
+            "Parameter": "-pi <num>",
+            "Description": "preprocess by applying inflation with parameter <num>"
+        },
+        {
+            "Parameter": "-ph <num>",
+            "Description": "as -pi, applied before shadowing"
+        },
+        {
+            "Parameter": "-if <num>",
+            "Description": "assume expanded input, inflate with parameter <num>"
+        },
+        {
+            "Parameter": "-I <num>",
+            "Description": "main inflation value (default 2.0)"
+        },
+        {
+            "Parameter": "-scheme <int>",
+            "Description": "use a preset resource scheme (cf --show-schemes)"
+        },
+        {
+            "Parameter": "-resource <int>",
+            "Description": "allow <int> neighbours throughout computation"
+        },
+        {
+            "Parameter": "-sparse <num>",
+            "Description": "estimated sparse matrix-vector overhead per summand (default 10)"
+        },
+        {
+            "Parameter": "-te <int>",
+            "Description": "expansion thread number, use with multiple CPUs"
+        },
+        {
+            "Parameter": "--show",
+            "Description": "(small graphs only [#<20]) dump iterands to *screen*"
+        },
+        {
+            "Parameter": "-v {pruning|explain|clusters|all}",
+            "Description": "mode verbose"
+        },
+        {
+            "Parameter": "-V {pruning|explain|clusters|all}",
+            "Description": "mode silent"
+        },
+        {
+            "Parameter": "-p <num>",
+            "Description": "the rigid pruning threshold"
+        },
+        {
+            "Parameter": "-P <int>",
+            "Description": "(inverted) rigid pruning threshold (cf -z)"
+        },
+        {
+            "Parameter": "-R <int>",
+            "Description": "recover to maximally <int> entries if needed"
+        },
+        {
+            "Parameter": "-S <int>",
+            "Description": "select down to <int> entries if needed"
+        },
+        {
+            "Parameter": "-pct <pct>",
+            "Description": "try recovery if mass is less than <pct>"
+        },
+        {
+            "Parameter": "-warn-factor <int>",
+            "Description": "warn if pruning reduces entry count by <int>"
+        },
+        {
+            "Parameter": "-warn-pct <pct>",
+            "Description": "warn if pruning reduces mass to <pct> weight"
+        },
+        {
+            "Parameter": "-dump-stem <str>",
+            "Description": "use <str> to construct dump (file) names"
+        },
+        {
+            "Parameter": "-dump <mode>",
+            "Description": "<mode> in chr|ite|cls|dag (cf manual page)"
+        },
+        {
+            "Parameter": "-dump-interval <int>:<int>",
+            "Description": "only dump for iterand indices in this interval"
+        },
+        {
+            "Parameter": "-dump-modulo <int>",
+            "Description": "only dump if the iterand index modulo <int> vanishes"
+        }
+    ]
+}

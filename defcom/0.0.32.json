@@ -1,0 +1,96 @@
+{
+    "Command": [
+        {
+            "Parameter": "-h",
+            "Description": "show this help message and exit"
+        },
+        {
+            "Parameter": "-s SINK",
+            "Description": "Write down the name of your sink. It must be the same as the first element of key.fof. When this argument is set, -k/--key must be defined too"
+        },
+        {
+            "Parameter": "--sink SINK",
+            "Description": "Write down the name of your sink. It must be the same as the first element of key.fof. When this argument is set, -k/--key must be defined too"
+        },
+        {
+            "Parameter": "-p_sinks PATH_SINKS",
+            "Description": ".txt file with a list of sinks limited by a newline (\\n). When this argument is set, -p_keys/--path_keys must be defined too."
+        },
+        {
+            "Parameter": "--path_sinks PATH_SINKS",
+            "Description": ".txt file with a list of sinks limited by a newline (\\n). When this argument is set, -p_keys/--path_keys must be defined too."
+        },
+        {
+            "Parameter": "-p_sources PATH_SOURCES",
+            "Description": "path to folder downloaded from https://zenodo.org/record/6513520/files/decOM_sources.tar.gz"
+        },
+        {
+            "Parameter": "--path_sources PATH_SOURCES",
+            "Description": "path to folder downloaded from https://zenodo.org/record/6513520/files/decOM_sources.tar.gz"
+        },
+        {
+            "Parameter": "-k KEY",
+            "Description": "filtering key (a kmtricks fof with only one sample). When this argument is set, -s/--sink must be defined too."
+        },
+        {
+            "Parameter": "--key KEY",
+            "Description": "filtering key (a kmtricks fof with only one sample). When this argument is set, -s/--sink must be defined too."
+        },
+        {
+            "Parameter": "-p_keys PATH_KEYS",
+            "Description": "Path to folder with filtering keys (a kmtricks fof with only one sample). You should have as many .fof files as sinks. When this argument is set, -p_sinks/--path_sinks must be defined too."
+        },
+        {
+            "Parameter": "--path_keys PATH_KEYS",
+            "Description": "Path to folder with filtering keys (a kmtricks fof with only one sample). You should have as many .fof files as sinks. When this argument is set, -p_sinks/--path_sinks must be defined too."
+        },
+        {
+            "Parameter": "-mem MEMORY",
+            "Description": "Write down how much memory you want to use for this process. Ex: 10GB"
+        },
+        {
+            "Parameter": "--memory MEMORY",
+            "Description": "Write down how much memory you want to use for this process. Ex: 10GB"
+        },
+        {
+            "Parameter": "-t THREADS",
+            "Description": "Number of threads to use. Ex: 5"
+        },
+        {
+            "Parameter": "--threads THREADS",
+            "Description": "Number of threads to use. Ex: 5"
+        },
+        {
+            "Parameter": "-o OUTPUT",
+            "Description": "Path to output folder, where you want decOM to write the results. Folder must not exist, it won't be overwritten."
+        },
+        {
+            "Parameter": "--output OUTPUT",
+            "Description": "Path to output folder, where you want decOM to write the results. Folder must not exist, it won't be overwritten."
+        },
+        {
+            "Parameter": "-p {True,False}",
+            "Description": "True if you want a plot (in pdf and html format) with the source proportions of the sink, else False"
+        },
+        {
+            "Parameter": "--plot {True,False}",
+            "Description": "True if you want a plot (in pdf and html format) with the source proportions of the sink, else False"
+        },
+        {
+            "Parameter": "-V",
+            "Description": "Show version number and exit"
+        },
+        {
+            "Parameter": "--version",
+            "Description": "Show version number and exit"
+        },
+        {
+            "Parameter": "-v",
+            "Description": "Verbose output"
+        },
+        {
+            "Parameter": "--verbose",
+            "Description": "Verbose output"
+        }
+    ]
+}

@@ -1,0 +1,120 @@
+{
+    "Command": [
+        {
+            "Parameter": "alignment",
+            "Description": "Input alignment fasta file"
+        },
+        {
+            "Parameter": "-h, --help",
+            "Description": "show this help message and exit"
+        },
+        {
+            "Parameter": "-t, --sequence-type",
+            "Description": "Input sequence type: aa or nt"
+        },
+        {
+            "Parameter": "-r, --reference",
+            "Description": "Indicates which sequence in the alignment is the reference (by sequence ID). Default: first sequence in alignment"
+        },
+        {
+            "Parameter": "-l, --labels",
+            "Description": "Optional csv file of labels to show in output snipit plot. Default: sequence names"
+        },
+        {
+            "Parameter": "--l-header",
+            "Description": "Comma separated string of column headers in label csv. First field indicates sequence name column, second the label column. Default: 'name,label'"
+        },
+        {
+            "Parameter": "--recombi-mode",
+            "Description": "Allow colouring of query seqeunces by mutations present in two 'recombi-references' from the input alignment fasta file"
+        },
+        {
+            "Parameter": "--recombi-references",
+            "Description": "Specify two comma separated sequence IDs in the input alignment to use as 'recombi-references'. Ex. Sequence_ID_A,Sequence_ID_B"
+        },
+        {
+            "Parameter": "--cds-mode",
+            "Description": "Assumes sequence supplied is a coding sequence"
+        },
+        {
+            "Parameter": "-d, --output-dir",
+            "Description": "Output directory. Default: current working directory"
+        },
+        {
+            "Parameter": "-o, --output-file",
+            "Description": "Output file name stem. Default: snp_plot"
+        },
+        {
+            "Parameter": "-s, --write-snps",
+            "Description": "Write out the SNPs in a csv file."
+        },
+        {
+            "Parameter": "-f, --format",
+            "Description": "Format options (png, jpg, pdf, svg, tiff) Default: png"
+        },
+        {
+            "Parameter": "--height",
+            "Description": "Overwrite the default figure height"
+        },
+        {
+            "Parameter": "--width",
+            "Description": "Overwrite the default figure width"
+        },
+        {
+            "Parameter": "--size-option",
+            "Description": "Specify options for sizing. Options: expand, scale"
+        },
+        {
+            "Parameter": "--solid-background",
+            "Description": "Force the plot to have a solid background, rather than a transparent one."
+        },
+        {
+            "Parameter": "-c, --colour-palette",
+            "Description": "Specify colour palette. Options: [classic, classic_extended, primary, purine-pyrimidine, greyscale, wes, verity, ugene]. Use ugene for protein alignments."
+        },
+        {
+            "Parameter": "--flip-vertical",
+            "Description": "Flip the orientation of the plot so sequences are below the reference rather than above it."
+        },
+        {
+            "Parameter": "--sort-by-mutation-number",
+            "Description": "Render the graph with sequences sorted by the number of SNPs relative to the reference (fewest to most). Default: False"
+        },
+        {
+            "Parameter": "--sort-by-id",
+            "Description": "Sort sequences alphabetically by sequence id. Default: False"
+        },
+        {
+            "Parameter": "--sort-by-mutations",
+            "Description": "Sort sequences by bases at specified positions. Positions are comma separated integers. Ex. '1,2,3'"
+        },
+        {
+            "Parameter": "--high-to-low",
+            "Description": "If sorted by mutation number is selected, show the sequences with the fewest SNPs closest to the reference. Default: False"
+        },
+        {
+            "Parameter": "--remove-site-text",
+            "Description": "Do not annotate text on the individual columns in the figure."
+        },
+        {
+            "Parameter": "--show-indels",
+            "Description": "Include insertion and deletion mutations in snipit plot."
+        },
+        {
+            "Parameter": "--include-positions",
+            "Description": "One or more range (closed, inclusive; one-indexed) or specific position only included in the output. Ex. '100-150' or Ex. '100 101' Considered before '-- exclude-positions'."
+        },
+        {
+            "Parameter": "--exclude-positions",
+            "Description": "One or more range (closed, inclusive; one-indexed) or specific position to exclude in the output. Ex. '100-150' or Ex. '100 101' Considered after '-- include-positions'."
+        },
+        {
+            "Parameter": "--ambig-mode",
+            "Description": "Controls how ambiguous bases are handled - [all] include all ambig such as N,Y,B in all positions; [snps] only include ambig if a snp is present at the same position; [exclude] remove all ambig, same as depreciated --exclude-ambig-pos"
+        },
+        {
+            "Parameter": "-v, --version",
+            "Description": "show program's version number and exit"
+        }
+    ]
+}

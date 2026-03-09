@@ -1,0 +1,196 @@
+{
+    "Command": [
+        {
+            "Parameter": "input",
+            "Description": "Input is raw count data in TSV/CSV or H5AD (anndata)\n                        format. Row/col names are mandatory. Note that TSV/CSV\n                        files must be in gene x cell layout where rows are\n                        genes and cols are cells (scRNA-seq convention).Use\n                        the -t/--transpose option if your count matrix in cell\n                        x gene layout. H5AD files must be in cell x gene\n                        format (stats and scanpy convention)."
+        },
+        {
+            "Parameter": "outputdir",
+            "Description": "The path of the output directory"
+        },
+        {
+            "Parameter": "-h",
+            "Description": "show this help message and exit"
+        },
+        {
+            "Parameter": "--help",
+            "Description": "show this help message and exit"
+        },
+        {
+            "Parameter": "--normtype",
+            "Description": "Type of size factor estimation. Possible values:\n                        deseq, zheng. (default: zheng)"
+        },
+        {
+            "Parameter": "-t",
+            "Description": "Transpose input matrix (default: False)"
+        },
+        {
+            "Parameter": "--transpose",
+            "Description": "Transpose input matrix (default: False)"
+        },
+        {
+            "Parameter": "--testsplit",
+            "Description": "Use one fold as a test set (default: False)"
+        },
+        {
+            "Parameter": "--type",
+            "Description": "Type of autoencoder. Possible values: normal, poisson,\n                        nb, nb-shared, nb-conddisp, nb-fork, zinb, zinb-\n                        shared, zinb-conddisp(default) zinb-fork"
+        },
+        {
+            "Parameter": "--threads",
+            "Description": "Number of threads for training (default is all cores)"
+        },
+        {
+            "Parameter": "-b",
+            "Description": "Batch size (default:32)"
+        },
+        {
+            "Parameter": "--batchsize",
+            "Description": "Batch size (default:32)"
+        },
+        {
+            "Parameter": "--sizefactors",
+            "Description": "Normalize means by library size (default: True)"
+        },
+        {
+            "Parameter": "--nosizefactors",
+            "Description": "Do not normalize means by library size"
+        },
+        {
+            "Parameter": "--norminput",
+            "Description": "Zero-mean normalize input (default: True)"
+        },
+        {
+            "Parameter": "--nonorminput",
+            "Description": "Do not zero-mean normalize inputs"
+        },
+        {
+            "Parameter": "--loginput",
+            "Description": "Log-transform input (default: True)"
+        },
+        {
+            "Parameter": "--nologinput",
+            "Description": "Do not log-transform inputs"
+        },
+        {
+            "Parameter": "-d",
+            "Description": "Dropout rate (default: 0)"
+        },
+        {
+            "Parameter": "--dropoutrate",
+            "Description": "Dropout rate (default: 0)"
+        },
+        {
+            "Parameter": "--batchnorm",
+            "Description": "Batchnorm (default: True)"
+        },
+        {
+            "Parameter": "--nobatchnorm",
+            "Description": "Do not use batchnorm"
+        },
+        {
+            "Parameter": "--l2",
+            "Description": "L2 regularization coefficient (default: 0.0)"
+        },
+        {
+            "Parameter": "--l1",
+            "Description": "L1 regularization coefficient (default: 0.0)"
+        },
+        {
+            "Parameter": "--l2enc",
+            "Description": "Encoder-specific L2 regularization coefficient\n                        (default: 0.0)"
+        },
+        {
+            "Parameter": "--l1enc",
+            "Description": "Encoder-specific L1 regularization coefficient\n                        (default: 0.0)"
+        },
+        {
+            "Parameter": "--ridge",
+            "Description": "L2 regularization coefficient for dropout\n                        probabilities (default: 0.0)"
+        },
+        {
+            "Parameter": "--gradclip",
+            "Description": "Clip grad values (default: 5.0)"
+        },
+        {
+            "Parameter": "--activation",
+            "Description": "Activation function of hidden units (default: relu)"
+        },
+        {
+            "Parameter": "--optimizer",
+            "Description": "Optimization method (default: rmsprop)"
+        },
+        {
+            "Parameter": "--init",
+            "Description": "Initialization method for weights (default:\n                        glorot_uniform)"
+        },
+        {
+            "Parameter": "-e",
+            "Description": "Max number of epochs to continue training in case of\n                        no improvement on validation loss (default: 300)"
+        },
+        {
+            "Parameter": "--epochs",
+            "Description": "Max number of epochs to continue training in case of\n                        no improvement on validation loss (default: 300)"
+        },
+        {
+            "Parameter": "--earlystop",
+            "Description": "Number of epochs to stop training if no improvement in\n                        loss occurs (default: 15)"
+        },
+        {
+            "Parameter": "--reducelr",
+            "Description": "Number of epochs to reduce learning rate if no\n                        improvement in loss occurs (default: 10)"
+        },
+        {
+            "Parameter": "-s",
+            "Description": "Size of hidden layers (default: 64,32,64)"
+        },
+        {
+            "Parameter": "--hiddensize",
+            "Description": "Size of hidden layers (default: 64,32,64)"
+        },
+        {
+            "Parameter": "--inputdropout",
+            "Description": "Input layer dropout probability"
+        },
+        {
+            "Parameter": "-r",
+            "Description": "Learning rate (default: 0.001)"
+        },
+        {
+            "Parameter": "--learningrate",
+            "Description": "Learning rate (default: 0.001)"
+        },
+        {
+            "Parameter": "--saveweights",
+            "Description": "Save weights (default: False)"
+        },
+        {
+            "Parameter": "--no-saveweights",
+            "Description": "Do not save weights"
+        },
+        {
+            "Parameter": "--hyper",
+            "Description": "Optimizer hyperparameters (default: False)"
+        },
+        {
+            "Parameter": "--hypern",
+            "Description": "Number of samples drawn from hyperparameter\n                        distributions during optimization. (default: 1000)"
+        },
+        {
+            "Parameter": "--hyperepoch",
+            "Description": "Number of epochs used in each hyperpar optimization\n                        iteration. (default: 100)"
+        },
+        {
+            "Parameter": "--debug",
+            "Description": "Enable debugging. Checks whether every term in loss\n                        functions is finite. (default: False)"
+        },
+        {
+            "Parameter": "--tensorboard",
+            "Description": "Use tensorboard for saving weight distributions and\n                        visualization. (default: False)"
+        },
+        {
+            "Parameter": "--denoisesubset",
+            "Description": "Perform denoising only for the subset of genes in the\n                        given file. Gene names should be line separated."
+        }
+    ]
+}

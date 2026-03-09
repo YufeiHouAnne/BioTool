@@ -1,0 +1,24 @@
+{
+    "Command": [
+        {
+            "Parameter": "-h, --help",
+            "Description": "show this help message and exit"
+        },
+        {
+            "Parameter": "--host_dir HOST_DIR, -ho HOST_DIR",
+            "Description": "Directory containing host contig sequences in fasta format (default: demo/host_fasta)"
+        },
+        {
+            "Parameter": "--virus_dir VIRUS_DIR, -vi VIRUS_DIR",
+            "Description": "Directory containing virus contig sequences in fasta format (default: demo/virus_fasta)"
+        },
+        {
+            "Parameter": "--output, -o OUTPUT",
+            "Description": "Path to output file (default: result.csv)"
+        },
+        {
+            "Parameter": "--cpu",
+            "Description": "Force using CPU if specified (default: False)"
+        }
+    ]
+}

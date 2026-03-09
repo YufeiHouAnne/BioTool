@@ -1,0 +1,40 @@
+{
+    "Command": [
+        {
+            "Parameter": "build",
+            "Description": "Download and build ganon default databases (refseq/genbank)"
+        },
+        {
+            "Parameter": "build-custom",
+            "Description": "Build custom ganon databases"
+        },
+        {
+            "Parameter": "update",
+            "Description": "Update ganon default databases"
+        },
+        {
+            "Parameter": "classify",
+            "Description": "Classify reads against built databases"
+        },
+        {
+            "Parameter": "reassign",
+            "Description": "Reassign reads with multiple matches with an EM algorithm"
+        },
+        {
+            "Parameter": "report",
+            "Description": "Generate reports from classification results"
+        },
+        {
+            "Parameter": "table",
+            "Description": "Generate table from reports"
+        },
+        {
+            "Parameter": "-h, --help",
+            "Description": "show this help message and exit"
+        },
+        {
+            "Parameter": "-v, --version",
+            "Description": "Show program's version number and exit."
+        }
+    ]
+}

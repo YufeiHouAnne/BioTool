@@ -1,0 +1,112 @@
+{
+    "Command": [
+        {
+            "Parameter": "psm_files",
+            "Description": "A collection of PSMs in the Percolator tab-delimited or PepXML format."
+        },
+        {
+            "Parameter": "-h, --help",
+            "Description": "show this help message and exit"
+        },
+        {
+            "Parameter": "-d, --dest_dir",
+            "Description": "The directory in which to write the result files. Defaults to the current working directory"
+        },
+        {
+            "Parameter": "-w, --max_workers",
+            "Description": "The number of processes to use for model training. Note that using more than one worker will result in garbled logging messages."
+        },
+        {
+            "Parameter": "-r, --file_root",
+            "Description": "The prefix added to all file names."
+        },
+        {
+            "Parameter": "--proteins",
+            "Description": "The FASTA file used for the database search. Using this option enable protein-level confidence estimates using the 'picked-protein' approach. Note that the FASTA file must contain both target and decoy sequences. Additionally, verify that the '--enzyme', ' --missed_cleavages, '--min_length', '--max_length', ' --semi', '--clip_nterm_methionine', and '-- decoy_prefix' parameters match your search engine conditions."
+        },
+        {
+            "Parameter": "--decoy_prefix",
+            "Description": "The prefix used to indicate a decoy protein in the FASTA file. For mokapot to provide accurate confidence estimates, decoy proteins should have same description as the target proteins they were generated from, but this string prepended."
+        },
+        {
+            "Parameter": "--enzyme",
+            "Description": "A regular expression defining the enzyme specificity. The cleavage site is interpreted as the end of the match. The default is trypsin, without proline suppression: [KR]"
+        },
+        {
+            "Parameter": "--missed_cleavages",
+            "Description": "The allowed number of missed cleavages"
+        },
+        {
+            "Parameter": "--clip_nterm_methionine",
+            "Description": "Remove methionine residues that occur at the protein N-terminus."
+        },
+        {
+            "Parameter": "--min_length",
+            "Description": "The minimum peptide length to consider."
+        },
+        {
+            "Parameter": "--max_length",
+            "Description": "The maximum peptide length to consider."
+        },
+        {
+            "Parameter": "--semi",
+            "Description": "Was a semi-enzymatic digest used to assign PSMs? If so, the protein database will likely contain shared peptides and yield unhelpful protein-level confidence estimates. We do not recommend using this option."
+        },
+        {
+            "Parameter": "--train_fdr",
+            "Description": "The maximum false discovery rate at which to consider a target PSM as a positive example during model training."
+        },
+        {
+            "Parameter": "--test_fdr",
+            "Description": "The false-discovery rate threshold at which to evaluate the learned models."
+        },
+        {
+            "Parameter": "--max_iter",
+            "Description": "The number of iterations to use for training."
+        },
+        {
+            "Parameter": "--seed",
+            "Description": "An integer to use as the random seed."
+        },
+        {
+            "Parameter": "--direction",
+            "Description": "The name of the feature to use as the initial direction for ranking PSMs. The default automatically selects the feature that finds the most PSMs below the `train_fdr`."
+        },
+        {
+            "Parameter": "--aggregate",
+            "Description": "If used, PSMs from multiple PIN files will be aggregated and analyzed together. Otherwise, a joint model will be trained, but confidence estimates will be calculated separately for each PIN file. This flag only has an effect when multiple PIN files are provided."
+        },
+        {
+            "Parameter": "--subset_max_train",
+            "Description": "Maximum number of PSMs to use during the training of each of the cross validation folds in the model. This is useful for very large datasets and will be ignored if less PSMS are available."
+        },
+        {
+            "Parameter": "--override",
+            "Description": "Use the learned model even if it performs worse than the best feature."
+        },
+        {
+            "Parameter": "--save_models",
+            "Description": "Save the models learned by mokapot as pickled Python objects."
+        },
+        {
+            "Parameter": "--load_models",
+            "Description": "Load previously saved models and skip model training.Note that the number of models must match the value of --folds."
+        },
+        {
+            "Parameter": "--keep_decoys",
+            "Description": "Keep the decoys in the output .txt files"
+        },
+        {
+            "Parameter": "--folds",
+            "Description": "The number of cross-validation folds to use. PSMs originating from the same mass spectrum are always in the same fold."
+        },
+        {
+            "Parameter": "--open_modification_bin_size",
+            "Description": "This parameter only affect reading PSMs from PepXML files. If specified, modification masses are binned according to the value. The binned mass difference is appended to the end of the peptide and will be used when grouping peptides for peptide-level confidence estimation. Using this option for open modification search results. We recommend 0.01 as a good starting point."
+        },
+        {
+            "Parameter": "-v, --verbosity",
+            "Description": "Specify the verbosity of the current process. Each level prints the following messages, including all those at a lower verbosity: 0-errors, 1-warnings, 2-messages, 3-debug info."
+        }
+    ]
+}

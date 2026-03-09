@@ -1,0 +1,128 @@
+{
+    "Command": [
+        {
+            "Parameter": "index",
+            "Description": "index reference sequence"
+        },
+        {
+            "Parameter": "aln",
+            "Description": "align long RNA sequence to reference"
+        },
+        {
+            "Parameter": "-t --thread",
+            "Description": "Number of threads. [4]"
+        },
+        {
+            "Parameter": "-K --index-kmer",
+            "Description": "K-mer length of RdBG-index. [22]"
+        },
+        {
+            "Parameter": "-k --seeding-kmer",
+            "Description": "K-mer length of seeding process (no long than RdBG-index). [15]"
+        },
+        {
+            "Parameter": "-a --local-hash-kmer",
+            "Description": "K-mer length of local hash process. [8]"
+        },
+        {
+            "Parameter": "-s --seed-step",
+            "Description": "The interval of seeding. [5]"
+        },
+        {
+            "Parameter": "-B --batch-size",
+            "Description": "The number of reads to be processed in one loop. [100000]"
+        },
+        {
+            "Parameter": "-n --max-uni-pos",
+            "Description": "Maximum allowed number of hits per seed. [50]"
+        },
+        {
+            "Parameter": "-l --max-readlen",
+            "Description": "Maximum allowed read length. [1000000]"
+        },
+        {
+            "Parameter": "-i --min-frag-dis",
+            "Description": "Maximum allowed distance of two fragment can be connect. [20]"
+        },
+        {
+            "Parameter": "-I --max-intron-len",
+            "Description": "maximum allowed intron length. [200000]"
+        },
+        {
+            "Parameter": "-c --min-chain-score",
+            "Description": "minimal skeleton score(match bases minus gap penalty). [20]"
+        },
+        {
+            "Parameter": "-d --strand-diff",
+            "Description": "The minimal difference of dp score by two strand to make sure the transcript strand. [20]"
+        },
+        {
+            "Parameter": "-g --max-read-gap",
+            "Description": "Maximum allowed gap in read when chaining. [2000]"
+        },
+        {
+            "Parameter": "-p --secondary-ratio",
+            "Description": "Min secondary-to-primary score ratio. [0.90]"
+        },
+        {
+            "Parameter": "-e --e-shift",
+            "Description": "The number of downstream (upstream) exons will be processed when left (right) extension. [5]"
+        },
+        {
+            "Parameter": "-T --trans-strand",
+            "Description": "Find splicing sites according to transcript strand"
+        },
+        {
+            "Parameter": "-G --gtf",
+            "Description": "Provided an annotation file for precise intron donor and acceptor sites. The release of annotation file and reference genome must the same!"
+        },
+        {
+            "Parameter": "-x --read-type",
+            "Description": "Specifiy the type of reads and set multiple paramters unless overriden. [null] default parameters. ccs (PacBio SMRT CCS reads): error rate 1% clr (PacBio SMRT CLR reads): error rate 15% ont1d (Oxford Nanopore 1D reads): error rate > 20% ont2d (Oxford Nanopore 2D reads): error rate > 12%"
+        },
+        {
+            "Parameter": "-O --open-pen",
+            "Description": "Gap open penealty. [2,32]"
+        },
+        {
+            "Parameter": "-E --ext-pen",
+            "Description": "Gap extension penalty; a k-long gap costs min{O1+k*E1,O2+k*E2}. [1,0]"
+        },
+        {
+            "Parameter": "-m --match-score",
+            "Description": "Match score for SW-alginment. [1]"
+        },
+        {
+            "Parameter": "-M --mis-score",
+            "Description": "Mismatch score for SW-alignment. [2]"
+        },
+        {
+            "Parameter": "-z --zdrop",
+            "Description": "Z-drop score for splice/non-splice alignment. [400]"
+        },
+        {
+            "Parameter": "-w --band-width",
+            "Description": "Bandwidth used in chaining and DP-based alignment. [500]"
+        },
+        {
+            "Parameter": "-R --noncan",
+            "Description": "Penalty score for non-canonical splice junction sites. [9]"
+        },
+        {
+            "Parameter": "-N --top-num-aln",
+            "Description": "Max allowed number of secondary alignment. [4]"
+        },
+        {
+            "Parameter": "-Q --without-qual",
+            "Description": "Don't output base quality in SAM"
+        },
+        {
+            "Parameter": "-f --temp-file-perfix",
+            "Description": "Route of temporary files after the first-pass alignment. [1pass_anchor] If you run more than one tgs program in the same time, you must point out different routes of temporary files for each program!!! If no, every deSALT program will write temporary data to the same file which will cause crash of program in 2-pass alignment due to inconsistent temporary data."
+        },
+        {
+            "Parameter": "-o --output",
+            "Description": "Output file (SAM format). [./aln.sam]"
+        }
+    ]
+}

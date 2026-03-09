@@ -1,0 +1,68 @@
+{
+    "Command": [
+        {
+            "Parameter": "--help",
+            "Description": "This help."
+        },
+        {
+            "Parameter": "--debug",
+            "Description": "Verbose debug output (default '0')."
+        },
+        {
+            "Parameter": "--quiet",
+            "Description": "Quiet mode, no stderr output (default '0')."
+        },
+        {
+            "Parameter": "--version",
+            "Description": "Print version and exit."
+        },
+        {
+            "Parameter": "--check",
+            "Description": "Check dependencies are installed (default '0')."
+        },
+        {
+            "Parameter": "--threads [N]",
+            "Description": "Use this many BLAST+ threads (default '1')."
+        },
+        {
+            "Parameter": "--setupdb",
+            "Description": "Format all the BLAST databases (default '0')."
+        },
+        {
+            "Parameter": "--list",
+            "Description": "List included databases (default '0')."
+        },
+        {
+            "Parameter": "--datadir [X]",
+            "Description": "Location of database folders (default '/home/houyufei/miniconda3/envs/tmp_abricate_2dc817ec/bin/../db')."
+        },
+        {
+            "Parameter": "--db [X]",
+            "Description": "Database to use (default 'resfinder')."
+        },
+        {
+            "Parameter": "--noheader",
+            "Description": "Suppress column header row (default '0')."
+        },
+        {
+            "Parameter": "--csv",
+            "Description": "Output CSV instead of TSV (default '0')."
+        },
+        {
+            "Parameter": "--nopath",
+            "Description": "Strip filename paths from FILE column (default '0')."
+        },
+        {
+            "Parameter": "--minid [n.n]",
+            "Description": "Minimum DNA %identity (default '75')."
+        },
+        {
+            "Parameter": "--mincov [n.n]",
+            "Description": "Minimum DNA %coverage (default '0')."
+        },
+        {
+            "Parameter": "--summary",
+            "Description": "Summarize multiple reports into a table (default '0')."
+        }
+    ]
+}

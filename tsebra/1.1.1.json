@@ -1,0 +1,48 @@
+{
+    "Command": [
+        {
+            "Parameter": "-h, --help",
+            "Description": "show this help message and exit"
+        },
+        {
+            "Parameter": "-g, --gtf GTF",
+            "Description": "List (separated by commas) of gene prediciton files in gtf. (e.g. gene_pred1.gtf,gene_pred2.gtf,gene_pred3.gtf)"
+        },
+        {
+            "Parameter": "-k, --keep_gtf KEEP_GTF",
+            "Description": "List (separated by commas) of gene prediciton files in gtf. These gene sets are used the same way as other inputs, but TSEBRA ensures that all transcripts from these gene sets are included in the output."
+        },
+        {
+            "Parameter": "-e, --hintfiles HINTFILES",
+            "Description": "List (separated by commas) of files containing extrinsic evidence in gff. (e.g. hintsfile1.gff,hintsfile2.gtf,3.gtf)"
+        },
+        {
+            "Parameter": "-c, --cfg CFG",
+            "Description": "Configuration file that sets the parameter for TSEBRA. You can find the recommended parameter at config/default.cfg."
+        },
+        {
+            "Parameter": "--filter_single_exon_genes",
+            "Description": "Filter out all single-exon genes out that are not supported by at least one start- or stop-codon hint."
+        },
+        {
+            "Parameter": "--ignore_tx_phase",
+            "Description": "Ignore the phase of transcripts while detecting clusters of overlapping transcripts."
+        },
+        {
+            "Parameter": "-s, --score_tab SCORE_TAB",
+            "Description": "Prints the transcript scores as a table to the specified file."
+        },
+        {
+            "Parameter": "-o, --out OUT",
+            "Description": "Outputfile for the combined gene prediciton in gtf."
+        },
+        {
+            "Parameter": "-q, --quiet",
+            "Description": "Quiet mode."
+        },
+        {
+            "Parameter": "-v, --verbose VERBOSE",
+            "Description": ""
+        }
+    ]
+}

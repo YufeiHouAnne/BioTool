@@ -1,0 +1,56 @@
+{
+    "Command": [
+        {
+            "Parameter": "-i",
+            "Description": "IndexFile Prefix / -r Reference file"
+        },
+        {
+            "Parameter": "-q",
+            "Description": "QueryFile[Fasta]"
+        },
+        {
+            "Parameter": "-t",
+            "Description": "number of threads [8]"
+        },
+        {
+            "Parameter": "-o",
+            "Description": "Set the prefix of the output files [output]"
+        },
+        {
+            "Parameter": "-fmt",
+            "Description": "Set the output format 1:maf, 2:aln [1]"
+        },
+        {
+            "Parameter": "-idy",
+            "Description": "Set the minimal sequence identity (0-100) of a local alignment [70]"
+        },
+        {
+            "Parameter": "-slen",
+            "Description": "Set the minimal seed length [15]"
+        },
+        {
+            "Parameter": "-alen",
+            "Description": "Set the minimal alignment length [200]"
+        },
+        {
+            "Parameter": "-ind",
+            "Description": "Set the maximal indel size [25]"
+        },
+        {
+            "Parameter": "-clr",
+            "Description": "Set the minimal cluster size [200]"
+        },
+        {
+            "Parameter": "-sen",
+            "Description": "Sensitive mode [False]"
+        },
+        {
+            "Parameter": "-dp",
+            "Description": "Output Dot-plots"
+        },
+        {
+            "Parameter": "-gp",
+            "Description": "Specify the path of gnuplot"
+        }
+    ]
+}

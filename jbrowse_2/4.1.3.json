@@ -1,0 +1,64 @@
+{
+    "Command": [
+        {
+            "Parameter": "create",
+            "Description": "Downloads and installs the latest JBrowse 2 release"
+        },
+        {
+            "Parameter": "add-assembly",
+            "Description": "Add an assembly to a JBrowse 2 configuration"
+        },
+        {
+            "Parameter": "add-track",
+            "Description": "Add a track to a JBrowse 2 configuration"
+        },
+        {
+            "Parameter": "text-index",
+            "Description": "Make a text-indexing file for any given track(s)"
+        },
+        {
+            "Parameter": "admin-server",
+            "Description": "Start up a small admin server for JBrowse configuration"
+        },
+        {
+            "Parameter": "upgrade",
+            "Description": "Upgrades JBrowse 2 to latest version"
+        },
+        {
+            "Parameter": "make-pif",
+            "Description": "Creates pairwise indexed PAF (PIF), with bgzip and tabix"
+        },
+        {
+            "Parameter": "sort-gff",
+            "Description": "Helper utility to sort GFF files for tabix"
+        },
+        {
+            "Parameter": "sort-bed",
+            "Description": "Helper utility to sort BED files for tabix"
+        },
+        {
+            "Parameter": "add-connection",
+            "Description": "Add a connection to a JBrowse 2 configuration"
+        },
+        {
+            "Parameter": "add-track-json",
+            "Description": "Add a track configuration directly from a JSON hunk"
+        },
+        {
+            "Parameter": "remove-track",
+            "Description": "Remove a track configuration from a JBrowse 2 configuration"
+        },
+        {
+            "Parameter": "set-default-session",
+            "Description": "Set a default session with views and tracks"
+        },
+        {
+            "Parameter": "-h, --help",
+            "Description": "Show help"
+        },
+        {
+            "Parameter": "-v, --version",
+            "Description": "Show version"
+        }
+    ]
+}

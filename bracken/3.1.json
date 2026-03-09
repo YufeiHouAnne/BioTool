@@ -1,0 +1,36 @@
+{
+    "Command": [
+        {
+            "Parameter": "-v",
+            "Description": "Echoes the current software version and exits"
+        },
+        {
+            "Parameter": "MY_DB",
+            "Description": "location of Kraken database"
+        },
+        {
+            "Parameter": "INPUT",
+            "Description": "Kraken REPORT file to use for abundance estimation"
+        },
+        {
+            "Parameter": "OUTPUT",
+            "Description": "file name for Bracken default output"
+        },
+        {
+            "Parameter": "OUTREPORT",
+            "Description": "New Kraken REPORT output file with Bracken read estimates"
+        },
+        {
+            "Parameter": "READ_LEN",
+            "Description": "read length to get all classifications for (default: 100)"
+        },
+        {
+            "Parameter": "LEVEL",
+            "Description": "level to estimate abundance at [options: D,P,C,O,F,G,S,S1,etc] (default: S)"
+        },
+        {
+            "Parameter": "THRESHOLD",
+            "Description": "number of reads required PRIOR to abundance estimation to perform reestimation (default: 0)"
+        }
+    ]
+}

@@ -1,0 +1,56 @@
+{
+    "Command": [
+        {
+            "Parameter": "correct",
+            "Description": "homology-based misassembly correction"
+        },
+        {
+            "Parameter": "scaffold",
+            "Description": "homology-based assembly scaffolding"
+        },
+        {
+            "Parameter": "patch",
+            "Description": "homology-based assembly patching"
+        },
+        {
+            "Parameter": "merge",
+            "Description": "scaffold merging"
+        },
+        {
+            "Parameter": "agp2fa",
+            "Description": "build a FASTA file from an AGP file"
+        },
+        {
+            "Parameter": "agpcheck",
+            "Description": "check for valid AGP file format"
+        },
+        {
+            "Parameter": "asmstats",
+            "Description": "assembly statistics"
+        },
+        {
+            "Parameter": "splitasm",
+            "Description": "split an assembly at gaps"
+        },
+        {
+            "Parameter": "delta2paf",
+            "Description": "delta to PAF file conversion"
+        },
+        {
+            "Parameter": "paf2delta",
+            "Description": "PAF to delta file conversion"
+        },
+        {
+            "Parameter": "updategff",
+            "Description": "update gff intervals"
+        },
+        {
+            "Parameter": "-c, --citation",
+            "Description": ""
+        },
+        {
+            "Parameter": "-v, --version",
+            "Description": ""
+        }
+    ]
+}

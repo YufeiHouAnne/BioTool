@@ -1,0 +1,88 @@
+{
+    "Command": [
+        {
+            "Parameter": "--gtf",
+            "Description": "GTF annotation path"
+        },
+        {
+            "Parameter": "-i, --input",
+            "Description": "Input fast{a,q} file"
+        },
+        {
+            "Parameter": "-p, --tpaf",
+            "Description": "Long read transcriptome alignment paf path"
+        },
+        {
+            "Parameter": "-g, --gpaf",
+            "Description": "Long read whole genom e alignment paf path"
+        },
+        {
+            "Parameter": "-m, --homology",
+            "Description": "Homolog gene pairs csv"
+        },
+        {
+            "Parameter": "-d, --duplications",
+            "Description": "genomicSuperDups.txt, unzipped"
+        },
+        {
+            "Parameter": "-s, --transcriptome-self-align",
+            "Description": "Self align tsv"
+        },
+        {
+            "Parameter": "-o, --output",
+            "Description": "Output prefix for an existing path"
+        },
+        {
+            "Parameter": "--min-support",
+            "Description": "Minimum read support for fusion calls (default: 3)"
+        },
+        {
+            "Parameter": "--max-rt-distance",
+            "Description": "Maximum distance between genes for read-through events (default: 500000)"
+        },
+        {
+            "Parameter": "--max-rt-fin",
+            "Description": "Maximum value of chimeric-count / normal-count for read-through events (default: 0.2)"
+        },
+        {
+            "Parameter": "--non-coding",
+            "Description": "Allow non-coding genes and transcripts while calling gene fusions"
+        },
+        {
+            "Parameter": "--prefix-filter",
+            "Description": "Maximum number of unaligned prefix bases"
+        },
+        {
+            "Parameter": "--suffix-filter",
+            "Description": "Maximum number of unaligned suffix bases"
+        },
+        {
+            "Parameter": "--mid-filter",
+            "Description": "Maximum number of unaligned bases between fusion gene alignments"
+        },
+        {
+            "Parameter": "--no-strand-switch",
+            "Description": "Don't allow strand switches"
+        },
+        {
+            "Parameter": "-t, --threads",
+            "Description": "Number of threads (default: 8)"
+        },
+        {
+            "Parameter": "-e, --force",
+            "Description": "Force run, overwrites files in the output folder"
+        },
+        {
+            "Parameter": "--keep-noncoding",
+            "Description": "Keep non-coding exons"
+        },
+        {
+            "Parameter": "-h, --help",
+            "Description": "Prints help"
+        },
+        {
+            "Parameter": "-v, --version",
+            "Description": "Prints version"
+        }
+    ]
+}

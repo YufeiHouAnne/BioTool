@@ -1,0 +1,120 @@
+{
+    "Command": [
+        {
+            "Parameter": "-i (or --input)",
+            "Description": "seq_file_name is the name of the nucleotide or amino-acid sequence file in PHYLIP format."
+        },
+        {
+            "Parameter": "-d (or --datatype)",
+            "Description": "data_type is 'nt' for nucleotide (default), 'aa' for amino-acid sequences, or 'generic',\n\t\t(use NEXUS file format and the 'symbols' parameter here)."
+        },
+        {
+            "Parameter": "-q (or --sequential)",
+            "Description": "Changes interleaved format (default) to sequential format."
+        },
+        {
+            "Parameter": "-n (or --multiple)",
+            "Description": "nb_data_sets is an integer corresponding to the number of data sets to analyse."
+        },
+        {
+            "Parameter": "-p (or --pars)",
+            "Description": "Use a minimum parsimony starting tree. This option is taken into account when the '-u' option\n\t\tis absent and when tree topology modifications are to be done."
+        },
+        {
+            "Parameter": "-b (or --bootstrap)",
+            "Description": "int >  0: int is the number of bootstrap replicates.\n\t\tint =  0: neither approximate likelihood ratio test nor bootstrap values are computed.\n\t\tint = -1: approximate likelihood ratio test returning aLRT statistics.\n\t\tint = -2: approximate likelihood ratio test returning Chi2-based parametric branch supports.\n\t\tint = -4: SH-like branch supports alone.\n\t\tint = -5: (default) approximate Bayes branch supports."
+        },
+        {
+            "Parameter": "--tbe",
+            "Description": "Computes TBE instead of FBP (standard) bootstrap support\n\t\tHas no effect with -b <= 0"
+        },
+        {
+            "Parameter": "-m (or --model)",
+            "Description": "model : substitution model name.\n\t\t- Nucleotide-based models : HKY85 (default) | JC69 | K80 | F81 | F84 \n\t\t TN93 | GTR | custom (*)\n\t\t(*) : for the custom option, a string of six digits identifies the model. For instance, 000000\n\t\t corresponds to F81 (or JC69 provided the distribution of nucleotide frequencies is uniform).\n\t\t 012345 corresponds to GTR. This option can be used for encoding any model that is a nested within GTR.\n\n\t\t- Amino-acid based models : LG (default) | WAG | JTT | MtREV | Dayhoff | DCMut \n\t\t RtREV | CpREV | VT | AB | Blosum62 | MtMam | MtArt\n\t\t HIVw |  HIVb | custom"
+        },
+        {
+            "Parameter": "--aa_rate_file",
+            "Description": "filename is the name of the file that provides the amino acid substitution rate matrix in PAML format.\n\t\tIt is compulsory to use this option when analysing amino acid sequences with the `custom' model."
+        },
+        {
+            "Parameter": "-f",
+            "Description": "e : the character frequencies are determined as follows :\n\t\t- Nucleotide sequences: (Empirical) the equilibrium base frequencies are estimated by counting\n\t\t the occurence of the different bases in the alignment.\n\t\t- Amino-acid sequences: (Empirical) the equilibrium amino-acid frequencies are estimated by counting\n\t\t the occurence of the different amino-acids in the alignment.\n\n\t\tm : the character frequencies are determined as follows :\n\t\t- Nucleotide sequences: (ML) the equilibrium base frequencies are estimated using maximum likelihood \n\t\t- Amino-acid sequences: (Model) the equilibrium amino-acid frequencies are estimated using\n\t\t the frequencies defined by the substitution model.\n\n\t\tfA,fC,fG,fT : only valid for nucleotide-based models. fA, fC, fG and fT are floating numbers that \n\t\t correspond to the frequencies of A, C, G and T respectively (WARNING: do not use any blank space between\n\t\t your values of nucleotide frequencies, only commas!)"
+        },
+        {
+            "Parameter": "-t (or --ts/tv)",
+            "Description": "ts/tv_ratio : transition/transversion ratio. DNA sequences only.\n\t\tCan be a fixed positive value (ex:4.0) or e to get the maximum likelihood estimate."
+        },
+        {
+            "Parameter": "-v (or --pinv)",
+            "Description": "prop_invar : proportion of invariable sites.\n\t\tCan be a fixed value in the [0,1] range or e to get the maximum likelihood estimate."
+        },
+        {
+            "Parameter": "-c (or --nclasses)",
+            "Description": "nb_subst_cat : number of relative substitution rate categories. Default : nb_subst_cat=4.\n\t\tMust be a positive integer."
+        },
+        {
+            "Parameter": "--freerates (or --free_rates or --freerate or --free_rate)",
+            "Description": "FreeRate model of substitution rate variation across sites."
+        },
+        {
+            "Parameter": "-a (or --alpha)",
+            "Description": "gamma : distribution of the gamma distribution shape parameter.\n\t\tCan be a fixed positive value or e to get the maximum likelihood estimate."
+        },
+        {
+            "Parameter": "-s (or --search)",
+            "Description": "Tree topology search operation option.\n\t\tCan be either NNI (default, fast) or SPR (a bit slower than NNI) or BEST (best of NNI and SPR search)."
+        },
+        {
+            "Parameter": "-u (or --inputtree)",
+            "Description": "user_tree_file : starting tree filename. The tree must be in Newick format."
+        },
+        {
+            "Parameter": "-o",
+            "Description": "This option focuses on specific parameter optimisation.\n\t\tparams=tlr : tree topology (t), branch length (l) and rate parameters (r) are optimised.\n\t\tparams=tl  : tree topology and branch length are optimised.\n\t\tparams=lr  : branch length and rate parameters are optimised.\n\t\tparams=l   : branch length are optimised.\n\t\tparams=r   : rate parameters are optimised.\n\t\tparams=n   : no parameter is optimised."
+        },
+        {
+            "Parameter": "--rand_start",
+            "Description": "This option sets the initial tree to random.\n\t\tIt is only valid if SPR searches are to be performed."
+        },
+        {
+            "Parameter": "--n_rand_starts",
+            "Description": "num is the number of initial random trees to be used.\n\t\tIt is only valid if SPR searches are to be performed."
+        },
+        {
+            "Parameter": "--r_seed",
+            "Description": "num is the seed used to initiate the random number generator.\n\t\tMust be an integer."
+        },
+        {
+            "Parameter": "--print_site_lnl",
+            "Description": "Print the likelihood for each site in file *_phyml_lk.txt."
+        },
+        {
+            "Parameter": "--print_trace",
+            "Description": "Print each phylogeny explored during the tree search process\n\t\tin file *_phyml_trace.txt."
+        },
+        {
+            "Parameter": "--run_id",
+            "Description": "Append the string ID_string at the end of each PhyML output file.\n\t\tThis option may be useful when running simulations involving PhyML."
+        },
+        {
+            "Parameter": "--quiet",
+            "Description": "No interactive question (for running in batch mode) and quiet output."
+        },
+        {
+            "Parameter": "--no_memory_check",
+            "Description": "No interactive question for memory usage (for running in batch mode). Normal output otherwise."
+        },
+        {
+            "Parameter": "--leave_duplicates",
+            "Description": "PhyML removes duplicate sequences by default. Use this option to leave them in."
+        },
+        {
+            "Parameter": "--alias_subpatt",
+            "Description": "Site aliasing is generalized at the subtree level. Sometimes lead to faster calculations.\n\t\tSee Kosakovsky Pond SL, Muse SV, Sytematic Biology (2004) for an example."
+        },
+        {
+            "Parameter": "--boot_progress_display",
+            "Description": "num is the frequency at which the bootstrap progress bar will be updated.\n\t\tMust be an integer."
+        }
+    ]
+}

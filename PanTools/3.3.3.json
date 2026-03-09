@@ -1,0 +1,196 @@
+{
+    "Command": [
+        {
+            "Parameter": "build_pangenome",
+            "Description": "Build a pangenome out of a set of genomes."
+        },
+        {
+            "Parameter": "add_genomes",
+            "Description": "Add new genomes to an available pangenome."
+        },
+        {
+            "Parameter": "build_panproteome",
+            "Description": "Build a panproteome out of a set of proteins."
+        },
+        {
+            "Parameter": "add_annotations",
+            "Description": "Add annotations to a pangenome."
+        },
+        {
+            "Parameter": "add_functions",
+            "Description": "Add functional annotations to existing genomes."
+        },
+        {
+            "Parameter": "add_phenotype",
+            "Description": "Add phenotypes to the pangenomes."
+        },
+        {
+            "Parameter": "busco_protein",
+            "Description": "Identify BUSCO genes in the pangenome."
+        },
+        {
+            "Parameter": "remove_annotations",
+            "Description": "Remove all the genomic features belonging to structural annotations."
+        },
+        {
+            "Parameter": "remove_nodes",
+            "Description": "To remove a selection of nodes from a pangenome."
+        },
+        {
+            "Parameter": "remove_phenotype",
+            "Description": "Remove phenotypes nodes or specific phenotype properties from nodes."
+        },
+        {
+            "Parameter": "remove_grouping",
+            "Description": "Remove an homology grouping from the pangenome."
+        },
+        {
+            "Parameter": "group",
+            "Description": "Create homology groups in the protein space of the pangenome."
+        },
+        {
+            "Parameter": "optimal_grouping",
+            "Description": "Identify the optimal grouping in the protein space of the pangenome."
+        },
+        {
+            "Parameter": "move_grouping",
+            "Description": "Inactivate the current homology grouping."
+        },
+        {
+            "Parameter": "change_grouping",
+            "Description": "Activate one of inactive homology groupings."
+        },
+        {
+            "Parameter": "retrieve_features",
+            "Description": "Retrieve the sequence of annotated features from the pangenome."
+        },
+        {
+            "Parameter": "retrieve_regions",
+            "Description": "Retrieve the sequence of some genomic regios from the pangenome."
+        },
+        {
+            "Parameter": "retrieve_genomes",
+            "Description": "Retrieve the full sequence of some genomes."
+        },
+        {
+            "Parameter": "map",
+            "Description": "Map single or paired-end short reads to all or a sebset of the constituent genomes."
+        },
+        {
+            "Parameter": "metrics",
+            "Description": "Report metrics for all available features of the pangenome."
+        },
+        {
+            "Parameter": "gene_classification",
+            "Description": "Classify the gene repertoire as core, accessory or unique."
+        },
+        {
+            "Parameter": "pangenome_size_genes",
+            "Description": "Determine the openness of the pangenome based on homology groups."
+        },
+        {
+            "Parameter": "core_unique_thresholds",
+            "Description": "Test the effect of changing the --core-threshold and --unique-threshold."
+        },
+        {
+            "Parameter": "grouping_overview",
+            "Description": "Create an overview table for every homology grouping in the pangenome."
+        },
+        {
+            "Parameter": "locate_genes",
+            "Description": "Identify co-localized genes in a set of homology groups."
+        },
+        {
+            "Parameter": "group_info",
+            "Description": "Report all available information of one or multiple homology groups."
+        },
+        {
+            "Parameter": "kmer_classification",
+            "Description": "Classify the k-mer content as core, accessory or unique."
+        },
+        {
+            "Parameter": "pangenome_size_kmers",
+            "Description": "Determine the openess of the pangenome based on k-mer sequences."
+        },
+        {
+            "Parameter": "functional_classification",
+            "Description": "Classify functional annotations as core, accessory or unique."
+        },
+        {
+            "Parameter": "function_overview",
+            "Description": "Create an overview table for each functional annotation type in the pangenome."
+        },
+        {
+            "Parameter": "go_enrichment",
+            "Description": "Identify over or underrepresented GO terms in a set of genes."
+        },
+        {
+            "Parameter": "msa_of_group",
+            "Description": "Align the protein and nucleotide sequences of homology groups."
+        },
+        {
+            "Parameter": "msa_of_multiple_groups",
+            "Description": "Use sequences from multiple homology groups for a single alignment."
+        },
+        {
+            "Parameter": "msa_of_regions",
+            "Description": "Align a selection of genomic regions."
+        },
+        {
+            "Parameter": "find_genes_by_name",
+            "Description": "Find genes matching a gene name."
+        },
+        {
+            "Parameter": "find_genes_by_function",
+            "Description": "Find genes connected to a functional annotation."
+        },
+        {
+            "Parameter": "find_genes_in_region",
+            "Description": "Find genes in a given genomic region."
+        },
+        {
+            "Parameter": "core_snp_tree",
+            "Description": "Create a SNP tree from single-copy genes."
+        },
+        {
+            "Parameter": "consensus_tree",
+            "Description": "Create a consensus tree from gene trees."
+        },
+        {
+            "Parameter": "ani",
+            "Description": "Create an ANI distance tree."
+        },
+        {
+            "Parameter": "mlsa_find_genes",
+            "Description": "Step 1/3 of MLSA. Search and filter suitable genes for the MLSA."
+        },
+        {
+            "Parameter": "mlsa_concatenate",
+            "Description": "Step 2/3 of MLSA. Concatenate the gene selection into a single continuous sequence."
+        },
+        {
+            "Parameter": "mlsa",
+            "Description": "Step 3/3 of MLSA. Run IQ-tree on the concatenated sequences."
+        },
+        {
+            "Parameter": "rename_phylogeny",
+            "Description": "Update the terminal nodes (leaves) of a phylogenic tree."
+        },
+        {
+            "Parameter": "reroot_phylogeny",
+            "Description": "(Re) root a phylogenetic tree."
+        },
+        {
+            "Parameter": "create_tree_template",
+            "Description": "Create templates for coloring phylogenetic trees in iTOL."
+        },
+        {
+            "Parameter": "version or v",
+            "Description": "To show the versions of PanTools, JVM and Neo4j."
+        },
+        {
+            "Parameter": "help or h",
+            "Description": "Show the manual."
+        }
+    ]
+}

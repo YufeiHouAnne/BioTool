@@ -1,0 +1,20 @@
+{
+    "Command": [
+        {
+            "Parameter": "output_prefix",
+            "Description": "Prefix for output files."
+        },
+        {
+            "Parameter": "unique_length_required",
+            "Description": "Minimum length of unique sequence required around a variant."
+        },
+        {
+            "Parameter": "min_size",
+            "Description": "Minimum size of variant to report."
+        },
+        {
+            "Parameter": "max_size",
+            "Description": "Maximum size of variant to report."
+        }
+    ]
+}

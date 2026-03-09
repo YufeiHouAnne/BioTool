@@ -1,0 +1,32 @@
+{
+    "Command": [
+        {
+            "Parameter": "-graphic",
+            "Description": "produce a graphic with the given format"
+        },
+        {
+            "Parameter": "-width",
+            "Description": "the width of the graphic in pixels"
+        },
+        {
+            "Parameter": "-height",
+            "Description": "the height of the graphic in pixels"
+        },
+        {
+            "Parameter": "-url",
+            "Description": "the input file is a URL"
+        },
+        {
+            "Parameter": "-help",
+            "Description": "option to print this message"
+        },
+        {
+            "Parameter": "<tree-file-name>",
+            "Description": "The name of the tree file to be processed."
+        },
+        {
+            "Parameter": "<graphic-file-name>",
+            "Description": "The name of the output graphic file."
+        }
+    ]
+}

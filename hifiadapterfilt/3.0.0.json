@@ -1,0 +1,24 @@
+{
+    "Command": [
+        {
+            "Parameter": "-p",
+            "Description": "sequence file Prefix"
+        },
+        {
+            "Parameter": "-l",
+            "Description": "minimum match Length to filter. Default=44"
+        },
+        {
+            "Parameter": "-m",
+            "Description": "minimum Match percentage to filter. Default=97"
+        },
+        {
+            "Parameter": "-t",
+            "Description": "number of Threads for blastn. Default=8"
+        },
+        {
+            "Parameter": "-o",
+            "Description": "Outdirectory prefix Default=."
+        }
+    ]
+}

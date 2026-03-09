@@ -1,0 +1,12 @@
+{
+    "Command": [
+        {
+            "Parameter": "<genome.gbk>",
+            "Description": "Input genome file in GenBank format."
+        },
+        {
+            "Parameter": "<outputfile.txt>",
+            "Description": "Output file to store the results."
+        }
+    ]
+}

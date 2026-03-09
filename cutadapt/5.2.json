@@ -1,0 +1,252 @@
+{
+    "Command": [
+        {
+            "Parameter": "-h, --help",
+            "Description": "Show this help message and exit"
+        },
+        {
+            "Parameter": "--version",
+            "Description": "Show version number and exit"
+        },
+        {
+            "Parameter": "--debug",
+            "Description": "Print debug log. Use twice to also print DP matrices"
+        },
+        {
+            "Parameter": "-j CORES, --cores CORES",
+            "Description": "Number of CPU cores to use. Use 0 to auto-detect. Default: 1"
+        },
+        {
+            "Parameter": "-a ADAPTER, --adapter ADAPTER",
+            "Description": "Sequence of an adapter ligated to the 3' end (paired data: of the first read). The adapter and subsequent bases are trimmed. If a '$' character is appended ('anchoring'), the adapter is only found if it is a suffix of the read."
+        },
+        {
+            "Parameter": "-g ADAPTER, --front ADAPTER",
+            "Description": "Sequence of an adapter ligated to the 5' end (paired data: of the first read). The adapter and any preceding bases are trimmed. Partial matches at the 5' end are allowed. If a '^' character is prepended ('anchoring'), the adapter is only found if it is a prefix of the read."
+        },
+        {
+            "Parameter": "-b ADAPTER, --anywhere ADAPTER",
+            "Description": "Sequence of an adapter that may be ligated to the 5' or 3' end (paired data: of the first read). Both types of matches as described under -a and -g are allowed. If the first base of the read is part of the match, the behavior is as with -g, otherwise as with -a. This option is mostly for rescuing failed library preparations - do not use if you know which end your adapter was ligated to!"
+        },
+        {
+            "Parameter": "-e E, --error-rate E, --errors E",
+            "Description": "Maximum allowed error rate (if 0 <= E < 1), or absolute number of errors for full-length adapter match (if E is an integer >= 1). Error rate = no. of errors divided by length of matching region. Default: 0.1 (10%)"
+        },
+        {
+            "Parameter": "--no-indels",
+            "Description": "Allow only mismatches in alignments. Default: allow both mismatches and indels"
+        },
+        {
+            "Parameter": "-n COUNT, --times COUNT",
+            "Description": "Remove up to COUNT adapters from each read. Default: 1"
+        },
+        {
+            "Parameter": "-O MINLENGTH, --overlap MINLENGTH",
+            "Description": "Require MINLENGTH overlap between read and adapter for an adapter to be found. Default: 3"
+        },
+        {
+            "Parameter": "--match-read-wildcards",
+            "Description": "Interpret IUPAC wildcards in reads. Default: False"
+        },
+        {
+            "Parameter": "-N, --no-match-adapter-wildcards",
+            "Description": "Do not interpret IUPAC wildcards in adapters."
+        },
+        {
+            "Parameter": "--action {trim,retain,mask,lowercase,crop,none}",
+            "Description": "What to do if a match was found. trim: trim adapter and up- or downstream sequence; retain: trim, but retain adapter; mask: replace with 'N' characters; lowercase: convert to lowercase; crop: trim up and downstream sequence; none: leave unchanged. Default: trim"
+        },
+        {
+            "Parameter": "--rc, --revcomp",
+            "Description": "Check both the read and its reverse complement for adapter matches. If match is on reverse-complemented version, output that one. Default: check only read"
+        },
+        {
+            "Parameter": "-u LEN, --cut LEN",
+            "Description": "Remove LEN bases from each read (or R1 if paired; use -U option for R2). If LEN is positive, remove bases from the beginning. If LEN is negative, remove bases from the end. Can be used twice if LENs have different signs. Applied *before* adapter trimming."
+        },
+        {
+            "Parameter": "--nextseq-trim 3'CUTOFF",
+            "Description": "NextSeq-specific quality trimming (each read). Trims also dark cycles appearing as high-quality G bases."
+        },
+        {
+            "Parameter": "-q [5'CUTOFF,]3'CUTOFF, --quality-cutoff [5'CUTOFF,]3'CUTOFF",
+            "Description": "Trim low-quality bases from 5' and/or 3' ends of each read before adapter removal. Applied to both reads if data is paired. If one value is given, only the 3' end is trimmed. If two comma-separated cutoffs are given, the 5' end is trimmed with the first cutoff, the 3' end with the second."
+        },
+        {
+            "Parameter": "--quality-base N",
+            "Description": "Assume that quality values in FASTQ are encoded as ascii(quality + N). This needs to be set to 64 for some old Illumina FASTQ files. Default: 33"
+        },
+        {
+            "Parameter": "--poly-a",
+            "Description": "Trim poly-A tails"
+        },
+        {
+            "Parameter": "--length LENGTH, -l LENGTH",
+            "Description": "Shorten reads to LENGTH. Positive values remove bases at the end while negative ones remove bases at the beginning. This and the following modifications are applied after adapter trimming."
+        },
+        {
+            "Parameter": "--trim-n",
+            "Description": "Trim N's on ends of reads."
+        },
+        {
+            "Parameter": "--length-tag TAG",
+            "Description": "Search for TAG followed by a decimal number in the description field of the read. Replace the decimal number with the correct length of the trimmed read. For example, use --length-tag 'length=' to correct fields like 'length=123'."
+        },
+        {
+            "Parameter": "--strip-suffix STRIP_SUFFIX",
+            "Description": "Remove this suffix from read names if present. Can be given multiple times."
+        },
+        {
+            "Parameter": "-x PREFIX, --prefix PREFIX",
+            "Description": "Add this prefix to read names. Use {name} to insert the name of the matching adapter."
+        },
+        {
+            "Parameter": "-y SUFFIX, --suffix SUFFIX",
+            "Description": "Add this suffix to read names; can also include {name}"
+        },
+        {
+            "Parameter": "--rename TEMPLATE",
+            "Description": "Rename reads using TEMPLATE containing variables such as {id}, {adapter_name} etc. (see documentation)"
+        },
+        {
+            "Parameter": "--zero-cap, -z",
+            "Description": "Change negative quality values to zero."
+        },
+        {
+            "Parameter": "-m LEN[:LEN2], --minimum-length LEN[:LEN2]",
+            "Description": "Discard reads shorter than LEN. Default: 0"
+        },
+        {
+            "Parameter": "-M LEN[:LEN2], --maximum-length LEN[:LEN2]",
+            "Description": "Discard reads longer than LEN. Default: no limit"
+        },
+        {
+            "Parameter": "--max-n COUNT",
+            "Description": "Discard reads with more than COUNT 'N' bases. If COUNT is a number between 0 and 1, it is interpreted as a fraction of the read length."
+        },
+        {
+            "Parameter": "--max-expected-errors ERRORS, --max-ee ERRORS",
+            "Description": "Discard reads whose expected number of errors (computed from quality values) exceeds ERRORS."
+        },
+        {
+            "Parameter": "--max-average-error-rate ERROR_RATE, --max-aer ERROR_RATE",
+            "Description": "as --max-expected-errors (see above), but divided by length to account for reads of varying length."
+        },
+        {
+            "Parameter": "--discard-trimmed, --discard",
+            "Description": "Discard reads that contain an adapter. Use also -O to avoid discarding too many randomly matching reads."
+        },
+        {
+            "Parameter": "--discard-untrimmed, --trimmed-only",
+            "Description": "Discard reads that do not contain an adapter."
+        },
+        {
+            "Parameter": "--discard-casava",
+            "Description": "Discard reads that did not pass CASAVA filtering (header has :Y:)."
+        },
+        {
+            "Parameter": "--quiet",
+            "Description": "Print only error messages."
+        },
+        {
+            "Parameter": "--report {full,minimal}",
+            "Description": "Which type of report to print: 'full' or 'minimal'. Default: full"
+        },
+        {
+            "Parameter": "--json FILE",
+            "Description": "Dump report in JSON format to FILE"
+        },
+        {
+            "Parameter": "-o FILE, --output FILE",
+            "Description": "Write trimmed reads to FILE. FASTQ or FASTA format is chosen depending on input. Summary report is sent to standard output. Use '{name}' for demultiplexing (see docs). Default: write to standard output"
+        },
+        {
+            "Parameter": "--fasta",
+            "Description": "Output FASTA to standard output even on FASTQ input."
+        },
+        {
+            "Parameter": "--compression-level N",
+            "Description": "Compression level for compressed output files. Default: 1"
+        },
+        {
+            "Parameter": "--info-file FILE",
+            "Description": "Write information about each read and its adapter matches into FILE. See the documentation for the file format."
+        },
+        {
+            "Parameter": "-r FILE, --rest-file FILE",
+            "Description": "When the adapter matches in the middle of a read, write the rest (after the adapter) to FILE."
+        },
+        {
+            "Parameter": "--wildcard-file FILE",
+            "Description": "When the adapter has N wildcard bases, write adapter bases matching wildcard positions to FILE. (Inaccurate with indels.)"
+        },
+        {
+            "Parameter": "--too-short-output FILE",
+            "Description": "Write reads that are too short (according to length specified by -m) to FILE. Default: discard reads"
+        },
+        {
+            "Parameter": "--too-long-output FILE",
+            "Description": "Write reads that are too long (according to length specified by -M) to FILE. Default: discard reads"
+        },
+        {
+            "Parameter": "--untrimmed-output FILE",
+            "Description": "Write reads that do not contain any adapter to FILE. Default: output to same file as trimmed reads"
+        },
+        {
+            "Parameter": "-A ADAPTER",
+            "Description": "3' adapter to be removed from R2"
+        },
+        {
+            "Parameter": "-G ADAPTER",
+            "Description": "5' adapter to be removed from R2"
+        },
+        {
+            "Parameter": "-B ADAPTER",
+            "Description": "5'/3 adapter to be removed from R2"
+        },
+        {
+            "Parameter": "-U LENGTH",
+            "Description": "Remove LENGTH bases from R2"
+        },
+        {
+            "Parameter": "-Q [5'CUTOFF,]3'CUTOFF",
+            "Description": "Quality-trimming cutoff for R2. Default: same as for R1"
+        },
+        {
+            "Parameter": "-L LENGTH",
+            "Description": "Shorten R2 to LENGTH. Default: same as for R1"
+        },
+        {
+            "Parameter": "-p FILE, --paired-output FILE",
+            "Description": "Write R2 to FILE."
+        },
+        {
+            "Parameter": "--info-file-paired FILE",
+            "Description": "Write info about R2 to FILE (see --info-file)"
+        },
+        {
+            "Parameter": "--pair-adapters",
+            "Description": "Treat adapters given with -a/-A etc. as pairs. Either both or none are removed from each read pair."
+        },
+        {
+            "Parameter": "--pair-filter {any,both,first}",
+            "Description": "Which of the reads in a paired-end read have to match the filtering criterion in order for the pair to be filtered. Default: any"
+        },
+        {
+            "Parameter": "--interleaved",
+            "Description": "Read and/or write interleaved paired-end reads."
+        },
+        {
+            "Parameter": "--untrimmed-paired-output FILE",
+            "Description": "Write second read in a pair to this FILE when no adapter was found. Use with --untrimmed-output. Default: output to same file as trimmed reads"
+        },
+        {
+            "Parameter": "--too-short-paired-output FILE",
+            "Description": "Write second read in a pair to this file if pair is too short."
+        },
+        {
+            "Parameter": "--too-long-paired-output FILE",
+            "Description": "Write second read in a pair to this file if pair is too long."
+        }
+    ]
+}

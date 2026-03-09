@@ -1,0 +1,60 @@
+{
+    "Command": [
+        {
+            "Parameter": "-h",
+            "Description": "show this help message and exit"
+        },
+        {
+            "Parameter": "--help",
+            "Description": "show this help message and exit"
+        },
+        {
+            "Parameter": "-m {balanced,imbalanced}",
+            "Description": "Balanced or imbalanced model (balanced by default, optional)"
+        },
+        {
+            "Parameter": "--model {balanced,imbalanced}",
+            "Description": "Balanced or imbalanced model (balanced by default, optional)"
+        },
+        {
+            "Parameter": "-s SEQS",
+            "Description": "Sequences for prediction, fasta file"
+        },
+        {
+            "Parameter": "--seqs SEQS",
+            "Description": "Sequences for prediction, fasta file"
+        },
+        {
+            "Parameter": "-od OUT_DIR",
+            "Description": "Output directory (optional)"
+        },
+        {
+            "Parameter": "--out_dir OUT_DIR",
+            "Description": "Output directory (optional)"
+        },
+        {
+            "Parameter": "-of {txt,tsv}",
+            "Description": "Output format, txt or tsv (tsv by default, optional)"
+        },
+        {
+            "Parameter": "--out_format {txt,tsv}",
+            "Description": "Output format, txt or tsv (tsv by default, optional)"
+        },
+        {
+            "Parameter": "-sub {on,off}",
+            "Description": "Whether to output sub-model results, on or off (off by default, optional)"
+        },
+        {
+            "Parameter": "--sub_model {on,off}",
+            "Description": "Whether to output sub-model results, on or off (off by default, optional)"
+        },
+        {
+            "Parameter": "-att {on,off}",
+            "Description": "Whether to output attention scores, on or off (off by default, optional)"
+        },
+        {
+            "Parameter": "--attention {on,off}",
+            "Description": "Whether to output attention scores, on or off (off by default, optional)"
+        }
+    ]
+}

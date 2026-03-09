@@ -1,0 +1,64 @@
+{
+    "Command": [
+        {
+            "Parameter": "beav",
+            "Description": "beav is a tool for visualizing BAM/CRAM files."
+        },
+        {
+            "Parameter": "help",
+            "Description": "Print this help message."
+        },
+        {
+            "Parameter": "view",
+            "Description": "View a BAM/CRAM file."
+        },
+        {
+            "Parameter": "tview",
+            "Description": "Text alignment viewer (similar to samtools tview)."
+        },
+        {
+            "Parameter": "plot",
+            "Description": "Plot coverage of a BAM/CRAM file."
+        },
+        {
+            "Parameter": "pileup",
+            "Description": "Generate a pileup from a BAM/CRAM file."
+        },
+        {
+            "Parameter": "depth",
+            "Description": "Calculate depth of coverage."
+        },
+        {
+            "Parameter": "stats",
+            "Description": "Calculate statistics of a BAM/CRAM file."
+        },
+        {
+            "Parameter": "index",
+            "Description": "Create an index for a BAM/CRAM file."
+        },
+        {
+            "Parameter": "sort",
+            "Description": "Sort a BAM/CRAM file."
+        },
+        {
+            "Parameter": "merge",
+            "Description": "Merge multiple BAM/CRAM files."
+        },
+        {
+            "Parameter": "split",
+            "Description": "Split a BAM/CRAM file."
+        },
+        {
+            "Parameter": "filter",
+            "Description": "Filter a BAM/CRAM file."
+        },
+        {
+            "Parameter": "convert",
+            "Description": "Convert between BAM/CRAM and other formats."
+        },
+        {
+            "Parameter": "version",
+            "Description": "Print version information."
+        }
+    ]
+}

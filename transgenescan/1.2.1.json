@@ -1,0 +1,24 @@
+{
+    "Command": [
+        {
+            "Parameter": "-s",
+            "Description": "sequence file name including the full path"
+        },
+        {
+            "Parameter": "-o",
+            "Description": "output file name including the full path"
+        },
+        {
+            "Parameter": "-w",
+            "Description": "1 if the sequence file has complete genomic sequences, 0 if the sequence file has short sequence reads"
+        },
+        {
+            "Parameter": "-t",
+            "Description": "file name that contains model parameters; this file should be in the \"train\" directory"
+        },
+        {
+            "Parameter": "-p",
+            "Description": "the number of threads used by FragGeneScan; default is 1 thread."
+        }
+    ]
+}

@@ -1,0 +1,256 @@
+{
+    "Command": [
+        {
+            "Parameter": "-T,--analysis_type <analysis_type>",
+            "Description": "Type of analysis to run"
+        },
+        {
+            "Parameter": "-I,--input_file <input_file>",
+            "Description": "Input file containing sequence data (BAM or CRAM)"
+        },
+        {
+            "Parameter": "--showFullBamList",
+            "Description": "Emit list of input BAM/CRAM files to log"
+        },
+        {
+            "Parameter": "-rbs,--read_buffer_size <read_buffer_size>",
+            "Description": "Number of reads per SAM file to buffer in memory"
+        },
+        {
+            "Parameter": "-rf,--read_filter <read_filter>",
+            "Description": "Filters to apply to reads before analysis"
+        },
+        {
+            "Parameter": "-drf,--disable_read_filter <disable_read_filter>",
+            "Description": "Read filters to disable"
+        },
+        {
+            "Parameter": "-L,--intervals <intervals>",
+            "Description": "One or more genomic intervals over which to operate"
+        },
+        {
+            "Parameter": "-XL,--excludeIntervals <excludeIntervals>",
+            "Description": "One or more genomic intervals to exclude from processing"
+        },
+        {
+            "Parameter": "-isr,--interval_set_rule <interval_set_rule>",
+            "Description": "Set merging approach to use for combining interval inputs (UNION|INTERSECTION)"
+        },
+        {
+            "Parameter": "-im,--interval_merging <interval_merging>",
+            "Description": "Interval merging rule for abutting intervals (ALL|OVERLAPPING_ONLY)"
+        },
+        {
+            "Parameter": "-ip,--interval_padding <interval_padding>",
+            "Description": "Amount of padding (in bp) to add to each interval"
+        },
+        {
+            "Parameter": "-R,--reference_sequence <reference_sequence>",
+            "Description": "Reference sequence file"
+        },
+        {
+            "Parameter": "-ndrs,--nonDeterministicRandomSeed",
+            "Description": "Use a non-deterministic random seed"
+        },
+        {
+            "Parameter": "-maxRuntime,--maxRuntime <maxRuntime>",
+            "Description": "Stop execution cleanly as soon as maxRuntime has been reached"
+        },
+        {
+            "Parameter": "-maxRuntimeUnits,--maxRuntimeUnits <maxRuntimeUnits>",
+            "Description": "Unit of time used by maxRuntime (NANOSECONDS|MICROSECONDS|MILLISECONDS|SECONDS|MINUTES|HOURS|DAYS)"
+        },
+        {
+            "Parameter": "-dt,--downsampling_type <downsampling_type>",
+            "Description": "Type of read downsampling to employ at a given locus (NONE|ALL_READS|BY_SAMPLE)"
+        },
+        {
+            "Parameter": "-dfrac,--downsample_to_fraction <downsample_to_fraction>",
+            "Description": "Fraction of reads to downsample to"
+        },
+        {
+            "Parameter": "-dcov,--downsample_to_coverage <downsample_to_coverage>",
+            "Description": "Target coverage threshold for downsampling to coverage"
+        },
+        {
+            "Parameter": "-baq,--baq <baq>",
+            "Description": "Type of BAQ calculation to apply in the engine (OFF|CALCULATE_AS_NECESSARY|RECALCULATE)"
+        },
+        {
+            "Parameter": "-baqGOP,--baqGapOpenPenalty <baqGapOpenPenalty>",
+            "Description": "BAQ gap open penalty"
+        },
+        {
+            "Parameter": "-fixNDN,--refactor_NDN_cigar_string",
+            "Description": "Reduce NDN elements in CIGAR string"
+        },
+        {
+            "Parameter": "-fixMisencodedQuals,--fix_misencoded_quality_scores",
+            "Description": "Fix mis-encoded base quality scores"
+        },
+        {
+            "Parameter": "-allowPotentiallyMisencodedQuals,--allow_potentially_misencoded_quality_scores",
+            "Description": "Ignore warnings about base quality score encoding"
+        },
+        {
+            "Parameter": "-OQ,--useOriginalQualities",
+            "Description": "Use the base quality scores from the OQ tag"
+        },
+        {
+            "Parameter": "-DBQ,--defaultBaseQualities <defaultBaseQualities>",
+            "Description": "Assign a default base quality"
+        },
+        {
+            "Parameter": "-PF,--performanceLog <performanceLog>",
+            "Description": "Write GATK runtime performance log to this file"
+        },
+        {
+            "Parameter": "-BQSR,--BQSR <BQSR>",
+            "Description": "Input covariates table file for on-the-fly base quality score recalibration"
+        },
+        {
+            "Parameter": "-qq,--quantize_quals <quantize_quals>",
+            "Description": "Quantize quality scores to a given number of levels (with -BQSR)"
+        },
+        {
+            "Parameter": "-SQQ,--static_quantized_quals <static_quantized_quals>",
+            "Description": "Use static quantized quality scores to a given number of levels (with -BQSR)"
+        },
+        {
+            "Parameter": "-DIQ,--disable_indel_quals",
+            "Description": "Disable printing of base insertion and deletion tags (with -BQSR)"
+        },
+        {
+            "Parameter": "-EOQ,--emit_original_quals",
+            "Description": "Emit the OQ tag with the original base qualities (with -BQSR)"
+        },
+        {
+            "Parameter": "-preserveQ,--preserve_qscores_less_than <preserve_qscores_less_than>",
+            "Description": "Don't recalibrate bases with quality scores less than this threshold (with -BQSR)"
+        },
+        {
+            "Parameter": "-globalQScorePrior,--globalQScorePrior <globalQScorePrior>",
+            "Description": "Global Qscore Bayesian prior to use for BQSR"
+        },
+        {
+            "Parameter": "-secondsBetweenProgressUpdates,--secondsBetweenProgressUpdates <secondsBetweenProgressUpdates>",
+            "Description": "Time interval for process meter information output (in seconds)"
+        },
+        {
+            "Parameter": "-S,--validation_strictness <validation_strictness>",
+            "Description": "How strict should we be with validation (STRICT|LENIENT|SILENT)"
+        },
+        {
+            "Parameter": "-rpr,--remove_program_records",
+            "Description": "Remove program records from the SAM header"
+        },
+        {
+            "Parameter": "-kpr,--keep_program_records",
+            "Description": "Keep program records in the SAM header"
+        },
+        {
+            "Parameter": "-sample_rename_mapping_file,--sample_rename_mapping_file <sample_rename_mapping_file>",
+            "Description": "Rename sample IDs on-the-fly at runtime using the provided mapping file"
+        },
+        {
+            "Parameter": "-U,--unsafe <unsafe>",
+            "Description": "Enable unsafe operations: nothing will be checked at runtime (ALLOW_N_CIGAR_READS|ALLOW_UNINDEXED_BAM|ALLOW_UNSET_BAM_SORT_ORDER|NO_READ_ORDER_VERIFICATION|ALLOW_SEQ_DICT_INCOMPATIBILITY|LENIENT_VCF_PROCESSING|ALL)"
+        },
+        {
+            "Parameter": "-jdk_deflater,--use_jdk_deflater",
+            "Description": "Use the JDK Deflater instead of the IntelDeflater for writing BAMs"
+        },
+        {
+            "Parameter": "-jdk_inflater,--use_jdk_inflater",
+            "Description": "Use the JDK Inflater instead of the IntelInflater for reading BAMs"
+        },
+        {
+            "Parameter": "d_locking_when_reading_rods,--disable_auto_index_creation_and_locking_when_reading_rods",
+            "Description": "Disable both auto-generation of index files and index file locking"
+        },
+        {
+            "Parameter": "-no_cmdline_in_header,--no_cmdline_in_header",
+            "Description": "Don't include the command line in output VCF headers"
+        },
+        {
+            "Parameter": "-sites_only,--sites_only",
+            "Description": "Output sites-only VCF"
+        },
+        {
+            "Parameter": "-writeFullFormat,--never_trim_vcf_format_field",
+            "Description": "Always output all the records in VCF FORMAT fields, even if some are missing"
+        },
+        {
+            "Parameter": "-compress,--bam_compression <bam_compression>",
+            "Description": "Compression level to use for writing BAM files (0 - 9, higher is more compressed)"
+        },
+        {
+            "Parameter": "-simplifyBAM,--simplifyBAM",
+            "Description": "Strip down read content and tags"
+        },
+        {
+            "Parameter": "--disable_bam_indexing",
+            "Description": "Turn off on-the-fly creation of indices for output BAM/CRAM files"
+        },
+        {
+            "Parameter": "--generate_md5",
+            "Description": "Enable on-the-fly creation of md5s for output BAM files."
+        },
+        {
+            "Parameter": "-nt,--num_threads <num_threads>",
+            "Description": "Number of data threads to allocate to this analysis"
+        },
+        {
+            "Parameter": "-nct,--num_cpu_threads_per_data_thread <num_cpu_threads_per_data_thread>",
+            "Description": "Number of CPU threads to allocate per data thread"
+        },
+        {
+            "Parameter": "-mte,--monitorThreadEfficiency",
+            "Description": "Enable threading efficiency monitoring"
+        },
+        {
+            "Parameter": "-rgbl,--read_group_black_list <read_group_black_list>",
+            "Description": "Exclude read groups based on tags"
+        },
+        {
+            "Parameter": "-ped,--pedigree <pedigree>",
+            "Description": "Pedigree files for samples"
+        },
+        {
+            "Parameter": "-pedString,--pedigreeString <pedigreeString>",
+            "Description": "Pedigree string for samples"
+        },
+        {
+            "Parameter": "-pedValidationType,--pedigreeValidationType <pedigreeValidationType>",
+            "Description": "Validation strictness for pedigree (STRICT|SILENT)"
+        },
+        {
+            "Parameter": "-variant_index_type,--variant_index_type <variant_index_type>",
+            "Description": "Type of IndexCreator to use for VCF/BCF indices (DYNAMIC_SEEK|DYNAMIC_SIZE|LINEAR|INTERVAL)"
+        },
+        {
+            "Parameter": "-variant_index_parameter,--variant_index_parameter <variant_index_parameter>",
+            "Description": "Parameter to pass to the VCF/BCF IndexCreator"
+        },
+        {
+            "Parameter": "-ref_win_stop,--reference_window_stop <reference_window_stop>",
+            "Description": "Reference window stop"
+        },
+        {
+            "Parameter": "-l,--logging_level <logging_level>",
+            "Description": "Set the minimum level of logging"
+        },
+        {
+            "Parameter": "-log,--log_to_file <log_to_file>",
+            "Description": "Set the logging location"
+        },
+        {
+            "Parameter": "-h,--help",
+            "Description": "Generate the help message"
+        },
+        {
+            "Parameter": "-version,--version",
+            "Description": "Output version information"
+        }
+    ]
+}

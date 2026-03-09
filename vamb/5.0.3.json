@@ -1,0 +1,16 @@
+{
+    "Command": [
+        {
+            "Parameter": "{bin,taxometer,recluster}",
+            "Description": "bin                 VAMB and TaxVAMB binners\ntaxometer           refines taxonomic annotations of any metagenome\n                        classifier. See the paper 'Taxometer: deep learning\n                        improves taxonomic classification of contigs using\n                        binning features and a hierarchical loss'\nrecluster           reclustering using single-copy genes for the binning\n                        results of VAMB or TaxVAMB"
+        },
+        {
+            "Parameter": "-h, --help",
+            "Description": "Print help and exit"
+        },
+        {
+            "Parameter": "--version",
+            "Description": "show program's version number and exit"
+        }
+    ]
+}

@@ -1,0 +1,80 @@
+{
+    "Command": [
+        {
+            "Parameter": "-g [ --graph ] arg",
+            "Description": "input graph (.gfa / .vg)"
+        },
+        {
+            "Parameter": "-f [ --reads ] arg",
+            "Description": "input reads (fasta or fastq, uncompressed or gzipped)"
+        },
+        {
+            "Parameter": "-a [ --alignments-out ] arg",
+            "Description": "output alignment file (.gam)"
+        },
+        {
+            "Parameter": "-h [ --help ]",
+            "Description": "help message"
+        },
+        {
+            "Parameter": "-t [ --threads ] arg",
+            "Description": "number of threads (int) (default 1)"
+        },
+        {
+            "Parameter": "--verbose",
+            "Description": "print progress messages"
+        },
+        {
+            "Parameter": "--all-alignments",
+            "Description": "return all alignments instead of the best non-overlapping alignments"
+        },
+        {
+            "Parameter": "--try-all-seeds",
+            "Description": "extend all seeds instead of a reasonable looking subset"
+        },
+        {
+            "Parameter": "--global-alignment",
+            "Description": "force the read to be aligned end-to-end even if the alignment score is poor"
+        },
+        {
+            "Parameter": "--seeds-mum-count arg",
+            "Description": "arg longest maximal unique matches fully contained in a node (int) (-1 for all)"
+        },
+        {
+            "Parameter": "--seeds-mem-count arg",
+            "Description": "arg longest maximal exact matches fully contained in a node (int) (-1 for all)"
+        },
+        {
+            "Parameter": "--seeds-mxm-length arg",
+            "Description": "minimum length for maximal unique / exact matches (int)"
+        },
+        {
+            "Parameter": "--seeds-mxm-cache-prefix arg",
+            "Description": "store the mum/mem seeding index to the disk for reuse, or reuse it if it exists (filename prefix)"
+        },
+        {
+            "Parameter": "-s [ --seeds-file ] arg",
+            "Description": "external seeds (.gam)"
+        },
+        {
+            "Parameter": "--seeds-first-full-rows arg",
+            "Description": "no seeding, instead calculate the first arg rows fully. VERY SLOW except on tiny graphs (int)"
+        },
+        {
+            "Parameter": "-b [ --bandwidth ] arg",
+            "Description": "alignment bandwidth (int)"
+        },
+        {
+            "Parameter": "-B [ --ramp-bandwidth ] arg",
+            "Description": "ramp bandwidth (int)"
+        },
+        {
+            "Parameter": "-C [ --tangle-effort ] arg",
+            "Description": "tangle effort limit, higher results in slower but more accurate alignments (int) (-1 for unlimited)"
+        },
+        {
+            "Parameter": "--high-memory",
+            "Description": "use slightly less CPU but a lot more memory"
+        }
+    ]
+}

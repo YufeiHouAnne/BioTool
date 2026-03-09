@@ -1,0 +1,264 @@
+{
+    "Command": [
+        {
+            "Parameter": "-h,--help",
+            "Description": "Help"
+        },
+        {
+            "Parameter": "--galaxy-xml",
+            "Description": "Galaxy xml wrapper"
+        },
+        {
+            "Parameter": "-V,--version",
+            "Description": "Version info"
+        },
+        {
+            "Parameter": "-v,--verbose",
+            "Description": "Verbose"
+        },
+        {
+            "Parameter": "-q,--quiet",
+            "Description": "Quiet"
+        },
+        {
+            "Parameter": "-m,--match=<score>",
+            "Description": "Match score"
+        },
+        {
+            "Parameter": "-M,--mismatch=<score>",
+            "Description": "Mismatch score"
+        },
+        {
+            "Parameter": "--ribosum-file=<f>",
+            "Description": "Ribosum file"
+        },
+        {
+            "Parameter": "--use-ribosum=<bool>",
+            "Description": "Use ribosum scores"
+        },
+        {
+            "Parameter": "-i,--indel=<score>",
+            "Description": "Indel score"
+        },
+        {
+            "Parameter": "--indel-opening=<score>",
+            "Description": "Indel opening score"
+        },
+        {
+            "Parameter": "--unpaired_penalty=<score>",
+            "Description": "Penalty for unpaired bases"
+        },
+        {
+            "Parameter": "-s,--struct-weight=<score>",
+            "Description": "Maximal weight of 1/2 arc match"
+        },
+        {
+            "Parameter": "-e,--exp-prob=<prob>",
+            "Description": "Expected probability"
+        },
+        {
+            "Parameter": "-t,--tau=<factor>",
+            "Description": "Tau factor in percent"
+        },
+        {
+            "Parameter": "-E,--exclusion=<score>",
+            "Description": "Exclusion weight"
+        },
+        {
+            "Parameter": "--stacking",
+            "Description": "Use stacking terms (needs stack-probs by RNAfold -p2)"
+        },
+        {
+            "Parameter": "--new-stacking",
+            "Description": "Use new stacking terms (needs stack-probs by RNAfold -p2)"
+        },
+        {
+            "Parameter": "--struct-local=<bool>",
+            "Description": "Structure local"
+        },
+        {
+            "Parameter": "--sequ-local=<bool>",
+            "Description": "Sequence local"
+        },
+        {
+            "Parameter": "--free-endgaps=<spec>",
+            "Description": "Whether and which end gaps are free. order: L1,R1,L2,R2"
+        },
+        {
+            "Parameter": "--normalized=<L>",
+            "Description": "Normalized local alignment with parameter L"
+        },
+        {
+            "Parameter": "--penalized=<PP>",
+            "Description": "Penalized local alignment with penalty PP"
+        },
+        {
+            "Parameter": "-w,--width=<columns>",
+            "Description": "Output width"
+        },
+        {
+            "Parameter": "--clustal=<file>",
+            "Description": "ClustalW (aln) output"
+        },
+        {
+            "Parameter": "--stockholm=<file>",
+            "Description": "Stockholm output"
+        },
+        {
+            "Parameter": "--pp=<file>",
+            "Description": "PP output"
+        },
+        {
+            "Parameter": "--alifold-consensus-dp",
+            "Description": "Compute consensus dot plot by alifold"
+        },
+        {
+            "Parameter": "--consensus-structure=<type>",
+            "Description": "Type of consensus structures written to screen and stockholm output [alifold|mea|none]"
+        },
+        {
+            "Parameter": "-L,--local-output",
+            "Description": "Output only local sub-alignment (to standard out)"
+        },
+        {
+            "Parameter": "--local-file-output",
+            "Description": "Write only local sub-alignment to output files"
+        },
+        {
+            "Parameter": "-P,--pos-output",
+            "Description": "Output only local sub-alignment positions"
+        },
+        {
+            "Parameter": "--write-structure",
+            "Description": "Write guidance structure in output"
+        },
+        {
+            "Parameter": "--score-components",
+            "Description": "Output components of the score (experimental)"
+        },
+        {
+            "Parameter": "--stopwatch",
+            "Description": "Print run time information."
+        },
+        {
+            "Parameter": "-p,--min-prob=<prob>",
+            "Description": "Minimal probability"
+        },
+        {
+            "Parameter": "--max-bps-length-ratio=<factor>",
+            "Description": "Maximal ratio of #base pairs divided by sequence length (default: no effect)"
+        },
+        {
+            "Parameter": "-D,--max-diff-am=<diff>",
+            "Description": "Maximal difference for sizes of matched arcs"
+        },
+        {
+            "Parameter": "-d,--max-diff=<diff>",
+            "Description": "Maximal difference for alignment traces"
+        },
+        {
+            "Parameter": "--max-diff-at-am=<diff>",
+            "Description": "Maximal difference for alignment traces, only at arc match positions"
+        },
+        {
+            "Parameter": "--max-diff-aln=<aln file>",
+            "Description": "Maximal difference relative to given alignment (file in clustalw format))"
+        },
+        {
+            "Parameter": "--max-diff-pw-aln=<alignment>",
+            "Description": "Maximal difference relative to given alignment (string, delim=AMPERSAND)"
+        },
+        {
+            "Parameter": "--max-diff-relax",
+            "Description": "Relax deviation constraints in multiple aligmnent"
+        },
+        {
+            "Parameter": "-a,--min-am-prob=<amprob>",
+            "Description": "Minimal Arc-match probability"
+        },
+        {
+            "Parameter": "-b,--min-bm-prob=<bmprob>",
+            "Description": "Minimal Base-match probability"
+        },
+        {
+            "Parameter": "--kbest=<k>",
+            "Description": "Enumerate k-best alignments"
+        },
+        {
+            "Parameter": "--better=<t>",
+            "Description": "Enumerate alignments better threshold t"
+        },
+        {
+            "Parameter": "--mea-alignment",
+            "Description": "Do MEA alignment"
+        },
+        {
+            "Parameter": "--probcons-file=<file>",
+            "Description": "Probcons parameter file"
+        },
+        {
+            "Parameter": "--match-prob-method=<int>",
+            "Description": "Method for computation of match probs"
+        },
+        {
+            "Parameter": "--temperature=<int>",
+            "Description": "Temperature for PF-computation"
+        },
+        {
+            "Parameter": "--pf-struct-weight=<weight>",
+            "Description": "Structure weight in PF-computation"
+        },
+        {
+            "Parameter": "--mea-gapcost",
+            "Description": "Use gap cost in mea alignment"
+        },
+        {
+            "Parameter": "--mea-alpha=<weight>",
+            "Description": "Weight alpha for MEA"
+        },
+        {
+            "Parameter": "--mea-beta=<weight>",
+            "Description": "Weight beta for MEA"
+        },
+        {
+            "Parameter": "--mea-gamma=<weight>",
+            "Description": "Weight gamma for MEA"
+        },
+        {
+            "Parameter": "--probability-scale=<scale>",
+            "Description": "Scale for probabilities/resolution of mea score"
+        },
+        {
+            "Parameter": "--write-match-probs=<file>",
+            "Description": "Write match probs to file (don't align!)"
+        },
+        {
+            "Parameter": "--read-match-probs=<file>",
+            "Description": "Read match probabilities from file"
+        },
+        {
+            "Parameter": "--write-arcmatch-scores=<file>",
+            "Description": "Write arcmatch scores (don't align!)"
+        },
+        {
+            "Parameter": "--read-arcmatch-scores=<file>",
+            "Description": "Read arcmatch scores"
+        },
+        {
+            "Parameter": "--read-arcmatch-probs=<file>",
+            "Description": "Read arcmatch probabilities (weight by mea_beta/100)"
+        },
+        {
+            "Parameter": "--noLP",
+            "Description": "No lonely pairs"
+        },
+        {
+            "Parameter": "<input1>",
+            "Description": "Input file 1"
+        },
+        {
+            "Parameter": "<input2>",
+            "Description": "Input file 2"
+        }
+    ]
+}

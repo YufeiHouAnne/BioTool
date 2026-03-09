@@ -1,0 +1,24 @@
+{
+    "Command": [
+        {
+            "Parameter": "correct",
+            "Description": "correct contig misassemblies"
+        },
+        {
+            "Parameter": "scaffold",
+            "Description": "scaffold contigs"
+        },
+        {
+            "Parameter": "updategff",
+            "Description": "update gff intervals"
+        },
+        {
+            "Parameter": "-c, --citation",
+            "Description": ""
+        },
+        {
+            "Parameter": "-v, --version",
+            "Description": ""
+        }
+    ]
+}

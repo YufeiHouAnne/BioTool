@@ -1,0 +1,16 @@
+{
+    "Command": [
+        {
+            "Parameter": "--help",
+            "Description": "Show this message and exit."
+        },
+        {
+            "Parameter": "run*",
+            "Description": "Call the tximport function via the command line."
+        },
+        {
+            "Parameter": "create-map",
+            "Description": "Create a transcript-to-gene mapping file via the command line."
+        }
+    ]
+}

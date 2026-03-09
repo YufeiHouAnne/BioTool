@@ -1,0 +1,36 @@
+{
+    "Command": [
+        {
+            "Parameter": "-h",
+            "Description": "show this help message and exit"
+        },
+        {
+            "Parameter": "--help",
+            "Description": "show this help message and exit"
+        },
+        {
+            "Parameter": "-i INPUT_FILE",
+            "Description": "Should be a valid path to a single genome (nucleotide) FASTA file containing only 1 record/contig."
+        },
+        {
+            "Parameter": "--input_file INPUT_FILE",
+            "Description": "Should be a valid path to a single genome (nucleotide) FASTA file containing only 1 record/contig."
+        },
+        {
+            "Parameter": "-f",
+            "Description": "Whether to overwrite all existing files that will be created if they exist. Default is False"
+        },
+        {
+            "Parameter": "--force_overwrite",
+            "Description": "Whether to overwrite all existing files that will be created if they exist. Default is False"
+        },
+        {
+            "Parameter": "--multi_fasta",
+            "Description": "By default, BACPHLIP assumes that the input file contains one genome (nucleotide) sequence record. Users providing a multi_fasta input file must use this flag. Note that each record should be uniquely named and should contain complete genomes for different phages. BACPHLIP should not be run on incomplete / fragmented genomes spanning mulitple records."
+        },
+        {
+            "Parameter": "--local_hmmsearch LOCAL_HMMSEARCH",
+            "Description": "By default, BACPHLIP assumes a system install of \"hmmsearch\". Use this flag to provide a custom path to a local install of hmmsearch if necessary."
+        }
+    ]
+}

@@ -1,0 +1,84 @@
+{
+    "Command": [
+        {
+            "Parameter": "testfile",
+            "Description": "Path to test file. [required]"
+        },
+        {
+            "Parameter": "--sequence",
+            "Description": "Path to sequence file."
+        },
+        {
+            "Parameter": "-s",
+            "Description": "Path to sequence file."
+        },
+        {
+            "Parameter": "--sequence-format",
+            "Description": "abi, abi-trim, ace, fasta, fasta-2line, fasta-blast, fasta-pearson, ig, embl, embl-cds, gb, gck, genbank, genbank-cds, gfa1, gfa2, imgt, nib, cif-seqres, cif-atom, pdb-atom, pdb-seqres, phd, pir, fastq, fastq-sanger, fastq-solexa, fastq-illumina, qual, seqxml, sff, snapgene, sff-trim, swiss, tab, twobit, uniprot-xml, xdna, clustal, emboss, fasta-m10, maf, mauve, msf, nexus, phylip, phylip-sequential, phylip-relaxed, stockholm. [default: fasta]"
+        },
+        {
+            "Parameter": "--tree",
+            "Description": "Path to tree file."
+        },
+        {
+            "Parameter": "-t",
+            "Description": "Path to tree file."
+        },
+        {
+            "Parameter": "--tree-format",
+            "Description": "newick, nexus, phyloxml, nexml. [default: newick]"
+        },
+        {
+            "Parameter": "--data",
+            "Description": "Path to data file."
+        },
+        {
+            "Parameter": "-d",
+            "Description": "Path to data file."
+        },
+        {
+            "Parameter": "--data-format",
+            "Description": "csv, tsv, excel. [default: csv]"
+        },
+        {
+            "Parameter": "--report",
+            "Description": "Path to HTML report to generate."
+        },
+        {
+            "Parameter": "-r",
+            "Description": "Path to HTML report to generate."
+        },
+        {
+            "Parameter": "--verbose",
+            "Description": "Verbose output"
+        },
+        {
+            "Parameter": "-v",
+            "Description": "Verbose output"
+        },
+        {
+            "Parameter": "-k",
+            "Description": "Only run tests which match the given substring expression."
+        },
+        {
+            "Parameter": "-n",
+            "Description": "Number of cores. Use 'auto' to spawn a number of workers processes equal to the number of available CPUs."
+        },
+        {
+            "Parameter": "--install-completion",
+            "Description": "Install completion for the current shell."
+        },
+        {
+            "Parameter": "--show-completion",
+            "Description": "Show completion for the current shell, to copy it or customize the installation."
+        },
+        {
+            "Parameter": "--help",
+            "Description": "Show this message and exit."
+        },
+        {
+            "Parameter": "-h",
+            "Description": "Show this message and exit."
+        }
+    ]
+}

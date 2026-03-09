@@ -1,0 +1,48 @@
+{
+    "Command": [
+        {
+            "Parameter": "-h, --help",
+            "Description": "Show this message and exit."
+        },
+        {
+            "Parameter": "install",
+            "Description": "Downloads and installs the plassembler database"
+        },
+        {
+            "Parameter": "hybrid",
+            "Description": "Run hybracter with hybrid long and paired end short reads"
+        },
+        {
+            "Parameter": "hybrid-single",
+            "Description": "Run hybracter hybrid on 1 isolate"
+        },
+        {
+            "Parameter": "long",
+            "Description": "Run hybracter with only long reads"
+        },
+        {
+            "Parameter": "long-single",
+            "Description": "Run hybracter long on 1 isolate"
+        },
+        {
+            "Parameter": "test-hybrid",
+            "Description": "Test hybracter hybrid"
+        },
+        {
+            "Parameter": "test-long",
+            "Description": "Test hybracter long"
+        },
+        {
+            "Parameter": "config",
+            "Description": "Copy the system default config file"
+        },
+        {
+            "Parameter": "citation",
+            "Description": "Print the citation(s) for hybracter"
+        },
+        {
+            "Parameter": "version",
+            "Description": "Print the version for hybracter"
+        }
+    ]
+}

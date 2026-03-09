@@ -1,0 +1,180 @@
+{
+    "Command": [
+        {
+            "Parameter": "-d, --database",
+            "Description": "list of path/filename(s) of database sequence(s)"
+        },
+        {
+            "Parameter": "-q, --query",
+            "Description": "path/filename of query sequences (default:none)"
+        },
+        {
+            "Parameter": "-p, --mate",
+            "Description": "path/filename of mate pair sequences (default:none)"
+        },
+        {
+            "Parameter": "-i, --index",
+            "Description": "path/filename of db index (default:none)"
+        },
+        {
+            "Parameter": "-j, --index2",
+            "Description": "path/filename of second db index (default:none)"
+        },
+        {
+            "Parameter": "-x, --generate",
+            "Description": "generate db index and store to disk (default:none)"
+        },
+        {
+            "Parameter": "-y, --generate2",
+            "Description": "generate second db index and store to disk (default:none)"
+        },
+        {
+            "Parameter": "-B, --filebins",
+            "Description": "file bins with basename <string> for easier data handling (default:none)"
+        },
+        {
+            "Parameter": "-F, --bisulfite",
+            "Description": "bisulfite mapping with methylC-seq/Lister et al. (=1) or bs-seq/Cokus et al. protocol (=2) (default:0)"
+        },
+        {
+            "Parameter": "-m, --minsize",
+            "Description": "minimum size of queries (default:12)"
+        },
+        {
+            "Parameter": "-s, --silent",
+            "Description": "shut up!"
+        },
+        {
+            "Parameter": "-b, --brief",
+            "Description": "brief output"
+        },
+        {
+            "Parameter": "-c, --checkidx",
+            "Description": "check index"
+        },
+        {
+            "Parameter": "-t, --threads",
+            "Description": "start <n> threads (default:1)"
+        },
+        {
+            "Parameter": "-o, --outfile",
+            "Description": "outputfile (default:none)"
+        },
+        {
+            "Parameter": "-u, --nomatchfilename",
+            "Description": "filename for unmatched reads (default:none)"
+        },
+        {
+            "Parameter": "-D, --differences",
+            "Description": "search seeds initially with <n> differences (default:1)"
+        },
+        {
+            "Parameter": "-J, --jump",
+            "Description": "search seeds with jump size <n> (0=automatic) (default:0)"
+        },
+        {
+            "Parameter": "-E, --evalue",
+            "Description": "max evalue (default:5.000000)"
+        },
+        {
+            "Parameter": "-w, --maxsplitevalue",
+            "Description": "max evalue for splits (default:50.000000)"
+        },
+        {
+            "Parameter": "-M, --maxinterval",
+            "Description": "maximum width of a suffix array interval, i.e. a query seed will be omitted if it matches more than <n> times (default:100)"
+        },
+        {
+            "Parameter": "-r, --maxout",
+            "Description": "maximum number of alignments that will be reported. If set to zero, all alignments will be reported (default:0)"
+        },
+        {
+            "Parameter": "-S, --splits",
+            "Description": "detect split/spliced reads (default:none)"
+        },
+        {
+            "Parameter": "-K, --SEGEMEHL",
+            "Description": "output SEGEMEHL format (needs to be selected for brief)"
+        },
+        {
+            "Parameter": "-V, --MEOP",
+            "Description": "output MEOP field for easier variance calling in SAM (XE:Z:)"
+        },
+        {
+            "Parameter": "--nohead",
+            "Description": "do not output header"
+        },
+        {
+            "Parameter": "-e, --extensionscore",
+            "Description": "score of a match during extension (default:2)"
+        },
+        {
+            "Parameter": "-n, --extensionpenalty",
+            "Description": "penalty for a mismatch during extension (default:4)"
+        },
+        {
+            "Parameter": "-X, --dropoff",
+            "Description": "dropoff parameter for extension (default:8)"
+        },
+        {
+            "Parameter": "-A, --accuracy",
+            "Description": "min percentage of matches per read in semi-global alignment (default:90)"
+        },
+        {
+            "Parameter": "-W, --minsplicecover",
+            "Description": "min coverage for spliced transcripts (default:80)"
+        },
+        {
+            "Parameter": "-U, --minfragscore",
+            "Description": "min score of a spliced fragment (default:18)"
+        },
+        {
+            "Parameter": "-Z, --minfraglen",
+            "Description": "min length of a spliced fragment (default:20)"
+        },
+        {
+            "Parameter": "-l, --splicescorescale",
+            "Description": "report spliced alignment with score s only if <f>*s is larger than next best spliced alignment (default:1.000000)"
+        },
+        {
+            "Parameter": "-H, --hitstrategy",
+            "Description": "report only best scoring hits (=1) or all (=0) (default:1)"
+        },
+        {
+            "Parameter": "--showalign",
+            "Description": "show alignments"
+        },
+        {
+            "Parameter": "-P, --prime5",
+            "Description": "add 5' adapter (default:none)"
+        },
+        {
+            "Parameter": "-Q, --prime3",
+            "Description": "add 3' adapter (default:none)"
+        },
+        {
+            "Parameter": "-R, --clipacc",
+            "Description": "clipping accuracy (default:70)"
+        },
+        {
+            "Parameter": "-T, --polyA",
+            "Description": "clip polyA tail"
+        },
+        {
+            "Parameter": "-Y, --autoclip",
+            "Description": "autoclip unknown 3prime adapter"
+        },
+        {
+            "Parameter": "-C, --hardclip",
+            "Description": "enable hard clipping"
+        },
+        {
+            "Parameter": "-O, --order",
+            "Description": "sorts the output by chromsome and position (might take a while!)"
+        },
+        {
+            "Parameter": "-I, --maxinsertsize",
+            "Description": "maximum size of the inserts (paired end) (default:5000)"
+        }
+    ]
+}

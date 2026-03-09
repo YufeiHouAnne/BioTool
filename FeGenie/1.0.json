@@ -1,0 +1,92 @@
+{
+    "Command": [
+        {
+            "Parameter": "-h, --help",
+            "Description": "show this help message and exit"
+        },
+        {
+            "Parameter": "-bin_dir BIN_DIR",
+            "Description": "directory of bins"
+        },
+        {
+            "Parameter": "-bin_ext BIN_EXT",
+            "Description": "extension for bins (do not include the period)"
+        },
+        {
+            "Parameter": "-d D",
+            "Description": "maximum distance between genes to be considered in a genomic 'cluster'.This number should be an integer and should reflect the maximum number of genes in between putative iron-related genes identified by the HMM database (default=5)"
+        },
+        {
+            "Parameter": "-ref REF",
+            "Description": "path to a reference protein database, which must be in FASTA format"
+        },
+        {
+            "Parameter": "-out OUT",
+            "Description": "name output directory (default=fegenie_out)"
+        },
+        {
+            "Parameter": "-inflation INFLATION",
+            "Description": "inflation factor for final gene category counts (default=1000)"
+        },
+        {
+            "Parameter": "-t T",
+            "Description": "number of threads to use for DIAMOND BLAST and HMMSEARCH (default=1, max=16)"
+        },
+        {
+            "Parameter": "-bams BAMS",
+            "Description": "a tab-delimited file with two columns: first column has the genome or metagenome file names; second column has the corresponding BAM file (provide full path to the BAM file). Use this option if you have genomes that each have different BAM files associated with them. If you have a set of bins from a single metagenome sample and, thus, have only one BAM file, then use the '-bam' option. BAM files are only required if you would like to create a heatmap that summarizes the abundance of a certain gene that is based on read coverage, rather than gene counts."
+        },
+        {
+            "Parameter": "-bam BAM",
+            "Description": "BAM file. This option is only required if you would like to create a heatmap that summarizes the abundance of a certain gene that is based on read coverage, rather than gene counts. If you have more than one BAM filecorresponding to different genomes that you are providing, please use the '-bams' argument to provide a tab-delimited file that denotes which BAM file (or files) belongs with which genome"
+        },
+        {
+            "Parameter": "-delim DELIM",
+            "Description": "delimiter that separates contig names from ORF names (provide this flag if you are providing your own ORFs. Default delimiter for Prodigal-predicted ORFs is '_"
+        },
+        {
+            "Parameter": "-contig_names CONTIG_NAMES",
+            "Description": "contig names in your provided FASTA files. Use this optionif you are providing gene calls in amino acid format (don't forgetto add the '--orfs' flag)"
+        },
+        {
+            "Parameter": "--gbk [GBK]",
+            "Description": "include this flag if your bins are in Genbank format"
+        },
+        {
+            "Parameter": "--orfs [ORFS]",
+            "Description": "include this flag if you are providing bins as open- reading frames or genes in FASTA amino-acid format"
+        },
+        {
+            "Parameter": "--skip [SKIP]",
+            "Description": "skip the main part of the algorithm (ORF prediction and HMM searching) and re-summarize previously produced results (for example, if you want to re-run using the --norm flag, or providing a BAM file). All other flags/arguments need to be provided (e.g. -bin_dir, -bin_ext, -out, etc.)"
+        },
+        {
+            "Parameter": "--meta [META]",
+            "Description": "include this flag if the provided contigs are from metagenomic/metatranscriptomic assemblies"
+        },
+        {
+            "Parameter": "--norm [NORM]",
+            "Description": "include this flag if you would like the gene counts for each iron gene category to be normalized to the number of predicted ORFs in each genome or metagenome. Without normalization, FeGenie will create a heatmap- compatible CSV output with raw gene counts. With normalization, FeGenie will create a heatmap- compatible with 'normalized gene abundances'"
+        },
+        {
+            "Parameter": "--all_results [ALL_RESULTS]",
+            "Description": "report all results, regardless of clustering patterns and operon structure"
+        },
+        {
+            "Parameter": "--heme [HEME]",
+            "Description": "find all genes with heme-binding motifs (CXXCH), and output them to a separate summary file"
+        },
+        {
+            "Parameter": "--hematite [HEMATITE]",
+            "Description": "find all genes with hematite-binding motifs, and output them to a separate summary file"
+        },
+        {
+            "Parameter": "--makeplots [MAKEPLOTS]",
+            "Description": "include this flag if you would like FeGenie to make some figures from your data?. To take advantage of this part of the pipeline, you will need to have Rscipt installed. It is a way for R to be called directly from the command line. Please be sure to install all the required R packages as instrcuted in the FeGenie Wiki: https://github.com/Arkadiy- Garber/FeGenie/wiki/Installation. If you see error or warning messages associated with Rscript, you can still expect to see the main output (CSV files) from FeGenie."
+        },
+        {
+            "Parameter": "--nohup [NOHUP]",
+            "Description": "include this flag if you are running FeGenie under 'nohup', and would like to re-write a currently existing directory."
+        }
+    ]
+}

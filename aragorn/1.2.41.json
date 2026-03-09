@@ -1,0 +1,312 @@
+{
+    "Command": [
+        {
+            "Parameter": "-m",
+            "Description": "Search for tmRNA genes."
+        },
+        {
+            "Parameter": "-t",
+            "Description": "Search for tRNA genes. By default, all are detected. If one of -m or -t is specified, then the other is not detected unless specified as well."
+        },
+        {
+            "Parameter": "-mt",
+            "Description": "Search for Metazoan mitochondrial tRNA genes. tRNA genes with introns not detected. -i,-sr switchs ignored. Composite Metazoan mitochondrial genetic code used."
+        },
+        {
+            "Parameter": "-mtmam",
+            "Description": "Search for Mammalian mitochondrial tRNA genes. -i switch ignored. -tv switch set. Mammalian mitochondrial genetic code used."
+        },
+        {
+            "Parameter": "-mtx",
+            "Description": "Same as -mt but low scoring tRNA genes are not reported."
+        },
+        {
+            "Parameter": "-mtd",
+            "Description": "Overlapping metazoan mitochondrial tRNA genes on opposite strands are reported."
+        },
+        {
+            "Parameter": "-gc<num>",
+            "Description": "Use the GenBank transl_table = <num> genetic code."
+        },
+        {
+            "Parameter": "-gcstd",
+            "Description": "Use standard genetic code."
+        },
+        {
+            "Parameter": "-gcmet",
+            "Description": "Use composite Metazoan mitochondrial genetic code."
+        },
+        {
+            "Parameter": "-gcvert",
+            "Description": "Use Vertebrate mitochondrial genetic code."
+        },
+        {
+            "Parameter": "-gcinvert",
+            "Description": "Use Invertebrate mitochondrial genetic code."
+        },
+        {
+            "Parameter": "-gcyeast",
+            "Description": "Use Yeast mitochondrial genetic code."
+        },
+        {
+            "Parameter": "-gcprot",
+            "Description": "Use Mold/Protozoan/Coelenterate mitochondrial genetic code."
+        },
+        {
+            "Parameter": "-gcciliate",
+            "Description": "Use Ciliate genetic code."
+        },
+        {
+            "Parameter": "-gcflatworm",
+            "Description": "Use Echinoderm/Flatworm mitochondrial genetic code"
+        },
+        {
+            "Parameter": "-gceuplot",
+            "Description": "Use Euplotid genetic code."
+        },
+        {
+            "Parameter": "-gcbact",
+            "Description": "Use Bacterial/Plant chloroplast genetic code."
+        },
+        {
+            "Parameter": "-gcaltyeast",
+            "Description": "Use alternative Yeast genetic code."
+        },
+        {
+            "Parameter": "-gcascid",
+            "Description": "Use Ascidian mitochondrial genetic code."
+        },
+        {
+            "Parameter": "-gcaltflat",
+            "Description": "Use alternative flatworm mitochondrial genetic code."
+        },
+        {
+            "Parameter": "-gcblep",
+            "Description": "Use Blepharisma genetic code."
+        },
+        {
+            "Parameter": "-gcchloroph",
+            "Description": "Use Chlorophycean mitochondrial genetic code."
+        },
+        {
+            "Parameter": "-gctrem",
+            "Description": "Use Trematode mitochondrial genetic code."
+        },
+        {
+            "Parameter": "-gcscen",
+            "Description": "Use Scenedesmus obliquus mitochondrial genetic code."
+        },
+        {
+            "Parameter": "-gcthraust",
+            "Description": "Use Thraustochytrium mitochondrial genetic code."
+        },
+        {
+            "Parameter": "-gcptero",
+            "Description": "Use Pterobranchia mitochondrial genetic code."
+        },
+        {
+            "Parameter": "-gcgrac",
+            "Description": "Use Gracilibacteria genetic code."
+        },
+        {
+            "Parameter": "-gcpach",
+            "Description": "Use Pachysolen tannophilus genetic code."
+        },
+        {
+            "Parameter": "-gckary",
+            "Description": "Use Karyorelict genetic code."
+        },
+        {
+            "Parameter": "-gccond",
+            "Description": "Use Condylostoma genetic code."
+        },
+        {
+            "Parameter": "-gcmeso",
+            "Description": "Use Mesodinium genetic code."
+        },
+        {
+            "Parameter": "-gcperi",
+            "Description": "Use Peritrich genetic code."
+        },
+        {
+            "Parameter": "-gcblast",
+            "Description": "Use Blastocrithidia genetic code."
+        },
+        {
+            "Parameter": "-gcceph",
+            "Description": "Use Cephalodiscidae mitochondrial UAA-Tyr genetic code. Individual modifications can be appended using ,BBB=<aa> B = A,C,G, or T. <aa> is the three letter code for an amino-acid. More than one modification can be specified. eg -gcvert,aga=Trp,agg=Trp uses the Vertebrate mitochondrial code and the codons AGA and AGG changed to Tryptophan."
+        },
+        {
+            "Parameter": "-c",
+            "Description": "Assume that each sequence has a circular topology. Search wraps around each end. Default setting."
+        },
+        {
+            "Parameter": "-l",
+            "Description": "Assume that each sequence has a linear topology. Search does not wrap."
+        },
+        {
+            "Parameter": "-d",
+            "Description": "Double. Search both strands of each sequence. Default setting."
+        },
+        {
+            "Parameter": "-s or -s+",
+            "Description": "Single. Do not search the complementary (antisense) strand of each sequence."
+        },
+        {
+            "Parameter": "-sc or -s-",
+            "Description": "Single complementary. Do not search the sense strand of each sequence."
+        },
+        {
+            "Parameter": "-i",
+            "Description": "Search for tRNA genes with introns in anticodon loop with maximum length 3000 bases. Minimum intron length is 0 bases. Ignored if -m is specified."
+        },
+        {
+            "Parameter": "-i<max>",
+            "Description": "Search for tRNA genes with introns in anticodon loop with maximum length <max> bases. Minimum intron length is 0 bases. Ignored if -m is specified."
+        },
+        {
+            "Parameter": "-i<min>,<max>",
+            "Description": "Search for tRNA genes with introns in anticodon loop with maximum length <max> bases, and minimum length <min> bases. Ignored if -m is specified."
+        },
+        {
+            "Parameter": "-io",
+            "Description": "Same as -i, but allow tRNA genes with long introns to overlap shorter tRNA genes."
+        },
+        {
+            "Parameter": "-if",
+            "Description": "Same as -i, but fix intron between positions 37 and 38 on C-loop (one base after anticodon)."
+        },
+        {
+            "Parameter": "-ifo",
+            "Description": "Same as -if and -io combined."
+        },
+        {
+            "Parameter": "-ir",
+            "Description": "Same as -i, but report tRNA genes with minimum length <min> bases rather than search for tRNA genes with minimum length <min> bases. With this switch, <min> acts as an output filter, minimum intron length for searching is still 0 bases."
+        },
+        {
+            "Parameter": "-tv",
+            "Description": "Do not search for mitochondrial TV replacement loop tRNA genes. Only relevant if -mt used."
+        },
+        {
+            "Parameter": "-c7",
+            "Description": "Search for tRNA genes with 7 base C-loops only."
+        },
+        {
+            "Parameter": "-ss",
+            "Description": "Use the stricter canonical 1-2 bp spacer1 and 1 bp spacer2. Ignored if -mt set. Default is to allow 3 bp spacer1 and 0-2 bp spacer2, which may degrade selectivity."
+        },
+        {
+            "Parameter": "-j",
+            "Description": "Display 4-base sequence on 3' end of astem regardless of predicted amino-acyl acceptor length."
+        },
+        {
+            "Parameter": "-jr",
+            "Description": "Allow some divergence of 3' amino-acyl acceptor sequence from NCCA."
+        },
+        {
+            "Parameter": "-jr4",
+            "Description": "Allow some divergence of 3' amino-acyl acceptor sequence from NCCA, and display 4 bases."
+        },
+        {
+            "Parameter": "-e",
+            "Description": "Print out score for each reported gene."
+        },
+        {
+            "Parameter": "-ps",
+            "Description": "Lower scoring thresholds to 95% of default levels."
+        },
+        {
+            "Parameter": "-ps<num>",
+            "Description": "Change scoring thresholds to <num> percent of default levels."
+        },
+        {
+            "Parameter": "-rp",
+            "Description": "Flag possible pseudogenes (score < 100 or tRNA anticodon loop <> 7 bases long). Note that genes with score < 100 will not be detected or flagged if scoring thresholds are not also changed to below 100% (see -ps switch)."
+        },
+        {
+            "Parameter": "-rp<num>",
+            "Description": "Flag possible pseudogenes and change score threshold to <num> percent of default levels."
+        },
+        {
+            "Parameter": "-seq",
+            "Description": "Print out primary sequence."
+        },
+        {
+            "Parameter": "-br",
+            "Description": "Show secondary structure of tRNA gene primary sequence, or tRNA domain for tmRNA genes, using round brackets."
+        },
+        {
+            "Parameter": "-svg",
+            "Description": "Generate SVG image file code for secondary structure."
+        },
+        {
+            "Parameter": "-fasta",
+            "Description": "Print out primary sequence in fasta format."
+        },
+        {
+            "Parameter": "-fo",
+            "Description": "Print out primary sequence in fasta format only (no secondary structure)."
+        },
+        {
+            "Parameter": "-fon",
+            "Description": "Same as -fo, with sequence and gene numbering in header."
+        },
+        {
+            "Parameter": "-fos",
+            "Description": "Same as -fo, with no spaces in header."
+        },
+        {
+            "Parameter": "-fons",
+            "Description": "Same as -fo, with sequence and gene numbering, but no spaces."
+        },
+        {
+            "Parameter": "-v",
+            "Description": "Verbose. Prints out information during search to STDERR."
+        },
+        {
+            "Parameter": "-a",
+            "Description": "Print out tRNA domain for tmRNA genes."
+        },
+        {
+            "Parameter": "-a7",
+            "Description": "Restrict tRNA astem length to a maximum of 7 bases"
+        },
+        {
+            "Parameter": "-aa",
+            "Description": "Display message if predicted iso-acceptor species does not match species in sequence name (if present)."
+        },
+        {
+            "Parameter": "-amt<num>",
+            "Description": "Change annotated tRNA length mismatch reporting threshold to <num> bases when searching GENBANK files. Default is 10 bases."
+        },
+        {
+            "Parameter": "-amm<num>",
+            "Description": "Change annotated tmRNA length mismatch reporting threshold to <num> bases when searching GENBANK files. Default is 30 bases."
+        },
+        {
+            "Parameter": "-q",
+            "Description": "Dont print configuration line (which switches and files were used)."
+        },
+        {
+            "Parameter": "-rn",
+            "Description": "Repeat sequence name before summary information."
+        },
+        {
+            "Parameter": "-o <outfile>",
+            "Description": "Print output to <outfile>. If <outfile> already exists, it is overwritten. By default all output goes to stdout."
+        },
+        {
+            "Parameter": "-w",
+            "Description": "Print out in batch mode."
+        },
+        {
+            "Parameter": "-wa",
+            "Description": "Same as -w, but for 6 or 8 base anticodon loops, print possible iso-acceptor species as ?(<species>|<species>) instead of ??? For tRNA genes, batch mode output is in the form: Sequence name N genes found 1 tRNA-<species> [locus 1] <Apos> (nnn) i(<intron position>,<intron length>) . . N tRNA-<species> [Locus N] <Apos> (nnn) i(<intron position>,<intron length>) N is the number of genes found <species> is the tRNA iso-acceptor species <Apos> is the tRNA anticodon relative position (nnn) is the tRNA anticodon base triplet i means the tRNA gene has a C-loop intron For tmRNA genes, output is in the form: n tmRNA(p) [Locus n] <tag offset>,<tag end offset> <tag peptide> p means the tmRNA gene is permuted"
+        },
+        {
+            "Parameter": "-wunix",
+            "Description": "Get around problem with some windows gcc compilers (found so far in Strawberry Perl and Active Perl) when reading Unix files. Execution speed may be slower for large files. Execution speed will be a lot slower for files with many small sequences."
+        }
+    ]
+}

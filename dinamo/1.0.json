@@ -1,0 +1,44 @@
+{
+    "Command": [
+        {
+            "Parameter": "(-pf|--positive-file)",
+            "Description": "path/to/positive"
+        },
+        {
+            "Parameter": "(-nf|--negative-file)",
+            "Description": "path/to/negative"
+        },
+        {
+            "Parameter": "(-l|--motif-length)",
+            "Description": "k"
+        },
+        {
+            "Parameter": "(-d|--degeneration-level)",
+            "Description": "Limits the degeneration to at most k positions"
+        },
+        {
+            "Parameter": "(-o|--output-file)",
+            "Description": "Output the meme file to the desired path (has no effect when -p option is used)"
+        },
+        {
+            "Parameter": "(-p|--position)",
+            "Description": "Only process motif that end at position k in the sequence."
+        },
+        {
+            "Parameter": "--norc",
+            "Description": "When -p is not used, prevents dinamo to link motif to their reverse complement"
+        },
+        {
+            "Parameter": "(-t|--threshold)",
+            "Description": "Sets the pvalue threshold to r (0 <= r <= 1)"
+        },
+        {
+            "Parameter": "(-h|--help)",
+            "Description": "Displays this help"
+        },
+        {
+            "Parameter": "--no-log",
+            "Description": "Prevents the log ouput from being displayed"
+        }
+    ]
+}

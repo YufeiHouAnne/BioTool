@@ -1,0 +1,16 @@
+{
+    "Command": [
+        {
+            "Parameter": "get",
+            "Description": "Download and extract sequence data from SRA or ENA"
+        },
+        {
+            "Parameter": "extract",
+            "Description": "extract .sra format files"
+        },
+        {
+            "Parameter": "annotate",
+            "Description": "annotate runs by their metadata"
+        }
+    ]
+}

@@ -1,0 +1,64 @@
+{
+    "Command": [
+        {
+            "Parameter": "-c, --coverage <COVERAGE>",
+            "Description": "if coverage reach this value region is marked as bad [default: 0]"
+        },
+        {
+            "Parameter": "-d, --ondisk <ONDISK>",
+            "Description": "yacrd switches to 'ondisk' mode which will reduce memory usage but increase computation time. The value passed as a parameter is used as a prefix for the temporary files created by yacrd. Be careful if the prefix contains path separators (`/` for unix or `\\\\` for windows) this folder will be deleted"
+        },
+        {
+            "Parameter": "-h, --help",
+            "Description": "Print help information"
+        },
+        {
+            "Parameter": "-i, --input <INPUT>",
+            "Description": "path to input file overlap (.paf|.m4|.mhap) or yacrd report (.yacrd), format is autodetected and compression input is allowed (gz|bzip2|lzma)"
+        },
+        {
+            "Parameter": "-n, --not-coverage <NOT_COVERAGE>",
+            "Description": "if the ratio of bad region length on total length is lower than this value, read is marked as NotCovered [default: 0.8]"
+        },
+        {
+            "Parameter": "-o, --output <OUTPUT>",
+            "Description": "path output file"
+        },
+        {
+            "Parameter": "--ondisk-buffer-size <ONDISK_BUFFER_SIZE>",
+            "Description": "with the default value yacrd in 'ondisk' mode use around 1 GBytes, you can increase to reduce runtime but increase memory usage [default: 64000000]"
+        },
+        {
+            "Parameter": "--read-buffer-size <BUFFER_SIZE>",
+            "Description": "Control the size of the buffer used to read paf file [default: 8192]"
+        },
+        {
+            "Parameter": "-t, --thread <THREADS>",
+            "Description": "number of thread use by yacrd, 0 mean all threads available, default 1"
+        },
+        {
+            "Parameter": "-V, --version",
+            "Description": "Print version information"
+        },
+        {
+            "Parameter": "extract",
+            "Description": "Record mark as chimeric or NotCovered is extract"
+        },
+        {
+            "Parameter": "filter",
+            "Description": "Record mark as chimeric or NotCovered is filter"
+        },
+        {
+            "Parameter": "help",
+            "Description": "Print this message or the help of the given subcommand(s)"
+        },
+        {
+            "Parameter": "scrubb",
+            "Description": "All bad region of read is removed"
+        },
+        {
+            "Parameter": "split",
+            "Description": "Record mark as chimeric or NotCovered is split"
+        }
+    ]
+}

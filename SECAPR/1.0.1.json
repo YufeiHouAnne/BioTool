@@ -1,0 +1,40 @@
+{
+    "Command": [
+        {
+            "Parameter": "clean_reads",
+            "Description": "Clean and trim raw Illumina read files"
+        },
+        {
+            "Parameter": "assemble_reads",
+            "Description": "Assemble trimmed Illumina read files (fastq)"
+        },
+        {
+            "Parameter": "find_target_contigs",
+            "Description": "Copyright (c) 2010-2012, Brant C. Faircloth All rights reserved."
+        },
+        {
+            "Parameter": "extract_contigs",
+            "Description": "Copyright (c) 2010-2012, Brant C. Faircloth All rights reserved."
+        },
+        {
+            "Parameter": "align_contigs",
+            "Description": "Align and trim records in a monolothic FASTA file containing all loci for all taxa"
+        },
+        {
+            "Parameter": "join_exons",
+            "Description": ""
+        },
+        {
+            "Parameter": "phase_alleles",
+            "Description": "Map raw reads against reference sequence and phase the reads into two separate alleles. Then produce consensus sequence for each allele."
+        },
+        {
+            "Parameter": "-h, --help",
+            "Description": "show this help message and exit"
+        },
+        {
+            "Parameter": "--version",
+            "Description": "show program's version number and exit"
+        }
+    ]
+}

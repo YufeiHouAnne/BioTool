@@ -1,0 +1,48 @@
+{
+    "Command": [
+        {
+            "Parameter": "-h [ --help ]",
+            "Description": "Print help message"
+        },
+        {
+            "Parameter": "-v [ --version ]",
+            "Description": "Print version number"
+        },
+        {
+            "Parameter": "--reads arg",
+            "Description": "BAM/CRAM file with aligned reads"
+        },
+        {
+            "Parameter": "--reference arg",
+            "Description": "FASTA file with reference genome"
+        },
+        {
+            "Parameter": "--variant-catalog arg",
+            "Description": "JSON file with variants to genotype"
+        },
+        {
+            "Parameter": "--output-prefix arg",
+            "Description": "Prefix for the output files"
+        },
+        {
+            "Parameter": "--region-extension-length arg (=1000)",
+            "Description": "How far from on/off-target regions to search for informative reads"
+        },
+        {
+            "Parameter": "--sex arg (=female)",
+            "Description": "Sex of the sample; must be either male or female"
+        },
+        {
+            "Parameter": "--log-level arg (=info)",
+            "Description": "trace, debug, info, warn, or error"
+        },
+        {
+            "Parameter": "-a [ --aligner ] arg (=dag-aligner)",
+            "Description": "Specify which aligner to use (dag-aligner or path-aligner)"
+        },
+        {
+            "Parameter": "-m [ --analysis-mode ] arg (=seeking)",
+            "Description": "Specify which analysis workflow to use (seeking or streaming)"
+        }
+    ]
+}

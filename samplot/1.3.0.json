@@ -1,0 +1,28 @@
+{
+    "Command": [
+        {
+            "Parameter": "-h",
+            "Description": "show this help message and exit"
+        },
+        {
+            "Parameter": "--help",
+            "Description": "show this help message and exit"
+        },
+        {
+            "Parameter": "-v",
+            "Description": "Installed version"
+        },
+        {
+            "Parameter": "--version",
+            "Description": "Installed version"
+        },
+        {
+            "Parameter": "plot",
+            "Description": "Plot an image of a genome region from CRAM/SAM alignments, optimized for structural variant call review"
+        },
+        {
+            "Parameter": "vcf",
+            "Description": "Generates commands to plot images with `samplot plot`, using VCF file to define regions"
+        }
+    ]
+}

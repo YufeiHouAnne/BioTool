@@ -1,0 +1,128 @@
+{
+    "Command": [
+        {
+            "Parameter": "input.[fasta|fastq|gfa][.gz]",
+            "Description": "input file (fasta, fastq, gfa [.gz]). Also as first positional argument."
+        },
+        {
+            "Parameter": "[expected genome size]",
+            "Description": "estimated genome size for NG* statistics (optional)."
+        },
+        {
+            "Parameter": "[header[:start-end]]",
+            "Description": "target specific sequence by header, optionally with coordinates (optional)."
+        },
+        {
+            "Parameter": "-a --agp-to-path <file>",
+            "Description": "converts input agp to path and replaces existing paths."
+        },
+        {
+            "Parameter": "-b --out-coord a|s|c|g",
+            "Description": "generates bed coordinates of given feature (agp|scaffolds|contigs|gaps default:agp)."
+        },
+        {
+            "Parameter": "-e --exclude-bed <file>",
+            "Description": "opposite of --include-bed. They can be combined (no coordinates)."
+        },
+        {
+            "Parameter": "-f --input-sequence <file>",
+            "Description": "input file (fasta, fastq, gfa [.gz]). Also as first positional argument."
+        },
+        {
+            "Parameter": "-h --help",
+            "Description": "print help and exit."
+        },
+        {
+            "Parameter": "-i --include-bed <file>",
+            "Description": "generates output on a subset list of headers or coordinates in 0-based bed format."
+        },
+        {
+            "Parameter": "-k --swiss-army-knife <file>",
+            "Description": "set of instructions provided as an ordered list."
+        },
+        {
+            "Parameter": "-j --threads <n>",
+            "Description": "numbers of threads (default: max)."
+        },
+        {
+            "Parameter": "-o --out-format fasta|fastq|gfa[.gz]",
+            "Description": "outputs selected sequences. If more than the extension is provided the output is written to the specified file (e.g. out.fasta.gz). Multiple file outputs can be given at once."
+        },
+        {
+            "Parameter": "-s --out-size s|c|g",
+            "Description": "generates size list of given feature (scaffolds|contigs|gaps default:scaffolds)."
+        },
+        {
+            "Parameter": "-t --tabular",
+            "Description": "output in tabular format."
+        },
+        {
+            "Parameter": "-v --version",
+            "Description": "software version."
+        },
+        {
+            "Parameter": "--cmd",
+            "Description": "print $0 to stdout."
+        },
+        {
+            "Parameter": "--remove-terminal-gaps",
+            "Description": "removes leading/trailing Ns from scaffolds."
+        },
+        {
+            "Parameter": "--discover-paths",
+            "Description": "prototype to induce paths from input."
+        },
+        {
+            "Parameter": "--discover-terminal-overlaps <n>",
+            "Description": "append perfect terminal overlaps of minimum length n (default: 1000)."
+        },
+        {
+            "Parameter": "--homopolymer-compress <n>",
+            "Description": "compress all the homopolymers longer than n in the input."
+        },
+        {
+            "Parameter": "--line-length <n>",
+            "Description": "specifies line length in when output format is fasta. Default has no line breaks."
+        },
+        {
+            "Parameter": "--nstar-report",
+            "Description": "generates full N* and L* statistics."
+        },
+        {
+            "Parameter": "--no-sequence",
+            "Description": "do not output the sequence (eg. in gfa)."
+        },
+        {
+            "Parameter": "--out-sequence",
+            "Description": "reports also the actual sequence (in combination with --seq-report)."
+        },
+        {
+            "Parameter": "--out-bubbles",
+            "Description": "outputs a potential list of bubbles in the graph."
+        },
+        {
+            "Parameter": "--segment-report",
+            "Description": "report statistics for each segment/contig."
+        },
+        {
+            "Parameter": "--path-report",
+            "Description": "report statistics for each path/scaffold."
+        },
+        {
+            "Parameter": "--sort ascending|descending|largest|smallest|file",
+            "Description": "sort sequences according to input. Ascending/descending used the sequence/path header."
+        },
+        {
+            "Parameter": "--stats",
+            "Description": "report summary statistics (default)."
+        },
+        {
+            "Parameter": "--verbose",
+            "Description": "verbose output."
+        },
+        {
+            "Parameter": "--locale",
+            "Description": "set a different locale, for instance to use , for thousand separators use en_US.UTF-8."
+        }
+    ]
+}

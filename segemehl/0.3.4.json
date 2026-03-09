@@ -1,0 +1,168 @@
+{
+    "Command": [
+        {
+            "Parameter": "-d, --database",
+            "Description": "list of path/filename(s) of fasta database sequence(s)"
+        },
+        {
+            "Parameter": "-q, --query",
+            "Description": "path/filename of query sequences (default:none)"
+        },
+        {
+            "Parameter": "-p, --mate",
+            "Description": "path/filename of mate pair sequences (default:none)"
+        },
+        {
+            "Parameter": "-i, --index",
+            "Description": "path/filename of db index (default:none)"
+        },
+        {
+            "Parameter": "-j, --index2",
+            "Description": "path/filename of second db index (default:none)"
+        },
+        {
+            "Parameter": "-x, --generate",
+            "Description": "generate db index and store to disk (default:none)"
+        },
+        {
+            "Parameter": "-y, --generate2",
+            "Description": "generate second db index and store to disk (default:none)"
+        },
+        {
+            "Parameter": "-G, --readgroupfile",
+            "Description": "filename to read @RG header (default:none)"
+        },
+        {
+            "Parameter": "-g, --readgroupid",
+            "Description": "read group id (default:none)"
+        },
+        {
+            "Parameter": "-t, --threads",
+            "Description": "start <n> threads (default:1)"
+        },
+        {
+            "Parameter": "-o, --outfile",
+            "Description": "outputfile (default:none)"
+        },
+        {
+            "Parameter": "-b, --bamabafixoida",
+            "Description": "generate a bam output (-o <filename> required)"
+        },
+        {
+            "Parameter": "-u, --nomatchfilename",
+            "Description": "filename for unmatched reads (default:none)"
+        },
+        {
+            "Parameter": "-e, --briefcigar",
+            "Description": "brief cigar string (M vs X and =)"
+        },
+        {
+            "Parameter": "-s, --progressbar",
+            "Description": "show a progress bar"
+        },
+        {
+            "Parameter": "-B, --filebins",
+            "Description": "file bins with basename <string> for easier data handling (default:none)"
+        },
+        {
+            "Parameter": "-V, --MEOP",
+            "Description": "output MEOP field for easier variance calling in SAM (XE:Z:)"
+        },
+        {
+            "Parameter": "-F, --bisulfite",
+            "Description": "bisulfite aln with methylC-seq/Lister et al. (=1) or bs-seq/Cokus et al. protocol (=2) (default:0)"
+        },
+        {
+            "Parameter": "-S, --splits",
+            "Description": "detect split/spliced reads. (default:none)"
+        },
+        {
+            "Parameter": "-A, --accuracy",
+            "Description": "min percentage of matches per read in semi-global alignment (default:90)"
+        },
+        {
+            "Parameter": "-D, --differences",
+            "Description": "search seeds initially with <n> differences (default:1)"
+        },
+        {
+            "Parameter": "-E, --evalue",
+            "Description": "max evalue (default:5.000000)"
+        },
+        {
+            "Parameter": "-H, --hitstrategy",
+            "Description": "report only best scoring hits (=1) or all (=0) (default:1)"
+        },
+        {
+            "Parameter": "-m, --minsize",
+            "Description": "minimum length of queries (default:12)"
+        },
+        {
+            "Parameter": "-Z, --minfraglen",
+            "Description": "min length of a spliced fragment (default:20)"
+        },
+        {
+            "Parameter": "-W, --minsplicecover",
+            "Description": "min coverage for spliced transcripts (default:80)"
+        },
+        {
+            "Parameter": "-U, --minfragscore",
+            "Description": "min score of a spliced fragment (default:18)"
+        },
+        {
+            "Parameter": "-l, --splicescorescale",
+            "Description": "report spliced alignment with score s only if <f>*s is larger than next best spliced alignment (default:0.900000)"
+        },
+        {
+            "Parameter": "-w, --maxsplitevalue",
+            "Description": "max evalue for splits (default:50.000000)"
+        },
+        {
+            "Parameter": "-X, --dropoff",
+            "Description": "dropoff parameter for extension (default:8)"
+        },
+        {
+            "Parameter": "-J, --jump",
+            "Description": "search seeds with jump size <n> (0=automatic) (default:0)"
+        },
+        {
+            "Parameter": "-O, --order",
+            "Description": "sorts the output by chromsome and position (might take a while!)"
+        },
+        {
+            "Parameter": "-I, --maxpairinsertsize",
+            "Description": "maximum size of the inserts (paired end) in case of multiple hits (default:200000)"
+        },
+        {
+            "Parameter": "-M, --maxinterval",
+            "Description": "maximum width of a suffix array interval, i.e. a query seed will be omitted if it matches more than <n> times (default:100)"
+        },
+        {
+            "Parameter": "-c, --checkidx",
+            "Description": "check index"
+        },
+        {
+            "Parameter": "-n, --extensionpenalty",
+            "Description": "penalty for a mismatch during extension (default:4)"
+        },
+        {
+            "Parameter": "-r, --maxout",
+            "Description": "maximum number of alignments that will be reported. If set to zero, all alignments will be reported (default:0)"
+        },
+        {
+            "Parameter": "--skipidcheck",
+            "Description": "do not check whether the fastq ids of mates / paired ends match. Instead, the first mate (-q) will be used for output only."
+        },
+        {
+            "Parameter": "--showalign",
+            "Description": "show alignments"
+        },
+        {
+            "Parameter": "--nohead",
+            "Description": "do not output header"
+        },
+        {
+            "Parameter": "-f, --fullname",
+            "Description": "write full query name (no trunctation at whitespace)"
+        }
+    ]
+}

@@ -1,0 +1,20 @@
+{
+    "Command": [
+        {
+            "Parameter": "pe",
+            "Description": "paired-end barcode de-multiplexing"
+        },
+        {
+            "Parameter": "se",
+            "Description": "single-end barcode de-multiplexing"
+        },
+        {
+            "Parameter": "--help",
+            "Description": "display this help and exit"
+        },
+        {
+            "Parameter": "--version",
+            "Description": "output version information and exit"
+        }
+    ]
+}

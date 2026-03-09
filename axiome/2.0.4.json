@@ -1,0 +1,20 @@
+{
+    "Command": [
+        {
+            "Parameter": "-h, --help",
+            "Description": "show this help message and exit"
+        },
+        {
+            "Parameter": "ui",
+            "Description": "User interface for AXIOME"
+        },
+        {
+            "Parameter": "process",
+            "Description": "Process 16S rRNA gene sequencing data"
+        },
+        {
+            "Parameter": "utility",
+            "Description": "Utilities for AXIOME"
+        }
+    ]
+}

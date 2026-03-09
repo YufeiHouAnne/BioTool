@@ -1,0 +1,28 @@
+{
+    "Command": [
+        {
+            "Parameter": "--help",
+            "Description": "Show this message and exit."
+        },
+        {
+            "Parameter": "cb-filter",
+            "Description": "Filters reads with non-matching barcodes Expects formatted..."
+        },
+        {
+            "Parameter": "cb-histogram",
+            "Description": "Counts the number of reads for each cellular barcode..."
+        },
+        {
+            "Parameter": "fastqtransform",
+            "Description": "Transform input reads to the tagcounts compatible read..."
+        },
+        {
+            "Parameter": "tagcount",
+            "Description": "Count up evidence for tagged molecules"
+        },
+        {
+            "Parameter": "umi-histogram",
+            "Description": "Counts the number of reads for each UMI Expects formatted..."
+        }
+    ]
+}

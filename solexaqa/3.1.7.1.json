@@ -1,0 +1,16 @@
+{
+    "Command": [
+        {
+            "Parameter": "analysis",
+            "Description": "quality analysis and graphs generation"
+        },
+        {
+            "Parameter": "dynamictrim",
+            "Description": "trim reads using a chosen threshold"
+        },
+        {
+            "Parameter": "lengthsort",
+            "Description": "sort reads by a chosen length"
+        }
+    ]
+}

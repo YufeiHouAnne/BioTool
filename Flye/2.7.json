@@ -1,0 +1,96 @@
+{
+    "Command": [
+        {
+            "Parameter": "--help",
+            "Description": "show this help message and exit"
+        },
+        {
+            "Parameter": "--pacbio-raw",
+            "Description": "PacBio raw reads"
+        },
+        {
+            "Parameter": "--pacbio-corr",
+            "Description": "PacBio corrected reads"
+        },
+        {
+            "Parameter": "--pacbio-hifi",
+            "Description": "PacBio HiFi reads"
+        },
+        {
+            "Parameter": "--nano-raw",
+            "Description": "ONT raw reads"
+        },
+        {
+            "Parameter": "--nano-corr",
+            "Description": "ONT corrected reads"
+        },
+        {
+            "Parameter": "--subassemblies",
+            "Description": "high-quality contigs input"
+        },
+        {
+            "Parameter": "--genome-size",
+            "Description": "estimated genome size (for example, 5m or 2.6g)"
+        },
+        {
+            "Parameter": "--out-dir",
+            "Description": "Output directory"
+        },
+        {
+            "Parameter": "--threads",
+            "Description": "number of parallel threads [1]"
+        },
+        {
+            "Parameter": "--iterations",
+            "Description": "number of polishing iterations [1]"
+        },
+        {
+            "Parameter": "--min-overlap",
+            "Description": "minimum overlap between reads [auto]"
+        },
+        {
+            "Parameter": "--asm-coverage",
+            "Description": "reduced coverage for initial disjointig assembly [not set]"
+        },
+        {
+            "Parameter": "--plasmids",
+            "Description": "rescue short unassembled plasmids"
+        },
+        {
+            "Parameter": "--meta",
+            "Description": "metagenome / uneven coverage mode"
+        },
+        {
+            "Parameter": "--keep-haplotypes",
+            "Description": "do not collapse alternative haplotypes"
+        },
+        {
+            "Parameter": "--trestle",
+            "Description": "enable Trestle [disabled]"
+        },
+        {
+            "Parameter": "--polish-target",
+            "Description": "run polisher on the target sequence"
+        },
+        {
+            "Parameter": "--resume",
+            "Description": "resume from the last completed stage"
+        },
+        {
+            "Parameter": "--resume-from",
+            "Description": "resume from a custom stage"
+        },
+        {
+            "Parameter": "--stop-after",
+            "Description": "stop after the specified stage completed"
+        },
+        {
+            "Parameter": "--debug",
+            "Description": "enable debug output"
+        },
+        {
+            "Parameter": "--version",
+            "Description": "show program's version number and exit"
+        }
+    ]
+}

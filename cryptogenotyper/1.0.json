@@ -1,0 +1,84 @@
+{
+    "Command": [
+        {
+            "Parameter": "-h",
+            "Description": "show this help message and exit"
+        },
+        {
+            "Parameter": "--help",
+            "Description": "show this help message and exit"
+        },
+        {
+            "Parameter": "--verbose",
+            "Description": "Turn on verbose logging [False]."
+        },
+        {
+            "Parameter": "-i INPUT",
+            "Description": "Path to directory with AB1 forward and reverse files OR path to a single AB1 file"
+        },
+        {
+            "Parameter": "--input INPUT",
+            "Description": "Path to directory with AB1 forward and reverse files OR path to a single AB1 file"
+        },
+        {
+            "Parameter": "-m MARKER",
+            "Description": "Name of the marker. Currently gp60 and 18S markers are supported"
+        },
+        {
+            "Parameter": "--marker MARKER",
+            "Description": "Name of the marker. Currently gp60 and 18S markers are supported"
+        },
+        {
+            "Parameter": "-t SEQTYPE",
+            "Description": "Input sequences type. Select one option out of these three: contig - both F and R sequences provided forward - forward only sequence provided reverse - reverse only sequence provided"
+        },
+        {
+            "Parameter": "--seqtype SEQTYPE",
+            "Description": "Input sequences type. Select one option out of these three: contig - both F and R sequences provided forward - forward only sequence provided reverse - reverse only sequence provided"
+        },
+        {
+            "Parameter": "-f FORWARDPRIMERNAME",
+            "Description": "Name of the forward primer to identify forward read (e.g. gp60F, SSUF)"
+        },
+        {
+            "Parameter": "--forwardprimername FORWARDPRIMERNAME",
+            "Description": "Name of the forward primer to identify forward read (e.g. gp60F, SSUF)"
+        },
+        {
+            "Parameter": "-r REVERSEPRIMERNAME",
+            "Description": "Name of the reverse primer to identify forward read (e.g. gp60R, SSUR)"
+        },
+        {
+            "Parameter": "--reverseprimername REVERSEPRIMERNAME",
+            "Description": "Name of the reverse primer to identify forward read (e.g. gp60R, SSUR)"
+        },
+        {
+            "Parameter": "-o OUTPUTPREFIX",
+            "Description": "Output name prefix for the results (e.g. test results in test_report.fa)"
+        },
+        {
+            "Parameter": "--outputprefix OUTPUTPREFIX",
+            "Description": "Output name prefix for the results (e.g. test results in test_report.fa)"
+        },
+        {
+            "Parameter": "-d DATABASEFILE",
+            "Description": "Path to custom database reference FASTA file"
+        },
+        {
+            "Parameter": "--databasefile DATABASEFILE",
+            "Description": "Path to custom database reference FASTA file"
+        },
+        {
+            "Parameter": "-v",
+            "Description": "show program's version number and exit"
+        },
+        {
+            "Parameter": "--version",
+            "Description": "show program's version number and exit"
+        },
+        {
+            "Parameter": "--noheaderline",
+            "Description": "Display header on tab-delimited file [False]"
+        }
+    ]
+}

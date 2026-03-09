@@ -1,0 +1,80 @@
+{
+    "Command": [
+        {
+            "Parameter": "-h, --help",
+            "Description": "show this help message and exit"
+        },
+        {
+            "Parameter": "--treatment TREATMENT [TREATMENT ...], -t TREATMENT [TREATMENT ...]",
+            "Description": "Treatment (pull-down) file(s) in (b/gzipped) bed/bedpe format."
+        },
+        {
+            "Parameter": "--control CONTROL [CONTROL ...], -c CONTROL [CONTROL ...]",
+            "Description": "Control (input) file(s) in (b/gzipped) bed/bedpe format."
+        },
+        {
+            "Parameter": "--number-cores NUMBER_CORES, -cpu NUMBER_CORES",
+            "Description": "Number of cpus to use. Can use at most one per chromosome. Default: 1."
+        },
+        {
+            "Parameter": "--genome GENOME, -gn GENOME",
+            "Description": "Which genome to analyze. Default: hg19."
+        },
+        {
+            "Parameter": "--keep-duplicates, -k",
+            "Description": "Keep reads mapping to the same position on the same strand within a library. Default is to remove all but the first duplicate."
+        },
+        {
+            "Parameter": "--window-size WINDOW_SIZE, -w WINDOW_SIZE",
+            "Description": "Size of the windows to scan the genome. WINDOW_SIZE is the smallest possible island. Default 200."
+        },
+        {
+            "Parameter": "--gaps-allowed GAPS_ALLOWED, -g GAPS_ALLOWED",
+            "Description": "Multiple of window size used to determine the gap size. Must be an integer. Default: 3."
+        },
+        {
+            "Parameter": "--fragment-size FRAGMENT_SIZE, -fs FRAGMENT_SIZE",
+            "Description": "(Single end reads only) Size of the sequenced fragment. The center of the the fragment will be taken as half the fragment size. Default 150."
+        },
+        {
+            "Parameter": "--false-discovery-rate-cutoff FALSE_DISCOVERY_RATE_CUTOFF, -fdr FALSE_DISCOVERY_RATE_CUTOFF",
+            "Description": "Remove all islands with an FDR below cutoff. Default 0.05."
+        },
+        {
+            "Parameter": "--effective_genome_fraction EFFECTIVE_GENOME_FRACTION, -egf EFFECTIVE_GENOME_FRACTION",
+            "Description": "Use a different effective genome fraction than the one included in epic. The default value depends on the genome and readlength, but is a number between 0 and 1."
+        },
+        {
+            "Parameter": "--chromsizes CHROMSIZES, -cs CHROMSIZES",
+            "Description": "Set the chromosome lengths yourself in a file with two columns: chromosome names and sizes. Useful to analyze custom genomes, assemblies or simulated data. Only chromosomes included in the file will be analyzed."
+        },
+        {
+            "Parameter": "--store-matrix STORE_MATRIX, -sm STORE_MATRIX",
+            "Description": "Store the matrix of counts per bin for ChIP and input to gzipped file <STORE_MATRIX>."
+        },
+        {
+            "Parameter": "--bigwig BIGWIG, -bw BIGWIG",
+            "Description": "For each file, store a bigwig of both enriched and non-enriched regions to folder <BIGWIG>. Requires different basenames for each file."
+        },
+        {
+            "Parameter": "--sum-bigwig SUM_BIGWIG, -sbw SUM_BIGWIG",
+            "Description": "Store two bigwigs - one of ChIP, one of input - to folder <SUM-BIGWIG>."
+        },
+        {
+            "Parameter": "--bed BED, -b BED",
+            "Description": "A summary bed file of all regions for display in the UCSC genome browser or downstream analyses with e.g. bedtools. The score field is log2(#ChIP/#Input) * 100 capped at a 1000."
+        },
+        {
+            "Parameter": "--log LOG, -l LOG",
+            "Description": "File to write log messages to."
+        },
+        {
+            "Parameter": "--outfile OUTFILE, -o OUTFILE",
+            "Description": "File to write results to. By default sent to stdout."
+        },
+        {
+            "Parameter": "--version, -v",
+            "Description": "show program's version number and exit"
+        }
+    ]
+}

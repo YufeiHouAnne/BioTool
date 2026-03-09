@@ -1,0 +1,48 @@
+{
+    "Command": [
+        {
+            "Parameter": "INPUT",
+            "Description": "a FASTA/FASTQ file"
+        },
+        {
+            "Parameter": "LIBRARY",
+            "Description": "library of flanking sequences"
+        },
+        {
+            "Parameter": "-h, --help",
+            "Description": "show this help message and exit"
+        },
+        {
+            "Parameter": "-m THRESHOLD",
+            "Description": "mismatches per nucleotide (default=0.08)"
+        },
+        {
+            "Parameter": "-M MISMATCHES",
+            "Description": "fixed number of mismatches, overrides -m (default=None)"
+        },
+        {
+            "Parameter": "-n INDEL_SCORE",
+            "Description": "insertions and deletions are penalised this number of times more heavily than mismatches (default=1)"
+        },
+        {
+            "Parameter": "-r REPORT_HANDLE",
+            "Description": "name of the report file"
+        },
+        {
+            "Parameter": "-d PATH",
+            "Description": "output directory"
+        },
+        {
+            "Parameter": "-a MINIMUM",
+            "Description": "minimum count per allele (default=0)"
+        },
+        {
+            "Parameter": "-s",
+            "Description": "if specified, use SSE2 alignment implementation"
+        },
+        {
+            "Parameter": "-v",
+            "Description": "show program's version number and exit"
+        }
+    ]
+}

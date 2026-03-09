@@ -1,0 +1,60 @@
+{
+    "Command": [
+        {
+            "Parameter": "-h, --help",
+            "Description": "show this help message and exit"
+        },
+        {
+            "Parameter": "-v, --version",
+            "Description": "show program's version number and exit"
+        },
+        {
+            "Parameter": "annotation",
+            "Description": "Annotate pangenome gene families with HMM or TSV file"
+        },
+        {
+            "Parameter": "systems",
+            "Description": "Detect systems in pangenome based on one annotation source"
+        },
+        {
+            "Parameter": "write",
+            "Description": "Writes 'flat' files representing pangenomes that can be used with other software"
+        },
+        {
+            "Parameter": "utility",
+            "Description": "Some utility command to run analyses more easily"
+        },
+        {
+            "Parameter": "write_systems",
+            "Description": "Writes 'flat' files about systems detected in pangenomes"
+        },
+        {
+            "Parameter": "pansystems",
+            "Description": "A workflow to annotate gene families, detect systems and write flat files associated"
+        },
+        {
+            "Parameter": "align",
+            "Description": "Align gene families from multiple pangenomes"
+        },
+        {
+            "Parameter": "cluster",
+            "Description": "Cluster gene families from multiple pangenomes"
+        },
+        {
+            "Parameter": "compare_systems",
+            "Description": "Compare contexts among pangenomes"
+        },
+        {
+            "Parameter": "compare_spots",
+            "Description": "Compare spots among pangenomes"
+        },
+        {
+            "Parameter": "info",
+            "Description": "Provide and compare information through pangenomes"
+        },
+        {
+            "Parameter": "utils",
+            "Description": "Some utility command to run analyses more easily"
+        }
+    ]
+}

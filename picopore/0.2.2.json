@@ -1,0 +1,56 @@
+{
+    "Command": [
+        {
+            "Parameter": "input",
+            "Description": "list of directories or fast5 files to shrink"
+        },
+        {
+            "Parameter": "-h, --help",
+            "Description": "show this help message and exit"
+        },
+        {
+            "Parameter": "-v, --version",
+            "Description": "show version number and exit"
+        },
+        {
+            "Parameter": "--mode {lossless,deep-lossless,raw}",
+            "Description": "choose compression mode"
+        },
+        {
+            "Parameter": "--revert",
+            "Description": "reverts files to original size (lossless modes only)"
+        },
+        {
+            "Parameter": "--realtime",
+            "Description": "monitor a directory for new reads and compress them in real time"
+        },
+        {
+            "Parameter": "--test",
+            "Description": "compress to a temporary file and check that all datasets and attributes are equal (lossless modes only)"
+        },
+        {
+            "Parameter": "--fastq, --no-fastq",
+            "Description": "retain FASTQ data (raw mode only) (Default: --fastq)"
+        },
+        {
+            "Parameter": "--summary, --no-summary",
+            "Description": "retain summary data (raw mode only) (Default: --no-summary)"
+        },
+        {
+            "Parameter": "--prefix PREFIX",
+            "Description": "add prefix to output files to prevent overwrite"
+        },
+        {
+            "Parameter": "-y",
+            "Description": "skip confirm step"
+        },
+        {
+            "Parameter": "-t THREADS, --threads THREADS",
+            "Description": "number of threads (Default: 1)"
+        },
+        {
+            "Parameter": "-g GROUP, --group GROUP",
+            "Description": "group number allows discrimination between different basecalling runs (Default: all)"
+        }
+    ]
+}

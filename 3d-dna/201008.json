@@ -1,0 +1,152 @@
+{
+    "Command": [
+        {
+            "Parameter": "path_to_input_fasta",
+            "Description": "Specify file path to draft assembly fasta file."
+        },
+        {
+            "Parameter": "path_to_input_mnd",
+            "Description": "Specify path to deduplicated list of alignments of Hi-C reads to the draft assembly fasta as produced by the Juicer pipeline: the merged_nodups file (mnd)."
+        },
+        {
+            "Parameter": "-h",
+            "Description": "Shows main options."
+        },
+        {
+            "Parameter": "--help",
+            "Description": "Shows this help."
+        },
+        {
+            "Parameter": "-m|--mode",
+            "Description": "Runs in specific mode, either haploid or diploid (default is haploid)."
+        },
+        {
+            "Parameter": "-i|--input",
+            "Description": "Specifies threshold input contig/scaffold size (default is 15000). Contigs/scaffolds smaller than input_size are going to be ignored."
+        },
+        {
+            "Parameter": "-r|--rounds",
+            "Description": "Specifies number of iterative rounds for misjoin correction (default is 2)."
+        },
+        {
+            "Parameter": "-s|--stage",
+            "Description": "Fast forward to later assembly steps, can be polish, split, seal, merge and finalize."
+        },
+        {
+            "Parameter": "-q|--mapq",
+            "Description": "Mapq threshold for scaffolding and visualization (default is 1)."
+        },
+        {
+            "Parameter": "--editor-coarse-resolution",
+            "Description": "Misjoin editor coarse matrix resolution, should be one of the following: 2500000, 1000000, 500000, 250000, 100000, 50000, 25000, 10000, 5000, 1000 (default is 25000)."
+        },
+        {
+            "Parameter": "--editor-coarse-region",
+            "Description": "Misjoin editor triangular motif region size (default is 125000)."
+        },
+        {
+            "Parameter": "--editor-coarse-stringency",
+            "Description": "Misjoin editor stringency parameter (default is 55)."
+        },
+        {
+            "Parameter": "--editor-saturation-centile",
+            "Description": "Misjoin editor saturation parameter (default is 5)."
+        },
+        {
+            "Parameter": "--editor-fine-resolution",
+            "Description": "Misjoin editor fine matrix resolution, should be one of the following: 2500000, 1000000, 500000, 250000, 100000, 50000, 25000, 10000, 5000, 1000 (default is 1000)."
+        },
+        {
+            "Parameter": "--editor-repeat-coverage",
+            "Description": "Misjoin editor threshold repeat coverage (default is 2)."
+        },
+        {
+            "Parameter": "--polisher-input-size",
+            "Description": "Polisher input size threshold. Scaffolds smaller than polisher_input_size are going to be placed into unresolved (default is 1000000)."
+        },
+        {
+            "Parameter": "--polisher-coarse-resolution",
+            "Description": "Polisher coarse matrix resolution, should be one of the following: 2500000, 1000000, 500000, 250000, 100000, 50000, 25000, 10000, 5000, 1000 (default is 25000)."
+        },
+        {
+            "Parameter": "--polisher-coarse-region",
+            "Description": "Polisher triangular motif region size (default is 3000000)."
+        },
+        {
+            "Parameter": "--polisher-coarse-stringency",
+            "Description": "Polisher stringency parameter (default is 55)."
+        },
+        {
+            "Parameter": "--polisher-saturation-centile",
+            "Description": "Polisher saturation parameter (default is 5)."
+        },
+        {
+            "Parameter": "--polisher-fine-resolution",
+            "Description": "Polisher fine matrix resolution, should be one of the following: 2500000, 1000000, 500000, 250000, 100000, 50000, 25000, 10000, 5000, 1000 (default is 1000)."
+        },
+        {
+            "Parameter": "--splitter-input-size",
+            "Description": "Splitter input size threshold. Scaffolds smaller than polisher_input_size are going to be placed into unresolved (Default: 1000000)."
+        },
+        {
+            "Parameter": "--splitter-coarse-resolution",
+            "Description": "Splitter coarse matrix resolution, should be one of the following: 2500000, 1000000, 500000, 250000, 100000, 50000, 25000, 10000, 5000, 1000 (Default: 25000)."
+        },
+        {
+            "Parameter": "--splitter-coarse-region",
+            "Description": "Splitter triangular motif region size (Default: 3000000)."
+        },
+        {
+            "Parameter": "--splitter-coarse-stringency",
+            "Description": "Splitter stringency parameter (Default: 55)."
+        },
+        {
+            "Parameter": "--splitter-saturation-centile",
+            "Description": "Splitter saturation parameter (Default: 5)."
+        },
+        {
+            "Parameter": "--splitter-fine-resolution",
+            "Description": "Splitter fine matrix resolution, should be one of the following: 2500000, 1000000, 500000, 250000, 100000, 50000, 25000, 10000, 5000, 1000 (Default: 1000)."
+        },
+        {
+            "Parameter": "--merger-search-band",
+            "Description": "Distance (in bp) within which to locally search for alternative haplotypes to a given contig or scaffold, from the position of their suggested incorporation in the assembly. The larger the original input contigs/scaffolds, the larger band size it might be necessary to set. Default: 3000000."
+        },
+        {
+            "Parameter": "--merger-alignment-score",
+            "Description": "Minimal LASTZ alignment score for nearby sequences (located in the assembly within the distance defined by the merger_search_band parameter) to be recongnized as alternative haplotypes. Default: 50000000."
+        },
+        {
+            "Parameter": "--merger-alignment-identity",
+            "Description": "Minimal identity score required from similar nearby sequences (per length) for them to be classified as alternative haplotypes. Default: 20."
+        },
+        {
+            "Parameter": "--merger-alignment-length",
+            "Description": "Minimal length necessary to recognize similar nearby sequences as alternative haplotypes. Default: 20000."
+        },
+        {
+            "Parameter": "--merger-lastz-options",
+            "Description": "Option string to customize LASTZ alignment. Default: \"--gfextend\\ --gapped\\ --chain=200,200\""
+        },
+        {
+            "Parameter": "-g|--gap-size",
+            "Description": "Gap size to be added between scaffolded sequences in the final chromosome-length scaffolds (default is 500)."
+        },
+        {
+            "Parameter": "-e|--early-exit",
+            "Description": "Option to exit after first round of scaffolding."
+        },
+        {
+            "Parameter": "-f|--fast-start",
+            "Description": "Option to pick up processing assuming the first round of scaffolding is done. In conjunction with --early-exit this option is to help tune the parameters for best performance."
+        },
+        {
+            "Parameter": "--sort-output",
+            "Description": "Option to sort the chromosome-length scaffolds by size, in the descending order."
+        },
+        {
+            "Parameter": "-c|--chromosome-map",
+            "Description": "Option to build a standard sandboxed hic file for the first chromosome_count Hi-C scaffolds"
+        }
+    ]
+}

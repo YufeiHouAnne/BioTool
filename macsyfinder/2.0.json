@@ -1,0 +1,168 @@
+{
+    "Command": [
+        {
+            "Parameter": "-h",
+            "Description": "show this help message and exit"
+        },
+        {
+            "Parameter": "--help",
+            "Description": "show this help message and exit"
+        },
+        {
+            "Parameter": "-m [MODELS ...]",
+            "Description": "The models to search. The first element must be the name of family models, followed by the name of the models to search. If the name 'all' is in the list of models, all models from the family will be searched. '--models TXSS Flagellum T2SS' means MSF will search for the models TXSS/Flagellum and TXSS/T2SS '--models TXSS all' means MSF will search for all models found in the model package TXSS '--models CRISPRcas/subtyping all' means MSF will search for all models described in the CRISPRCas/subtyping subfamily. (required unless --previous-run is set)"
+        },
+        {
+            "Parameter": "--models [MODELS ...]",
+            "Description": "The models to search. The first element must be the name of family models, followed by the name of the models to search. If the name 'all' is in the list of models, all models from the family will be searched. '--models TXSS Flagellum T2SS' means MSF will search for the models TXSS/Flagellum and TXSS/T2SS '--models TXSS all' means MSF will search for all models found in the model package TXSS '--models CRISPRcas/subtyping all' means MSF will search for all models described in the CRISPRCas/subtyping subfamily. (required unless --previous-run is set)"
+        },
+        {
+            "Parameter": "--sequence-db SEQUENCE_DB",
+            "Description": "Path to the sequence dataset in fasta format. (required unless --previous-run is set)"
+        },
+        {
+            "Parameter": "--db-type {ordered_replicon,gembase,unordered}",
+            "Description": "The type of dataset to deal with. \"unordered\" corresponds to a non-assembled genome or set of unassembled genes, \"ordered_replicon\" to an assembled genome, \"gembase\" to a set of replicons where sequence identifiers follow this convention: \">RepliconName_SequenceID\". (required unless --previous-run is set)"
+        },
+        {
+            "Parameter": "--replicon-topology {linear,circular}",
+            "Description": "The topology of the replicons (this option is meaningful only if the db_type is 'ordered_replicon' or 'gembase'.) (default: circular)"
+        },
+        {
+            "Parameter": "--topology-file TOPOLOGY_FILE",
+            "Description": "Topology file path. The topology file allows to specify a topology (linear or circular) for each replicon (this option is meaningful only if the db_type is 'ordered_replicon' or 'gembase'. A topology file is a tabular file with two columns: the 1st is the replicon name, and the 2nd the corresponding topology: \"RepliconA\tlinear\""
+        },
+        {
+            "Parameter": "--idx",
+            "Description": "Forces to build the indexes for the sequence dataset even if they were previously computed and present at the dataset location. (default: False)"
+        },
+        {
+            "Parameter": "--inter-gene-max-space INTER_GENE_MAX_SPACE INTER_GENE_MAX_SPACE",
+            "Description": "Co-localization criterion: maximum number of components non-matched by a profile allowed between two matched components for them to be considered contiguous. Option only meaningful for 'ordered' datasets. The first value must name a model, the second a number of components. This option can be repeated several times: \"--inter-gene-max-space TXSS/T2SS 12 --inter-gene-max-space TXSS/Flagellum 20"
+        },
+        {
+            "Parameter": "--min-mandatory-genes-required MIN_MANDATORY_GENES_REQUIRED MIN_MANDATORY_GENES_REQUIRED",
+            "Description": "The minimal number of mandatory genes required for model assessment. The first value must correspond to a model fully qualified name, the second value to an integer. This option can be repeated several times: \"--min-mandatory-genes-required TXSS/T2SS 15 --min-mandatory-genes-required TXSS/Flagellum 10\""
+        },
+        {
+            "Parameter": "--min-genes-required MIN_GENES_REQUIRED MIN_GENES_REQUIRED",
+            "Description": "The minimal number of genes required for model assessment (includes both 'mandatory' and 'accessory' components). The first value must correspond to a model fully qualified name, the second value to an integer. This option can be repeated several times: \"--min-genes-required TXSS/T2SS 15 --min-genes-required TXSS/Flagellum 10"
+        },
+        {
+            "Parameter": "--max-nb-genes MAX_NB_GENES MAX_NB_GENES",
+            "Description": "The maximal number of genes to consider a system as full. The first value must correspond to a model name, the second value to an integer. This option can be repeated several times: \"--max-nb-genes TXSS/T2SS 5 --max-nb-genes TXSS/Flagellum 10\""
+        },
+        {
+            "Parameter": "--multi-loci MULTI_LOCI",
+            "Description": "Specifies if the system can be detected as a 'scattered' (or multiple-loci-encoded) system. The models are specified as a comma separated list of fully qualified name(s) \"--multi-loci model_familyA/model_1,model_familyB/model_2\""
+        },
+        {
+            "Parameter": "--hmmer HMMER",
+            "Description": "Path to the hmmsearch program. If not specified, rely on the environment variable PATH (default: hmmsearch)"
+        },
+        {
+            "Parameter": "--e-value-search E_VALUE_SEARCH",
+            "Description": "Maximal e-value for hits to be reported during hmmsearch search. By default MSF set per profile threshold for hmmsearch run (hmmsearch --cut_ga option) for profiles containing the GA bit score threshold. If a profile does not contains the GA bit score the --e-value-search (-E in hmmsearch) is applied to this profile. To applied the --e-value-search to all profiles use the --no-cut-ga option. (default: 0.1)"
+        },
+        {
+            "Parameter": "--no-cut-ga",
+            "Description": "By default the MSF try to applied a threshold per profile by using the hmmer -cut-ga option. This is possible only if the GA bit score is present in the profile otherwise MF switch to use the --e-value-search (-E in hmmsearch). If this option is set the --e-value-search option is used for all profiles regardless the presence of the a GA bit score in the profiles. (default: False)"
+        },
+        {
+            "Parameter": "--i-evalue-sel I_EVALUE_SEL",
+            "Description": "Maximal independent e-value for Hmmer hits to be selected for systems detection. (default:0.001)"
+        },
+        {
+            "Parameter": "--coverage-profile COVERAGE_PROFILE",
+            "Description": "Minimal profile coverage required for the hit alignment with the profile to allow the hit selection for systems detection. (default: 0.5)"
+        },
+        {
+            "Parameter": "--mandatory-weight MANDATORY_WEIGHT",
+            "Description": "the weight of a mandatory component in cluster scoring (default:1.0)"
+        },
+        {
+            "Parameter": "--accessory-weight ACCESSORY_WEIGHT",
+            "Description": "the weight of a accessory component in cluster scoring (default:0.5)"
+        },
+        {
+            "Parameter": "--exchangeable-weight EXCHANGEABLE_WEIGHT",
+            "Description": "the weight modifier for a component which code for exchangeable cluster scoring (default:0.8)"
+        },
+        {
+            "Parameter": "--redundancy-penalty REDUNDANCY_PENALTY",
+            "Description": "the weight modifier for cluster which bring a component already presents in other clusters (default:1.5)"
+        },
+        {
+            "Parameter": "--out-of-cluster OUT_OF_CLUSTER",
+            "Description": "the weight modifier for a hit which is a - true loner (not in cluster) - or multi-system (from an other system) (default:0.7)"
+        },
+        {
+            "Parameter": "--models-dir MODELS_DIR",
+            "Description": "Specifies the path to the models if the models are not installed in the canonical place. It gathers definitions (xml files) and HMM profiles arranged in a specific file structure. A directory with the name of the model with at least two directories 'profiles' - which contains HMM profiles for each gene components described in the systems' models 'models' - which contains either the XML files of models' definitions or subdirectories to organize the models in subsystems."
+        },
+        {
+            "Parameter": "-o OUT_DIR",
+            "Description": "Path to the directory where to store output results. if out-dir is specified, res-search-dir will be ignored."
+        },
+        {
+            "Parameter": "--out-dir OUT_DIR",
+            "Description": "Path to the directory where to store output results. if out-dir is specified, res-search-dir will be ignored."
+        },
+        {
+            "Parameter": "--index-dir INDEX_DIR",
+            "Description": "Specifies the path to a directory to store/read the sequence index when the sequence-db dir is not writable."
+        },
+        {
+            "Parameter": "--res-search-suffix RES_SEARCH_SUFFIX",
+            "Description": "The suffix to give to Hmmer raw output files. (default: .search_hmm.out)"
+        },
+        {
+            "Parameter": "--res-extract-suffix RES_EXTRACT_SUFFIX",
+            "Description": "The suffix to give to filtered hits output files. (default: .res_hmm_extract)"
+        },
+        {
+            "Parameter": "--profile-suffix PROFILE_SUFFIX",
+            "Description": "The suffix of profile files. For each 'Gene' element, the corresponding profile is searched in the 'profile_dir', in a file which name is based on the Gene name + the profile suffix. For instance, if the Gene is named 'gspG' and the suffix is '.hmm3', then the profile should be placed at the specified location under the name 'gspG.hmm3' (default: .hmm)"
+        },
+        {
+            "Parameter": "-w WORKER",
+            "Description": "Number of workers to be used by MacSyFinder. In the case the user wants to run MacSyFinder in a multi-thread mode. 0 mean that all threads available will be used. (default: 1)"
+        },
+        {
+            "Parameter": "--worker WORKER",
+            "Description": "Number of workers to be used by MacSyFinder. In the case the user wants to run MacSyFinder in a multi-thread mode. 0 mean that all threads available will be used. (default: 1)"
+        },
+        {
+            "Parameter": "-v",
+            "Description": "Increases the verbosity level. There are 4 levels: Error messages (default), Warning (-v), Info (-vv) and Debug.(-vvv)"
+        },
+        {
+            "Parameter": "--verbosity",
+            "Description": "Increases the verbosity level. There are 4 levels: Error messages (default), Warning (-v), Info (-vv) and Debug.(-vvv)"
+        },
+        {
+            "Parameter": "--mute",
+            "Description": "Mute the log on stdout. (continue to log on macsyfinder.log) (default: False)"
+        },
+        {
+            "Parameter": "--version",
+            "Description": "show program's version number and exit"
+        },
+        {
+            "Parameter": "-l",
+            "Description": "Displays all models installed at generic location and quit."
+        },
+        {
+            "Parameter": "--list-models",
+            "Description": "Displays all models installed at generic location and quit."
+        },
+        {
+            "Parameter": "--cfg-file CFG_FILE",
+            "Description": "Path to a MacSyFinder configuration file to be used. (conflict with --previous-run)"
+        },
+        {
+            "Parameter": "--previous-run PREVIOUS_RUN",
+            "Description": "Path to a previous MacSyFinder run directory. It allows to skip the Hmmer search step on a same dataset, as it uses previous run results and thus parameters regarding Hmmer detection. The configuration file from this previous run will be used. Conflicts with options: --cfg-file, --sequence-db, --profile-suffix, --res-extract-suffix, --e-value-res, --db-type, --hmmer"
+        }
+    ]
+}

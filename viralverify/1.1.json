@@ -1,0 +1,36 @@
+{
+    "Command": [
+        {
+            "Parameter": "-h",
+            "Description": "show this help message and exit"
+        },
+        {
+            "Parameter": "-f",
+            "Description": "Input fasta file"
+        },
+        {
+            "Parameter": "-o",
+            "Description": "Output directory"
+        },
+        {
+            "Parameter": "--hmm",
+            "Description": "Path to HMM database"
+        },
+        {
+            "Parameter": "--db",
+            "Description": "Run BLAST on input contigs with provided database"
+        },
+        {
+            "Parameter": "-t",
+            "Description": "Number of threads"
+        },
+        {
+            "Parameter": "--thr",
+            "Description": "Sensitivity threshold (minimal absolute score to classify sequence, default = 7)"
+        },
+        {
+            "Parameter": "-p",
+            "Description": "Output predicted plasmids separately"
+        }
+    ]
+}

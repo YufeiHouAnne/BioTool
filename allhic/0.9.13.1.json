@@ -1,0 +1,52 @@
+{
+    "Command": [
+        {
+            "Parameter": "alleles",
+            "Description": "Build alleles.table for `prune`"
+        },
+        {
+            "Parameter": "assess",
+            "Description": "Assess the orientations of contigs"
+        },
+        {
+            "Parameter": "build",
+            "Description": "Build genome release"
+        },
+        {
+            "Parameter": "extract",
+            "Description": "Extract Hi-C link size distribution"
+        },
+        {
+            "Parameter": "help",
+            "Description": "Help about any command"
+        },
+        {
+            "Parameter": "optimize",
+            "Description": "Order-and-orient tigs in a group"
+        },
+        {
+            "Parameter": "partition",
+            "Description": "Separate contigs into k groups"
+        },
+        {
+            "Parameter": "pipeline",
+            "Description": "Run extract-partition-optimize-build steps sequentially"
+        },
+        {
+            "Parameter": "plot",
+            "Description": "Extract matrix of link counts and plot heatmap"
+        },
+        {
+            "Parameter": "prune",
+            "Description": "Prune allelic, cross-allelic and weak links"
+        },
+        {
+            "Parameter": "-h, --help",
+            "Description": "help for allhic"
+        },
+        {
+            "Parameter": "-v, --version",
+            "Description": "version for allhic"
+        }
+    ]
+}

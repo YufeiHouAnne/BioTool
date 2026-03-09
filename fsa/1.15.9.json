@@ -1,0 +1,220 @@
+{
+    "Command": [
+        {
+            "Parameter": "-h,-help,--help",
+            "Description": "display this message"
+        },
+        {
+            "Parameter": "-v,--version",
+            "Description": "display version"
+        },
+        {
+            "Parameter": "--log <string>",
+            "Description": "turn on diagnostic logging (-loghelp shows syntax)"
+        },
+        {
+            "Parameter": "--logfile <file>",
+            "Description": "log to file"
+        },
+        {
+            "Parameter": "--logcopy <file>",
+            "Description": "log to file and standard error"
+        },
+        {
+            "Parameter": "--logtime",
+            "Description": "timestamp standard error (logfile stamped automatically)"
+        },
+        {
+            "Parameter": "--logxml",
+            "Description": "(default) add XML timestamps (--nologxml to disable)"
+        },
+        {
+            "Parameter": "--logerr",
+            "Description": "log on standard error (default)"
+        },
+        {
+            "Parameter": "--stockholm",
+            "Description": "output Stockholm alignments (default is multi-FASTA format)"
+        },
+        {
+            "Parameter": "--gui",
+            "Description": "record alignment & statistical model for interactive Java GUI"
+        },
+        {
+            "Parameter": "--write-params",
+            "Description": "write learned emission distributions (substitution matrices) to disk"
+        },
+        {
+            "Parameter": "--write-posteriors",
+            "Description": "write learned pairwise posterior alignment probability matrices to disk"
+        },
+        {
+            "Parameter": "--nucprot",
+            "Description": "align input nucleotide sequences (must all be nucleotide) in protein space"
+        },
+        {
+            "Parameter": "--indel2",
+            "Description": "(default) use two sets of indel states in Pair HMM (use --noindel2 to use 1 set only)"
+        },
+        {
+            "Parameter": "--gapopen1 <real>",
+            "Description": "initial gap-open probability (for set 1 of indel states)"
+        },
+        {
+            "Parameter": "--gapextend1 <real>",
+            "Description": "initial gap-extend probability (for set 1 of indel states)"
+        },
+        {
+            "Parameter": "--gapopen2 <real>",
+            "Description": "initial gap-open probability (for set 2 of indel states)"
+        },
+        {
+            "Parameter": "--gapextend2 <real>",
+            "Description": "initial gap-extend probability (for set 2 of indel states)"
+        },
+        {
+            "Parameter": "--model <integer>",
+            "Description": "initial substitution model: 0 = Jukes-Cantor, 1 = Tamura-Nei / BLOSUM62-like (proteins) (default is 1)"
+        },
+        {
+            "Parameter": "--time <real>",
+            "Description": "Jukes-Cantor/Tamura-Nei evolutionary time parameter (default is 0.4)"
+        },
+        {
+            "Parameter": "--alphar <real>",
+            "Description": "Tamura-Nei rate alpha_R (transition: purine) (default is 1.3)"
+        },
+        {
+            "Parameter": "--alphay <real>",
+            "Description": "Tamura-Nei rate alpha_Y (transition: pyrimidine) (default is 1.3)"
+        },
+        {
+            "Parameter": "--beta <real>",
+            "Description": "Tamura-Nei rate beta (transversion) (default is 1)"
+        },
+        {
+            "Parameter": "--load-probs <string>",
+            "Description": "load pairwise posterior probabilities from a file rather than performing inference with Pair HMM"
+        },
+        {
+            "Parameter": "--learngap",
+            "Description": "(default) estimate indel probabilities for each pair of sequences (--nolearngap to disable) (--nolearngap to disable)"
+        },
+        {
+            "Parameter": "--learnemit-bypair",
+            "Description": "(default for DNA and RNA) estimate emission probabilities for each pair of sequences (--nolearnemit-bypair to disable)"
+        },
+        {
+            "Parameter": "--learnemit-all",
+            "Description": "(default for proteins) estimate emission probabilities averaged over all sequences (--nolearnemit-all to disable)"
+        },
+        {
+            "Parameter": "--nolearn",
+            "Description": "disable ALL parameter learning (use ProbCons defaults)"
+        },
+        {
+            "Parameter": "--regularize",
+            "Description": "(default) regularize learned emission and gap probabilities with Dirichlet prior (--noregularize to disable)"
+        },
+        {
+            "Parameter": "--regularization-gapscale <real>",
+            "Description": "scaling factor for transition prior"
+        },
+        {
+            "Parameter": "--regularization-emitscale <real>",
+            "Description": "scaling factor for emission Dirichlet prior"
+        },
+        {
+            "Parameter": "--mininc <real>",
+            "Description": "minimum fractional increase in log-likelihood per round of EM (default is 0.1)"
+        },
+        {
+            "Parameter": "--maxrounds <integer>",
+            "Description": "maximum number of iterations of EM (default is 3)"
+        },
+        {
+            "Parameter": "--mingapdata <integer>",
+            "Description": "minimum amount of sequence data (# of aligned pairs of characters) for training gap probs"
+        },
+        {
+            "Parameter": "--minemitdata <integer>",
+            "Description": "minimum amount of sequence data (# of aligned pairs of characters) for training emission probs"
+        },
+        {
+            "Parameter": "--refinement <integer>",
+            "Description": "number of iterative refinement steps (default is unlimited; 0 for none)"
+        },
+        {
+            "Parameter": "--maxsn",
+            "Description": "maximum sensitivity (instead of highest accuracy)"
+        },
+        {
+            "Parameter": "--gapfactor <real>",
+            "Description": "gap factor; 0 for highest sensitivity (the internal effective minimum is 0.01); >1 for higher specificity (default is 1)"
+        },
+        {
+            "Parameter": "--dynamicweights",
+            "Description": "(default) enable dynamic edge re-weighting (--nodynamicweights to disable)"
+        },
+        {
+            "Parameter": "--treeweights <string>",
+            "Description": "weights for sequence pairs based on a tree"
+        },
+        {
+            "Parameter": "--require-homology",
+            "Description": "require that there be some detectable homology between all input sequences"
+        },
+        {
+            "Parameter": "--fast",
+            "Description": "fast alignment: use 5 * Erdos-Renyi threshold percent of sequence pairs for alignment and 2 * for learning"
+        },
+        {
+            "Parameter": "--refalign",
+            "Description": "alignment to a reference sequence only (reference must be first sequence in file)"
+        },
+        {
+            "Parameter": "--mst-min <integer>",
+            "Description": "build --mst-min minimum spanning trees on input sequences for pairwise comparisons (default is 3)"
+        },
+        {
+            "Parameter": "--mst-max <integer>",
+            "Description": "build --mst-max maximum spanning trees on input sequences for pairwise comparisons (default is 0)"
+        },
+        {
+            "Parameter": "--mst-palm <integer>",
+            "Description": "build --mst-palm minimum spanning palm trees on input sequences for pairwise comparisons (default is 0)"
+        },
+        {
+            "Parameter": "--degree <integer>",
+            "Description": "use --degree number of pairwise comparisons between closest sequences (default is 0)"
+        },
+        {
+            "Parameter": "--kmer <integer>",
+            "Description": "length of k-mers to use when determining sequence similarity"
+        },
+        {
+            "Parameter": "--alignment-fraction <real>",
+            "Description": "randomized fraction of all (n choose 2) pairs of sequences to consider during alignment inference (default is 1)"
+        },
+        {
+            "Parameter": "--alignment-number <integer>",
+            "Description": "total number of (randomized) pairs of sequences to consider during alignment inference"
+        },
+        {
+            "Parameter": "--mercator <string>",
+            "Description": "input Mercator constraints"
+        },
+        {
+            "Parameter": "--maxram <integer>",
+            "Description": "maximum RAM to use (in megabytes) (default is 825338)"
+        },
+        {
+            "Parameter": "--bandwidth <integer>",
+            "Description": "banding (default is no banding)"
+        },
+        {
+            "Parameter": "--minprob <real>",
+            "Description": "minimum posterior probability to store (default is 0.01)"
+        }
+    ]
+}

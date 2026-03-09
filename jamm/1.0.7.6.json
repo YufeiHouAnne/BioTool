@@ -1,0 +1,64 @@
+{
+    "Command": [
+        {
+            "Parameter": "-s",
+            "Description": "directory containing Sample files (required)"
+        },
+        {
+            "Parameter": "-g",
+            "Description": "Genome size file (required)"
+        },
+        {
+            "Parameter": "-o",
+            "Description": "Output directory (required)"
+        },
+        {
+            "Parameter": "-c",
+            "Description": "directory containing input or Control files"
+        },
+        {
+            "Parameter": "-f",
+            "Description": "Fragment length(s) (default: estimated)"
+        },
+        {
+            "Parameter": "-r",
+            "Description": "Resolution, peak or region or window (default: peak)"
+        },
+        {
+            "Parameter": "-m",
+            "Description": "Mode, normal or narrow (default: normal)"
+        },
+        {
+            "Parameter": "-i",
+            "Description": "clustering Initialization window selection, deterministic or stochastic (default: deterministic)"
+        },
+        {
+            "Parameter": "-b",
+            "Description": "Bin Size (default: estimated)"
+        },
+        {
+            "Parameter": "-w",
+            "Description": "minimum Window size (default: 2 --- Note: this means minimum_window_size = bin_size x the_value_of_-w)"
+        },
+        {
+            "Parameter": "-e",
+            "Description": "window Enrichment cutoff, auto or any numeric value (default: 1 --- Set this to \"auto\" to estimate the window enrichment cutoff)"
+        },
+        {
+            "Parameter": "-d",
+            "Description": "keep PCR Dupicates in single-end mode, y or n (default: n --- if -t is \"paired\", this option has no effect)"
+        },
+        {
+            "Parameter": "-t",
+            "Description": "Type, single or paired (default: single, requires BED files. paired requires BEDPE files)"
+        },
+        {
+            "Parameter": "-p",
+            "Description": "Number of processors used by R scripts (default: 1)"
+        },
+        {
+            "Parameter": "-T",
+            "Description": "Directory where the temporary working repository will be created. This directory will be deleted after JAMM is done (default: a new directory is created in /tmp folder)."
+        }
+    ]
+}

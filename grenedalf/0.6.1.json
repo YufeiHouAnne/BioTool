@@ -1,0 +1,52 @@
+{
+    "Command": [
+        {
+            "Parameter": "--help",
+            "Description": "Print this help message and exit."
+        },
+        {
+            "Parameter": "--version",
+            "Description": "Print the grenedalf version and exit."
+        },
+        {
+            "Parameter": "cathedral-plot",
+            "Description": "Create a cathedral plot, using the pre-computated cathedral data."
+        },
+        {
+            "Parameter": "diversity",
+            "Description": "Compute pool-sequencing corrected diversity measures Theta Pi, Theta Watterson, and Tajima's D."
+        },
+        {
+            "Parameter": "frequency",
+            "Description": "Create a table with per-sample and/or total base counts and/or frequencies at positions in the genome."
+        },
+        {
+            "Parameter": "fst",
+            "Description": "Compute pool-sequencing corrected measures of FST."
+        },
+        {
+            "Parameter": "fst-cathedral",
+            "Description": "Compute the data for an FST cathedral plot."
+        },
+        {
+            "Parameter": "simulate",
+            "Description": "Create a file with simulated random frequency data."
+        },
+        {
+            "Parameter": "sync",
+            "Description": "Create a sync file that lists per-sample base counts at each position in the genome."
+        },
+        {
+            "Parameter": "citation",
+            "Description": "Print references to be cited when using grenedalf."
+        },
+        {
+            "Parameter": "license",
+            "Description": "Show the license of grenedalf."
+        },
+        {
+            "Parameter": "version",
+            "Description": "Extended version information about grenedalf."
+        }
+    ]
+}

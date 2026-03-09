@@ -1,0 +1,44 @@
+{
+    "Command": [
+        {
+            "Parameter": "concat",
+            "Description": "Concatenate input alignments"
+        },
+        {
+            "Parameter": "convert",
+            "Description": "Convert to other file format"
+        },
+        {
+            "Parameter": "replicate",
+            "Description": "Create replicate data sets for phylogenetic jackknife"
+        },
+        {
+            "Parameter": "split",
+            "Description": "Split alignment according to a partitions file"
+        },
+        {
+            "Parameter": "summary",
+            "Description": "Write alignment summary"
+        },
+        {
+            "Parameter": "remove",
+            "Description": "Remove taxa from alignment"
+        },
+        {
+            "Parameter": "translate",
+            "Description": "Translate DNA alignment into protein alignment"
+        },
+        {
+            "Parameter": "trim",
+            "Description": "Remove columns from alignment"
+        },
+        {
+            "Parameter": "command",
+            "Description": "Subcommand to run"
+        },
+        {
+            "Parameter": "-h, --help",
+            "Description": "show this help message and exit"
+        }
+    ]
+}

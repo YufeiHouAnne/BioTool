@@ -1,0 +1,108 @@
+{
+    "Command": [
+        {
+            "Parameter": "-h",
+            "Description": "show this help message and exit"
+        },
+        {
+            "Parameter": "--help",
+            "Description": "show this help message and exit"
+        },
+        {
+            "Parameter": "--version",
+            "Description": "show program's version number and exit"
+        },
+        {
+            "Parameter": "-j JELLYFISH",
+            "Description": "The path where Jellyfish software installed"
+        },
+        {
+            "Parameter": "--jellyfish JELLYFISH",
+            "Description": "The path where Jellyfish software installed"
+        },
+        {
+            "Parameter": "-b BWA",
+            "Description": "The path where BWA software installed"
+        },
+        {
+            "Parameter": "--bwa BWA",
+            "Description": "The path where BWA software installed"
+        },
+        {
+            "Parameter": "-g GENOME",
+            "Description": "Fasta format genome file, should include all sequences from genome"
+        },
+        {
+            "Parameter": "--genome GENOME",
+            "Description": "Fasta format genome file, should include all sequences from genome"
+        },
+        {
+            "Parameter": "-i INPUT",
+            "Description": "Fasta format input file, can be whole genome, a chromosome or one region from genome"
+        },
+        {
+            "Parameter": "--input INPUT",
+            "Description": "Fasta format input file, can be whole genome, a chromosome or one region from genome"
+        },
+        {
+            "Parameter": "-s SAVED",
+            "Description": "The output folder for saving results"
+        },
+        {
+            "Parameter": "--save SAVED",
+            "Description": "The output folder for saving results"
+        },
+        {
+            "Parameter": "-p PRIMER",
+            "Description": "A specific 5' labeled R primer for PCR reaction. For example: CGTGGTCGCGTCTCA. (Default is none)"
+        },
+        {
+            "Parameter": "--primer PRIMER",
+            "Description": "A specific 5' labeled R primer for PCR reaction. For example: CGTGGTCGCGTCTCA. (Default is none)"
+        },
+        {
+            "Parameter": "-t THREADS",
+            "Description": "Number of threads or CPUs to use. (Default: 1)"
+        },
+        {
+            "Parameter": "--threads THREADS",
+            "Description": "Number of threads or CPUs to use. (Default: 1)"
+        },
+        {
+            "Parameter": "-l LENGTH",
+            "Description": "The probe length. (Default: 45)"
+        },
+        {
+            "Parameter": "--length LENGTH",
+            "Description": "The probe length. (Default: 45)"
+        },
+        {
+            "Parameter": "--homology HOMOLOGY",
+            "Description": "The maximum homology(%) between target sequence and probe, range from 50 to 100. (Default: 75)"
+        },
+        {
+            "Parameter": "-d DTM",
+            "Description": "The minimum value of dTm (hybrid Tm - hairpin Tm), range from 0 to 37. (Default: 10)"
+        },
+        {
+            "Parameter": "--dtm DTM",
+            "Description": "The minimum value of dTm (hybrid Tm - hairpin Tm), range from 0 to 37. (Default: 10)"
+        },
+        {
+            "Parameter": "--skipdtm SKIPDTM",
+            "Description": "skip calculate dtm, for oligo longer than 50."
+        },
+        {
+            "Parameter": "--step STEP",
+            "Description": "The step length for k-mer searching in a sliding window, step length>=1. (Default: 5)"
+        },
+        {
+            "Parameter": "--docker DOCKER",
+            "Description": "Only used in Docker version of Chorus"
+        },
+        {
+            "Parameter": "--ploidy PLOIDY",
+            "Description": "The ploidy of the given genome (test version). (Default: 2)"
+        }
+    ]
+}

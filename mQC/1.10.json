@@ -1,0 +1,100 @@
+{
+    "Command": [
+        {
+            "Parameter": "--help",
+            "Description": "this helpful screen"
+        },
+        {
+            "Parameter": "--work_dir",
+            "Description": "working directory to run the scripts in (default: current working directory)"
+        },
+        {
+            "Parameter": "--experiment_name",
+            "Description": "customly chosen experiment name for the mappingQC run (mandatory)"
+        },
+        {
+            "Parameter": "--samfile",
+            "Description": "path to the SAM/BAM file that comes out of the mapping script of PROTEOFORMER (mandatory)"
+        },
+        {
+            "Parameter": "--cores",
+            "Description": "the amount of cores to run the script on (integer, default: 5)"
+        },
+        {
+            "Parameter": "--species",
+            "Description": "the studied species (mandatory)"
+        },
+        {
+            "Parameter": "--ens_v",
+            "Description": "the version of the Ensembl database you want to use"
+        },
+        {
+            "Parameter": "--tmp",
+            "Description": "temporary folder for storing temporary files of mappingQC (default: work_dir/tmp)"
+        },
+        {
+            "Parameter": "--unique",
+            "Description": "whether to use only the unique alignments.\nPossible options: Y, N (default Y)"
+        },
+        {
+            "Parameter": "--mapper",
+            "Description": "the mapper you used to generate the SAM file (STAR, TopHat2, HiSat2) (default: STAR)"
+        },
+        {
+            "Parameter": "--maxmultimap",
+            "Description": "the maximum amount of multimapped positions used for filtering the reads (default: 16)"
+        },
+        {
+            "Parameter": "--ens_db",
+            "Description": "path to the Ensembl SQLite database with annotation info. If you want mappingQC to download the right Ensembl database automatically for you, put in 'get' for this parameter (mandatory)"
+        },
+        {
+            "Parameter": "--offset",
+            "Description": "the offset determination method.\nPossible options:\n- plastid: calculate the offsets with Plastid (Dunn et al. 2016)\n- standard: use the standard offsets from the paper of Ingolia et al. (2012) (default option)\n- from_file: use offsets from an input file"
+        },
+        {
+            "Parameter": "--plastid_bam",
+            "Description": "the mapping bam file for Plastid offset generation (default: convert)"
+        },
+        {
+            "Parameter": "--min_length_plastid",
+            "Description": "the minimum RPF length for Plastid offset generation (default 22)"
+        },
+        {
+            "Parameter": "--max_length_plastid",
+            "Description": "the maximum RPF length for Plastid offset generation (default 34)"
+        },
+        {
+            "Parameter": "--offset_file",
+            "Description": "the offsets input file"
+        },
+        {
+            "Parameter": "--min_length_gd",
+            "Description": "minimum RPF length used for gene distributions and metagenic classification (default: 26)."
+        },
+        {
+            "Parameter": "--max_length_gd",
+            "Description": "maximum RPF length used for gene distributions and metagenic classification (default: 34)."
+        },
+        {
+            "Parameter": "--outfolder",
+            "Description": "the folder to store the output files (default: work_dir/mQC_output)"
+        },
+        {
+            "Parameter": "--tool_dir",
+            "Description": "folder with necessary additional mappingQC tools. More information below in the dependencies section. (default: search for the default tool directory location in the active conda environment)"
+        },
+        {
+            "Parameter": "--plotrpftool",
+            "Description": "the module that will be used for plotting the RPF-phase figure\nPossible options:\n- grouped2D: use Seaborn to plot a grouped 2D bar chart (default)\n- pyplot3D: use mplot3d to plot a 3D bar chart. This tool can suffer sometimes from Escher effects, as it tries to plot a 3D plot with the 2D software of pyplot and matplotlib.\n- mayavi: use the mayavi package to plot a 3D bar chart. This tool only works on local systems with graphical cards."
+        },
+        {
+            "Parameter": "--outhtml",
+            "Description": "custom name for the output HTML file (default: work_dir/mQC_experiment_name.html)"
+        },
+        {
+            "Parameter": "--outzip",
+            "Description": "custom name for output ZIP file (default: work_dir/mQC_experiment_name.zip)"
+        }
+    ]
+}

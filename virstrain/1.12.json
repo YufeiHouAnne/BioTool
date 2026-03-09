@@ -1,0 +1,60 @@
+{
+    "Command": [
+        {
+            "Parameter": "-h",
+            "Description": "show this help message and exit"
+        },
+        {
+            "Parameter": "--help",
+            "Description": "show this help message and exit"
+        },
+        {
+            "Parameter": "-i INPUT_READS",
+            "Description": "Input fastq data --- Required"
+        },
+        {
+            "Parameter": "--input_reads INPUT_READS",
+            "Description": "Input fastq data --- Required"
+        },
+        {
+            "Parameter": "-p INPUT_READS2",
+            "Description": "Input fastq data for PE reads."
+        },
+        {
+            "Parameter": "--input_reads2 INPUT_READS2",
+            "Description": "Input fastq data for PE reads."
+        },
+        {
+            "Parameter": "-d DB_DIR",
+            "Description": "Database dir --- Required"
+        },
+        {
+            "Parameter": "--database_dir DB_DIR",
+            "Description": "Database dir --- Required"
+        },
+        {
+            "Parameter": "-o OUT_DIR",
+            "Description": "Output dir (default: current dir/VirStrain_Out)"
+        },
+        {
+            "Parameter": "--output_dir OUT_DIR",
+            "Description": "Output dir (default: current dir/VirStrain_Out)"
+        },
+        {
+            "Parameter": "-c SF_CUTOFF",
+            "Description": "The cutoff of filtering one site (default: 0.05)"
+        },
+        {
+            "Parameter": "--site_filter_cutoff SF_CUTOFF",
+            "Description": "The cutoff of filtering one site (default: 0.05)"
+        },
+        {
+            "Parameter": "-m [HM_VIRUS]",
+            "Description": "If the virus has high mutation rate, use this option. (default: Not use)"
+        },
+        {
+            "Parameter": "--high_mutation_virus [HM_VIRUS]",
+            "Description": "If the virus has high mutation rate, use this option. (default: Not use)"
+        }
+    ]
+}

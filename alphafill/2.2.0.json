@@ -1,0 +1,32 @@
+{
+    "Command": [
+        {
+            "Parameter": "create-index",
+            "Description": "Create a FastA file based on data in the PDB files (A FastA file is required to process files)"
+        },
+        {
+            "Parameter": "process",
+            "Description": "Process an AlphaFill structure"
+        },
+        {
+            "Parameter": "--version",
+            "Description": "Show version number"
+        },
+        {
+            "Parameter": "-v [ --verbose ]",
+            "Description": "Show verbose output"
+        },
+        {
+            "Parameter": "-h [ --help ]",
+            "Description": "Display help message"
+        },
+        {
+            "Parameter": "--quiet",
+            "Description": "Do not produce warnings or status messages"
+        },
+        {
+            "Parameter": "--config arg",
+            "Description": "Configuration file to use"
+        }
+    ]
+}

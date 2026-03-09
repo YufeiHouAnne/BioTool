@@ -1,0 +1,20 @@
+{
+    "Command": [
+        {
+            "Parameter": "-h, --help",
+            "Description": "show this help message and exit"
+        },
+        {
+            "Parameter": "--version",
+            "Description": "show program's version number and exit"
+        },
+        {
+            "Parameter": "Eventalign_collapse",
+            "Description": "NanopolishComp implements the following subcommands"
+        },
+        {
+            "Parameter": "Freq_meth_calculate",
+            "Description": "NanopolishComp implements the following subcommands"
+        }
+    ]
+}

@@ -1,0 +1,72 @@
+{
+    "Command": [
+        {
+            "Parameter": "-h",
+            "Description": "Show help message and exit."
+        },
+        {
+            "Parameter": "-V",
+            "Description": "Show version information and exit."
+        },
+        {
+            "Parameter": "-q",
+            "Description": "Query type: 0 for FASTA, 1 for FASTQ."
+        },
+        {
+            "Parameter": "-C",
+            "Description": "Path to configuration file."
+        },
+        {
+            "Parameter": "-1",
+            "Description": "Input FASTA/FASTQ file (single-end or first mate of paired-end)."
+        },
+        {
+            "Parameter": "-2",
+            "Description": "Second mate of paired-end FASTA/FASTQ file."
+        },
+        {
+            "Parameter": "-b",
+            "Description": "Path to the .wbm file (indexed genome)."
+        },
+        {
+            "Parameter": "-d",
+            "Description": "Path to the genome sequence database."
+        },
+        {
+            "Parameter": "-x",
+            "Description": "Path to the srprism index."
+        },
+        {
+            "Parameter": "-o",
+            "Description": "Output blacklist file (sequences to be excluded)."
+        },
+        {
+            "Parameter": "-T",
+            "Description": "Temporary directory."
+        },
+        {
+            "Parameter": "-X",
+            "Description": "Generate FASTA or FASTQ files which will NOT contain tagged sequences (requires -o)."
+        },
+        {
+            "Parameter": "--ref",
+            "Description": "Specify a common basename for .wbm, seqdb, and srprism index files if they share the same path and basename."
+        },
+        {
+            "Parameter": "-A",
+            "Description": "Accession number (for downloading reference data)."
+        },
+        {
+            "Parameter": "--extract",
+            "Description": "Generate FASTA or FASTQ files which will NOT contain tagged sequences (requires -o)."
+        },
+        {
+            "Parameter": "--debug",
+            "Description": "Leave temporary data on exit."
+        },
+        {
+            "Parameter": "--old-srprism",
+            "Description": "Use options for older version of srprism (interferes with config file)."
+        }
+    ]
+}

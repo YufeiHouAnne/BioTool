@@ -1,0 +1,80 @@
+{
+    "Command": [
+        {
+            "Parameter": "--libP",
+            "Description": "Input library (P .. Plus; M .. Minus) in SAM format. The plus library is the one with enriched TSS (for dRNA-seq this means that the plus library is the treated library, while the minus library is the untreated library)"
+        },
+        {
+            "Parameter": "--libM",
+            "Description": "Input library (P .. Plus; M .. Minus) in SAM format. The plus library is the one with enriched TSS (for dRNA-seq this means that the plus library is the treated library, while the minus library is the untreated library)"
+        },
+        {
+            "Parameter": "--fasta",
+            "Description": "Either the location of reference genome sequence in fasta file format OR the genome size in INT. The fasta file is only used to parse the genome size so just one of the two must be specified."
+        },
+        {
+            "Parameter": "--g_size",
+            "Description": "Either the location of reference genome sequence in fasta file format OR the genome size in INT. The fasta file is only used to parse the genome size so just one of the two must be specified."
+        },
+        {
+            "Parameter": "--minPeak",
+            "Description": "Minimal Peak size in INT. Only positions where read start count in the (+)library is greater or equal then INT are evaluated to be a TSS. Positions with less reads are seen as backgroound noise and not considered. Default is 3."
+        },
+        {
+            "Parameter": "--pval",
+            "Description": "Maximal P-value for each position to be annotated as a TSS. Default is 1e-04."
+        },
+        {
+            "Parameter": "--winSize",
+            "Description": "Size of the window which slides over the genome and defines the statistical properties of the local model. Default is 1,000."
+        },
+        {
+            "Parameter": "--verbose",
+            "Description": "If set, some progress reports are printed to STDERR during computation."
+        },
+        {
+            "Parameter": "--prorata",
+            "Description": "If set, the information from the SAM file how many times a read was mapped to the genome is used, if present. If the read maps n times to the genome, each position is counted only 1/n times. Usefull in combination with e.g. segemehl mapper, which can report suboptimal mapping positions and/or reports all location where a read maps optimally. Default is off."
+        },
+        {
+            "Parameter": "--score",
+            "Description": "If score mode is p the p-value is used as score in the TSS BED file. If score mode is d the peak difference is used as score in the TSS BED file. Default is d. Also used for clustering, which advices to use 'd', since the p-value often becomes zero for consecutive positions, thus disabling a proper merging of consecutive positions to the best one."
+        },
+        {
+            "Parameter": "--nocluster",
+            "Description": "If --nocluster is set all positions annotated as TSS are reported. If --cluster is set consecutive TSS positions are clustered and only the 'best' position is reported. 'Best' position depends on the setting of --score (see above). Either the position with the lowest p-Value or the position with the highest peak difference between plus and minus library is reported. Default is --cluster. The option --range defines the maximal distance for two significant positions to be called 'consecutive'."
+        },
+        {
+            "Parameter": "--cluster",
+            "Description": "If --nocluster is set all positions annotated as TSS are reported. If --cluster is set consecutive TSS positions are clustered and only the 'best' position is reported. 'Best' position depends on the setting of --score (see above). Either the position with the lowest p-Value or the position with the highest peak difference between plus and minus library is reported. Default is --cluster. The option --range defines the maximal distance for two significant positions to be called 'consecutive'."
+        },
+        {
+            "Parameter": "--range",
+            "Description": "The maximal distance for two significant positions to be be clustered together if option --cluster is set. Default is 3 nt. If --cluster is set to --nocluster, --range is ignored."
+        },
+        {
+            "Parameter": "--clean",
+            "Description": "If --clean is set, all temporary files which are created during the computation are deleted afterwards. With --noclean they are stored. Mainly for debugging purpose. Default setting is --clean."
+        },
+        {
+            "Parameter": "--noclean",
+            "Description": "If --clean is set, all temporary files which are created during the computation are deleted afterwards. With --noclean they are stored. Mainly for debugging purpose. Default setting is --clean."
+        },
+        {
+            "Parameter": "--tmpdir",
+            "Description": "Specifies where the temporary files should be stored. Default is /tmp."
+        },
+        {
+            "Parameter": "--man",
+            "Description": "Print a long version of the man-page."
+        },
+        {
+            "Parameter": "--help",
+            "Description": "Print a short version of the man-page."
+        },
+        {
+            "Parameter": "?",
+            "Description": "Print a short version of the man-page."
+        }
+    ]
+}

@@ -1,0 +1,40 @@
+{
+    "Command": [
+        {
+            "Parameter": "run",
+            "Description": "Main nucleoatac utility-- runs through occupancy determination & calling nuc positions"
+        },
+        {
+            "Parameter": "occ",
+            "Description": "nucleoatac function: Call nucleosome occupancy"
+        },
+        {
+            "Parameter": "vprocess",
+            "Description": "nucleoatac function: Make processed vplot to use for nucleosome calling"
+        },
+        {
+            "Parameter": "nuc",
+            "Description": "nucleoatac function: Call nucleosome positions and make signal tracks"
+        },
+        {
+            "Parameter": "merge",
+            "Description": "nucleoatac function: Merge occ and nuc calls"
+        },
+        {
+            "Parameter": "nfr",
+            "Description": "nucleoatac function: Call NFRs"
+        },
+        {
+            "Parameter": "-h",
+            "Description": "show this help message and exit"
+        },
+        {
+            "Parameter": "--help",
+            "Description": "show this help message and exit"
+        },
+        {
+            "Parameter": "--version",
+            "Description": "show program's version number and exit"
+        }
+    ]
+}

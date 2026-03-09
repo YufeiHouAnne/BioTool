@@ -1,0 +1,76 @@
+{
+    "Command": [
+        {
+            "Parameter": "-h, --help",
+            "Description": "show this help message and exit"
+        },
+        {
+            "Parameter": "--version",
+            "Description": "Version."
+        },
+        {
+            "Parameter": "--gtf",
+            "Description": "An annotation of genes and transcripts in GTF format."
+        },
+        {
+            "Parameter": "--b1",
+            "Description": "BAM configuration file."
+        },
+        {
+            "Parameter": "--b2",
+            "Description": "BAM configuration file."
+        },
+        {
+            "Parameter": "--s1",
+            "Description": "FASTQ configuration file."
+        },
+        {
+            "Parameter": "--s2",
+            "Description": "FASTQ configuration file."
+        },
+        {
+            "Parameter": "--od",
+            "Description": "output folder of post step."
+        },
+        {
+            "Parameter": "-t",
+            "Description": "readtype, single or paired."
+        },
+        {
+            "Parameter": "--libType",
+            "Description": "Library type. Default is unstranded (fr-unstranded). Use fr-firststrand or fr-secondstrand for strand- specific data."
+        },
+        {
+            "Parameter": "--readLength",
+            "Description": "The length of each read."
+        },
+        {
+            "Parameter": "--anchorLength",
+            "Description": "The anchor length. (default is 1.)"
+        },
+        {
+            "Parameter": "--tophatAnchor",
+            "Description": "The \"anchor length\" or \"overhang length\" used in the aligner. At least \u201canchor length\u201d NT must be mapped to each end of a given junction. The default is 6. (This parameter applies only if using fastq)."
+        },
+        {
+            "Parameter": "--bi",
+            "Description": "The folder name of the STAR binary indexes (i.e., the name of the folder that contains SA file). For example, use ~/STARindex/hg19 for hg19. (Only if using fastq)"
+        },
+        {
+            "Parameter": "--nthread",
+            "Description": "The number of thread. The optimal number of thread should be equal to the number of CPU core."
+        },
+        {
+            "Parameter": "--tstat",
+            "Description": "the number of thread for statistical model."
+        },
+        {
+            "Parameter": "--cstat",
+            "Description": "The cutoff splicing difference. The cutoff used in the null hypothesis test for differential splicing. The default is 0.0001 for 0.01% difference. Valid: 0 \u2264 cutoff < 1."
+        },
+        {
+            "Parameter": "--statoff",
+            "Description": "Turn statistical analysis off."
+        }
+    ]
+}

@@ -1,0 +1,608 @@
+{
+    "Command": [
+        {
+            "Parameter": "nodisk",
+            "Description": "Set to true to build index in memory and write nothing to disk except output."
+        },
+        {
+            "Parameter": "ref=<file>",
+            "Description": "Specify the reference sequence. Only do this ONCE, when building the index (unless using 'nodisk')."
+        },
+        {
+            "Parameter": "build=1",
+            "Description": "If multiple references are indexed in the same directory, each needs a unique numeric ID (unless using 'nodisk')."
+        },
+        {
+            "Parameter": "k=13",
+            "Description": "Kmer length, range 8-15. Longer is faster but uses more memory. Shorter is more sensitive. If indexing and mapping are done in two steps, K should be specified each time."
+        },
+        {
+            "Parameter": "path=<.>",
+            "Description": "Specify the location to write the index, if you don't want it in the current working directory."
+        },
+        {
+            "Parameter": "usemodulo=f",
+            "Description": "Throw away ~80% of kmers based on remainder modulo a number (reduces RAM by 50% and sensitivity slightly). Should be enabled both when building the index AND when mapping."
+        },
+        {
+            "Parameter": "rebuild=f",
+            "Description": "Force a rebuild of the index (ref= should be set)."
+        },
+        {
+            "Parameter": "build=1",
+            "Description": "Designate index to use. Corresponds to the number specified when building the index."
+        },
+        {
+            "Parameter": "in=<file>",
+            "Description": "Primary reads input; required parameter."
+        },
+        {
+            "Parameter": "in2=<file>",
+            "Description": "For paired reads in two files."
+        },
+        {
+            "Parameter": "interleaved=auto",
+            "Description": "True forces paired/interleaved input; false forces single-ended mapping. If not specified, interleaved status will be autodetected from read names."
+        },
+        {
+            "Parameter": "fastareadlen=500",
+            "Description": "Break up FASTA reads longer than this. Max is 500 for BBMap and 6000 for BBMapPacBio. Only works for FASTA input (use 'maxlen' for FASTQ input). The default for bbmap.sh is 500, and for mapPacBio.sh is 6000."
+        },
+        {
+            "Parameter": "unpigz=f",
+            "Description": "Spawn a pigz (parallel gzip) process for faster decompression than using Java. Requires pigz to be installed."
+        },
+        {
+            "Parameter": "touppercase=t",
+            "Description": "(tuc) Convert lowercase letters in reads to upper case (otherwise they will not match the reference)."
+        },
+        {
+            "Parameter": "reads=-1",
+            "Description": "Set to a positive number N to only process the first N reads (or pairs), then quit. -1 means use all reads."
+        },
+        {
+            "Parameter": "samplerate=1",
+            "Description": "Set to a number from 0 to 1 to randomly select that fraction of reads for mapping. 1 uses all reads."
+        },
+        {
+            "Parameter": "skipreads=0",
+            "Description": "Set to a number N to skip the first N reads (or pairs), then map the rest."
+        },
+        {
+            "Parameter": "fast=f",
+            "Description": "This flag is a macro which sets other paramters to run faster, at reduced sensitivity. Bad for RNA-seq."
+        },
+        {
+            "Parameter": "slow=f",
+            "Description": "This flag is a macro which sets other paramters to run slower, at greater sensitivity. 'vslow' is even slower."
+        },
+        {
+            "Parameter": "maxindel=16000",
+            "Description": "Don't look for indels longer than this. Lower is faster. Set to >=100k for RNAseq with long introns like mammals."
+        },
+        {
+            "Parameter": "strictmaxindel=f",
+            "Description": "When enabled, do not allow indels longer than 'maxindel'. By default these are not sought, but may be found anyway."
+        },
+        {
+            "Parameter": "tipsearch=100",
+            "Description": "Look this far for read-end deletions with anchors shorter than K, using brute force."
+        },
+        {
+            "Parameter": "minid=0.76",
+            "Description": "Approximate minimum alignment identity to look for. Higher is faster and less sensitive."
+        },
+        {
+            "Parameter": "minhits=1",
+            "Description": "Minimum number of seed hits required for candidate sites. Higher is faster."
+        },
+        {
+            "Parameter": "local=f",
+            "Description": "Set to true to use local, rather than global, alignments. This will soft-clip ugly ends of poor alignments."
+        },
+        {
+            "Parameter": "perfectmode=f",
+            "Description": "Allow only perfect mappings when set to true (very fast)."
+        },
+        {
+            "Parameter": "semiperfectmode=f",
+            "Description": "Allow only perfect and semiperfect (perfect except for N's in the reference) mappings."
+        },
+        {
+            "Parameter": "threads=auto",
+            "Description": "(t) Set to number of threads desired. By default, uses all cores available."
+        },
+        {
+            "Parameter": "ambiguous=best",
+            "Description": "(ambig) Set behavior on ambiguously-mapped reads (with multiple top-scoring mapping locations). best (use the first best site) toss (consider unmapped) random (select one top-scoring site randomly) all (retain all top-scoring sites)"
+        },
+        {
+            "Parameter": "samestrandpairs=f",
+            "Description": "(ssp) Specify whether paired reads should map to the same strand or opposite strands."
+        },
+        {
+            "Parameter": "requirecorrectstrand=t",
+            "Description": "(rcs) Forbid pairing of reads without correct strand orientation. Set to false for long-mate-pair libraries."
+        },
+        {
+            "Parameter": "killbadpairs=f",
+            "Description": "(kbp) If a read pair is mapped with an inappropriate insert size or orientation, the read with the lower mapping quality is marked unmapped."
+        },
+        {
+            "Parameter": "pairedonly=f",
+            "Description": "(po) Treat unpaired reads as unmapped. Thus they will be sent to 'outu' but not 'outm'."
+        },
+        {
+            "Parameter": "rcomp=f",
+            "Description": "Reverse complement both reads prior to mapping (for LMP outward-facing libraries)."
+        },
+        {
+            "Parameter": "rcompmate=f",
+            "Description": "Reverse complement read2 prior to mapping."
+        },
+        {
+            "Parameter": "pairlen=32000",
+            "Description": "Set max allowed distance between paired reads. (insert size)=(pairlen)+(read1 length)+(read2 length)"
+        },
+        {
+            "Parameter": "rescuedist=1200",
+            "Description": "Don't try to rescue paired reads if avg. insert size greater than this. Lower is faster."
+        },
+        {
+            "Parameter": "rescuemismatches=32",
+            "Description": "Maximum mismatches allowed in a rescued read. Lower is faster."
+        },
+        {
+            "Parameter": "averagepairdist=100",
+            "Description": "(apd) Initial average distance between paired reads. Varies dynamically; does not need to be specified."
+        },
+        {
+            "Parameter": "deterministic=f",
+            "Description": "Run in deterministic mode. In this case it is good to set averagepairdist. BBMap is deterministic without this flag if using single-ended reads, or run singlethreaded."
+        },
+        {
+            "Parameter": "bandwidthratio=0",
+            "Description": "(bwr) If above zero, restrict alignment band to this fraction of read length. Faster but less accurate."
+        },
+        {
+            "Parameter": "bandwidth=0",
+            "Description": "(bw) Set the bandwidth directly. fraction of read length. Faster but less accurate."
+        },
+        {
+            "Parameter": "usejni=f",
+            "Description": "(jni) Do alignments faster, in C code. Requires compiling the C code; details are in /jni/README.txt."
+        },
+        {
+            "Parameter": "maxsites2=800",
+            "Description": "Don't analyze (or print) more than this many alignments per read."
+        },
+        {
+            "Parameter": "ignorefrequentkmers=t",
+            "Description": "(ifk) Discard low-information kmers that occur often."
+        },
+        {
+            "Parameter": "excludefraction=0.03",
+            "Description": "(ef) Fraction of kmers to ignore. For example, 0.03 will ignore the most common 3% of kmers."
+        },
+        {
+            "Parameter": "greedy=t",
+            "Description": "Use a greedy algorithm to discard the least-useful kmers on a per-read basis."
+        },
+        {
+            "Parameter": "kfilter=0",
+            "Description": "If positive, potential mapping sites must have at least this many consecutive exact matches."
+        },
+        {
+            "Parameter": "qin=auto",
+            "Description": "Set to 33 or 64 to specify input quality value ASCII offset. 33 is Sanger, 64 is old Solexa."
+        },
+        {
+            "Parameter": "qout=auto",
+            "Description": "Set to 33 or 64 to specify output quality value ASCII offset (only if output format is fastq)."
+        },
+        {
+            "Parameter": "qtrim=f",
+            "Description": "Quality-trim ends before mapping. Options are: 'f' (false), 'l' (left), 'r' (right), and 'lr' (both)."
+        },
+        {
+            "Parameter": "untrim=f",
+            "Description": "Undo trimming after mapping. Untrimmed bases will be soft-clipped in cigar strings."
+        },
+        {
+            "Parameter": "trimq=6",
+            "Description": "Trim regions with average quality below this (phred algorithm)."
+        },
+        {
+            "Parameter": "mintrimlength=60",
+            "Description": "(mintl) Don't trim reads to be shorter than this."
+        },
+        {
+            "Parameter": "fakefastaquality=-1",
+            "Description": "(ffq) Set to a positive number 1-50 to generate fake quality strings for fasta input reads."
+        },
+        {
+            "Parameter": "ignorebadquality=f",
+            "Description": "(ibq) Keep going, rather than crashing, if a read has out-of-range quality values."
+        },
+        {
+            "Parameter": "usequality=t",
+            "Description": "Use quality scores when determining which read kmers to use as seeds."
+        },
+        {
+            "Parameter": "minaveragequality=0",
+            "Description": "(maq) Do not map reads with average quality below this."
+        },
+        {
+            "Parameter": "maqb=0",
+            "Description": "If positive, calculate maq from this many initial bases."
+        },
+        {
+            "Parameter": "out=<file>",
+            "Description": "Write all reads to this file."
+        },
+        {
+            "Parameter": "outu=<file>",
+            "Description": "Write only unmapped reads to this file. Does not include unmapped paired reads with a mapped mate."
+        },
+        {
+            "Parameter": "outm=<file>",
+            "Description": "Write only mapped reads to this file. Includes unmapped paired reads with a mapped mate."
+        },
+        {
+            "Parameter": "mappedonly=f",
+            "Description": "If true, treats 'out' like 'outm'."
+        },
+        {
+            "Parameter": "bamscript=<file>",
+            "Description": "(bs) Write a shell script to <file> that will turn the sam output into a sorted, indexed bam file."
+        },
+        {
+            "Parameter": "ordered=f",
+            "Description": "Set to true to output reads in same order as input. Slower and uses more memory."
+        },
+        {
+            "Parameter": "overwrite=f",
+            "Description": "(ow) Allow process to overwrite existing files."
+        },
+        {
+            "Parameter": "secondary=f",
+            "Description": "Print secondary alignments."
+        },
+        {
+            "Parameter": "sssr=0.95",
+            "Description": "(secondarysitescoreratio) Print only secondary alignments with score of at least this fraction of primary."
+        },
+        {
+            "Parameter": "ssao=f",
+            "Description": "(secondarysiteasambiguousonly) Only print secondary alignments for ambiguously-mapped reads."
+        },
+        {
+            "Parameter": "maxsites=5",
+            "Description": "Maximum number of total alignments to print per read. Only relevant when secondary=t."
+        },
+        {
+            "Parameter": "quickmatch=f",
+            "Description": "Generate cigar strings more quickly."
+        },
+        {
+            "Parameter": "trimreaddescriptions=f",
+            "Description": "(trd) Truncate read and ref names at the first whitespace, assuming that the remainder is a comment or description."
+        },
+        {
+            "Parameter": "ziplevel=2",
+            "Description": "(zl) Compression level for zip or gzip output."
+        },
+        {
+            "Parameter": "pigz=f",
+            "Description": "Spawn a pigz (parallel gzip) process for faster compression than Java. Requires pigz to be installed."
+        },
+        {
+            "Parameter": "machineout=f",
+            "Description": "Set to true to output statistics in machine-friendly 'key=value' format."
+        },
+        {
+            "Parameter": "printunmappedcount=f",
+            "Description": "Print the total number of unmapped reads and bases. If input is paired, the number will be of pairs for which both reads are unmapped."
+        },
+        {
+            "Parameter": "showprogress=0",
+            "Description": "If positive, print a '.' every X reads."
+        },
+        {
+            "Parameter": "showprogress2=0",
+            "Description": "If positive, print the number of seconds since the last progress update (instead of a '.')."
+        },
+        {
+            "Parameter": "renamebyinsert=f",
+            "Description": "Renames reads based on their mapped insert size."
+        },
+        {
+            "Parameter": "bloom=f",
+            "Description": "Use a Bloom filter to ignore reads not sharing kmers with the reference. This uses more memory, but speeds mapping when most reads don't match the reference."
+        },
+        {
+            "Parameter": "bloomhashes=2",
+            "Description": "Number of hash functions."
+        },
+        {
+            "Parameter": "bloomminhits=3",
+            "Description": "Number of consecutive hits to be considered matched."
+        },
+        {
+            "Parameter": "bloomk=31",
+            "Description": "Bloom filter kmer length."
+        },
+        {
+            "Parameter": "bloomserial=t",
+            "Description": "Use the serialized Bloom filter for greater loading speed, if available. If not, generate and write one."
+        },
+        {
+            "Parameter": "idfilter=0",
+            "Description": "Independant of minid; sets exact minimum identity allowed for alignments to be printed. Range 0 to 1."
+        },
+        {
+            "Parameter": "subfilter=-1",
+            "Description": "Ban alignments with more than this many substitutions."
+        },
+        {
+            "Parameter": "insfilter=-1",
+            "Description": "Ban alignments with more than this many insertions."
+        },
+        {
+            "Parameter": "delfilter=-1",
+            "Description": "Ban alignments with more than this many deletions."
+        },
+        {
+            "Parameter": "indelfilter=-1",
+            "Description": "Ban alignments with more than this many indels."
+        },
+        {
+            "Parameter": "editfilter=-1",
+            "Description": "Ban alignments with more than this many edits."
+        },
+        {
+            "Parameter": "inslenfilter=-1",
+            "Description": "Ban alignments with an insertion longer than this."
+        },
+        {
+            "Parameter": "dellenfilter=-1",
+            "Description": "Ban alignments with a deletion longer than this."
+        },
+        {
+            "Parameter": "nfilter=-1",
+            "Description": "Ban alignments with more than this many ns. This includes nocall, noref, and off scaffold ends."
+        },
+        {
+            "Parameter": "noheader=f",
+            "Description": "Disable generation of header lines."
+        },
+        {
+            "Parameter": "sam=1.4",
+            "Description": "Set to 1.4 to write Sam version 1.4 cigar strings, with = and X, or 1.3 to use M."
+        },
+        {
+            "Parameter": "saa=t",
+            "Description": "(secondaryalignmentasterisks) Use asterisks instead of bases for sam secondary alignments."
+        },
+        {
+            "Parameter": "cigar=t",
+            "Description": "Set to 'f' to skip generation of cigar strings (faster)."
+        },
+        {
+            "Parameter": "keepnames=f",
+            "Description": "Keep original names of paired reads, rather than ensuring both reads have the same name."
+        },
+        {
+            "Parameter": "intronlen=999999999",
+            "Description": "Set to a lower number like 10 to change 'D' to 'N' in cigar strings for deletions of at least that length."
+        },
+        {
+            "Parameter": "rgid=",
+            "Description": "Set readgroup ID. All other readgroup fields can be set similarly, with the flag rgXX= If you set a readgroup flag to the word 'filename', e.g. rgid=filename, the input file name will be used."
+        },
+        {
+            "Parameter": "mdtag=f",
+            "Description": "Write MD tags."
+        },
+        {
+            "Parameter": "nhtag=f",
+            "Description": "Write NH tags."
+        },
+        {
+            "Parameter": "xmtag=f",
+            "Description": "Write XM tags (may only work correctly with ambig=all)."
+        },
+        {
+            "Parameter": "amtag=f",
+            "Description": "Write AM tags."
+        },
+        {
+            "Parameter": "nmtag=f",
+            "Description": "Write NM tags."
+        },
+        {
+            "Parameter": "xstag=f",
+            "Description": "Set to 'xs=fs', 'xs=ss', or 'xs=us' to write XS tags for RNAseq using firststrand, secondstrand, or unstranded libraries. Needed by Cufflinks. JGI mainly uses 'firststrand'."
+        },
+        {
+            "Parameter": "stoptag=f",
+            "Description": "Write a tag indicating read stop location, prefixed by YS:i:"
+        },
+        {
+            "Parameter": "lengthtag=f",
+            "Description": "Write a tag indicating (query,ref) alignment lengths, prefixed by YL:Z:"
+        },
+        {
+            "Parameter": "idtag=f",
+            "Description": "Write a tag indicating percent identity, prefixed by YI:f:"
+        },
+        {
+            "Parameter": "inserttag=f",
+            "Description": "Write a tag indicating insert size, prefixed by X8:Z:"
+        },
+        {
+            "Parameter": "scoretag=f",
+            "Description": "Write a tag indicating BBMap's raw score, prefixed by YR:i:"
+        },
+        {
+            "Parameter": "timetag=f",
+            "Description": "Write a tag indicating this read's mapping time, prefixed by X0:i:"
+        },
+        {
+            "Parameter": "boundstag=f",
+            "Description": "Write a tag indicating whether either read in the pair goes off the end of the reference, prefixed by XB:Z:"
+        },
+        {
+            "Parameter": "notags=f",
+            "Description": "Turn off all optional tags."
+        },
+        {
+            "Parameter": "scafstats=<file>",
+            "Description": "Statistics on how many reads mapped to which scaffold."
+        },
+        {
+            "Parameter": "refstats=<file>",
+            "Description": "Statistics on how many reads mapped to which reference file; only for BBSplit."
+        },
+        {
+            "Parameter": "sortscafs=t",
+            "Description": "Sort scaffolds or references by read count."
+        },
+        {
+            "Parameter": "bhist=<file>",
+            "Description": "Base composition histogram by position."
+        },
+        {
+            "Parameter": "qhist=<file>",
+            "Description": "Quality histogram by position."
+        },
+        {
+            "Parameter": "aqhist=<file>",
+            "Description": "Histogram of average read quality."
+        },
+        {
+            "Parameter": "bqhist=<file>",
+            "Description": "Quality histogram designed for box plots."
+        },
+        {
+            "Parameter": "lhist=<file>",
+            "Description": "Read length histogram."
+        },
+        {
+            "Parameter": "ihist=<file>",
+            "Description": "Write histogram of insert sizes (for paired reads)."
+        },
+        {
+            "Parameter": "ehist=<file>",
+            "Description": "Errors-per-read histogram."
+        },
+        {
+            "Parameter": "qahist=<file>",
+            "Description": "Quality accuracy histogram of error rates versus quality score."
+        },
+        {
+            "Parameter": "indelhist=<file>",
+            "Description": "Indel length histogram."
+        },
+        {
+            "Parameter": "mhist=<file>",
+            "Description": "Histogram of match, sub, del, and ins rates by read location."
+        },
+        {
+            "Parameter": "gchist=<file>",
+            "Description": "Read GC content histogram."
+        },
+        {
+            "Parameter": "gcbins=100",
+            "Description": "Number gchist bins. Set to 'auto' to use read length."
+        },
+        {
+            "Parameter": "gcpairs=t",
+            "Description": "Use average GC of paired reads."
+        },
+        {
+            "Parameter": "idhist=<file>",
+            "Description": "Histogram of read count versus percent identity."
+        },
+        {
+            "Parameter": "idbins=100",
+            "Description": "Number idhist bins. Set to 'auto' to use read length."
+        },
+        {
+            "Parameter": "statsfile=stderr",
+            "Description": "Mapping statistics are printed here."
+        },
+        {
+            "Parameter": "covstats=<file>",
+            "Description": "Per-scaffold coverage info."
+        },
+        {
+            "Parameter": "rpkm=<file>",
+            "Description": "Per-scaffold RPKM/FPKM counts."
+        },
+        {
+            "Parameter": "covhist=<file>",
+            "Description": "Histogram of # occurrences of each depth level."
+        },
+        {
+            "Parameter": "basecov=<file>",
+            "Description": "Coverage per base location."
+        },
+        {
+            "Parameter": "bincov=<file>",
+            "Description": "Print binned coverage per location (one line per X bases)."
+        },
+        {
+            "Parameter": "covbinsize=1000",
+            "Description": "Set the binsize for binned coverage output."
+        },
+        {
+            "Parameter": "nzo=t",
+            "Description": "Only print scaffolds with nonzero coverage."
+        },
+        {
+            "Parameter": "twocolumn=f",
+            "Description": "Change to true to print only ID and Avg_fold instead of all 6 columns to the 'out=' file."
+        },
+        {
+            "Parameter": "32bit=f",
+            "Description": "Set to true if you need per-base coverage over 64k."
+        },
+        {
+            "Parameter": "strandedcov=f",
+            "Description": "Track coverage for plus and minus strand independently."
+        },
+        {
+            "Parameter": "startcov=f",
+            "Description": "Only track start positions of reads."
+        },
+        {
+            "Parameter": "secondarycov=t",
+            "Description": "Include coverage of secondary alignments."
+        },
+        {
+            "Parameter": "physcov=f",
+            "Description": "Calculate physical coverage for paired reads. This includes the unsequenced bases."
+        },
+        {
+            "Parameter": "delcoverage=t",
+            "Description": "(delcov) Count bases covered by deletions as covered. True is faster than false."
+        },
+        {
+            "Parameter": "covk=0",
+            "Description": "If positive, calculate kmer coverage statistics."
+        },
+        {
+            "Parameter": "-Xmx",
+            "Description": "This will set Java's memory usage, overriding autodetection. -Xmx20g will specify 20 gigs of RAM, and -Xmx800m will specify 800 megs. The max is typically 85% of physical memory. The human genome requires around 24g, or 12g with the 'usemodulo' flag. The index uses roughly 6 bytes per reference base."
+        },
+        {
+            "Parameter": "-eoom",
+            "Description": "This flag will cause the process to exit if an out-of-memory exception occurs. Requires Java 8u92+."
+        },
+        {
+            "Parameter": "-da",
+            "Description": "Disable assertions."
+        }
+    ]
+}

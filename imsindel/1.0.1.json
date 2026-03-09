@@ -1,0 +1,88 @@
+{
+    "Command": [
+        {
+            "Parameter": "--bam",
+            "Description": "/path/to/foo.bam"
+        },
+        {
+            "Parameter": "--chr",
+            "Description": "chromosome"
+        },
+        {
+            "Parameter": "--outd",
+            "Description": "/path/to/outoput-dir"
+        },
+        {
+            "Parameter": "--indelsize",
+            "Description": "maximal indel-size"
+        },
+        {
+            "Parameter": "--reffa",
+            "Description": "/path/to/ref.fa"
+        },
+        {
+            "Parameter": "--baseq",
+            "Description": "[20]"
+        },
+        {
+            "Parameter": "--mapq",
+            "Description": "[20]"
+        },
+        {
+            "Parameter": "--within",
+            "Description": "[3]"
+        },
+        {
+            "Parameter": "--pair-within",
+            "Description": "[5]"
+        },
+        {
+            "Parameter": "--alt-read-depth",
+            "Description": "[5]"
+        },
+        {
+            "Parameter": "--support-reads",
+            "Description": "[3]"
+        },
+        {
+            "Parameter": "--clip-length",
+            "Description": "[5]"
+        },
+        {
+            "Parameter": "--support-clip-length",
+            "Description": "[5]"
+        },
+        {
+            "Parameter": "--glsearch",
+            "Description": "[glsearch36]"
+        },
+        {
+            "Parameter": "--glsearch-mat",
+            "Description": "[data/mydna.mat]"
+        },
+        {
+            "Parameter": "--mafft",
+            "Description": "[mafft]"
+        },
+        {
+            "Parameter": "--samtools",
+            "Description": "[samtools]"
+        },
+        {
+            "Parameter": "--temp",
+            "Description": "[/temp]"
+        },
+        {
+            "Parameter": "--thread",
+            "Description": "[1]"
+        },
+        {
+            "Parameter": "--output-consensus-seq",
+            "Description": "/path/to/output-dir"
+        },
+        {
+            "Parameter": "--exclude-region",
+            "Description": "/path/to/exclude-list"
+        }
+    ]
+}

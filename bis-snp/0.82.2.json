@@ -1,0 +1,136 @@
+{
+    "Command": [
+        {
+            "Parameter": "-T,--analysis_type",
+            "Description": "Type of analysis to run"
+        },
+        {
+            "Parameter": "-args,--arg_file",
+            "Description": "Reads arguments from the specified file"
+        },
+        {
+            "Parameter": "-I,--input_file",
+            "Description": "SAM or BAM file(s)"
+        },
+        {
+            "Parameter": "-rbs,--read_buffer_size",
+            "Description": "Number of reads per SAM file to buffer in memory"
+        },
+        {
+            "Parameter": "-et,--phone_home",
+            "Description": "What kind of GATK run report should we generate? STANDARD is the default, can be NO_ET so nothing is posted to the run repository. Please see broadinstitute.org/gsa/wiki/index.php/Phone_home for details. (NO_ET|STANDARD|STDOUT)"
+        },
+        {
+            "Parameter": "-K,--gatk_key",
+            "Description": "GATK Key file. Required if running with -et NO_ET. Please see broadinstitute.org/gsa/wiki/index.php/Phone_home for details."
+        },
+        {
+            "Parameter": "-rf,--read_filter",
+            "Description": "Specify filtration criteria to apply to each read individually"
+        },
+        {
+            "Parameter": "-L,--intervals",
+            "Description": "One or more genomic intervals over which to operate. Can be explicitly specified on the command line or in a file (including a rod file)"
+        },
+        {
+            "Parameter": "-XL,--excludeIntervals",
+            "Description": "One or more genomic intervals to exclude from processing. Can be explicitly specified on the command line or in a file (including a rod file)"
+        },
+        {
+            "Parameter": "-isr,--interval_set_rule",
+            "Description": "Indicates the set merging approach the interval parser should use to combine the various -L or -XL inputs (UNION|INTERSECTION)"
+        },
+        {
+            "Parameter": "-im,--interval_merging",
+            "Description": "Indicates the interval merging rule we should use for abutting intervals (ALL| OVERLAPPING_ONLY)"
+        },
+        {
+            "Parameter": "-R,--reference_sequence",
+            "Description": "Reference sequence file"
+        },
+        {
+            "Parameter": "-ndrs,--nonDeterministicRandomSeed",
+            "Description": "Makes the GATK behave non deterministically, that is, the random numbers generated will be different in every run"
+        },
+        {
+            "Parameter": "-dt,--downsampling_type",
+            "Description": "Type of reads downsampling to employ at a given locus. Reads will be selected randomly to be removed from the pile based on the method described here (NONE|ALL_READS|BY_SAMPLE)"
+        },
+        {
+            "Parameter": "-dfrac,--downsample_to_fraction",
+            "Description": "Fraction [0.0-1.0] of reads to downsample to"
+        },
+        {
+            "Parameter": "-dcov,--downsample_to_coverage",
+            "Description": "Coverage [integer] to downsample to at any given locus; note that downsampled reads are randomly selected from all possible reads at a locus"
+        },
+        {
+            "Parameter": "-baq,--baq",
+            "Description": "Type of BAQ calculation to apply in the engine (OFF|CALCULATE_AS_NECESSARY|RECALCULATE)"
+        },
+        {
+            "Parameter": "-baqGOP,--baqGapOpenPenalty",
+            "Description": "BAQ gap open penalty (Phred Scaled). Default value is 40. 30 is perhaps better for whole genome call sets"
+        },
+        {
+            "Parameter": "-PF,--performanceLog",
+            "Description": "If provided, a GATK runtime performance log will be written to this file"
+        },
+        {
+            "Parameter": "-OQ,--useOriginalQualities",
+            "Description": "If set, use the original base quality scores from the OQ tag when present instead of the standard scores"
+        },
+        {
+            "Parameter": "-BQSR,--BQSR",
+            "Description": "Filename for the input covariates table recalibration .csv file which enables on the fly base quality score recalibration"
+        },
+        {
+            "Parameter": "-DBQ,--defaultBaseQualities",
+            "Description": "If reads are missing some or all base quality scores, this value will be used for all base quality scores"
+        },
+        {
+            "Parameter": "-S,--validation_strictness",
+            "Description": "How strict should we be with validation (STRICT| LENIENT|SILENT)"
+        },
+        {
+            "Parameter": "-U,--unsafe",
+            "Description": "If set, enables unsafe operations: nothing will be checked at runtime. For expert users only who know what they are doing. We do not support usage of this argument. (ALLOW_UNINDEXED_BAM| ALLOW_UNSET_BAM_SORT_ORDER| NO_READ_ORDER_VERIFICATION| ALLOW_SEQ_DICT_INCOMPATIBILITY|ALL)"
+        },
+        {
+            "Parameter": "-nt,--num_threads",
+            "Description": "How many threads should be allocated to running this analysis."
+        },
+        {
+            "Parameter": "-bfh,--num_bam_file_handles",
+            "Description": "The total number of BAM file handles to keep open simultaneously"
+        },
+        {
+            "Parameter": "-rgbl,--read_group_black_list",
+            "Description": "Filters out read groups matching <TAG>:<STRING> or a .txt file containing the filter strings one per line."
+        },
+        {
+            "Parameter": "-ped,--pedigree",
+            "Description": "Pedigree files for samples"
+        },
+        {
+            "Parameter": "-pedString,--pedigreeString",
+            "Description": "Pedigree string for samples"
+        },
+        {
+            "Parameter": "-pedValidationType,--pedigreeValidationType",
+            "Description": "How strict should we be in validating the pedigree information? (STRICT|SILENT)"
+        },
+        {
+            "Parameter": "-l,--logging_level",
+            "Description": "Set the minimum level of logging, i.e. setting INFO get's you INFO up to FATAL, setting ERROR get's you ERROR and FATAL level logging."
+        },
+        {
+            "Parameter": "-log,--log_to_file",
+            "Description": "Set the logging location"
+        },
+        {
+            "Parameter": "-h,--help",
+            "Description": "Generate this help message"
+        }
+    ]
+}

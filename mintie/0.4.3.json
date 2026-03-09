@@ -1,0 +1,24 @@
+{
+    "Command": [
+        {
+            "Parameter": "-h",
+            "Description": "Show help message and exit."
+        },
+        {
+            "Parameter": "-r",
+            "Description": "Setup references."
+        },
+        {
+            "Parameter": "-t",
+            "Description": "Setup test data."
+        },
+        {
+            "Parameter": "-w",
+            "Description": "Wrapper mode."
+        },
+        {
+            "Parameter": "-p [params.txt]",
+            "Description": "Specify parameter file."
+        }
+    ]
+}

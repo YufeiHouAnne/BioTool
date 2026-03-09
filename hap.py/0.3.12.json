@@ -1,0 +1,308 @@
+{
+    "Command": [
+        {
+            "Parameter": "_vcfs",
+            "Description": "Two VCF files."
+        },
+        {
+            "Parameter": "-h",
+            "Description": "show this help message and exit"
+        },
+        {
+            "Parameter": "--help",
+            "Description": "show this help message and exit"
+        },
+        {
+            "Parameter": "-v",
+            "Description": "Show version number and exit."
+        },
+        {
+            "Parameter": "--version",
+            "Description": "Show version number and exit."
+        },
+        {
+            "Parameter": "-r REF",
+            "Description": "Specify a reference file."
+        },
+        {
+            "Parameter": "--reference REF",
+            "Description": "Specify a reference file."
+        },
+        {
+            "Parameter": "-o REPORTS_PREFIX",
+            "Description": "Filename prefix for report output."
+        },
+        {
+            "Parameter": "--report-prefix REPORTS_PREFIX",
+            "Description": "Filename prefix for report output."
+        },
+        {
+            "Parameter": "--scratch-prefix SCRATCH_PREFIX",
+            "Description": "Directory for scratch files."
+        },
+        {
+            "Parameter": "--keep-scratch",
+            "Description": "Filename prefix for scratch report output."
+        },
+        {
+            "Parameter": "-t {xcmp,ga4gh}",
+            "Description": "Annotation format in input VCF file."
+        },
+        {
+            "Parameter": "--type {xcmp,ga4gh}",
+            "Description": "Annotation format in input VCF file."
+        },
+        {
+            "Parameter": "-f FP_BEDFILE",
+            "Description": "False positive / confident call regions (.bed or .bed.gz). Calls outside these regions will be labelled as UNK."
+        },
+        {
+            "Parameter": "--false-positives FP_BEDFILE",
+            "Description": "False positive / confident call regions (.bed or .bed.gz). Calls outside these regions will be labelled as UNK."
+        },
+        {
+            "Parameter": "--stratification STRAT_TSV",
+            "Description": "Stratification file list (TSV format -- first column is region name, second column is file name)."
+        },
+        {
+            "Parameter": "--stratification-region STRAT_REGIONS",
+            "Description": "Add single stratification region, e.g. --stratification-region TEST:test.bed"
+        },
+        {
+            "Parameter": "--stratification-fixchr",
+            "Description": "Add chr prefix to stratification files if necessary"
+        },
+        {
+            "Parameter": "-V",
+            "Description": "Write an annotated VCF."
+        },
+        {
+            "Parameter": "--write-vcf",
+            "Description": "Write an annotated VCF."
+        },
+        {
+            "Parameter": "-X",
+            "Description": "Write advanced counts and metrics."
+        },
+        {
+            "Parameter": "--write-counts",
+            "Description": "Write advanced counts and metrics."
+        },
+        {
+            "Parameter": "--no-write-counts",
+            "Description": "Do not write advanced counts and metrics."
+        },
+        {
+            "Parameter": "--output-vtc",
+            "Description": "Write VTC field in the final VCF which gives the counts each position has contributed to."
+        },
+        {
+            "Parameter": "--preserve-info",
+            "Description": "When using XCMP, preserve and merge the INFO fields in truth and query. Useful for ROC computation."
+        },
+        {
+            "Parameter": "--roc ROC",
+            "Description": "Select a feature to produce a ROC on (INFO feature, QUAL, GQX, ...)."
+        },
+        {
+            "Parameter": "--no-roc",
+            "Description": "Disable ROC computation and only output summary statistics for more concise output."
+        },
+        {
+            "Parameter": "--roc-regions ROC_REGIONS",
+            "Description": "Select a list of regions to compute ROCs in. By default, only the '*' region will produce ROC output (aggregate variant counts)."
+        },
+        {
+            "Parameter": "--roc-filter ROC_FILTER",
+            "Description": "Select a filter to ignore when making ROCs."
+        },
+        {
+            "Parameter": "--roc-delta ROC_DELTA",
+            "Description": "Minimum spacing between ROC QQ levels."
+        },
+        {
+            "Parameter": "--ci-alpha CI_ALPHA",
+            "Description": "Confidence level for Jeffrey's CI for recall, precision and fraction of non-assessed calls."
+        },
+        {
+            "Parameter": "--no-json",
+            "Description": "Disable JSON file output."
+        },
+        {
+            "Parameter": "--location LOCATIONS",
+            "Description": "Comma-separated list of locations [use naming after preprocessing], when not specified will use whole VCF."
+        },
+        {
+            "Parameter": "-l LOCATIONS",
+            "Description": "Comma-separated list of locations [use naming after preprocessing], when not specified will use whole VCF."
+        },
+        {
+            "Parameter": "--pass-only",
+            "Description": "Keep only PASS variants."
+        },
+        {
+            "Parameter": "--filters-only FILTERS_ONLY",
+            "Description": "Specify a comma-separated list of filters to apply (by default all filters are ignored / passed on."
+        },
+        {
+            "Parameter": "-R REGIONS_BEDFILE",
+            "Description": "Restrict analysis to given (sparse) regions (using -R in bcftools)."
+        },
+        {
+            "Parameter": "--restrict-regions REGIONS_BEDFILE",
+            "Description": "Restrict analysis to given (sparse) regions (using -R in bcftools)."
+        },
+        {
+            "Parameter": "-T TARGETS_BEDFILE",
+            "Description": "Restrict analysis to given (dense) regions (using -T in bcftools)."
+        },
+        {
+            "Parameter": "--target-regions TARGETS_BEDFILE",
+            "Description": "Restrict analysis to given (dense) regions (using -T in bcftools)."
+        },
+        {
+            "Parameter": "-L",
+            "Description": "Left-shift variants safely."
+        },
+        {
+            "Parameter": "--leftshift",
+            "Description": "Left-shift variants safely."
+        },
+        {
+            "Parameter": "--no-leftshift",
+            "Description": "Do not left-shift variants safely."
+        },
+        {
+            "Parameter": "--decompose",
+            "Description": "Decompose variants into primitives. This results in more granular counts."
+        },
+        {
+            "Parameter": "-D",
+            "Description": "Do not decompose variants into primitives."
+        },
+        {
+            "Parameter": "--no-decompose",
+            "Description": "Do not decompose variants into primitives."
+        },
+        {
+            "Parameter": "--bcftools-norm",
+            "Description": "Enable preprocessing through bcftools norm -c x -D (requires external preprocessing to be switched on)."
+        },
+        {
+            "Parameter": "--fixchr",
+            "Description": "Add chr prefix to VCF records where necessary (default: auto, attempt to match reference)."
+        },
+        {
+            "Parameter": "--no-fixchr",
+            "Description": "Do not add chr prefix to VCF records (default: auto, attempt to match reference)."
+        },
+        {
+            "Parameter": "--bcf",
+            "Description": "Use BCF internally. This is the default when the input file is in BCF format already. Using BCF can speed up temp file access, but may fail for VCF files that have broken headers or records that don't comply with the header."
+        },
+        {
+            "Parameter": "--somatic",
+            "Description": "Assume the input file is a somatic call file and squash all columns into one, putting all FORMATs into INFO + use half genotypes (see also --set-gt). This will replace all sample columns and replace them with a single one."
+        },
+        {
+            "Parameter": "--set-gt {half,hemi,het,hom,first}",
+            "Description": "This is used to treat Strelka somatic files Possible values for this parameter: half / hemi / het / hom / half to assign one of the following genotypes to the resulting sample: 1 | 0/1 | 1/1 | ./1. This will replace all sample columns and replace them with a single one."
+        },
+        {
+            "Parameter": "--filter-nonref",
+            "Description": "Remove any variants genotyped as <NON_REF>."
+        },
+        {
+            "Parameter": "--convert-gvcf-truth",
+            "Description": "Convert the truth set from genome VCF format to a VCF before processing."
+        },
+        {
+            "Parameter": "--convert-gvcf-query",
+            "Description": "Convert the query set from genome VCF format to a VCF before processing."
+        },
+        {
+            "Parameter": "--gender {male,female,auto,none}",
+            "Description": "Specify sex. This determines how haploid calls on chrX get treated: for male samples, all non-ref calls (in the truthset only when running through hap.py) are given a 1/1 genotype."
+        },
+        {
+            "Parameter": "--preprocess-truth",
+            "Description": "Preprocess truth file with same settings as query (default is to accept truth in original format)."
+        },
+        {
+            "Parameter": "--usefiltered-truth",
+            "Description": "Use filtered variant calls in truth file (by default, only PASS calls in the truth file are used)"
+        },
+        {
+            "Parameter": "--preprocessing-window-size PREPROCESS_WINDOW",
+            "Description": "Preprocessing window size (variants further apart than that size are not expected to interfere)."
+        },
+        {
+            "Parameter": "--adjust-conf-regions",
+            "Description": "Adjust confident regions to include variant locations. Note this will only include variants that are included in the CONF regions already when viewing with bcftools; this option only makes sure insertions are padded correctly in the CONF regions (to capture these, both the base before and after must be contained in the bed file)."
+        },
+        {
+            "Parameter": "--no-adjust-conf-regions",
+            "Description": "Do not adjust confident regions for insertions."
+        },
+        {
+            "Parameter": "--unhappy",
+            "Description": "Disable haplotype comparison (only count direct GT matches as TP)."
+        },
+        {
+            "Parameter": "--no-haplotype-comparison",
+            "Description": "Disable haplotype comparison (only count direct GT matches as TP)."
+        },
+        {
+            "Parameter": "-w WINDOW",
+            "Description": "Minimum distance between variants such that they fall into the same superlocus."
+        },
+        {
+            "Parameter": "--window-size WINDOW",
+            "Description": "Minimum distance between variants such that they fall into the same superlocus."
+        },
+        {
+            "Parameter": "--xcmp-enumeration-threshold MAX_ENUM",
+            "Description": "Enumeration threshold / maximum number of sequences to enumerate per block."
+        },
+        {
+            "Parameter": "--xcmp-expand-hapblocks HB_EXPAND",
+            "Description": "Expand haplotype blocks by this many basepairs left and right."
+        },
+        {
+            "Parameter": "--threads THREADS",
+            "Description": "Number of threads to use."
+        },
+        {
+            "Parameter": "--engine {xcmp,vcfeval,scmp-somatic,scmp-distance}",
+            "Description": "Comparison engine to use."
+        },
+        {
+            "Parameter": "--engine-vcfeval-path ENGINE_VCFEVAL",
+            "Description": "This parameter should give the path to the \"rtg\" executable. The default is rtg"
+        },
+        {
+            "Parameter": "--engine-vcfeval-template ENGINE_VCFEVAL_TEMPLATE",
+            "Description": "Vcfeval needs the reference sequence formatted in its own file format (SDF -- run rtg format -o ref.SDF ref.fa). You can specify this here to save time when running hap.py with vcfeval. If no SDF folder is specified, hap.py will create a temporary one."
+        },
+        {
+            "Parameter": "--scmp-distance ENGINE_SCMP_DISTANCE",
+            "Description": "For distance-based matching (vcfeval and scmp), this is the distance between variants to use."
+        },
+        {
+            "Parameter": "--lose-match-distance ENGINE_SCMP_DISTANCE",
+            "Description": "For distance-based matching (vcfeval and scmp), this is the distance between variants to use."
+        },
+        {
+            "Parameter": "--logfile LOGFILE",
+            "Description": "Write logging information into file rather than to stderr"
+        },
+        {
+            "Parameter": "--verbose",
+            "Description": "Raise logging level from warning to info."
+        },
+        {
+            "Parameter": "--quiet",
+            "Description": "Set logging level to output errors only."
+        }
+    ]
+}

@@ -1,0 +1,88 @@
+{
+    "Command": [
+        {
+            "Parameter": "--infile, -i",
+            "Description": "Path to tab delimited gene families file to be analyzed - Required for estimation."
+        },
+        {
+            "Parameter": "--tree, -t",
+            "Description": "Path to file containing newick formatted tree - Required for estimation."
+        },
+        {
+            "Parameter": "--help, -h",
+            "Description": "This help menu."
+        },
+        {
+            "Parameter": "--cores, -c",
+            "Description": "Number of processing cores to use, requires an integer argument. Default=All available cores."
+        },
+        {
+            "Parameter": "--error_model, -e",
+            "Description": "Run with no file name to estimate the global error model file. This file can be provided in subsequent runs by providing the path to the Error model file with no spaces (e.g. -eBase_error_model.txt)."
+        },
+        {
+            "Parameter": "--log_config, -L",
+            "Description": "Turn on logging, provide name of the configuration file for logging (see example log.config file)."
+        },
+        {
+            "Parameter": "--n_gamma_cats, -k",
+            "Description": "Number of gamma rate categories to use. If specified, the Gamma model will be used to run calculations, otherwise the Base model will be used."
+        },
+        {
+            "Parameter": "--output_prefix, -o",
+            "Description": "Output directory - Name of directory automatically created for output. Default=results."
+        },
+        {
+            "Parameter": "--lambda_tree, -y",
+            "Description": "Path to lambda tree, for use with multiple lambdas."
+        },
+        {
+            "Parameter": "--fixed_alpha, -a",
+            "Description": "Alpha value of the discrete gamma distribution to use in category calculations. If not specified, the alpha parameter will be estimated by maximum likelihood."
+        },
+        {
+            "Parameter": "--fixed_lambda, -l",
+            "Description": "Value (between 0 and 1) for a single user provided lambda value, otherwise lambda is estimated."
+        },
+        {
+            "Parameter": "--fixed_multiple_lambdas, -m",
+            "Description": "Multiple lambda values, comma separated."
+        },
+        {
+            "Parameter": "--poisson, -p",
+            "Description": "Use a Poisson distribution for the root frequency distribution. Without specifying this, a uniform distribution will be used. A value can be specified -p10 (no space) or --poisson = 10, otherwise the distribution will be estimated from the gene families."
+        },
+        {
+            "Parameter": "--simulate, -s",
+            "Description": "Simulate families. Optionally provide the number of simulations to generate (-s100 no space, or --simulate = 100)"
+        },
+        {
+            "Parameter": "--rootdist, -f",
+            "Description": "Path to root distribution file for simulating datasets."
+        },
+        {
+            "Parameter": "--lambda_per_family, -b",
+            "Description": "Estimate lambda by family (for testing purposes only)."
+        },
+        {
+            "Parameter": "--pvalue, -P",
+            "Description": "P-value to use for determining significance of family size change, Default=0.05."
+        },
+        {
+            "Parameter": "--zero_root, -z",
+            "Description": "Include gene families that don't exist at the root, not recommended."
+        },
+        {
+            "Parameter": "--Expansion, -E",
+            "Description": "Expansion parameter for Nelder-Mead optimizer, Default=2."
+        },
+        {
+            "Parameter": "--Iterations, -I",
+            "Description": "Maximum number of iterations that will be performed in lambda search. Default=300 (increase this number if likelihood is still improving when limit is hit)."
+        },
+        {
+            "Parameter": "--Reflection, -R",
+            "Description": "Reflection parameter for Nelder-Mead optimizer, Default=1."
+        }
+    ]
+}
